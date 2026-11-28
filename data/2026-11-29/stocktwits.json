@@ -3,17 +3,41 @@
   "category": "stocktwits",
   "category_name": "Stocktwits 社区",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T03:01:30.944652+08:00",
-  "count": 88,
+  "generated_at": "2026-11-29T03:13:22.473758+08:00",
+  "count": 89,
   "sources": [
     {
       "name": "stocktwits",
       "status": "ok",
-      "count": 26,
+      "count": 27,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "stocktwits:670331336",
+      "title": "$AAPL I published Bar Size Percentile at This Clock Slot, a free and open source TradingView script that ranks each bar'",
+      "url": "https://stocktwits.com/symbol/AAPL",
+      "source": "stocktwits",
+      "source_name": "Stocktwits",
+      "author": "AlphaQuantitative",
+      "summary": "$AAPL I published Bar Size Percentile at This Clock Slot, a free and open source TradingView script that ranks each bar's range against bars that opened at the same clock time on recent trading days. It draws that rank from 0 to 100 as colored columns in a pane, which helps on intraday charts when judging whether a bar is large or small for that time of day. It can be found by searching its title on TradingView.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T03:11:35+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T03:13:16.875397+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "stocktwits",
+      "extra": {
+        "sentiment": null,
+        "symbols": [
+          "AAPL"
+        ]
+      }
+    },
     {
       "id": "stocktwits:670331142",
       "title": "$QQQ $SPY $NVDA $TSLA $SPCX No! He is wrong. There is Karma at work here.",
