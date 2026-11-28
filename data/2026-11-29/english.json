@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T04:43:21.971872+08:00",
-  "count": 60,
+  "generated_at": "2026-11-29T04:55:18.646074+08:00",
+  "count": 61,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 36,
+      "count": 37,
       "error": ""
     },
     {
@@ -84,6 +84,34 @@
         "urgency": 2,
         "symbols": [
           "BMFBOVESPA:KEPL3"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:f514b4bda094b:0",
+      "title": "Benzinga's 'Stock Whisper' Index: Five Stocks Investors Secretly Monitor But Don't Talk About Yet",
+      "url": "https://www.tradingview.com/news/benzinga:f514b4bda094b:0-benzinga-s-stock-whisper-index-five-stocks-investors-secretly-monitor-but-don-t-talk-about-yet/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T03:49:02+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T04:55:14.760030+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:OKTA",
+          "NYSE:IRM",
+          "NYSE:GE",
+          "NASDAQ:WDC",
+          "NYSE:P"
         ]
       }
     },
