@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T03:25:19.748709+08:00",
-  "count": 51,
+  "generated_at": "2026-11-29T03:49:19.708984+08:00",
+  "count": 53,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 31,
+      "count": 33,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:42b386bed094b:0",
+      "title": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
+      "url": "https://seekingalpha.com/news/4677124-bulls-vs-bears-nvidia-after-ceos-return?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T03:39:10+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T03:49:14.416436+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:e4556f89dae1f:0",
       "title": "Iran’s Zamyad monthly sales jump more than fivefold",
@@ -149,6 +173,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:financemagnates:7916e143a094b:0",
+      "title": "CMC Markets Signals Push for CySEC License",
+      "url": "https://www.financemagnates.com/forex/cmc-markets-signals-push-for-cysec-license/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Finance Magnates",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T02:42:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T03:49:14.416436+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:CMCX"
+        ]
+      }
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/11/28/anthropic-is-headed-for-the-nasdaq-100-here-s-what-that-means-for-qqq-investors/?.tsrc=rss",
