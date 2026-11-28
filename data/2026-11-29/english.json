@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T04:34:20.450195+08:00",
-  "count": 58,
+  "generated_at": "2026-11-29T04:43:21.971872+08:00",
+  "count": 60,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 34,
+      "count": 36,
       "error": ""
     },
     {
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:the_block:d3c05a9cc094b:0",
+      "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+      "url": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T04:33:47+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T04:43:17.110470+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:USD1WUSD",
+          "COINBASE:WLFIUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47906W:0",
       "title": "Mubadala-linked fund takes 9.3% stake in Brazil's Kepler Weber, launches partial tender offer",
@@ -83,6 +108,35 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:5916aa772094b:0",
+      "title": "Paul Graham Rejects ‘Fashionable Ideas’ and Chases Uncrowded Opportunities: Early Coinbase Founder Says ‘Avoiding Crowds Is a Very Good Heuristic’",
+      "url": "https://www.tradingview.com/news/benzinga:5916aa772094b:0-paul-graham-rejects-fashionable-ideas-and-chases-uncrowded-opportunities-early-coinbase-founder-says-avoiding-crowds-is-a-very-good-heuristic/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T03:34:53+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T04:43:17.110470+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ABNB",
+          "NYSE:RDDT",
+          "NASDAQ:COIN",
+          "NYSE:CRCL",
+          "CRYPTO:BTCUSD",
+          "AMEX:BTC"
         ]
       }
     },
