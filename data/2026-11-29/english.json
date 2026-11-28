@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T06:25:24.059773+08:00",
-  "count": 81,
+  "generated_at": "2026-11-29T06:28:29.178193+08:00",
+  "count": 82,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 13,
+      "count": 14,
       "error": ""
     }
   ],
@@ -181,6 +181,25 @@
           "CRYPTO:USDTUSD"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/apple-aapl-faces-trade-secret-220807321.html?.tsrc=rss",
+      "title": "Apple (AAPL) Faces Trade Secret And Supplier Interference Countersuit",
+      "url": "https://finance.yahoo.com/technology/ai/articles/apple-aapl-faces-trade-secret-220807321.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "OpenAI filed a countersuit against Apple (NasdaqGS:AAPL) alleging theft of trade secrets and supplier interference, escalating their legal conflict. The complaint claims Apple pressured hardware and component partners not to work with OpenAI on AI-focused consumer devices and services. OpenAI argues that Apple gained improper access to confidential AI model designs and training techniques through former OpenAI staff now working at Apple. There is more to Apple than the OpenAI trade secret...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T06:08:07+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T06:28:23.006016+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:urn:summary_document_report:quartr.com:4366621:0",
