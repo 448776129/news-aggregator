@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T04:01:20.291191+08:00",
-  "count": 54,
+  "generated_at": "2026-11-29T04:07:24.125144+08:00",
+  "count": 55,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 33,
+      "count": 34,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47906W:0",
+      "title": "Mubadala-linked fund takes 9.3% stake in Brazil's Kepler Weber, launches partial tender offer",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47906W:0-mubadala-linked-fund-takes-9-3-stake-in-brazil-s-kepler-weber-launches-partial-tender-offer/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T04:06:43+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T04:07:18.281686+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BMFBOVESPA:KEPL3"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:42b386bed094b:0",
       "title": "Bulls vs. Bears: Nvidia in the spotlight as Jensen Huang reclaims CEO role",
