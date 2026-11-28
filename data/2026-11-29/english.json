@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T05:34:22.817947+08:00",
-  "count": 69,
+  "generated_at": "2026-11-29T05:37:27.950397+08:00",
+  "count": 70,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 43,
+      "count": 44,
       "error": ""
     },
     {
@@ -38,6 +38,34 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:marketindex:fa17b6841094b:0",
+      "title": "Weekend Wrap: Jensen Huang returns and inflation runs hot",
+      "url": "https://www.marketindex.com.au/news/weekend-wrap-jensen-huang-returns-and-inflation-runs-hot",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Market Index",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T05:30:08+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T05:37:24.500482+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:IXIC",
+          "SP:XJO",
+          "COMEX:HG1!",
+          "OANDA:XAUUSD",
+          "COMEX:LTH1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261127005369:0",
       "title": "Correction to The High Political Cost of Trump's Loyalty Article on Nov. 27 — WSJ",
