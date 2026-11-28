@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T04:55:18.646074+08:00",
-  "count": 61,
+  "generated_at": "2026-11-29T04:58:18.972702+08:00",
+  "count": 62,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 37,
+      "count": 38,
       "error": ""
     },
     {
@@ -84,6 +84,54 @@
         "urgency": 2,
         "symbols": [
           "BMFBOVESPA:KEPL3"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:83e353e8f094b:0",
+      "title": "Consumer Tech (Nov 23-27): Palantir Wins Polish Defense Deal, Nvidia Faces China Curbs & More",
+      "url": "https://www.tradingview.com/news/benzinga:83e353e8f094b:0-consumer-tech-nov-23-27-palantir-wins-polish-defense-deal-nvidia-faces-china-curbs-more/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T03:53:11+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T04:58:14.352889+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SPCX",
+          "NASDAQ:ASML",
+          "NASDAQ:WMT",
+          "NYSE:BBY",
+          "NASDAQ:COST",
+          "NYSE:TSM",
+          "NASDAQ:NVDA",
+          "NYSE:BA",
+          "NASDAQ:PLTR",
+          "NASDAQ:MSFT",
+          "NASDAQ:ADI",
+          "NASDAQ:AMBA",
+          "NASDAQ:AMZN",
+          "NASDAQ:META",
+          "NASDAQ:NTNX",
+          "NYSE:HPQ",
+          "NASDAQ:ADSK",
+          "NYSE:DELL",
+          "NASDAQ:WDAY",
+          "NASDAQ:ZS",
+          "NASDAQ:CRWD",
+          "NASDAQ:TSLA",
+          "NASDAQ:AAPL",
+          "NASDAQ:ANT",
+          "NYSE:BOX"
         ]
       }
     },
