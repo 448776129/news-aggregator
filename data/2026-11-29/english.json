@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T03:07:25.939534+08:00",
-  "count": 49,
+  "generated_at": "2026-11-29T03:10:20.515295+08:00",
+  "count": 50,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 29,
+      "count": 30,
       "error": ""
     },
     {
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:bravenewcoin:0c0c192a7094b:0",
+      "title": "OpenAI Countersues Apple, Accusing iPhone Maker of Stealing AI Hardware Trade Secrets",
+      "url": "https://bravenewcoin.com/insights/openai-countersues-apple-accusing-iphone-maker-of-stealing-ai-hardware-trade-secrets",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Brave New Coin",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T03:05:15+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T03:10:16.058504+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:OPENAI",
+          "NASDAQ:AAPL"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261128000831:0",
       "title": "A Young Professional's Guide to Getting on the Credit-Card Points Ladder — WSJ",
