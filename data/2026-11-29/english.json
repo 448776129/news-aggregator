@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T06:10:20.821325+08:00",
-  "count": 74,
+  "generated_at": "2026-11-29T06:16:24.159938+08:00",
+  "count": 76,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 46,
+      "count": 48,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:the_block:8adadee41094b:0",
+      "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+      "url": "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T06:09:15+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T06:16:15.521441+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:USDTUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:urn:summary_document_report:quartr.com:4366621:0",
       "title": "Casa Holdings: A $14.2m acquisition gain drove reported profit despite underlying losses and weaker Trading sales",
@@ -87,6 +111,30 @@
           "COMEX:HG1!",
           "OANDA:XAUUSD",
           "COMEX:LTH1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:beincrypto:56a3222c1094b:0",
+      "title": "Claude AI Could Be Censoring and Sabotaging Your Work",
+      "url": "https://beincrypto.com/charles-hoskinson-claude-ai-censorship-claims/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Beincrypto",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T05:19:39+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T06:16:15.521441+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT"
         ]
       }
     },
