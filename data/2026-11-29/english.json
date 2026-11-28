@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T06:04:20.455475+08:00",
-  "count": 72,
+  "generated_at": "2026-11-29T06:10:20.821325+08:00",
+  "count": 74,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 44,
+      "count": 46,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:urn:summary_document_report:quartr.com:4366621:0",
+      "title": "Casa Holdings: A $14.2m acquisition gain drove reported profit despite underlying losses and weaker Trading sales",
+      "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4366621:0-casa-holdings-a-14-2m-acquisition-gain-drove-reported-profit-despite-underlying-losses-and-weaker-trading-sales/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T06:06:02+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T06:10:16.161400+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SGX:C04"
+        ]
+      }
+    },
     {
       "id": "tradingview:marketindex:fa17b6841094b:0",
       "title": "Weekend Wrap: Jensen Huang returns and inflation runs hot",
@@ -1096,6 +1120,30 @@
         "category": "business",
         "related": "",
         "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
+      "id": "tradingview:coinpedia:3ab8eff09094b:0",
+      "title": "Salesforce Crypto Investments: What Crypto Investors Should Know Before December 2 Earnings",
+      "url": "https://coinpedia.org/news/salesforce-crypto-investments-what-crypto-investors-should-know-before-december-2-earnings/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Coinpedia",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T01:14:51+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T06:10:16.161400+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CRM"
+        ]
       }
     },
     {
