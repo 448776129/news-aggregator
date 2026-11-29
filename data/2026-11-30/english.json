@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-30T03:31:25.400790+08:00",
-  "count": 71,
+  "generated_at": "2026-11-30T03:34:26.213672+08:00",
+  "count": 76,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 30,
+      "count": 34,
       "error": ""
     },
     {
@@ -38,6 +38,105 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUE7SJKWL:0",
+      "title": "Fonterra Says Ronald Kumar Has Been Appointed Chief Financial Officer",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUE7SJKWL:0-fonterra-says-ronald-kumar-has-been-appointed-chief-financial-officer/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T03:32:24+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T03:34:20.773208+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NZX:FCG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261129000561_20261129000563:0",
+      "title": "Fonterra: Kumar Has Spent More Than 20 Years With Co-operative",
+      "url": "https://www.tradingview.com/news/DJN_DN20261129000561_20261129000563:0-fonterra-kumar-has-spent-more-than-20-years-with-co-operative/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T03:32:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T03:34:20.773208+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NZX:FCG",
+          "NZX:FSF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261129000561_20261129000561:0",
+      "title": "Fonterra Co-operative Group Names Ronald Kumar as CFO",
+      "url": "https://www.tradingview.com/news/DJN_DN20261129000561_20261129000561:0-fonterra-co-operative-group-names-ronald-kumar-as-cfo/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T03:31:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T03:34:20.773208+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NZX:FCG",
+          "NZX:FSF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261129000561_20261129000562:0",
+      "title": "Fonterra Co-operative Group Says Kumar Appointment as CFO Effective December 7",
+      "url": "https://www.tradingview.com/news/DJN_DN20261129000561_20261129000562:0-fonterra-co-operative-group-says-kumar-appointment-as-cfo-effective-december-7/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T03:31:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T03:34:20.773208+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NZX:FCG",
+          "NZX:FSF"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/11/29/spacex-s-ai-unit-brought-in-more-revenue-than-starlink-last-quarter/?.tsrc=rss",
       "title": "SpaceX’s AI Unit Brought In More Revenue Than Starlink Last Quarter",
@@ -697,6 +796,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8828322",
+      "title": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMlR4dWVndlhrR3o0OVZzQ0VsVlhZZjB0RXQydC16Ym1fMTU5bnZBUVByQ1dsVzA2WVN4dHB2NkpFaHIzb3pydEM3NU9nZmR3Ql9wMWRhVDdFUGE5cTRBU3NpakZHa0R2dDFFdE9yNF9fM1psaGppWGloMm9rSnRhalZqazlzTUR4dVhLLVFvcjU1ams1ZjhzWDI0MUwwa05seDE5djVBcWg3SzVyZ3U1emZjTG1jelBkQmxaZnhRbHN3SzI0VU44?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack Reuters",
+      "content": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T01:39:21+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T03:34:20.770136+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
