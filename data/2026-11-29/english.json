@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T15:34:23.063852+08:00",
-  "count": 495,
+  "generated_at": "2026-11-29T15:37:21.062030+08:00",
+  "count": 503,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,79 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:stocktwits:dfeabf152094b:0",
+      "title": "AMD Versus NVDA Stock: AMD Is Coming For Nvidia’s AI Crown In 2027, Says Beth Kindig — Analyst Sees Two Chipmakers Heading For A Showdown",
+      "url": "https://stocktwits.com/news-articles/markets/equity/amd-stock-versus-nvda-stock-2027/cNRPCA6R9nL",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T15:33:13+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T15:37:15.969734+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMD",
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:7947922eba122:0",
+      "title": "Bajaj Auto wage talks stall; Chakan workers producing Pulsar, Avenger motorcycles warn of escalation",
+      "url": "https://www.tradingview.com/news/moodys:7947922eba122:0-bajaj-auto-wage-talks-stall-chakan-workers-producing-pulsar-avenger-motorcycles-warn-of-escalation/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T15:32:23+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T15:37:15.969734+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:BAJAJ_AUTO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN4790E1:0",
+      "title": "MB For Engineering And Contracting Q3 Consol Profit EGP 7.8 Million",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN4790E1:0-mb-for-engineering-and-contracting-q3-consol-profit-egp-7-8-million/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T15:25:04+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T15:37:15.969734+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EGX:MBEG"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/11/29/oklo-wants-to-make-nuclear-fuel-for-other-companies-could-that-be-its-first-real-revenue/?.tsrc=rss",
       "title": "Oklo Wants to Make Nuclear Fuel for Other Companies. Could That Be Its First Real Revenue?",
@@ -413,6 +486,58 @@
           "NSE:NIFTY",
           "NSE:CNXMIDCAP",
           "NSE:CNXSMALLCAP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:900adcb9f094b:0",
+      "title": "SAP Mulls Cutting 10,000 Jobs as AI Reshapes Workforce; Software Giant Also Investigates Suspicious Cyber Activity: Report",
+      "url": "https://www.tradingview.com/news/benzinga:900adcb9f094b:0-sap-mulls-cutting-10-000-jobs-as-ai-reshapes-workforce-software-giant-also-investigates-suspicious-cyber-activity-report/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T14:30:15+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T15:37:15.969734+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SAP",
+          "NASDAQ:TEAM",
+          "NYSE:NET",
+          "XETR:SAP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:30f65c9a4094b:0",
+      "title": "OpenAI Countersues Apple Over Trade Secrets, Accuses iPhone Maker Of Pressuring Suppliers To Shun Its Devices",
+      "url": "https://www.tradingview.com/news/benzinga:30f65c9a4094b:0-openai-countersues-apple-over-trade-secrets-accuses-iphone-maker-of-pressuring-suppliers-to-shun-its-devices/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T14:30:12+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T15:37:15.969734+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AAPL",
+          "NASDAQ:OPENAI"
         ]
       }
     },
@@ -6843,6 +6968,44 @@
       "extra": {}
     },
     {
+      "id": "msn:a57aca92c135b3f3bb4bc0b3230bdf934d9da0b9",
+      "title": "Prysmian: Another Earnings Upgrade Makes The Sell-Off Hard To Ignore",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bd62c4d8a447aa7203a1b7555b9c3&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4972809-prysmian-stock-another-earnings-upgrade-makes-sell-off-hard-to-ignore&c=7853031979291677174&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Q3 adjusted EBITDA rose 32.1% to €851 million; 2027 estimates indicate valuation upside after a 23% share-price correction.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T04:07:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T15:37:17.968910+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:816c869a3a8857d5c736113026ae51fd6511986f",
+      "title": "DTCR Vs. AIPO: Faster Earnings Growth Wins In 2027",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bd62c4d8a447aa7203a1b7555b9c3&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4972810-dtcr-vs-aipo-faster-earnings-growth-wins-in-2027&c=3992998548654588430&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Analyst sees AIPO as preferable through 2027: expected earnings growth is 18.7% versus DTCR’s 6.5%, with more diversification and a lower forward P/E.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T04:07:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T15:37:17.968910+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47906W:0",
       "title": "Mubadala-linked fund takes 9.3% stake in Brazil's Kepler Weber, launches partial tender offer",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47906W:0-mubadala-linked-fund-takes-9-3-stake-in-brazil-s-kepler-weber-launches-partial-tender-offer/",
@@ -10630,6 +10793,25 @@
       "published_at": "2026-11-29T00:00:00+08:00",
       "published_date": "2026-11-29",
       "fetched_at": "2026-11-29T15:25:19.785748+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:ba9d131b62fd8ba888619f8410a1debec519162f",
+      "title": "Tokyo Century (TSE:8439) Stock May Trade At A Discount To Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bd62c4d8a447aa7203a1b7555b9c3&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2ftokyo-century-tse-8439-stock-041142343.html&c=12496342976381518030&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Tokyo Century has turned in a powerful share price run in recent years, and that kind of climb naturally invites a closer look at whether the earnings behind the story are carrying their weight. With ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T00:00:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T15:37:17.968910+08:00",
       "crawl_date": "2026-11-29",
       "lang": "en",
       "category": "english",
