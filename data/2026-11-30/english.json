@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-30T02:22:32.628747+08:00",
-  "count": 55,
+  "generated_at": "2026-11-30T02:34:21.437353+08:00",
+  "count": 57,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,25 @@
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/11/29/alphabet-just-shared-bad-news-for-broadcom-investors-here-s-why-i-m-not-selling/?.tsrc=rss",
+      "title": "Alphabet Just Shared Bad News For Broadcom Investors. Here’s Why I’m Not Selling.",
+      "url": "https://www.fool.com/investing/2026/11/29/alphabet-just-shared-bad-news-for-broadcom-investors-here-s-why-i-m-not-selling/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Alphabet is reportedly cutting orders of its Broadcom chips, but it's not as bad as it looks.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T02:20:02+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T02:34:16.403105+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:seekingalpha:fb0643d33094b:0",
       "title": "Newsletter platforms face growth test as AI, competition intensify",
@@ -438,6 +457,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8827618",
+      "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Israel's Eisenkot plays down unity government option after meeting Netanyahu Reuters",
+      "content": "Israel's Eisenkot plays down unity government option after meeting Netanyahu Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T01:26:59+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T02:34:16.726962+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "finnhub:8826506",
