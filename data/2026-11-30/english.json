@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-30T01:55:25.847377+08:00",
-  "count": 38,
+  "generated_at": "2026-11-30T01:58:27.435590+08:00",
+  "count": 40,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 19,
+      "count": 21,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:b2dbabaad094b:0",
+      "title": "GE HealthCare seeks FDA clearance for expanded brain MRI analysis tools",
+      "url": "https://seekingalpha.com/news/4677142-ge-healthcare-seeks-fda-clearance-for-expanded-brain-mri-analysis-tools?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T01:53:47+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T01:58:21.511093+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GEHC"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:444c253bf094b:0",
       "title": "SpaceX launches Northrop Grumman cargo ship with ISS supplies, holiday treats",
@@ -164,6 +188,32 @@
         "symbols": [
           "NSE:ITC",
           "LSE:BATS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:beincrypto:eb6cc280d094b:0",
+      "title": "MicroStrategy Faces $1 Billion Sell-Off, But Saylor Eyes More Bitcoin",
+      "url": "https://beincrypto.com/microstrategy-1-billion-sell-off-saylor-bitcoin-buy/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Beincrypto",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T01:17:02+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T01:58:21.511093+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD",
+          "NASDAQ:MSTR",
+          "NYSE:MSCI"
         ]
       }
     },
