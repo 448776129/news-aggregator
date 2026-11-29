@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T18:31:21.900795+08:00",
-  "count": 880,
+  "generated_at": "2026-11-29T18:34:24.150439+08:00",
+  "count": 888,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,58 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261129000376:0",
+      "title": "Biology Is Outsmarting Investors Betting Billions on AI Drugs - Heard on the Street — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261129000376:0-biology-is-outsmarting-investors-betting-billions-on-ai-drugs-heard-on-the-street-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T18:30:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T18:34:19.427687+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261129000377:0",
+      "title": "Gold, Bonds, Toothpaste-Everything Is an AI Trade Now-Streetwise — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261129000377:0-gold-bonds-toothpaste-everything-is-an-ai-trade-now-streetwise-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T18:30:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T18:34:19.427687+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OANDA:XAUUSD",
+          "COMEX:HG1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:stocktwits:238f0edf3094b:0",
       "title": "Coinbase Says Client Assets Are Safe Amid 'Rumors' That AI Cracked Modern Encryption",
@@ -86,6 +133,25 @@
           "BITSTAMP:BTCUSD"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/11/29/dan-ives-says-spacex-could-become-the-biggest-ai-hyperscaler-a-10000-investment-could-be-worth-this-much-if-hes-right/?.tsrc=rss",
+      "title": "Dan Ives Says SpaceX Could Become the Biggest AI Hyperscaler. A $10,000 Investment Could Be Worth This Much if He's Right.",
+      "url": "https://www.fool.com/investing/2026/11/29/dan-ives-says-spacex-could-become-the-biggest-ai-hyperscaler-a-10000-investment-could-be-worth-this-much-if-hes-right/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "SpaceX investors will be thrilled if Ives is correct.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T18:20:02+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T18:34:19.443367+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/11/29/stock-market-2nd-time-145-years-what-happens-next/?.tsrc=rss",
@@ -6771,6 +6837,25 @@
       "extra": {}
     },
     {
+      "id": "msn:bc2274552294a98dfd9145f69cc3793074a81291",
+      "title": "Stock Market Volatility: Experts Share SIP Strategies For Turbulent Times",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bffab35214c2a8dac5008a8382f7c&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fstock-market-volatility-experts-share-sip-strategies-for-turbulent-times%2far-AA2itfAj&c=910183175120465551&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Experts warn that reacting in panic can lead to permanent losses. Instead, downturns can present opportunities for long-term investors to buy at lower prices and reassess their strategies.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T09:23:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T18:34:21.291033+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/11/28/huge-market-rebound-shows-why-it-pays-to-stay-invested/?.tsrc=rss",
       "title": "Huge Market Rebound Shows Why It Pays to Stay Invested",
       "url": "https://www.fool.com/investing/2026/11/28/huge-market-rebound-shows-why-it-pays-to-stay-invested/?.tsrc=rss",
@@ -7327,6 +7412,25 @@
       "published_at": "2026-11-29T09:02:00+08:00",
       "published_date": "2026-11-29",
       "fetched_at": "2026-11-29T18:31:18.656897+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:3f2235284a31d9012c357c9c6a5b7f42b5d8946e",
+      "title": "Stock Market Correction: History Says Investors Who Make This 1 Decision Will Win.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bffab35214c2a8dac5008a8382f7c&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f11%2f29%2fstock-market-correction-history-says-investors-who-make-this-1-decision-will-win%2f&c=3161261236593986421&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "As a result, the benchmarks slipped into correction territory. They've since pared declines, but investors are remaining cautious about AI stocks and the market in general at the moment. Against this ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T09:02:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T18:34:21.291033+08:00",
       "crawl_date": "2026-11-29",
       "lang": "en",
       "category": "english",
@@ -8376,6 +8480,25 @@
       "published_at": "2026-11-29T08:20:00+08:00",
       "published_date": "2026-11-29",
       "fetched_at": "2026-11-29T18:31:18.656897+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d5e67edda67f8668f8f5fc14bc55d5ae90dae36e",
+      "title": "Stock market prediction: Can Nifty 50 hit a record high in December? 5 triggers | What ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bffab35214c2a8dac5008a8382f7c&url=https%3a%2f%2fwww.livemint.com%2fmarket%2fstock-market-news%2fstock-market-prediction-can-nifty-50-hit-a-record-high-in-december-5-triggers-what-investors-strategy-should-be-11795936033865.html&c=10122782909957274683&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "After a strong November rally, the Nifty 50 ended the week lower as rising crude prices, banking weakness and caution ahead of the RBI decision prompted profit-taking. Its December direction will ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T08:20:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T18:34:21.291033+08:00",
       "crawl_date": "2026-11-29",
       "lang": "en",
       "category": "english",
@@ -13724,6 +13847,25 @@
       "extra": {}
     },
     {
+      "id": "msn:522f936744af43a3a468aa96cb0fd091609d16d3",
+      "title": "DTCR Vs. AIPO: Faster Earnings Growth Wins In 2027",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bffab7c414085b70497ccd1065681&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4972810-dtcr-vs-aipo-faster-earnings-growth-wins-in-2027&c=3992998548654588430&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Analyst sees AIPO as preferable through 2027: expected earnings growth is 18.7% versus DTCR’s 6.5%, with more diversification and a lower forward P/E.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T04:07:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T18:34:21.291033+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47906W:0",
       "title": "Mubadala-linked fund takes 9.3% stake in Brazil's Kepler Weber, launches partial tender offer",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47906W:0-mubadala-linked-fund-takes-9-3-stake-in-brazil-s-kepler-weber-launches-partial-tender-offer/",
@@ -18518,6 +18660,25 @@
       "published_at": "2026-11-29T00:00:00+08:00",
       "published_date": "2026-11-29",
       "fetched_at": "2026-11-29T18:28:26.349400+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:ea056922c511cd190a41b3d128d390d4258e25e0",
+      "title": "Tokyo Century (TSE:8439) Stock May Trade At A Discount To Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bffab7c414085b70497ccd1065681&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2ftokyo-century-tse-8439-stock-041142343.html&c=12496342976381518030&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Tokyo Century has turned in a powerful share price run in recent years, and that kind of climb naturally invites a closer look at whether the earnings behind the story are carrying their weight. With ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T00:00:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T18:34:21.291033+08:00",
       "crawl_date": "2026-11-29",
       "lang": "en",
       "category": "english",
