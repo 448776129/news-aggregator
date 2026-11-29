@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-30T00:28:34.410171+08:00",
-  "count": 2,
+  "generated_at": "2026-11-30T00:31:21.924470+08:00",
+  "count": 6,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,89 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 2,
+      "count": 5,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:3931a7588121b:0",
+      "title": "RBI Rate Hike: SBI Sees Repo Rate Rising 50 Bps To 6% In December",
+      "url": "https://www.tradingview.com/news/moodys:3931a7588121b:0-rbi-rate-hike-sbi-sees-repo-rate-rising-50-bps-to-6-in-december/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Businessworld",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T00:31:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T00:31:16.922785+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:BANKBARODA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:0f7c12cbe3810:0",
+      "title": "JSW Dulux Penalised Rs 5.8 Lakh For Sebi Board Norms Violation",
+      "url": "https://www.tradingview.com/news/moodys:0f7c12cbe3810:0-jsw-dulux-penalised-rs-5-8-lakh-for-sebi-board-norms-violation/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Businessworld",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T00:30:59+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T00:31:16.922785+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:JSWDULUX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:e6f11b89bb2e4:0",
+      "title": "Gail Seeks Partner For First 5 MW Data Centre In Haryana",
+      "url": "https://www.tradingview.com/news/moodys:e6f11b89bb2e4:0-gail-seeks-partner-for-first-5-mw-data-centre-in-haryana/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Businessworld",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T00:30:58+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T00:31:16.922785+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:GAIL"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L3N4780PK:0",
       "title": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut begins journey back to earth",
@@ -59,6 +131,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/11/29/5-etfs-pay-retirees-thousands-passive-income-every-year/?.tsrc=rss",
+      "title": "These 5 ETFs Can Pay Retirees Thousands in Passive Income Every Year",
+      "url": "https://www.fool.com/investing/2026/11/29/5-etfs-pay-retirees-thousands-passive-income-every-year/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A diversified dividend portfolio can help generate consistent monthly income.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T00:20:02+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T00:31:16.853559+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:business_wire:e3b45b0551a78:0",
