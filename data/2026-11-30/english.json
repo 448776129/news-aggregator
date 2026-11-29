@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-30T04:46:27.496086+08:00",
-  "count": 97,
+  "generated_at": "2026-11-30T04:49:25.011538+08:00",
+  "count": 99,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 42,
+      "count": 44,
       "error": ""
     },
     {
@@ -38,6 +38,53 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47A08T:0",
+      "title": "NatWest to name former BBVA exec Gomez Bravo as finance chief, Sky News reports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47A08T:0-natwest-to-name-former-bbva-exec-gomez-bravo-as-finance-chief-sky-news-reports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T04:49:02+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T04:49:19.989089+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:NWG",
+          "BME:BBVA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47A04X:0",
+      "title": "Spain's PP set to win most seats, may bring far right into government for first time since Franco",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47A04X:0-spain-s-pp-set-to-win-most-seats-may-bring-far-right-into-government-for-first-time-since-franco/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T04:44:48+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T04:49:19.989089+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:cryptobriefing:fd5c11476094b:0",
       "title": "Nevis weighs $1 billion tax-free zone pitched by Bitcoin investor Olivier Janssens",
