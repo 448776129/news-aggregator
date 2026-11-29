@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-30T02:19:23.044341+08:00",
-  "count": 53,
+  "generated_at": "2026-11-30T02:22:32.628747+08:00",
+  "count": 55,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 23,
+      "count": 24,
       "error": ""
     }
   ],
@@ -61,6 +61,44 @@
           "NASDAQ:SOCL"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/11/29/netflix-is-buying-back-more-stock-than-it-earns-in-cash/?.tsrc=rss",
+      "title": "Netflix Is Buying Back More Stock Than It Earns In Cash",
+      "url": "https://www.fool.com/investing/2026/11/29/netflix-is-buying-back-more-stock-than-it-earns-in-cash/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Netflix's stock buybacks hit a record in the third quarter. Where is the cash coming from?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T02:09:02+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T02:22:27.882022+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/articles/microsoft-msft-drawn-us-air-180623231.html?.tsrc=rss",
+      "title": "Microsoft (MSFT) Drawn Into US Air Force Cloud One Breach Questions",
+      "url": "https://finance.yahoo.com/technology/articles/microsoft-msft-drawn-us-air-180623231.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Microsoft (NasdaqGS:MSFT) is part of the US Air Force's Cloud One platform that hackers recently breached, alongside Amazon, Oracle, and Alphabet infrastructure. The intrusion targeted Cloud One, which hosts sensitive Air Force workloads, raising concerns over security practices across its commercial cloud providers. The US Air Force is assessing the scope of the Cloud One breach to determine which systems and data were accessed. The Cloud One cyber breach involving Microsoft infrastructure...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T02:06:23+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T02:22:27.882022+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_S8N3HB02I:0",
