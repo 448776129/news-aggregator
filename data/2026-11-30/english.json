@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-30T02:01:28.232122+08:00",
-  "count": 43,
+  "generated_at": "2026-11-30T02:04:31.973622+08:00",
+  "count": 44,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -203,6 +203,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8826506",
+      "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge Reuters",
+      "content": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T01:26:56+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T02:04:27.623964+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/11/29/a-once-in-a-generation-opportunity-here-s-why-i-m-buying-nvidia-stock-now/?.tsrc=rss",
