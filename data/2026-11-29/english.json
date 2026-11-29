@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T11:19:24.275373+08:00",
-  "count": 226,
+  "generated_at": "2026-11-29T11:31:22.766969+08:00",
+  "count": 228,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,34 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N4780P9:0",
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N4780P9:0-samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T11:29:24+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T11:31:17.653271+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:005930",
+          "SSE:688836",
+          "NASDAQ:TSLA",
+          "KRX:005380",
+          "KRX:277810"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.thestreet.com/investing/bill-ackmans-microsoft-sale-hides-a-surprising-310-bet?.tsrc=rss",
       "title": "Bill Ackman's Microsoft sale hides a surprising $310 bet",
@@ -171,6 +199,28 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:benzinga:f67737ecb094b:0",
+      "title": "Trump's Iran War Hits 9 Months as Adam Schiff Demands Congress Step In: 'Bring This War to an End'",
+      "url": "https://www.tradingview.com/news/benzinga:f67737ecb094b:0-trump-s-iran-war-hits-9-months-as-adam-schiff-demands-congress-step-in-bring-this-war-to-an-end/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T10:23:38+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T11:31:17.653271+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
     },
     {
       "id": "tradingview:tmx_newsfile:d5f7e9ef3094b:0",
