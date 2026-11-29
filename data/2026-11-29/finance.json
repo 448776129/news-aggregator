@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T19:31:34.515980+08:00",
-  "count": 227,
+  "generated_at": "2026-11-29T19:40:23.285721+08:00",
+  "count": 228,
   "sources": [
     {
       "name": "cls",
@@ -21,11 +21,30 @@
     {
       "name": "sina",
       "status": "ok",
-      "count": 35,
+      "count": 36,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkamesa4041137.shtml",
+      "title": "伊朗美元汇率首次突破300万里亚尔",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-11-29/doc-inkamesa4041137.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "据追踪伊朗市场报价的网站数据显示，周日，美元在伊朗公开外汇市场的汇率首次达到300万里亚尔，并在交易期间创下3，047，000里亚尔的历史新高。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T19:38:10+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T19:40:20.659965+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "sina:https://finance.sina.com.cn/tob/2026-11-29/doc-inkamesf3672602.shtml",
       "title": "MiniMax 披露内部模型逆向评估结果：用Rust重构知名闭源软件",
