@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T14:19:19.879071+08:00",
-  "count": 391,
+  "generated_at": "2026-11-29T14:22:20.031565+08:00",
+  "count": 394,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:38e3099b2466d:0",
+      "title": "India's Russian oil imports slide as West Asia supplies recover, refiners diversify crude sourcing",
+      "url": "https://www.tradingview.com/news/moodys:38e3099b2466d:0-india-s-russian-oil-imports-slide-as-west-asia-supplies-recover-refiners-diversify-crude-sourcing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T14:20:55+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T14:22:14.967222+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:UKOIL"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN4790E0:0",
       "title": "Shams Tourism Launches Hotel Brand NOVEN To Expand In Hospitality Sector",
@@ -84,6 +108,30 @@
         "symbols": [
           "TADAWUL:9574",
           "NYSE:BDX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:3481c9832094b:0",
+      "title": "WLFI plunges to record low as Trump-backed project shores up Dolomite loan",
+      "url": "https://cryptobriefing.com/wlfi-record-low-dolomite-loan/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T14:08:19+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T14:22:14.967222+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:USD1WUSD"
         ]
       }
     },
@@ -5127,6 +5175,25 @@
       "published_at": "2026-11-29T04:07:00+08:00",
       "published_date": "2026-11-29",
       "fetched_at": "2026-11-29T14:19:16.842374+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:a7ebab4bb899b256c79637bbb12aec5649eda74b",
+      "title": "DTCR Vs. AIPO: Faster Earnings Growth Wins In 2027",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0bc497f1ed40b69ca6554ceddf39e8&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4972810-dtcr-vs-aipo-faster-earnings-growth-wins-in-2027&c=3992998548654588430&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Analyst sees AIPO as preferable through 2027: expected earnings growth is 18.7% versus DTCR’s 6.5%, with more diversification and a lower forward P/E.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T04:07:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T14:22:16.863388+08:00",
       "crawl_date": "2026-11-29",
       "lang": "en",
       "category": "english",
