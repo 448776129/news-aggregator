@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-30T05:55:24.700327+08:00",
-  "count": 164,
+  "generated_at": "2026-11-30T06:01:26.265473+08:00",
+  "count": 170,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
@@ -38,6 +38,79 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N4780DF:0",
+      "title": "BOJ likely to raise rates in December, may reach 2.25% next year, Maeda says",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N4780DF:0-boj-likely-to-raise-rates-in-december-may-reach-2-25-next-year-maeda-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T06:00:01+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T06:01:20.977760+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX_IDC:USDJPY",
+          "TSE:8301"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261129000742:0",
+      "title": "Dexus's New Office Fund Could Be Hard Sell at Book Value — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261129000742:0-dexus-s-new-office-fund-could-be-hard-sell-at-book-value-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T05:59:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T06:01:20.977760+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:DXS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_slides:quartr.com:4933152:0",
+      "title": "ACW: Xanamem’s clearest XanaMIA signals emerged in participants over 75",
+      "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4933152:0-acw-xanamem-s-clearest-xanamia-signals-emerged-in-participants-over-75/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T05:58:38+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T06:01:20.977760+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:ACW"
+        ]
+      }
+    },
     {
       "id": "tradingview:urn:summary_document_slides:quartr.com:4351185:0",
       "title": "RHC: Core growth and disciplined capital underpin FY27 earnings and return ambitions",
@@ -87,6 +160,28 @@
       }
     },
     {
+      "id": "tradingview:tag:reuters.com,2026:newsml_S8N3ZF080:0",
+      "title": "Spain's PM Sanchez concedes defeat in election, EFE reports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_S8N3ZF080:0-spain-s-pm-sanchez-concedes-defeat-in-election-efe-reports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T05:52:25+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T06:01:20.977760+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261129000738:0",
       "title": "Peter Warren Automotive Faces 'Significant Structural Challenges' — Market Talk",
       "url": "https://www.tradingview.com/news/DJN_DN20261129000738:0-peter-warren-automotive-faces-significant-structural-challenges-market-talk/",
@@ -109,6 +204,25 @@
           "ASX:PWR"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/11/29/what-amazon-is-really-buying-in-its-decart-deal/?.tsrc=rss",
+      "title": "What Amazon Is Really Buying in Its Decart Deal",
+      "url": "https://www.fool.com/investing/2026/11/29/what-amazon-is-really-buying-in-its-decart-deal/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Decart is best known for AI video, but Amazon wanted its chip software. Here is why that could matter for Trainium.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T05:50:02+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T06:01:21.175135+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261129000737:0",
@@ -631,6 +745,30 @@
           "NASDAQ:SPCX",
           "NASDAQ:TSLA"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8828923",
+      "title": "Why Friday's market rally, which even lifted Nvidia, looks like a turning point",
+      "url": "https://www.cnbc.com/investingclub/2026/11/29/jim-cramer-why-fridays-market-rally-which-even-lifted-nvidia-looks-like-a-turning-point.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "A couple of things happened that should make you think twice about the doom and gloom that brought us to this place.",
+      "content": "A couple of things happened that should make you think twice about the doom and gloom that brought us to this place.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T05:37:56+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T06:01:21.326608+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108549916-1794487528395-gettyimages-2212776462-_d1_0371_ey3o2xbd.jpeg?v=1795450267&w=1920&h=1080"
       }
     },
     {
