@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-30T01:13:29.352596+08:00",
-  "count": 27,
+  "generated_at": "2026-11-30T01:19:21.212539+08:00",
+  "count": 28,
   "sources": [
     {
       "name": "alpaca",
@@ -27,13 +27,13 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 16,
+      "count": 13,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 11,
+      "count": 12,
       "error": ""
     }
   ],
@@ -264,6 +264,25 @@
           "NSE:APLAPOLLO"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/spacex-has-1-25-billion-a-month-riding-on-the-claude-sabotage-claims-musk-is-spreading?ref=yahoofinance&tlnk=yf-261129-jv667q29&.tsrc=rss",
+      "title": "SpaceX Has $1.25 Billion a Month Riding on the “Claude Sabotage” Claims Musk Is Spreading",
+      "url": "https://www.tikr.com/blog/spacex-has-1-25-billion-a-month-riding-on-the-claude-sabotage-claims-musk-is-spreading?ref=yahoofinance&tlnk=yf-261129-jv667q29&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysElon Musk spent Saturday spreading “Claude sabotage” claims about Anthropic, whose original compute deal with SpaceX was worth $1. 25 billion a month.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T00:52:03+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T01:19:15.923734+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/11/29/a-bear-market-in-ai-stocks-could-be-good-news-for-international-etfs-for-this-1-big-reason/?.tsrc=rss",
