@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T10:04:22.654929+08:00",
-  "count": 198,
+  "generated_at": "2026-11-29T10:07:20.415767+08:00",
+  "count": 200,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -1259,6 +1259,30 @@
         "urgency": 2,
         "symbols": [
           "NYSE:TXT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:637b074a19cfb:0",
+      "title": "Key facts: Tata Steel to Buy 26% Stake in APL Apollo; SEBI Extends Offer Deadline",
+      "url": "https://www.tradingview.com/news/tradingview:637b074a19cfb:0-key-facts-tata-steel-to-buy-26-stake-in-apl-apollo-sebi-extends-offer-deadline/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T10:00:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T10:07:16.149636+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:TATASTEEL"
         ]
       }
     },
@@ -4602,6 +4626,25 @@
       "published_at": "2026-11-29T00:00:00+08:00",
       "published_date": "2026-11-29",
       "fetched_at": "2026-11-29T09:58:17.614716+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:0d99586e65ed356524dd5e5ed367e76a33be7c57",
+      "title": "DIC (TSE:4631) Stock Trades At A Discount To Its Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b88d4844a49ceb20cb4a18bd184ba&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fdic-tse-4631-stock-trades-001910067.html&c=11513339793932098440&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "DIC has delivered strong multi year gains for shareholders, so the current share price naturally raises the question of whether its earnings are doing enough heavy lifting to support that level. Over ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T00:00:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T10:07:18.249875+08:00",
       "crawl_date": "2026-11-29",
       "lang": "en",
       "category": "english",
