@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-30T02:37:24.445566+08:00",
-  "count": 58,
+  "generated_at": "2026-11-30T02:40:25.549271+08:00",
+  "count": 59,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 27,
+      "count": 28,
       "error": ""
     },
     {
@@ -272,6 +272,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:beincrypto:f6e186d80094b:0",
+      "title": "Why Are 21 Cryptography Experts Preparing for an Encryption Crisis?",
+      "url": "https://beincrypto.com/cryptography-experts-prepare-encryption-crisis-cirg/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Beincrypto",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T01:56:16+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T02:40:19.764968+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/11/29/will-unity-software-be-acquired-and-if-so-is-it-a-buy/?.tsrc=rss",
