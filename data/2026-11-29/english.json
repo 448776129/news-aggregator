@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T11:55:22.058205+08:00",
-  "count": 234,
+  "generated_at": "2026-11-29T11:58:23.938779+08:00",
+  "count": 238,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,79 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:dpa_afx:64b9266b1e584:0",
+      "title": "PSE&G Restores Power To All Customers Hit By Thanksgiving Coastal Storm",
+      "url": "https://www.tradingview.com/news/dpa_afx:64b9266b1e584:0-pse-g-restores-power-to-all-customers-hit-by-thanksgiving-coastal-storm/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T11:57:06+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T11:58:19.665532+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:PEG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:97f129193094b:0",
+      "title": "Peter Schiff Says America Made A 'Deal With The Devil' To Avoid Financial Crisis — Warns US Economy Is 'One Gigantic Bubble' Waiting To Burst",
+      "url": "https://stocktwits.com/news-articles/markets/equity/peter-schiff-america-deal-with-devil-avoid-financial-crisis-us-economy-gigantic-bubble/cNRPMw4R9nf",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T11:53:19+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T11:58:19.665532+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OANDA:XAUUSD",
+          "COMEX:SI1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47A00N:0",
+      "title": "Somali American Uber driver who was assaulted in Minnesota dies from injuries",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47A00N:0-somali-american-uber-driver-who-was-assaulted-in-minnesota-dies-from-injuries/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T11:45:56+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T11:58:19.665532+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:UBER"
+        ]
+      }
+    },
     {
       "id": "tradingview:stocktwits:7c9b21c4f094b:0",
       "title": "Trump-Backed World Liberty's WLFI Crashes 52%, USD1 Loses Dollar Peg — What's Behind The $75M Loan?",
@@ -179,6 +252,32 @@
         "urgency": 2,
         "symbols": [
           "COINBASE:EIGENUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:7746737b0094b:0",
+      "title": "Scaramucci Says JPMorgan Is Embracing Bitcoin Despite Dimon's 'Pet Rock' Jab and Cautious Guidance",
+      "url": "https://www.tradingview.com/news/benzinga:7746737b0094b:0-scaramucci-says-jpmorgan-is-embracing-bitcoin-despite-dimon-s-pet-rock-jab-and-cautious-guidance/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T10:43:20+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T11:58:19.665532+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:JPM",
+          "CRYPTO:BTCUSD",
+          "BITSTAMP:BTCUSD"
         ]
       }
     },
