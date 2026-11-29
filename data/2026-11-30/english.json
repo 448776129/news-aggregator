@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-30T01:43:24.278599+08:00",
-  "count": 34,
+  "generated_at": "2026-11-30T01:46:24.486460+08:00",
+  "count": 36,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 16,
+      "count": 18,
       "error": ""
     }
   ],
@@ -59,6 +59,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-due%2C-does.html?.tsrc=rss",
+      "title": "Dow Jones Futures Due, Does New Market Rally Have Legs? Nvidia CEO Jensen Huang Heads To Congress.",
+      "url": "https://finance.yahoo.com/m/5b917298-e5b5-3d87-b1fa-f7cad345af64/dow-jones-futures-due%2C-does.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "In a wild, powerful market week, Tesla stock leads new buys. Nvidia's Jensen Huang is heading to Capitol Hill.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T01:31:45+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T01:46:19.253329+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/11/29/a-once-in-a-generation-opportunity-here-s-why-i-m-buying-nvidia-stock-now/?.tsrc=rss",
@@ -183,6 +202,25 @@
       "published_at": "2026-11-30T01:08:30+08:00",
       "published_date": "2026-11-30",
       "fetched_at": "2026-11-30T01:31:18.338551+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://nypost.com/2026/11/29/business/elon-musk-google-interested-in-renting-computing-capacity-from-spacex/?.tsrc=rss",
+      "title": "Elon Musk says Google interested in renting more computing capacity from SpaceX",
+      "url": "https://nypost.com/2026/11/29/business/elon-musk-google-interested-in-renting-computing-capacity-from-spacex/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "SpaceX already has a multiyear cloud services agreement with Google, signed before its blockbuster IPO.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T01:08:22+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T01:46:19.253329+08:00",
       "crawl_date": "2026-11-30",
       "lang": "en",
       "category": "english",
