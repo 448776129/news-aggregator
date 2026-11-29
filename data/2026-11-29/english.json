@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T09:10:23.634378+08:00",
-  "count": 128,
+  "generated_at": "2026-11-29T09:13:21.296917+08:00",
+  "count": 130,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,25 @@
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.thestreet.com/investing/nvidia-faces-a-troubling-new-threat-in-four-countries?.tsrc=rss",
+      "title": "Nvidia faces a troubling new threat in four countries",
+      "url": "https://www.thestreet.com/investing/nvidia-faces-a-troubling-new-threat-in-four-countries?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "New US export restrictions disrupt AI server shipments, raising questions about Nvidia’s international growth.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T09:03:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T09:13:16.804071+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "alpaca:132706229",
       "title": "JIADE LIMITED Enters into Securities Purchase Agreement for Registered Direct Offering",
@@ -2259,6 +2278,25 @@
       "published_at": "2026-11-29T01:02:00+08:00",
       "published_date": "2026-11-29",
       "fetched_at": "2026-11-29T09:10:19.913911+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:7f8c32151dfcc338f0a18fdd715145ac04fa43c5",
+      "title": "Huge Market Rebound Shows Why It Pays to Stay Invested",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b7c2c46f14323916d7088f470ca8a&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f11%2f28%2fhuge-market-rebound-shows-why-it-pays-to-stay-invested%2f&c=12665309466327247473&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Importantly, missing these big market rebounds can wreak havoc on returns. If investors missed the market's 10 best days during this stretch, their returns would be cut in half, compared with staying ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T01:02:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T09:13:18.689084+08:00",
       "crawl_date": "2026-11-29",
       "lang": "en",
       "category": "english",
