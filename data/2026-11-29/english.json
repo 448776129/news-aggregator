@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-29T11:31:22.766969+08:00",
-  "count": 228,
+  "generated_at": "2026-11-29T11:40:23.537575+08:00",
+  "count": 233,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:stocktwits:7c9b21c4f094b:0",
+      "title": "Trump-Backed World Liberty's WLFI Crashes 52%, USD1 Loses Dollar Peg — What's Behind The $75M Loan?",
+      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/trump-backed-world-liberty-s-wlfi-crashes-52-usd-1-loses-dollar-peg-what-s-behind-the-75-m-loan/cNRPM01R9nO",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T11:37:26+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T11:40:18.889257+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:USD1WUSD",
+          "COINBASE:WLFIUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L3N4780P9:0",
       "title": "Samsung Electronics gears up for debut of its first humanoid robot",
@@ -154,6 +179,34 @@
         "urgency": 2,
         "symbols": [
           "COINBASE:EIGENUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:eb1086cf1094b:0",
+      "title": "Black Friday Online Spending Hits $13.1 Billion: How ChatGPT, Google Gemini Are Changing the Way Americans Shop",
+      "url": "https://www.tradingview.com/news/benzinga:eb1086cf1094b:0-black-friday-online-spending-hits-13-1-billion-how-chatgpt-google-gemini-are-changing-the-way-americans-shop/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T10:34:31+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T11:40:18.889257+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOG",
+          "NASDAQ:GOOGL",
+          "NASDAQ:AMZN",
+          "NASDAQ:WMT",
+          "NYSE:BBY"
         ]
       }
     },
@@ -2222,6 +2275,30 @@
       }
     },
     {
+      "id": "tradingview:u_today:ac8f4203f094b:0",
+      "title": "283 Billion SHIB in 24 Hours: Shiba Inu Bulls Make Massive Comeback",
+      "url": "https://u.today/283-billion-shib-in-24-hours-shiba-inu-bulls-make-massive-comeback",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T08:00:01+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T11:40:18.889257+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COINBASE:SHIBUSD"
+        ]
+      }
+    },
+    {
       "id": "yahoo:bd54880ff0611d21ad13c8aa9ec7f349deb2293e",
       "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks",
       "url": "https://www.fool.com/investing/2026/11/28/the-stock-market-just-flashed-a-warning-for-only-the-6th-time-in-156-years-and-history-is-clear-about-what-comes-next-for-stocks/?.tsrc=rss",
@@ -4275,6 +4352,25 @@
       "extra": {}
     },
     {
+      "id": "msn:29743dd5f1293e942ebf44ac9898557deab09cd1",
+      "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b9ea2fb14483490a3402f2d5d2aef&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthe-stock-market-just-flashed-a-warning-for-only-the-6th-time-in-156-years-and-history-is-clear-about-what-comes-next-for-stocks%2far-AA2irAs5&c=13211682399253137176&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "One of Wall Street's most important valuation metrics is flashing a rare warning that investors can't afford to ignore.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T00:33:57+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T11:40:20.784678+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nasdaq-100-shakeup-coming%3A.html?.tsrc=rss",
       "title": "Nasdaq 100 Shakeup Coming: Anthropic, GM In; CoreWeave Out. What About Strategy?",
       "url": "https://finance.yahoo.com/m/43ef927e-4aea-3539-8018-bdf5c43fc34a/nasdaq-100-shakeup-coming%3A.html?.tsrc=rss",
@@ -5219,6 +5315,25 @@
       "published_at": "2026-11-29T00:00:00+08:00",
       "published_date": "2026-11-29",
       "fetched_at": "2026-11-29T11:18:17.711845+08:00",
+      "crawl_date": "2026-11-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:dcc2800d20c49fb47efcc233a2cdeab6442b8446",
+      "title": "DIC (TSE:4631) Stock Trades At A Discount To Its Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0b9ea357124c968e73b5d765bf68f9&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fdic-tse-4631-stock-trades-001910067.html&c=11513339793932098440&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "DIC has delivered strong multi year gains for shareholders, so the current share price naturally raises the question of whether its earnings are doing enough heavy lifting to support that level. Over ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T00:00:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-29T11:40:20.784678+08:00",
       "crawl_date": "2026-11-29",
       "lang": "en",
       "category": "english",
