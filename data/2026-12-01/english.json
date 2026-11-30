@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T03:31:30.044730+08:00",
-  "count": 758,
+  "generated_at": "2026-12-01T03:34:30.628812+08:00",
+  "count": 763,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,90 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tradingview:acf892a235f4d:0",
+      "title": "Jefferies downgrades Ashland to Hold from Buy, lowers price target to $74 from $88",
+      "url": "https://www.tradingview.com/news/tradingview:acf892a235f4d:0-jefferies-downgrades-ashland-to-hold-from-buy-lowers-price-target-to-74-from-88/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T03:32:22+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T03:34:25.612162+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ASH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47B10D:0",
+      "title": "Wall Street climbs; Alphabet and other AI stocks rebound",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47B10D:0-wall-street-climbs-alphabet-and-other-ai-stocks-rebound/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T03:31:06+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T03:34:25.612162+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT",
+          "NASDAQ:NVDA",
+          "NASDAQ:AVGO",
+          "NASDAQ:CRWV",
+          "NASDAQ:NBIS",
+          "NASDAQ:SNDK",
+          "NASDAQ:TSLA",
+          "NASDAQ:SPCX",
+          "NASDAQ:LIND",
+          "NASDAQ:GOOG",
+          "SP:SPX",
+          "NASDAQ:IXIC",
+          "NASDAQ:SOX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:the_block:5bc8482ec094b:0",
+      "title": "Crypto mining and AI-related stocks surge as bitcoin trades below $60,000",
+      "url": "https://www.theblock.co/news/markets/2026-11-30-mining-ai-stocks-surge-bitcoin-trades-below-60000-448135?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T03:30:11+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T03:34:25.612162+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261130006795:0",
       "title": "LatAm Political, Economic Calendar - Week Ahead",
@@ -125,6 +209,55 @@
         "urgency": 2,
         "symbols": [
           "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cointelegraph:eef1d7395094b:0",
+      "title": "XRP Ledger’s tokenized fund market posts 10x annual growth, led by credit funds",
+      "url": "https://cointelegraph.com/news/xrp-ledgers-tokenized-fund-market-posts-10x-annual-growth-credit-funds?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Cointelegraph",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T03:26:45+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T03:34:25.612162+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:XRPUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:eb2772136094b:0",
+      "title": "Bitdeer, Bit Digital stocks rally near 15% as AI stocks rebound",
+      "url": "https://cryptobriefing.com/bitdeer-bit-digital-stocks-rally-15/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T03:26:22+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T03:34:25.612162+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:BTDR",
+          "NASDAQ:BTBT"
         ]
       }
     },
