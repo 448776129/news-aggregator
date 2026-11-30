@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-30T11:07:25.440774+08:00",
-  "count": 710,
+  "generated_at": "2026-11-30T11:10:24.035399+08:00",
+  "count": 716,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -33,11 +33,103 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 34,
+      "count": 35,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:bc440f1767833:0",
+      "title": "Report: XIAOMI AI Glasses 2 May Hit Mkt in Mid-Dec",
+      "url": "https://www.tradingview.com/news/moodys:bc440f1767833:0-report-xiaomi-ai-glasses-2-may-hit-mkt-in-mid-dec/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "AASTOCKS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:07:27+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:10:19.692479+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:1810"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:8dd00d6c85e54:0",
+      "title": "Changhong Indonesia Unveils Flagship Golden Series, Empowering Quality Living Through Innovative Technology",
+      "url": "https://www.tradingview.com/news/prnewswire:8dd00d6c85e54:0-changhong-indonesia-unveils-flagship-golden-series-empowering-quality-living-through-innovative-technology/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:07:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:10:19.692479+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:fe84e7f6f094b:0",
+      "title": "'Buy' Jio Platforms, Ambit says in latest note; Check price target and rationale",
+      "url": "https://www.tradingview.com/news/cnbctv:fe84e7f6f094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:05:10+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:10:19.692479+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:JPL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN4790K8:0",
+      "title": "Fitch Ratings Says China Construction Sector's Structural Weakness To Persist In 2027",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN4790K8:0-fitch-ratings-says-china-construction-sector-s-structural-weakness-to-persist-in-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:04:25+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:10:19.692479+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47B01R:0",
       "title": "Traders gauge scope of rupee rally with equity flows; RBI rate path in focus",
@@ -1447,6 +1539,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/economy/policy/articles/operational-risk-australian-financial-system-022000595.html?.tsrc=rss",
+      "title": "Operational Risk to Australian Financial System Rising, RBA Says",
+      "url": "https://finance.yahoo.com/economy/policy/articles/operational-risk-australian-financial-system-022000595.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Australia’s financial system is facing a heightened risk of operational disruptions, a senior Reserve Bank official said, just weeks after a Microsoft Corp. software outage disrupted firms across the world.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T10:20:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:10:19.577156+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:marketindex:fcf5a238a094b:0",
@@ -15350,6 +15461,25 @@
       "published_at": "2026-11-30T00:36:00+08:00",
       "published_date": "2026-11-30",
       "fetched_at": "2026-11-30T11:04:21.364648+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:312f3e97bcb7d60f035afbc51015898d513389a3",
+      "title": "Sensex Today | Stock Market LIVE Updates: Nifty may open near 25,750; Tata Steel-APL Apollo ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ce91b27a14910b87f9604244e48c1&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-midcaps-tata-steel-apl-apollo-itc-hotels-tech-mah-bpcl-share-price-liveblog-20043933.htm&c=17784348519165798440&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "A lot has transpired over the weekend as the markets return to trade to close out a strong November month even as the Nifty and Nifty Bank snapped a four-week winning run last week. Crude oil prices ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T00:36:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:10:21.613606+08:00",
       "crawl_date": "2026-11-30",
       "lang": "en",
       "category": "english",
