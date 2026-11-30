@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-30T23:01:27.590652+08:00",
-  "count": 4968,
+  "generated_at": "2026-11-30T23:04:29.223342+08:00",
+  "count": 4972,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 32,
+      "count": 33,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     }
   ],
@@ -200,6 +200,30 @@
         "symbols": [
           "EURONEXT:PHIA"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8831923",
+      "title": "Gunmen kill 11 coal miners in Pakistan's Balochistan - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTdJbjhDN0EyQmNWM2dfNHltQzFiLUZCSTdXcW9udnJKLTJ1LXZHbmRrR0xqVGp5ZGhXTkdaQ18yLXJTQk5Ld2hZaTdRUXZLVVk2MHp0VTlTMXFUUVJVLW1VeTJ3NktoYmFpM2k1U3Y1ZkxCMXVLUXJnSWtDelREZ3ZZTVZJMnFyT0g5V2NCVHNwZGlLTW9TWExHbWwxbXFYMnlVa05R?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Gunmen kill 11 coal miners in Pakistan's Balochistan Reuters",
+      "content": "Gunmen kill 11 coal miners in Pakistan's Balochistan Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T23:46:57+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-30T23:04:24.039916+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -51985,6 +52009,25 @@
       "extra": {}
     },
     {
+      "id": "msn:e43b6d93175a4f1637c7e1ff77211b8a9352efc4",
+      "title": "Prediction: Dec. 1 Will Be a Big Day for the Stock Market (for 2 Reasons Related to Nvidia)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d907752ee4f1d871333bb9a92c3f6&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fprediction-dec-1-will-be-a-big-day-for-the-stock-market-for-2-reasons-related-to-nvidia%2far-AA2itvsv&c=7750073522825879599&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Nvidia’s recent troubles have weighed on the market.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T11:45:02+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-30T23:04:25.517550+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:stocktwits:7c9b21c4f094b:0",
       "title": "Trump-Backed World Liberty's WLFI Crashes 52%, USD1 Loses Dollar Peg — What's Behind The $75M Loan?",
       "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/trump-backed-world-liberty-s-wlfi-crashes-52-usd-1-loses-dollar-peg-what-s-behind-the-75-m-loan/cNRPM01R9nO",
@@ -90591,6 +90634,44 @@
       "published_at": "2026-11-29T04:07:00+08:00",
       "published_date": "2026-11-29",
       "fetched_at": "2026-11-30T22:55:28.638510+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4c714619b7bea4362bdaa45d96d69b8c3854a614",
+      "title": "Prysmian: Another Earnings Upgrade Makes The Sell-Off Hard To Ignore",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d9078220c4aa6a11666ae3e805817&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4972809-prysmian-stock-another-earnings-upgrade-makes-sell-off-hard-to-ignore&c=7853031979291677174&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Q3 adjusted EBITDA rose 32.1% to €851 million; 2027 estimates indicate valuation upside after a 23% share-price correction.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T04:07:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-30T23:04:25.517550+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:b790347c750fcf37a3ff778e439e8f55e1f5596a",
+      "title": "DTCR Vs. AIPO: Faster Earnings Growth Wins In 2027",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0d9078220c4aa6a11666ae3e805817&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4972810-dtcr-vs-aipo-faster-earnings-growth-wins-in-2027&c=3992998548654588430&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Analyst sees AIPO as preferable through 2027: expected earnings growth is 18.7% versus DTCR’s 6.5%, with more diversification and a lower forward P/E.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-29T04:07:00+08:00",
+      "published_date": "2026-11-29",
+      "fetched_at": "2026-11-30T23:04:25.517550+08:00",
       "crawl_date": "2026-11-30",
       "lang": "en",
       "category": "english",
