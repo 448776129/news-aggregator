@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-30T09:37:23.830741+08:00",
-  "count": 481,
+  "generated_at": "2026-11-30T09:40:25.747056+08:00",
+  "count": 485,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47B00C:0",
+      "title": "Oil heads for first monthly loss in five on Middle East exports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47B00C:0-oil-heads-for-first-monthly-loss-in-five-on-middle-east-exports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T09:38:10+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T09:40:20.608157+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEEUR:BRN1!",
+          "NYMEX:CL1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261129001097:0",
+      "title": "Australian Household Spending Nudged Higher in October",
+      "url": "https://www.tradingview.com/news/DJN_DN20261129001097:0-australian-household-spending-nudged-higher-in-october/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T09:37:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T09:40:20.608157+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_AZN4TXJOS:0",
       "title": "China's factory activity remains in contraction in November",
@@ -10402,6 +10450,25 @@
       "extra": {}
     },
     {
+      "id": "msn:9c808a8bce59e0332dd606e06db6ccdced386611",
+      "title": "Sensex Today | Stock Market LIVE Updates: Nifty aims to end strong November on a high ahead ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cd40469cb417db6b84fb48281c8f1&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-midcaps-tata-steel-apl-apollo-itc-hotels-tech-mah-bpcl-share-price-liveblog-20043933.htm&c=17784348519165798440&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "A lot has transpired over the weekend as the markets return to trade to close out a strong November month even as the Nifty and Nifty Bank snapped a four-week winning run last week. Crude oil prices ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T00:36:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T09:40:22.504530+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/11/29/a-billionaire-tech-investor-just-made-a-big-bet-on-these-5-ai-stocks/?.tsrc=rss",
       "title": "A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks",
       "url": "https://www.fool.com/investing/2026/11/29/a-billionaire-tech-investor-just-made-a-big-bet-on-these-5-ai-stocks/?.tsrc=rss",
@@ -10953,6 +11020,25 @@
       "published_at": "2026-11-30T00:00:00+08:00",
       "published_date": "2026-11-30",
       "fetched_at": "2026-11-30T09:37:21.771115+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:1b6b3838e917a7e1e14440190ad7d012a1b0c151",
+      "title": "Does Ambea (OM:AMBEA) Have The Earnings To Support A 372% Run?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cd405a8e64198876fab5a656cd16a&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fdoes-ambea-om-ambea-earnings-001511920.html&c=10991448063622298333&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Ambea has been a strong performer in recent years, and the share price moves now raise a straightforward question for you as an investor. Is the current valuation supported by the earnings power of ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T00:00:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T09:40:22.504530+08:00",
       "crawl_date": "2026-11-30",
       "lang": "en",
       "category": "english",
