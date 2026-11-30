@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T00:07:31.313150+08:00",
-  "count": 14,
+  "generated_at": "2026-12-01T00:10:29.871093+08:00",
+  "count": 54,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,342 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 0,
+      "count": 50,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 4,
+      "count": 3,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUCC4VYPW:0",
+      "title": "CPI Europe and CPI Property Group Partially Combine Retail Assets",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUCC4VYPW:0-cpi-europe-and-cpi-property-group-partially-combine-retail-assets/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:09:40+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "VIE:CPI",
+          "XETR:O5G"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-11-30:newsml_RSd2518Fa:0",
+      "title": "REG - Gamma Communications - Holding(s) in Company",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-11-30:newsml_RSd2518Fa:0-reg-gamma-communications-holding-s-in-company/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:09:33+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:GAMA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:4951543:0",
+      "title": "ADXN: Regained GABAB rights broaden the pipeline as financing remains key to clinical advancement",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4951543:0-adxn-regained-gabab-rights-broaden-the-pipeline-as-financing-remains-key-to-clinical-advancement/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:09:04+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SIX:ADXN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:6136a5198cd5e:0",
+      "title": "JP Morgan maintains Smurfit WestRock at Overweight, raises price target to $61 from $57",
+      "url": "https://www.tradingview.com/news/tradingview:6136a5198cd5e:0-jp-morgan-maintains-smurfit-westrock-at-overweight-raises-price-target-to-61-from-57/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:08:50+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:4951537:0",
+      "title": "MCHP: December sales outlook improved; PMC Solutions targets standalone operations in April 2027",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4951537:0-mchp-december-sales-outlook-improved-pmc-solutions-targets-standalone-operations-in-april-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:08:10+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MCHP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:4951522:0",
+      "title": "WRLG: Positive free cash flow amid ramp-up challenges; development and financing support the 2027 growth plan",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4951522:0-wrlg-positive-free-cash-flow-amid-ramp-up-challenges-development-and-financing-support-the-2027-growth-plan/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:07:41+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:WRLG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47B0RF:0",
+      "title": "Dollar set for strongest month since July 2025 with US data, AI trade in focus",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47B0RF:0-dollar-set-for-strongest-month-since-july-2025-with-us-data-ai-trade-in-focus/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:07:21+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SOX",
+          "TVC:DXY",
+          "KRX:KOSPI",
+          "FX:EURUSD",
+          "FX_IDC:USDJPY",
+          "FX:GBPUSD",
+          "BITSTAMP:ETHUSD",
+          "FX:AUDUSD",
+          "FX:EURCHF",
+          "FX:EURJPY",
+          "FX:NZDUSD",
+          "FX:USDCNH",
+          "FX:USDCAD",
+          "FX:USDJPY",
+          "TVC:US10Y"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:4f23935140afe:0",
+      "title": "JP Morgan maintains Packaging Corp of America at Overweight, raises price target to $359 from $322",
+      "url": "https://www.tradingview.com/news/tradingview:4f23935140afe:0-jp-morgan-maintains-packaging-corp-of-america-at-overweight-raises-price-target-to-359-from-322/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:07:09+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:PKG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47B1FA:0",
+      "title": "STMicro to invest €9.7 billion in Italy by 2034, industry ministry says",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47B1FA:0-stmicro-to-invest-9-7-billion-in-italy-by-2034-industry-ministry-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:06:55+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:STMPA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47B1DO:0",
+      "title": "Germany's coalition strikes deal on energy package, solar incentives",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47B1DO:0-germany-s-coalition-strikes-deal-on-energy-package-solar-incentives/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:06:29+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47B1AB:0",
+      "title": "Nvidia Weighing Sweeping Changes To Board, Either Expanding Or Replacing Current Board Members - Semafor Reporter On X",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47B1AB:0-nvidia-weighing-sweeping-changes-to-board-either-expanding-or-replacing-current-board-members-semafor-reporter-on-x/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:06:06+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261130005508:0",
+      "title": "Amodei Calls for 'Speed Limits' on Self-Improving AI — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130005508:0-amodei-calls-for-speed-limits-on-self-improving-ai-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:06:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:cbe702da5094b:0",
+      "title": "Logitech in spotlight as JPMorgan downgrades on revenue, margin worries",
+      "url": "https://seekingalpha.com/news/4677393-logitech-in-spotlight-as-jpmorgan-downgrades-on-revenue-margin-worries?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:05:45+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SIX:LOGN"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://finance.yahoo.com/markets/article/wall-street-goes-cyber-monday-shopping-for-chip-stocks--just-not-nvidia-160538333.html?.tsrc=rss",
       "title": "Wall Street goes Cyber Monday shopping for chip stocks — just not Nvidia",
@@ -58,6 +383,245 @@
       "extra": {}
     },
     {
+      "id": "tradingview:tag:reuters.com,2026-11-30:newsml_RSd2513Fa:0",
+      "title": "REG - CT UK High Inc Tst CT UK High Inc-CHIB - Change of Registered Office",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-11-30:newsml_RSd2513Fa:0-reg-ct-uk-high-inc-tst-ct-uk-high-inc-chib-change-of-registered-office/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:05:25+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:CHI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261130005503:0",
+      "title": "Canada's Economy Grows Stronger-Than-Expected 2.2% in 3Q — 2nd Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130005503:0-canada-s-economy-grows-stronger-than-expected-2-2-in-3q-2nd-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:05:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:NA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:75d3eff3dce5f:0",
+      "title": "Morguard Corporation (MRC) Agrees to Support Plaza’s $5.42-Per-Unit Acquisition",
+      "url": "https://www.tradingview.com/news/tradingview:75d3eff3dce5f:0-morguard-corporation-mrc-agrees-to-support-plaza-s-5-42-per-unit-acquisition/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:05:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:MRC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:063243b23db32:0",
+      "title": "PNC Commits Nearly $2 Million Over Two Years to Expand Colorado Gives Day's Impact",
+      "url": "https://www.tradingview.com/news/prnewswire:063243b23db32:0-pnc-commits-nearly-2-million-over-two-years-to-expand-colorado-gives-day-s-impact/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:05:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:PNC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c3acfab963ec7:0",
+      "title": "Pandox (PNDX_B) Completes Sale of Seven Hotels for Approx. SEK 2.1B",
+      "url": "https://www.tradingview.com/news/tradingview:c3acfab963ec7:0-pandox-pndx_b-completes-sale-of-seven-hotels-for-approx-sek-2-1b/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:05:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:PNDX_B"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:a8d775be65141:0",
+      "title": "Pandox completes previously announced divestment of seven hotel properties in Denmark and Sweden",
+      "url": "https://www.tradingview.com/news/modular_finance:a8d775be65141:0-pandox-completes-previously-announced-divestment-of-seven-hotel-properties-in-denmark-and-sweden/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:05:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:PNDX_B"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-11-30:newsml_RSd2510Fa:0",
+      "title": "REG - City Natural Res PLC - Sale of Shares from Treasury",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-11-30:newsml_RSd2510Fa:0-reg-city-natural-res-plc-sale-of-shares-from-treasury/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:04:22+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:CYN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47B0IS:0",
+      "title": "South African bonds rally as S&P upgrade brings global index inclusion closer",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47B0IS:0-south-african-bonds-rally-as-s-p-upgrade-brings-global-index-inclusion-closer/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:04:08+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-11-30:newsml_RSd2512Fa:0",
+      "title": "REG - Vanquis Banking Grp - Director/PDMR Shareholding",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-11-30:newsml_RSd2512Fa:0-reg-vanquis-banking-grp-director-pdmr-shareholding/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:04:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:VANQ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:12e3753ad094b:0",
+      "title": "Honeywell Technologies names Waters CEO Udit Batra to board",
+      "url": "https://seekingalpha.com/news/4677394-honeywell-technologies-names-waters-ceo-udit-batra-to-board?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:03:44+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:HON",
+          "NYSE:WAT"
+        ]
+      }
+    },
+    {
       "id": "yahoo:https://247wallst.com/investing/2026/11/30/nebius-and-coreweave-gain-6-despite-nasdaq-100-removal-risk-iren-surges-9/?.tsrc=rss",
       "title": "Nebius and CoreWeave Gain 6% Despite Nasdaq-100 Removal Risk; IREN Surges 9%",
       "url": "https://247wallst.com/investing/2026/11/30/nebius-and-coreweave-gain-6-despite-nasdaq-100-removal-risk-iren-surges-9/?.tsrc=rss",
@@ -75,6 +639,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47B153:0",
+      "title": "Protector Forsikring: AWC As Buys 85,915 Shares In Company",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47B153:0-protector-forsikring-awc-as-buys-85-915-shares-in-company/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:03:21+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OSL:PROT"
+        ]
+      }
     },
     {
       "id": "yahoo:https://247wallst.com/investing/2026/11/30/bill-ackman-sees-bull-run-to-end-2026-as-stocks-look-pretty-cheap-his-fund-had-over-6-billion-in-these-3-tech-stocks/?.tsrc=rss",
@@ -113,6 +701,336 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:DJN_DN20261130005500:0",
+      "title": "Texas Factory Business Activity Slowed in November",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130005500:0-texas-factory-business-activity-slowed-in-november/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:03:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261130005498:0",
+      "title": "Under the Radar: Positive Lung-Cancer Data Send Summit Shares Surging — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130005498:0-under-the-radar-positive-lung-cancer-data-send-summit-shares-surging-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:03:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SMMT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:d71be57fdd9dc:0",
+      "title": "LPKF Laser & Electronics SE (LPK) FMR LLC Crosses Below 3% Voting Rights",
+      "url": "https://www.tradingview.com/news/tradingview:d71be57fdd9dc:0-lpkf-laser-electronics-se-lpk-fmr-llc-crosses-below-3-voting-rights/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:02:21+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:LPK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:be403a1bd094b:0",
+      "title": "LPKF Laser & Electronics SE: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution",
+      "url": "https://www.eqs-news.com/news/voting-rights/fmr-llc-willmington-united-states-of-america-usa/a073426d-c554-45c8-87b2-6d54b0659b48_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:02:21+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:LPK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47B17E:0",
+      "title": "German High Street Properties Announces 2027 Financial Expectations",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47B17E:0-german-high-street-properties-announces-2027-financial-expectations/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:02:18+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXCOP:GERHSP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:82d5ccd32cc01:0",
+      "title": "JP Morgan maintains Kroger at Neutral, raises price target to $72 from $62",
+      "url": "https://www.tradingview.com/news/tradingview:82d5ccd32cc01:0-jp-morgan-maintains-kroger-at-neutral-raises-price-target-to-72-from-62/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:02:16+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:KR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261130005495:0",
+      "title": "Commodities May See More Volatility into Year-End — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130005495:0-commodities-may-see-more-volatility-into-year-end-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:02:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261130005487:0",
+      "title": "Fiscally Responsible, Pro-Reform Spanish Policy Could Herald Similar Shift in France — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130005487:0-fiscally-responsible-pro-reform-spanish-policy-could-herald-similar-shift-in-france-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:02:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:ae171b523989d:0",
+      "title": "UAB \"Atsinaujinančios energetikos investicijos\" Publishes Nine-Month 2026 Statements",
+      "url": "https://www.tradingview.com/news/tradingview:ae171b523989d:0-uab-atsinaujinan-ios-energetikos-investicijos-publishes-nine-month-2026-statements/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:02:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:48f420eff094b:0",
+      "title": "UAB \"Atsinaujinančios energetikos investicijos\" publishes interim financial statements for the 9-month period of 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412236/0/en/uab-atsinaujinan%C4%8Dios-energetikos-investicijos-publishes-interim-financial-statements-for-the-9-month-period-of-2026.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:02:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:stockstory:90529040d094b:0",
+      "title": "Applied Digital, Flex, Lumentum, Cipher Digital, and IREN shares are soaring, what you need to know",
+      "url": "https://stockstory.org/us/stocks/nasdaq/apld/news/why-up-down/applied-digital-flex-lumentum-cipher-digital-and-iren-shares-are-soaring-what-you-need-to-know",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stock Story",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:00:47+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:IREN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stockstory:8724b3fde094b:0",
+      "title": "Nebius Group, SharonAI Holdings, VNET Group, TeraWulf, and IQM Quantum Computers shares are soaring, what you need to know",
+      "url": "https://stockstory.org/us/stocks/nasdaq/nbis/news/why-up-down/nebius-group-sharonai-holdings-vnet-group-terawulf-and-iqm-quantum-computers-shares-are-soaring-what-you-need-to-know",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stock Story",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:00:43+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NBIS",
+          "NASDAQ:SHAZ",
+          "NASDAQ:WULF",
+          "NASDAQ:VNET",
+          "OMXHEX:IQMX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stockstory:e7f33af84094b:0",
+      "title": "NextNav, Keel Infrastructure, Coherent, Everpure, and Ciena stocks trade up, what you need to know",
+      "url": "https://stockstory.org/us/stocks/nasdaq/nn/news/why-up-down/nextnav-keel-infrastructure-coherent-everpure-and-ciena-stocks-trade-up-what-you-need-to-know",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stock Story",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:00:42+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CIEN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stockstory:c7d3672c3094b:0",
+      "title": "Why is CoreWeave stock soaring today",
+      "url": "https://stockstory.org/us/stocks/nasdaq/crwv/news/why-up-down/why-is-coreweave-stock-soaring-today",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stock Story",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:00:41+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CRWV"
+        ]
+      }
     },
     {
       "id": "tradingview:tradingview:547f7471951b9:0",
@@ -351,6 +1269,54 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:fe3f0ba45094b:0",
+      "title": "Notification of Admission of Further Securities to Trading (PRM 1.6.4R) and Total Voting Rights",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412229/0/en/notification-of-admission-of-further-securities-to-trading-prm-1-6-4r-and-total-voting-rights.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:00:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:AATG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:e4647fd03094b:0",
+      "title": "Total Voting Rights and Capital",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412224/0/en/total-voting-rights-and-capital.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:00:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T00:10:24.215936+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:CRWN"
+        ]
       }
     }
   ]
