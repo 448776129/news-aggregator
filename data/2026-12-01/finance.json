@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T07:07:33.662074+08:00",
-  "count": 227,
+  "generated_at": "2026-12-01T07:10:33.773356+08:00",
+  "count": 230,
   "sources": [
     {
       "name": "cls",
@@ -21,11 +21,72 @@
     {
       "name": "sina",
       "status": "ok",
-      "count": 28,
+      "count": 29,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqrkr2924197.shtml",
+      "title": "OpenAI 要求研究人员避开密码破解类数学问题",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqrkr2924197.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "OpenAI 首席研究官 Mark Chen 近日要求旗下 ChatGPT 的开发团队，停止使用公司的 AI 模型去解决那些可能破解密码学的数学或算法问题。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T07:08:35+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T07:10:26.504036+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
+    {
+      "id": "jin10:20261201070630423800",
+      "title": "Anthropic(ANT.O)：值得注意的是，我们今天发布的另外三篇论文，则增强了我们对非结构化格密码学整体安全性的信心。",
+      "url": "https://www.jin10.com/#/flash/20261201070630423800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "Anthropic(ANT.O)：值得注意的是，我们今天发布的另外三篇论文，则增强了我们对非结构化格密码学整体安全性的信心。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T07:06:30+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T07:10:25.698201+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261201070615327800",
+      "title": "Anthropic(ANT.O)：我们仍然认为，ML-KEM和ML-DSA是目前最强的公钥密码算法之一。不过，这些研究结果确实降低了我们对结构化格密码学长期安全",
+      "url": "https://www.jin10.com/#/flash/20261201070615327800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "Anthropic(ANT.O)：我们仍然认为，ML-KEM和ML-DSA是目前最强的公钥密码算法之一。不过，这些研究结果确实降低了我们对结构化格密码学长期安全性的信心，而这两种方案都以结构化格为基础。我们认为，这些结果释放出一个有限的信号，表明未来可能发现结构化格密码学存在弱点。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T07:06:15+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T07:10:25.698201+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
     {
       "id": "jin10:20261201070517327800",
       "title": "Anthropic(ANT.O)：对于现实中使用的密钥尺寸，该算法的运行速度仍远慢于现有方法。我们测试了能否将其扩展到足以对广泛部署的安全方案构成实际威胁，结果",
