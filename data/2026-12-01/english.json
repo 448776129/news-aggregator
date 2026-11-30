@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T02:01:32.681138+08:00",
-  "count": 513,
+  "generated_at": "2026-12-01T02:04:40.456612+08:00",
+  "count": 537,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,198 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47B0L4:0",
+      "title": "Wanted: Nvidia compliance officer willing to stand up to the boss",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47B0L4:0-wanted-nvidia-compliance-officer-willing-to-stand-up-to-the-boss/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T02:04:10+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:80d5b2a867b21:0",
+      "title": "TwentyFour Income Fund Limited - Net Asset Value(s)",
+      "url": "https://www.tradingview.com/news/prnewswire:80d5b2a867b21:0-twentyfour-income-fund-limited-net-asset-value-s/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T02:02:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:TFIF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47B1AO:0",
+      "title": "Airtificial Says Manresa Automation Systems Files For Voluntary Insolvency Proceedings In Barcelona",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47B1AO:0-airtificial-says-manresa-automation-systems-files-for-voluntary-insolvency-proceedings-in-barcelona/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T02:01:31+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:AI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:d0a8730fe094b:0",
+      "title": "Spark: Governance votes on $5 million SKY purchase - 30 Nov 2026",
+      "url": "https://coinmarketcal.com/event/strategic-investment-vote-64839353-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T02:00:53+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COINBASE:SKYUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:4952314:0",
+      "title": "MTX: 2030 growth is set; execution, lifecycle value and cash conversion are the priorities",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4952314:0-mtx-2030-growth-is-set-execution-lifecycle-value-and-cash-conversion-are-the-priorities/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T02:00:38+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:MTX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:1176a327a094b:0",
+      "title": "Derive: Derive relaunches four managed options vaults - 30 Nov 2026",
+      "url": "https://coinmarketcal.com/event/options-vault-relaunch-82971544-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T02:00:36+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COINBASE:DRVUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:88a0cbc5c094b:0",
+      "title": "ZIG Finance: ZIG Chain halts block production to contain Permapod exploit - 30 Nov 2026",
+      "url": "https://coinmarketcal.com/event/block-production-halt-20650904-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T02:00:26+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BINANCE:TUSDT.P"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:ed2dfd9e0094b:0",
+      "title": "Microsoft-Backed OpenAI Challenges India's AI Copyright Ruling",
+      "url": "https://www.gurufocus.com/news/9230261/microsoftbacked-openai-challenges-indias-ai-copyright-ruling",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T02:00:04+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:OPENAI"
+        ]
+      }
+    },
     {
       "id": "tradingview:business_wire:7a8a6446e124b:0",
       "title": "Adobe to Announce Q4 & FY2026 Earnings Results on Dec. 9, 2026",
@@ -157,6 +349,100 @@
       }
     },
     {
+      "id": "tradingview:tradingview:2ec74c55737dd:0",
+      "title": "Ajax Resources Plc (AJAXR) Reports £2.0M Cash and No Financial Debt",
+      "url": "https://www.tradingview.com/news/tradingview:2ec74c55737dd:0-ajax-resources-plc-ajaxr-reports-2-0m-cash-and-no-financial-debt/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T02:00:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OSL:AJAXR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:376afeb9c094b:0",
+      "title": "Banijay Group: weekly share transactions",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412371/0/en/banijay-group-weekly-share-transactions.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T02:00:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:BNJ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:d4922e5bec3da:0",
+      "title": "Hyundai Motor America Adds V6 Palisade Black Ink From $57,110",
+      "url": "https://www.tradingview.com/news/tradingview:d4922e5bec3da:0-hyundai-motor-america-adds-v6-palisade-black-ink-from-57-110/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T02:00:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:596d3f989094b:0",
+      "title": "Interim results for the six-months to 31 August 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/11/30/3412369/0/en/interim-results-for-the-six-months-to-31-august-2026.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T02:00:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FWB:1TN"
+        ]
+      }
+    },
+    {
       "id": "tradingview:modular_finance:0d486e378be02:0",
       "title": "Holding(s) in Company",
       "url": "https://www.tradingview.com/news/modular_finance:0d486e378be02:0-holding-s-in-company/",
@@ -177,6 +463,30 @@
         "urgency": 2,
         "symbols": [
           "LSE:GROW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:f649d636b094b:0",
+      "title": "PC Jeweller opens QIP issue at floor price of ₹14.33 per share",
+      "url": "https://www.tradingview.com/news/cnbctv:f649d636b094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:58:10+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:PCJEWELLER"
         ]
       }
     },
@@ -205,6 +515,31 @@
       }
     },
     {
+      "id": "tradingview:gurufocus:dde99291e094b:0",
+      "title": "AMD, Nvidia Reportedly Cut Gaming GPU Supply as Memory Costs Rise",
+      "url": "https://www.gurufocus.com/news/9230265/amd-nvidia-reportedly-cut-gaming-gpu-supply-as-memory-costs-rise",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:57:43+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMD",
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-11-30:newsml_RSd2662Fa:0",
       "title": "REG - Crest Nicholson Hdgs - ADMISSION TO TRADING AND TOTAL VOTING RIGHTS",
       "url": "https://www.tradingview.com/news/reuters.com,2026-11-30:newsml_RSd2662Fa:0-reg-crest-nicholson-hdgs-admission-to-trading-and-total-voting-rights/",
@@ -225,6 +560,30 @@
         "urgency": 2,
         "symbols": [
           "LSE:CRST"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:c152b334b094b:0",
+      "title": "Apple Partners With CNN, BBC and AP to Upgrade Siri AI",
+      "url": "https://www.gurufocus.com/news/9230271/apple-partners-with-cnn-bbc-and-ap-to-upgrade-siri-ai",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:56:23+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AAPL"
         ]
       }
     },
@@ -301,6 +660,30 @@
       }
     },
     {
+      "id": "tradingview:gurufocus:8e6684dc5094b:0",
+      "title": "Archer Completes First Piloted LA Air Taxi Flight Ahead of 2028 Olympics",
+      "url": "https://www.gurufocus.com/news/9230282/archer-completes-first-piloted-la-air-taxi-flight-ahead-of-2028-olympics",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:54:55+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ACHR"
+        ]
+      }
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:4952298:0",
       "title": "LOVE: Record FY2026 results fund expansion as share gains broaden beyond Quebec",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4952298:0-love-record-fy2026-results-fund-expansion-as-share-gains-broaden-beyond-quebec/",
@@ -349,6 +732,31 @@
       }
     },
     {
+      "id": "tradingview:gurufocus:895229e40094b:0",
+      "title": "Tesla Shares Climbs as SpaceX Merger Deal Moves Closer",
+      "url": "https://www.gurufocus.com/news/9230292/tesla-shares-climbs-as-spacex-merger-deal-moves-closer",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:53:53+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA",
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tradingview:edce01b4abab1:0",
       "title": "Creatd Resets $1.074 Million Note With Flyte Aviation, Forgives Accrued Charges",
       "url": "https://www.tradingview.com/news/tradingview:edce01b4abab1:0-creatd-resets-1-074-million-note-with-flyte-aviation-forgives-accrued-charges/",
@@ -390,6 +798,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:gurufocus:a04b5b3d6094b:0",
+      "title": "Nvidia Stocks Slip 1.28% as Huang Faces Capitol Hill Week and GTC DC Opens",
+      "url": "https://www.gurufocus.com/news/9230152/nvidia-stocks-slip-128-as-huang-faces-capitol-hill-week-and-gtc-dc-opens",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:52:48+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
     },
     {
       "id": "tradingview:DJN_DN20261130006333:0",
@@ -527,6 +959,31 @@
       "extra": {}
     },
     {
+      "id": "tradingview:gurufocus:fe83c50e7094b:0",
+      "title": "Microsoft Stocks Edge Lower as Amazon Takes Aim at Office",
+      "url": "https://www.gurufocus.com/news/9230146/microsoft-stocks-edge-lower-as-amazon-takes-aim-at-office",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:50:24+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MSFT",
+          "NASDAQ:AMZN"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-11-30:newsml_RSd2656Fa:0",
       "title": "REG - ANZ NZ (Int'l) Ltd - Publication of Offering Memorandum",
       "url": "https://www.tradingview.com/news/reuters.com,2026-11-30:newsml_RSd2656Fa:0-reg-anz-nz-int-l-ltd-publication-of-offering-memorandum/",
@@ -621,6 +1078,55 @@
       }
     },
     {
+      "id": "tradingview:gurufocus:9cd789f3e094b:0",
+      "title": "SpaceX Stocks Rise 1.90% as Google Signals Appetite for More Computing Capacity",
+      "url": "https://www.gurufocus.com/news/9230143/spacex-stocks-rise-190-as-google-signals-appetite-for-more-computing-capacity",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:48:41+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:4526a20ae094b:0",
+      "title": "Alphabet Stocks Climb 2.57% as Musk Says Google Wants More SpaceX Compute",
+      "url": "https://www.gurufocus.com/news/9230142/alphabet-stocks-climb-257-as-musk-says-google-wants-more-spacex-compute",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:47:46+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOGL",
+          "NASDAQ:GOOG"
+        ]
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261130006299_20261130006299:0",
       "title": "Inspire Brands Announces Scott Murphy as CEO",
       "url": "https://www.tradingview.com/news/DJN_DN20261130006299_20261130006299:0-inspire-brands-announces-scott-murphy-as-ceo/",
@@ -640,6 +1146,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:a303e18ab094b:0",
+      "title": "Amazon Stocks Rise 1.31% as AWS Launches AI Docs, Sheets and Slides",
+      "url": "https://www.gurufocus.com/news/9230145/amazon-stocks-rise-131-as-aws-launches-ai-docs-sheets-and-slides",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:46:50+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMZN"
+        ]
       }
     },
     {
@@ -684,6 +1214,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:gurufocus:b723b53e8094b:0",
+      "title": "Meta Offers EU Fixes to Head Off a Possible DSA Fine",
+      "url": "https://www.gurufocus.com/news/9230141/meta-offers-eu-fixes-to-head-off-a-possible-dsa-fine",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:45:35+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.310298+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:META"
+        ]
+      }
     },
     {
       "id": "tradingview:DJN_DN20261130006283_20261130006283:0",
@@ -2695,6 +3249,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8831497",
+      "title": "Explainer: Is Israel's Eisenkot close to forming a government? - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNb0Q4V3ZES0lXLWxnaHJIdlNhbHBjcXo2VnRBSVhtVnlIc1ZUbXJ5QjhiaVBmYTcwekxabVhqTGtRYWRPeVpBaTMzQncwSU5nNHhnSC1pSXltamZnYmZNdHU4RklpNlF1alpMeXNXdllfZVc2ZTM0Y1RuM2tfdWVxeUlBblltRmpPNlNXSzEzMnh4djhVU1NvWEZ0OGxOWlU?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Explainer: Is Israel's Eisenkot close to forming a government? Reuters",
+      "content": "Explainer: Is Israel's Eisenkot close to forming a government? Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:19:51+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:04:35.472280+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
