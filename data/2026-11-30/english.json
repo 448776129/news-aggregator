@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-30T08:37:23.354256+08:00",
-  "count": 329,
+  "generated_at": "2026-11-30T08:40:23.825968+08:00",
+  "count": 333,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,25 @@
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://247wallst.com/investing/2026/11/29/u-s-export-controls-create-a-70-billion-opening-for-nvidias-chinese-competitors/?.tsrc=rss",
+      "title": "U.S. Export Controls Create a $70 Billion Opening for Nvidia’s Chinese Competitors",
+      "url": "https://247wallst.com/investing/2026/11/29/u-s-export-controls-create-a-70-billion-opening-for-nvidias-chinese-competitors/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Chinese companies reportedly sought nearly $70 billion worth of Nvidia AI chips, illustrating the magnitude of the commercial opportunity threatened by U.S. export restrictions. Restrictions on advanced AI chips and overseas computing services are creating a protected domestic market for Chinese semiconductor companies, including Huawei, Cambricon and Biren Technology. The Information Network’s scenario analysis suggests […]",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T08:34:18+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T08:40:19.309282+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:DJN_DN20261129000994:0",
       "title": "Samsonite's North America Sales Set to Improve as Asia Slows — Market Talk",
@@ -7300,6 +7319,25 @@
       "extra": {}
     },
     {
+      "id": "msn:ec7166c12a135163899f5a963ca5135af4d69bed",
+      "title": "Sensex Today | Stock Market LIVE Updates: Nifty aims to end strong November on a high ahead ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc5f358484583b5a59572a1a45f6c&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-midcaps-tata-steel-apl-apollo-itc-hotels-tech-mah-bpcl-share-price-liveblog-20043933.htm&c=17784348519165798440&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "A lot has transpired over the weekend as the markets return to trade to close out a strong November month even as the Nifty and Nifty Bank snapped a four-week winning run last week. Crude oil prices ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T00:36:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T08:40:21.302114+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/11/29/a-billionaire-tech-investor-just-made-a-big-bet-on-these-5-ai-stocks/?.tsrc=rss",
       "title": "A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks",
       "url": "https://www.fool.com/investing/2026/11/29/a-billionaire-tech-investor-just-made-a-big-bet-on-these-5-ai-stocks/?.tsrc=rss",
@@ -7551,6 +7589,44 @@
           "BITSTAMP:XRPUSD"
         ]
       }
+    },
+    {
+      "id": "msn:99bcabb7e6c9c35aacd402d30b09285d262acd1a",
+      "title": "Does Ambea (OM:AMBEA) Have The Earnings To Support A 372% Run?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc5f3b2f84062958348e4f20eb687&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fdoes-ambea-om-ambea-earnings-001511920.html&c=10991448063622298333&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Ambea has been a strong performer in recent years, and the share price moves now raise a straightforward question for you as an investor. Is the current valuation supported by the earnings power of ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T00:00:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T08:40:21.302114+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:cf3ff9e64914c107a36279e7f4107e833a86bae5",
+      "title": "China Life Insurance (SEHK:2628) Stock May Still Look Like A Bargain On Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0cc5f3b2f84062958348e4f20eb687&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fchina-life-insurance-sehk-2628-001436750.html&c=14858928126261345901&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "China Life Insurance has delivered a powerful share price recovery over the past few years, yet the current level around HK$23.26 raises a straightforward question for you as an investor: Is the stock ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T00:00:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T08:40:21.302114+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     }
   ]
 }
