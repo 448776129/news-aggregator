@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T05:55:29.996492+08:00",
-  "count": 192,
+  "generated_at": "2026-12-01T06:04:34.199145+08:00",
+  "count": 193,
   "sources": [
     {
       "name": "cls",
@@ -21,11 +21,30 @@
     {
       "name": "sina",
       "status": "ok",
-      "count": 18,
+      "count": 19,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqmau9783120.shtml",
+      "title": "12月1日外盘头条：伊拉克否认考虑退出欧佩克 Anthropic推迟下一代AI模型发布 OpenAI警告超级智能失控风险",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqmau9783120.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、美国众议院情报委员会被排除在英伟达听证之外 民主党人称将继续追查 2、沙特能源大臣驳斥欧佩克“分裂”传闻：伊拉克...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T06:04:04+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T06:04:24.406606+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqmaq7603349.shtml",
       "title": "沙特能源大臣驳斥欧佩克“分裂”传闻：伊拉克并未提出退群，推迟产量决定系因中东局势动荡",
