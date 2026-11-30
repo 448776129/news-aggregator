@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T01:19:28.654176+08:00",
-  "count": 394,
+  "generated_at": "2026-12-01T01:22:35.131235+08:00",
+  "count": 403,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,91 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N4760WT:0",
+      "title": "Golden Pass LNG Train 2 unlikely to meet year-end completion target, sources say",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N4760WT:0-golden-pass-lng-train-2-unlikely-to-meet-year-end-completion-target-sources-say/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:21:47+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T01:22:29.696024+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:XOM",
+          "ASX:WDS",
+          "NYSE:LNG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47B0TD:0",
+      "title": "FTSE 250 falls for third month as rate worries hit UK mid-caps",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47B0TD:0-ftse-250-falls-for-third-month-as-rate-worries-hit-uk-mid-caps/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:21:44+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T01:22:29.696024+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FTSE:MCX",
+          "LSE:VTY",
+          "LSE:LLOY",
+          "LSE:HSBA",
+          "LSE:BARC",
+          "LSE:NWG",
+          "LSE:STAN",
+          "LSE:ULVR",
+          "LSE:CPG",
+          "LSE:BP.",
+          "FTSE:NMX601010",
+          "FTSE:NMX551030"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:53552e76b0910:0",
+      "title": "Stifel maintains Installed Building Prods at Hold, raises price target to $248 from $225",
+      "url": "https://www.tradingview.com/news/tradingview:53552e76b0910:0-stifel-maintains-installed-building-prods-at-hold-raises-price-target-to-248-from-225/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:19:08+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T01:22:29.696024+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:IBP"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47B0Y6:0",
       "title": "Bristol Myers settles lawsuit over Amgen's Opdivo biosimilar",
@@ -521,6 +606,30 @@
       }
     },
     {
+      "id": "finnhub:8832437",
+      "title": "Cramer likes this transport stock and sees knock-on benefits from Anthropic's comeback",
+      "url": "https://www.cnbc.com/investingclub/2026/11/30/cramer-likes-this-transport-stock-and-sees-knock-on-benefits-from-anthropics-comeback.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "content": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:12:47+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T01:22:30.200762+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108325792-1782248070129-gettyimages-2282993115-_04a9117_qr8jidfc.jpeg?v=1782248250&w=1920&h=1080"
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47B0XR:0",
       "title": "Sweden considers bigger state role at green steel company Stegra",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47B0XR:0-sweden-considers-bigger-state-role-at-green-steel-company-stegra/",
@@ -540,6 +649,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:cointelegraph:85666e7ee094b:0",
+      "title": "Bitcoin misses tech rally as Anthropic reclaims $100",
+      "url": "https://cointelegraph.com/markets/bitcoin-misses-tech-rally-anthropic-reclaims-100?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Cointelegraph",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:12:32+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T01:22:29.696024+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
       }
     },
     {
@@ -668,6 +801,28 @@
       }
     },
     {
+      "id": "tradingview:eqs:42556a0ff094b:0",
+      "title": "edding Aktiengesellschaft: Revision of the forecast for the 2026 financial year",
+      "url": "https://www.eqs-news.com/news/inside-information-ad-hoc-release/edding-aktiengesellschaft-revision-of-the-forecast-for-the-2026-financial-year/e27cf500-8046-47b6-b4ac-ed87fc8ce49a_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:11:53+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T01:22:29.696024+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47B15A:0",
       "title": "Sivers Semiconductors AB Q3 2026 Net Sales SEK 30.8 Million, Down 67% Year-Over-Year",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47B15A:0-sivers-semiconductors-ab-q3-2026-net-sales-sek-30-8-million-down-67-year-over-year/",
@@ -736,6 +891,55 @@
         "urgency": 2,
         "symbols": [
           "OMXSTO:SIVE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:9c69f8fa1e26a:0",
+      "title": "CECONOMY AG (CEC) Faces Delisting Offer at €4.60 per Share",
+      "url": "https://www.tradingview.com/news/tradingview:9c69f8fa1e26a:0-ceconomy-ag-cec-faces-delisting-offer-at-4-60-per-share/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:11:03+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T01:22:29.696024+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:CEC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:6cb7f69ce094b:0",
+      "title": "CECONOMY AG: Decision to launch a delisting tender offer of JD.com at EUR 4.60 per CECONOMY-Share published",
+      "url": "https://www.eqs-news.com/news/inside-information-ad-hoc-release/ceconomy-ag-decision-to-launch-a-delisting-tender-offer-of-jd-com-at-eur-4-60-per-ceconomy-share-published/905196eb-1a89-41c5-b35a-f159863ccc2c_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:11:03+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T01:22:29.696024+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:CEC",
+          "NASDAQ:JD"
         ]
       }
     },
@@ -858,6 +1062,25 @@
           "EURONEXT:MC"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.proactiveinvestors.com/companies/news/1102673/nvidia-weighs-sweeping-board-changes-after-criticism-over-jensen-huang-saga-1102673.html?.tsrc=rss",
+      "title": "Nvidia weighs sweeping board changes after criticism over Jensen Huang saga",
+      "url": "https://www.proactiveinvestors.com/companies/news/1102673/nvidia-weighs-sweeping-board-changes-after-criticism-over-jensen-huang-saga-1102673.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia Corp (NASDAQ:NVDA, XETRA:NVD) is considering sweeping changes to its board of directors following criticism of its handling of the recent turmoil surrounding CEO Jensen Huang, according to a report by Semafor. The chipmaker is weighing whether to expand its board or replace some of its...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T01:10:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T01:22:29.327906+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026-11-30:newsml_RSd2600Fa:0",
