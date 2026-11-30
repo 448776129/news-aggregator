@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-11-30T10:58:26.731396+08:00",
-  "count": 689,
+  "generated_at": "2026-11-30T11:04:23.375738+08:00",
+  "count": 710,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 6,
+      "count": 7,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,437 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47B01R:0",
+      "title": "Traders gauge scope of rupee rally with equity flows; RBI rate path in focus",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47B01R:0-traders-gauge-scope-of-rupee-rally-with-equity-flows-rbi-rate-path-in-focus/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:03:54+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX_IDC:USDINR",
+          "TVC:DXY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stockstory:5a5ecea7d094b:0",
+      "title": "Copart reports earnings tomorrow: What to expect",
+      "url": "https://stockstory.org/us/stocks/nasdaq/cprt/news/earnings/copart-reports-earnings-tomorrow-what-to-expect",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stock Story",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:01:49+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CPRT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47B01W:0",
+      "title": "Palm oil falls as Dalian olein, crude oil prices weaken",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47B01W:0-palm-oil-falls-as-dalian-olein-crude-oil-prices-weaken/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:01:49+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MYX:FCPO1!",
+          "CME:CPO1!",
+          "CBOT:ZL1!",
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stockstory:20eb0a046094b:0",
+      "title": "What to expect from Marvell Technology’s Q3 earnings",
+      "url": "https://stockstory.org/us/stocks/nasdaq/mrvl/news/earnings/what-to-expect-from-marvell-technologys-q3-earnings",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stock Story",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:01:30+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MRVL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stockstory:86168f82d094b:0",
+      "title": "What to expect from GitLab’s Q3 earnings",
+      "url": "https://stockstory.org/us/stocks/nasdaq/gtlb/news/earnings/what-to-expect-from-gitlabs-q3-earnings",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stock Story",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:01:28+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GTLB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stockstory:5f7601c85094b:0",
+      "title": "nCino to report earnings tomorrow: Here is what to expect",
+      "url": "https://stockstory.org/us/stocks/nasdaq/ncno/news/earnings/ncino-to-report-earnings-tomorrow-here-is-what-to-expect",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stock Story",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:01:25+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NCNO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stockstory:cab7256d8094b:0",
+      "title": "Asana to report earnings tomorrow: Here is what to expect",
+      "url": "https://stockstory.org/us/stocks/nyse/asan/news/earnings/asana-to-report-earnings-tomorrow-here-is-what-to-expect",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stock Story",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:01:13+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ASAN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stockstory:819a1629b094b:0",
+      "title": "Okta Q3 earnings: What to expect",
+      "url": "https://stockstory.org/us/stocks/nasdaq/okta/news/earnings/okta-q3-earnings-what-to-expect",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stock Story",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:01:13+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:OKTA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261129001240:0",
+      "title": "China's November PMIs Suggest Fiscal Support Feeding Through to Construction — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261129001240:0-china-s-november-pmis-suggest-fiscal-support-feeding-through-to-construction-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:01:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:stockstory:d0db4f611094b:0",
+      "title": "NetApp reports earnings tomorrow: What to expect",
+      "url": "https://stockstory.org/us/stocks/nasdaq/ntap/news/earnings/netapp-reports-earnings-tomorrow-what-to-expect",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stock Story",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:00:50+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NTAP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stockstory:6f4b7fd2f094b:0",
+      "title": "Earnings to watch: MongoDB reports Q3 results tomorrow",
+      "url": "https://stockstory.org/us/stocks/nasdaq/mdb/news/earnings/earnings-to-watch-mongodb-reports-q3-results-tomorrow",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stock Story",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:00:47+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MDB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cointelegraph:ca2252568094b:0",
+      "title": "SpaceX, Tesla merger could come as early as year-end: WSJ",
+      "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Cointelegraph",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:00:46+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SPCX",
+          "NASDAQ:TSLA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stockstory:53278513f094b:0",
+      "title": "Vestis reports Q3: Everything you need to know ahead of earnings",
+      "url": "https://stockstory.org/us/stocks/nyse/vsts/news/earnings/vestis-reports-q3-everything-you-need-to-know-ahead-of-earnings",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stock Story",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:00:46+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:VSTS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:c268c1060094b:0",
+      "title": "Acurast: ACU begins trading against USD on Crypto.com Exchange - 30 Nov 2026",
+      "url": "https://coinmarketcal.com/event/crypto-com-exchange-listing-99240852-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:00:35+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:ACUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:46bfce200094b:0",
+      "title": "Solv Protocol: At least 159.32 million SOLV unlocks - Nov 2027",
+      "url": "https://coinmarketcal.com/event/2-7-supply-unlock-e6017513-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:00:20+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:SOLVUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:cba6c6538094b:0",
+      "title": "Pyth Network: Supply unlock releases at least 2.12 billion PYTH - 19 May 2027",
+      "url": "https://coinmarketcal.com/event/27-supply-unlock-c14ef3c0-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T11:00:13+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BINANCE:TUSDT.P"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47B05O:0",
+      "title": "Indian bonds likely to see further selloff as RBI's rate decision nears",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47B05O:0-indian-bonds-likely-to-see-further-selloff-as-rbi-s-rate-decision-nears/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T10:58:19+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN4790K7:0",
+      "title": "Magnitude 5.2 earthquake strikes India's Kashmir, GFZ says",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN4790K7:0-magnitude-5-2-earthquake-strikes-india-s-kashmir-gfz-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T10:58:03+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.370833+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47B062:0",
       "title": "Two hurt in stabbing at South Korean middle school, officials say",
@@ -8547,6 +8978,30 @@
       }
     },
     {
+      "id": "finnhub:8829845",
+      "title": "COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFRZSGEyS00tRF9OcEhxMlJnM3p0WUJudnRPM2NteExfTDd5ZnU4cjg5RDM4UGZKVE5vTzR3RlJiMnZhTkZwaDNlbFRPdW1JS25KdWxvN0k3WDlZOXl4emRYR3J3QnVLdzMzNW8wM3lzOHJra0NLdnpRdEtTaWduRi1ucXV3OEF0SFpIZU9rYVNycW42MTZNQlhJWWN0VG5JNEZmUTJody03WFBPSFlPX2hyeW0zYWhnaEpDQUM1Y044Y1J5eXY0?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist Reuters",
+      "content": "COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T07:27:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:19.847701+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/11/29/nvidia-is-down-30-in-from-time-frame-is-this-a-buying-opportunity-or-is-more-downside-ahead/?.tsrc=rss",
       "title": "Nvidia Is Down 30% Over the Past Month. Is This a Buying Opportunity or Is More Downside Ahead?",
       "url": "https://www.fool.com/investing/2026/11/29/nvidia-is-down-30-in-from-time-frame-is-this-a-buying-opportunity-or-is-more-downside-ahead/?.tsrc=rss",
@@ -14882,6 +15337,25 @@
       "extra": {}
     },
     {
+      "id": "msn:231111b010ce3dba02f7da2cfd893abda5090e7b",
+      "title": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty hints at a 200-point gap-up start ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ce7b3614346ccad54cf9f52fb96a4&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-midcaps-tata-steel-apl-apollo-itc-hotels-tech-mah-bpcl-share-price-liveblog-20043933.htm&c=17784348519165798440&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "A lot has transpired over the weekend as the markets return to trade to close out a strong November month even as the Nifty and Nifty Bank snapped a four-week winning run last week. Crude oil prices ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T00:36:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:21.364648+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/11/29/a-billionaire-tech-investor-just-made-a-big-bet-on-these-5-ai-stocks/?.tsrc=rss",
       "title": "A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks",
       "url": "https://www.fool.com/investing/2026/11/29/a-billionaire-tech-investor-just-made-a-big-bet-on-these-5-ai-stocks/?.tsrc=rss",
@@ -15775,6 +16249,25 @@
       "published_at": "2026-11-30T00:00:00+08:00",
       "published_date": "2026-11-30",
       "fetched_at": "2026-11-30T10:55:22.876631+08:00",
+      "crawl_date": "2026-11-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e5c43411967e703573ae93edb248db0608aeb091",
+      "title": "Does Ambea (OM:AMBEA) Have The Earnings To Support A 372% Run?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ce7b315704e4faf5bc5bac05d30e9&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fdoes-ambea-om-ambea-earnings-001511920.html&c=10991448063622298333&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Ambea has been a strong performer in recent years, and the share price moves now raise a straightforward question for you as an investor. Is the current valuation supported by the earnings power of ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-30T00:00:00+08:00",
+      "published_date": "2026-11-30",
+      "fetched_at": "2026-11-30T11:04:21.364648+08:00",
       "crawl_date": "2026-11-30",
       "lang": "en",
       "category": "english",
