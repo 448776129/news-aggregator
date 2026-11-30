@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T05:40:26.285694+08:00",
-  "count": 181,
+  "generated_at": "2026-12-01T05:43:30.397173+08:00",
+  "count": 183,
   "sources": [
     {
       "name": "cls",
@@ -21,11 +21,30 @@
     {
       "name": "sina",
       "status": "ok",
-      "count": 14,
+      "count": 15,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqmaq3149821.shtml",
+      "title": "美国债市：国债月底涨跌互现 短端表现落后 AI行情延续",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqmaq3149821.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "美国国债各期限品种周一涨跌互现，收益率曲线趋平，临近月末，短端和中段表现落后于长端品种。市场风险偏好升温，油价日内下跌，科技股上涨动能增强...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T05:41:08+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T05:43:25.309659+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-01/doc-inkaqmau9762299.shtml",
       "title": "12月1日收盘：美股三大指数收涨 科技股领涨 Anthropic涨近16% 市场聚焦非农就业报告与黄仁勋国会听证会",
@@ -44,6 +63,27 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261201053347996800",
+      "title": "【SpaceX将在得州大型数据中心采用Bloom Energy能源系统】金十数据12月1日讯，据一份提交给美国得克萨斯州监管机构的空气质量许可申请，SpaceX",
+      "url": "https://www.jin10.com/#/flash/20261201053347996800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "【SpaceX将在得州大型数据中心采用Bloom Energy能源系统】金十数据12月1日讯，据一份提交给美国得克萨斯州监管机构的空气质量许可申请，SpaceX(SPCX.O)计划采用Bloom Energy公司的能源系统，为其位于得克萨斯州的一座超级计算设施供电。SpaceX在许可申请中表示，该设施位于星际基地（Starbase），计划部署的Bloom燃料电池总装机容量约为4.3吉瓦，相当于四座以上传统核反应堆的发电能力。SpaceX在许可申请中披露，新数据中心将用于训练一款人工智能模型，该模型将服务于公司计划部署的“星际思维”（Starmind）轨道数据中心卫星网络。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T05:33:47+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T05:43:23.694937+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
     },
     {
       "id": "jin10:20261201052110764800",
