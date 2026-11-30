@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T07:01:40.646494+08:00",
-  "count": 1571,
+  "generated_at": "2026-12-01T07:04:42.938437+08:00",
+  "count": 1573,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 12,
+      "count": 13,
       "error": ""
     },
     {
@@ -2155,6 +2155,25 @@
       }
     },
     {
+      "id": "yahoo:https://finance.yahoo.com/video/openai-and-anthropic-hit-the-brakes-is-ai-moving-too-fast-222458812.html?.tsrc=rss",
+      "title": "OpenAI and Anthropic hit the brakes: Is AI moving too fast?",
+      "url": "https://finance.yahoo.com/video/openai-and-anthropic-hit-the-brakes-is-ai-moving-too-fast-222458812.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "As OpenAI and Anthropic publish letters calling for limits on how fast AI can advance, with OpenAI revealing a September training pause and Anthropic delaying its next models by six weeks, Deirdre Bosa argues the people building the models are saying the opposite of what a nervous Wall Street fears: capabilities are accelerating faster than they can keep up. Notable Capital managing partner Jeff Richards joins to discuss how investors and founders play a race where moving too fast has become a risk.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T06:24:58+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T07:04:36.793228+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:4955785:0",
       "title": "HRMY: BP-205 advances alongside WAKIX lifecycle studies, backed by strong cash generation",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4955785:0-hrmy-bp-205-advances-alongside-wakix-lifecycle-studies-backed-by-strong-cash-generation/",
@@ -4155,6 +4174,30 @@
         "symbols": [
           "NYSE:PJT"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8833584",
+      "title": "Families divided as Estonia shuts border with Russia - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOMHNZODFob2xmY2xLMXdZSHY5ZFF4MnpGRGYyLTV1YUhualZzbWl6OUM2Z0VpcTZ4clpkUXR2QjlhYXBiczBwQl9rUlRVVi1Ob05xaUM3UmNiUkR2MW92VTV3ckdnWk5SR3lGYUxseW5LRmFIMzNWdXVNa21nSDdva1laSGZuMldZdmw4bUUybFl6WnFKUGJWMXpOX0MxelU?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Families divided as Estonia shuts border with Russia Reuters",
+      "content": "Families divided as Estonia shuts border with Russia Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T06:02:45+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T07:04:37.650951+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
