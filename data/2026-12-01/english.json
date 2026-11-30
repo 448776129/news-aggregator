@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T03:43:28.805388+08:00",
-  "count": 776,
+  "generated_at": "2026-12-01T03:46:41.862701+08:00",
+  "count": 778,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,32 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47B1DF:0",
+      "title": "SpaceX, Booz Allen Hamilton, Firefly Aerospace, Other Firms Cut From Golden Dome Space Missile Defense - Bloomberg News",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47B1DF:0-spacex-booz-allen-hamilton-firefly-aerospace-other-firms-cut-from-golden-dome-space-missile-defense-bloomberg-news/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T03:43:26+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T03:46:37.243449+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SPCX",
+          "NYSE:BAH",
+          "NASDAQ:FLY"
+        ]
+      }
+    },
     {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:4953511:0",
       "title": "BIIB: December lupus data lead a broad pipeline sequence targeting launches from 2028",
@@ -133,6 +159,25 @@
           "NASDAQ:ANT"
         ]
       }
+    },
+    {
+      "id": "yahoo:fbf9ab86c6ebdb0ea6c066a3e924fb9054c9cc4e",
+      "title": "Wall Street is bouncing back from its worst November since 2008, but AI bubble and Fed fears aren't going anywhere",
+      "url": "https://finance.yahoo.com/markets/article/wall-street-is-bouncing-back-from-its-worst-november-since-2008-but-ai-bubble-and-fed-fears-arent-going-anywhere-194220630.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "November has been a brutal month for investors. Don't lose sight of that in December.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T03:39:58+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T03:46:36.478757+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:4953508:0",
