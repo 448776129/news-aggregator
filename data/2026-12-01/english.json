@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T02:37:40.063991+08:00",
-  "count": 645,
+  "generated_at": "2026-12-01T02:40:37.605705+08:00",
+  "count": 649,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,102 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 25,
+      "count": 26,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47B1D6:0",
+      "title": "Nvidia Announces 200,000+ Nvidia GPU Deployment In Israel AI Factories Coming Online Through 2030",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47B1D6:0-nvidia-announces-200-000-nvidia-gpu-deployment-in-israel-ai-factories-coming-online-through-2030/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T02:40:16+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:40:33.707889+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/article/ai-stocks-face-an-uncomfortable-reality-despite-wall-streets-recent-rally-183936897.html?.tsrc=rss",
+      "title": "AI stocks face an uncomfortable reality despite Wall Street's recent rally",
+      "url": "https://finance.yahoo.com/markets/article/ai-stocks-face-an-uncomfortable-reality-despite-wall-streets-recent-rally-183936897.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The AI trade is still one of the most volatile in the game with one month left in the year.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T02:39:36+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:40:33.630085+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUACDMNCQ:0",
+      "title": "Daktronics Appoints Vandana Sriram As Chief Financial Officer",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUACDMNCQ:0-daktronics-appoints-vandana-sriram-as-chief-financial-officer/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T02:39:21+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:40:33.707889+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:DAKT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:536d6b8e25523:0",
+      "title": "LifeSci Capital downgrades Candel Therapeutics to Market Perform from Outperform",
+      "url": "https://www.tradingview.com/news/tradingview:536d6b8e25523:0-lifesci-capital-downgrades-candel-therapeutics-to-market-perform-from-outperform/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T02:36:56+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T02:40:33.707889+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CADL"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261130006581:0",
       "title": "Core Scientific Higher Amid Credit Pact, Broader Data Center-Related Gains",
