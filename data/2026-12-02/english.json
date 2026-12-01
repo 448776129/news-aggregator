@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-02T00:28:44.259821+08:00",
-  "count": 163,
+  "generated_at": "2026-12-02T00:31:42.102118+08:00",
+  "count": 166,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 13,
+      "count": 15,
       "error": ""
     }
   ],
@@ -255,6 +255,25 @@
       }
     },
     {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/01/prediction-glorious-growth-stock-will-double-2027/?.tsrc=rss",
+      "title": "Prediction: This Glorious Growth Stock Will Double in 2027",
+      "url": "https://www.fool.com/investing/2026/12/01/prediction-glorious-growth-stock-will-double-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Wall Street thought artificial intelligence would hurt this company, but it continues to prove otherwise.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:25:02+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:31:38.131722+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261201005632:0",
       "title": "Eli Lilly in Drug Discovery Collaboration With Biolojic Design",
       "url": "https://www.tradingview.com/news/DJN_DN20261201005632:0-eli-lilly-in-drug-discovery-collaboration-with-biolojic-design/",
@@ -450,6 +469,25 @@
           "NYSE:TGT"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/video/how-big-is-nvidias-china-risk-162300555.html?.tsrc=rss",
+      "title": "How big is Nvidia's China risk?",
+      "url": "https://finance.yahoo.com/video/how-big-is-nvidias-china-risk-162300555.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "New Street Research Technology Infrastructure analyst Antoine Chkaiban and Bokeh Capital Partners Founder and chief investment officer Kimberly Forrest join Yahoo Finance's Brian Sozzi to discuss the near-term and long-term risks of Nvidia's (NVDA) China exposure.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:23:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:31:38.131722+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:dc74bf82cc65c:0",
@@ -3021,6 +3059,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8836286",
+      "title": "Schumer beats back challenge to keep US Senate Democratic leadership, source says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcGxuci1wbnRZYXV5RWp3Uy1ueVdPRUhobHl3RnRFX3oxT21EbkFzNGJoRkp3RW9pSXdKYlZvQkdnNmJRSkplSlo0eVFDSGI0Sk5oa05OTnhZTFZ6Y2pSdEdvcW5adUhVdjZJZDVnV0JwVE1vaGdYMnRTWElvTGZta3VPV2RxZzQyQTAxZGxEMnVvNXhnLTl1ZFJGT1VlVzdKVUVmZ0p1RQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Schumer beats back challenge to keep US Senate Democratic leadership, source says Reuters",
+      "content": "Schumer beats back challenge to keep US Senate Democratic leadership, source says Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:03:05+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:31:38.609723+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/01/this-december-download-the-dip-with-a-tech-etf-that-costs-just-0-09/?.tsrc=rss",
