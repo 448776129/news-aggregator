@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-02T03:37:39.598798+08:00",
-  "count": 1036,
+  "generated_at": "2026-12-02T03:40:33.185493+08:00",
+  "count": 1038,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,25 @@
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/01/anthropic-stock-swung-from-usd115-to-usd74-in-a-week-here-s-the-price-i-d-pay-now/?.tsrc=rss",
+      "title": "Anthropic Stock Swung From $115 to $74 in a Week. Here's the Price I'd Pay Now.",
+      "url": "https://www.fool.com/investing/2026/12/01/anthropic-stock-swung-from-usd115-to-usd74-in-a-week-here-s-the-price-i-d-pay-now/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Anthropic's stock has experienced extraordinary volatility since its IPO. Here's why I'm sticking with my preferred purchase price for now.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T03:37:01+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T03:40:29.784112+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:4975729:0",
       "title": "ADYEN: Investment in Orb, Talon.One and core capabilities aims to extend durable growth",
@@ -110,6 +129,30 @@
           "NYMEX:PL1!",
           "NYMEX:PA1!",
           "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:ad0696db8099e:0",
+      "title": "Ladenburg Thalmann upgrades Hawaiian Electric Indus to Neutral from Sell, sets price target at $7.50",
+      "url": "https://www.tradingview.com/news/tradingview:ad0696db8099e:0-ladenburg-thalmann-upgrades-hawaiian-electric-indus-to-neutral-from-sell-sets-price-target-at-7-50/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T03:35:08+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T03:40:29.928439+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:HE"
         ]
       }
     },
