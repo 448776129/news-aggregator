@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-02T03:52:36.671912+08:00",
-  "count": 1073,
+  "generated_at": "2026-12-02T03:55:39.120219+08:00",
+  "count": 1075,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 9,
+      "count": 10,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:4975781:0",
+      "title": "MRK: Pipeline launches and 2027 milestones advance the portfolio’s long-term growth opportunity",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4975781:0-mrk-pipeline-launches-and-2027-milestones-advance-the-portfolio-s-long-term-growth-opportunity/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T03:53:56+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T03:55:32.651219+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MRK"
+        ]
+      }
+    },
     {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:4975778:0",
       "title": "AKBA: Vafseo’s post-TDAPA reset meets a 2027 rare-kidney data catalyst",
@@ -1457,6 +1481,30 @@
         "symbols": [
           "OMXCOP:GMAB"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8837575",
+      "title": "Disney shares are nearing a once-improbable milestone",
+      "url": "https://www.cnbc.com/2026/12/01/disney-shares-are-nearing-a-once-improbable-milestone.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Disney shares are breaking out to four-year highs.",
+      "content": "Disney shares are breaking out to four-year highs.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T03:27:27+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T03:55:32.917136+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108514089-1793748127416-gettyimages-2302952809-1577005-fi-disney-job-cuts-04-mjc.jpeg?v=1793748191&w=1920&h=1080"
       }
     },
     {
