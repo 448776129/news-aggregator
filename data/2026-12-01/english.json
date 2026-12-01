@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T12:04:30.932324+08:00",
-  "count": 2297,
+  "generated_at": "2026-12-01T12:07:33.859675+08:00",
+  "count": 2306,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,56 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261130009534:0",
+      "title": "South Korea's Growth Spillover Cycle Could Begin in 2027 — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130009534:0-south-korea-s-growth-spillover-cycle-could-begin-in-2027-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T12:07:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:07:28.579543+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ECONOMICS:KRIRYY",
+          "ECONOMICS:KRGDP",
+          "ECONOMICS:KRLR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:a02f33f30789f:0",
+      "title": "Accor and Adani Realty enter into strategic management agreement encompassing four hotels",
+      "url": "https://www.tradingview.com/news/moodys:a02f33f30789f:0-accor-and-adani-realty-enter-into-strategic-management-agreement-encompassing-four-hotels/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T12:05:06+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:07:28.579543+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:AC"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261130009528:0",
       "title": "Australia's Home Prices Slump Has a Lot Further to Run — Analysis",
@@ -58,6 +108,80 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:35f221296094b:0",
+      "title": "Tata Sons Proposed Listing: Stocks that are seeing the biggest reactions on Tuesday",
+      "url": "https://www.tradingview.com/news/cnbctv:35f221296094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T12:01:47+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:07:28.579543+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:TATACHEM",
+          "NSE:TATAINVEST"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:d4ebb06f55250:0",
+      "title": "CLINUVEL PHARMACEUTICALS LTD (CUV) Plans Singapore Injectable Drug Manufacturing",
+      "url": "https://www.tradingview.com/news/tradingview:d4ebb06f55250:0-clinuvel-pharmaceuticals-ltd-cuv-plans-singapore-injectable-drug-manufacturing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T12:01:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:07:28.579543+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:CUV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:db5a7838e094b:0",
+      "title": "CLINUVEL to manufacture long-acting injectable drugs, starting in Singapore",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3412552/0/en/clinuvel-to-manufacture-long-acting-injectable-drugs-starting-in-singapore.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T12:01:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:07:28.579543+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:CUV",
+          "NASDAQ:CUVL"
+        ]
       }
     },
     {
@@ -152,6 +276,28 @@
         "symbols": [
           "HKEX:2015"
         ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:eb53e4367094b:0",
+      "title": "Rupee at 8-month high, breaches 92 per dollar mark for first time since March 2026",
+      "url": "https://www.tradingview.com/news/cnbctv:eb53e4367094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T11:58:05+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:07:28.579543+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -49928,6 +50074,44 @@
       "extra": {}
     },
     {
+      "id": "msn:6213133dd5576935e9e11965b71df7af87d97162",
+      "title": "Stock Market News, Nov. 30, 2026: Tech Stocks Keep Moving Higher",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e480078c746bfb242dd9235c8049b&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-11-30-2026&c=14083312376443522308&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on Nvidia, tech stocks, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:33:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:07:30.311536+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:7e8a1c5987bc80254b981124cf125b6416b09fb7",
+      "title": "Sensex Today | Stock Market Live Updates: Nifty falls below 26,000, slumps 200 points in ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e480078c746bfb242dd9235c8049b&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-banks-record-high-auto-tata-steel-chemicals-apl-delta-sml-zee-share-price-liveblog-20044888.htm&c=11966551575297042538&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Will today be the day that the Nifty hits a record high? That is the question the bulls are asking going into today's weekly expiry session. The market closed November on a very strong note, with a ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:33:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:07:30.311536+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261130005638_20261130005638:0",
       "title": "Audioboom to Buy Sonoro Global Media Corp for Up to $29M",
       "url": "https://www.tradingview.com/news/DJN_DN20261130005638_20261130005638:0-audioboom-to-buy-sonoro-global-media-corp-for-up-to-29m/",
@@ -54107,6 +54291,25 @@
       "published_at": "2026-12-01T00:00:00+08:00",
       "published_date": "2026-12-01",
       "fetched_at": "2026-12-01T12:04:25.921147+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:0f1cf2742b2ccbbc1715107845beb56e93216531",
+      "title": "If a Stock Market Crash Is Coming, Warren Buffett Says This Is the Mistake to Avoid",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e480078c746bfb242dd9235c8049b&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f11%2f30%2fif-a-stock-market-crash-is-coming-warren-buffett-says-this-is-the-mistake-to-avoid%2f&c=11032304551393381252&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Waiting for a better price is the result of emotions taking over reasoning. It's exactly the opposite of Buffett's investment philosophy. You think you're being greedy when others are being fearful, ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:00:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:07:30.311536+08:00",
       "crawl_date": "2026-12-01",
       "lang": "en",
       "category": "english",
