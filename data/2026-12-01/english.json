@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T09:40:30.506442+08:00",
-  "count": 1978,
+  "generated_at": "2026-12-01T09:43:32.641870+08:00",
+  "count": 1999,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,430 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 42,
+      "count": 43,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:stocktwits:344af3801094b:0",
+      "title": "Michael Burry Wants ‘No Part’ Of A Tesla-SpaceX Merger — Kimbal Musk Says Deal Could Create An AI Winner",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-no-part-tesla-spacex-merger-kimbal-musk-deal-ai-winner/cNPCuwuR981",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:42:59+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA",
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261130009291:0",
+      "title": "IOI's 2H Earnings Likely to Be Higher — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130009291:0-ioi-s-2h-earnings-likely-to-be-higher-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:42:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MYX:IOICORP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:510baa56eb987:0",
+      "title": "Japanese Market Notably Lower",
+      "url": "https://www.tradingview.com/news/dpa_afx:510baa56eb987:0-japanese-market-notably-lower/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:41:18+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:NI225"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261130009288_20261130009288:0",
+      "title": "Centurion Corp. Target Price Cut to S$1.92 From S$1.94 by RHB Research >OU8.SG",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130009288_20261130009288:0-centurion-corp-target-price-cut-to-s-1-92-from-s-1-94-by-rhb-research-ou8-sg/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:41:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SGX:OU8"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261130009289_20261130009289:0",
+      "title": "IOI Target Price Cut to MYR4.77 From MYR5.03 by CIMB Securities >1961.KU",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130009289_20261130009289:0-ioi-target-price-cut-to-myr4-77-from-myr5-03-by-cimb-securities-1961-ku/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:41:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MYX:IOICORP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47C01B:0",
+      "title": "Oil edges higher as Mideast disruptions counter supply glut concern",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47C01B:0-oil-edges-higher-as-mideast-disruptions-counter-supply-glut-concern/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:40:42+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEEUR:BRN1!",
+          "NYMEX:CL1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:668b4693f1289:0",
+      "title": "CHINA SETS YUAN CENTRAL PARITY AT 6.7069 TUES VS 6.7080",
+      "url": "https://www.tradingview.com/news/dpa_afx:668b4693f1289:0-china-sets-yuan-central-parity-at-6-7069-tues-vs-6-7080/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:40:13+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261130009284:0",
+      "title": "Asian Stocks Mixed as Call for AI Development Slowdown Cools Tech Rally",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130009284:0-asian-stocks-mixed-as-call-for-ai-development-slowdown-cools-tech-rally/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:39:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:KOSPI",
+          "TVC:NI225",
+          "TWSE:IX0001",
+          "SP:XJO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261130009285:0",
+      "title": "Iron Ore Drops Amid Weak Fundamentals — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130009285:0-iron-ore-drops-amid-weak-fundamentals-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:39:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SGX:FEF1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:9edbd483f094b:0",
+      "title": "Kospi gains, Nikkei slips; Asian markets mixed as AI stocks rebound",
+      "url": "https://www.tradingview.com/news/cnbctv:9edbd483f094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:38:07+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:KOSPI",
+          "TVC:NI225",
+          "SP:SPX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261130009280:0",
+      "title": "South Korea Inflation Likely Steady on Year, Poll Shows — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130009280:0-south-korea-inflation-likely-steady-on-year-poll-shows-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:37:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ECONOMICS:KRIRYY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:8210d19e5094b:0",
+      "title": "Australia approves Saipem-Subsea 7 merger; EU clearance still to be determined",
+      "url": "https://seekingalpha.com/news/4677583-australia-approves-saipem-subsea-7-merger-eu-clearance-still-to-be-determined?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:36:35+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:SAPMF",
+          "OTC:SAPMY",
+          "OTC:SUBCY",
+          "OTC:ACGYF",
+          "NYSE:XOM",
+          "NYSE:PBR",
+          "MIL:SPM",
+          "OSL:SUBC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47C010:0",
+      "title": "Brent oil may retrace into $88.51-$89.40 range",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47C010:0-brent-oil-may-retrace-into-88-51-89-40-range/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:36:25+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEEUR:BRN1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:d8524c68384a4:0",
+      "title": "Japan Manufacturing PMI Ticks Higher In November - S&P Global",
+      "url": "https://www.tradingview.com/news/dpa_afx:d8524c68384a4:0-japan-manufacturing-pmi-ticks-higher-in-november-s-p-global/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:36:16+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261130009278:0",
+      "title": "Korean Won Rides AI Tailwind — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130009278:0-korean-won-rides-ai-tailwind-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:36:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:60c5338a8094b:0",
+      "title": "Bloom Energy Retail Bulls Smell More Deals After SpaceX Buzz: ‘We Got Conviction’",
+      "url": "https://stocktwits.com/news-articles/markets/equity/bloom-energy-retail-bulls-smell-more-deals-after-space-x-buzz-we-got-conviction/cNPCuFCR98K",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:34:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BE",
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261130009276:0",
+      "title": "IOI Corp.'s Earnings Outlook Could Remain Robust — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130009276:0-ioi-corp-s-earnings-outlook-could-remain-robust-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:34:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MYX:IOICORP"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47C034:0",
       "title": "Wheat rises on supply outlook; soybeans, corn firm",
@@ -434,6 +853,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47C00V:0",
+      "title": "L3Harris blames router 'incompatibility' in US ground stop",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47C00V:0-l3harris-blames-router-incompatibility-in-us-ground-stop/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T09:27:37+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:29.267501+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LHX"
+        ]
       }
     },
     {
@@ -6964,6 +7407,25 @@
       }
     },
     {
+      "id": "yahoo:14ac8866d79cbf312591c259c308077a13fd9ea7",
+      "title": "S&P 500, Nasdaq Gain As AI Trade Steams Ahead, But Drop For Second Straight Month — ANT, NVDA, HOOD, BE In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-gain-as-ai-trade-steams-ahead-but-drop-for-second-straight-month-ant-nvda-hood-be-in-focus/cNR4HyoR98L?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The S&P 500, Nasdaq and Dow Jones stock indices ended November in the red in a month in which all three benchmarks fell into correction territory.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T07:49:26+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:28.885476+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tmx_newsfile:c0beb3126094b:0",
       "title": "DCS Announce Q3 2026 Quarterly Financial Statements",
       "url": "https://www.newsfilecorp.com/release/326562/DCS-Announce-Q3-2026-Quarterly-Financial-Statements",
@@ -11143,6 +11605,25 @@
           "NASDAQ:NVDA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://stocktwits.com/news-articles/markets/equity/cracks-reportedly-appear-in-nvidia-chip-sales-as-unsold-servers-pile-up-and-rental-rates-drop/cNR4trqR98X?.tsrc=rss",
+      "title": "Cracks Reportedly Appear In Nvidia Chip Sales As Unsold Servers Pile Up And Rental Rates Drop",
+      "url": "https://stocktwits.com/news-articles/markets/equity/cracks-reportedly-appear-in-nvidia-chip-sales-as-unsold-servers-pile-up-and-rental-rates-drop/cNR4trqR98X?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Tighter U.S. export rules on Chinese cloud access, power bottlenecks, and higher borrowing costs are driving down Nvidia graphics processing unit (GPU) rental prices, The Information reported.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T06:27:15+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:28.885476+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47B1UQ:0",
@@ -22937,6 +23418,25 @@
           "NASDAQ:CRWD"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://stocktwits.com/news-articles/markets/equity/michael-burry-plans-to-bet-against-panw-and-crwd-while-revealing-10-short-positions/cNR4AKTR98O?.tsrc=rss",
+      "title": "Michael Burry Plans To Bet Against PANW and CRWD, While Revealing 10 Short Positions",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-plans-to-bet-against-panw-and-crwd-while-revealing-10-short-positions/cNR4AKTR98O?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Investor Michael Burry warned that defensive market leaders trade at stretched valuations with low implied returns.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T05:00:25+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T09:43:28.885476+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:ac048b7e8094b:0",
