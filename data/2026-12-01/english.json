@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T11:16:26.503610+08:00",
-  "count": 2190,
+  "generated_at": "2026-12-01T11:19:32.717054+08:00",
+  "count": 2204,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,80 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47B1V5:0",
+      "title": "Iste Co Wins 6.2 Billion Won Order",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47B1V5:0-iste-co-wins-6-2-billion-won-order/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T11:18:39+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T11:19:27.054512+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:212710"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:fb87a32e9094b:0",
+      "title": "Palantir Gets Two Wall Street Buy Calls: Bernstein Sees $100B AI Opportunity, Stifel Bets On Sovereign AI",
+      "url": "https://stocktwits.com/news-articles/markets/equity/pltr-stock-bernstein-100-billion-ai-business-stifel-price-targets/cNPCxLwR98Z",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T11:17:46+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T11:19:27.054512+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PLTR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N470149:0",
+      "title": "India's Raymond locks in freight, fully hedges FX as Iran war lifts costs",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N470149:0-india-s-raymond-locks-in-freight-fully-hedges-fx-as-iran-war-lifts-costs/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T11:16:26+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T11:19:27.054512+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:RAYMONDLSL",
+          "NSE:PGIL",
+          "NSE:GOKEX"
+        ]
+      }
+    },
     {
       "id": "tradingview:stocktwits:ac943d62a094b:0",
       "title": "Bitcoin’s Quantum-Safe Upgrade Faces New Questions After Anthropic’s Lattice Cryptography Research",
@@ -162,6 +236,95 @@
           "TSE:7453",
           "TSE:3697",
           "TSE:7974"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:binance_news:0660060c6094b:0",
+      "title": "U.S. Senate Banking Committee Delays Vote on SEC Nominees",
+      "url": "https://www.binance.com/en/square/post/394049430130253?utm_source=BinanceNewsRSS",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Binance News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T11:11:14+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T11:19:27.054512+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/11/30/vaneck-semiconductor-etf-just-had-its-worst-month-of-2026-here-s-why-i-see-it-as-the-best-buying-opportunity-of-the-year/?.tsrc=rss",
+      "title": "VanEck Semiconductor ETF Just Had Its Worst Month of 2026. Here's Why I See It as the Best Buying Opportunity of the Year.",
+      "url": "https://www.fool.com/investing/2026/11/30/vaneck-semiconductor-etf-just-had-its-worst-month-of-2026-here-s-why-i-see-it-as-the-best-buying-opportunity-of-the-year/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The VanEck Semiconductor ETF just shed nearly a quarter of its value in a single month. Here's why patient investors might want to start scaling in, step by step.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T11:11:02+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T11:19:26.869494+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:binance_news:e1623f209094b:0",
+      "title": "Claude Opus 5.5 Outscored Expert Solutions in 86 of 100 Research Tasks",
+      "url": "https://www.binance.com/en/square/post/394049382212269?utm_source=BinanceNewsRSS",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Binance News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T11:11:02+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T11:19:27.054512+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:newsbtc:e0fa8885c094b:0",
+      "title": "Bitcoin Whale Closes $121 Million in Shorts in Just Over Five Hours",
+      "url": "https://www.newsbtc.com/news/bitcoin/bitcoin-whale-121-million-shorts/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T11:09:40+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T11:19:27.054512+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
         ]
       }
     },
@@ -309,6 +472,30 @@
       }
     },
     {
+      "id": "tradingview:binance_news:7e5bad2b8094b:0",
+      "title": "SanDisk Jumps Nearly 40% in Three Sessions as Analysts See Further Upside",
+      "url": "https://www.binance.com/en/square/post/394047954129212?utm_source=BinanceNewsRSS",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Binance News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T11:05:13+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T11:19:27.054512+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SNDK"
+        ]
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261130009453:0",
       "title": "Citi Remains Constructive on Malaysia Equities — Market Talk",
       "url": "https://www.tradingview.com/news/DJN_DN20261130009453:0-citi-remains-constructive-on-malaysia-equities-market-talk/",
@@ -378,6 +565,28 @@
         "symbols": [
           "CL"
         ]
+      }
+    },
+    {
+      "id": "tradingview:binance_news:0ef5b8d41094b:0",
+      "title": "Hyperliquid ANT Shorts Face $10.3 Million in Liquidations as Open Interest Rises 11.64%",
+      "url": "https://www.binance.com/en/square/post/394047177890400?utm_source=BinanceNewsRSS",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Binance News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T11:02:04+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T11:19:27.054512+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -693,6 +902,30 @@
       }
     },
     {
+      "id": "tradingview:binance_news:793111d5e094b:0",
+      "title": "Nvidia Creates Chief Compliance Officer Role Reporting to Jensen Huang and Board",
+      "url": "https://www.binance.com/en/square/post/394046989155433?utm_source=BinanceNewsRSS",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Binance News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T11:01:18+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T11:19:27.054512+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
       "id": "tradingview:stockstory:a96e6904e094b:0",
       "title": "Tilly's Q3 earnings: What to expect",
       "url": "https://stockstory.org/us/stocks/nyse/tlys/news/earnings/tillys-q3-earnings-what-to-expect",
@@ -713,6 +946,30 @@
         "urgency": 2,
         "symbols": [
           "NYSE:TLYS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:binance_news:8bacc4ae0094b:0",
+      "title": "Smart-Money Address’s PEPE Gains Fall to About $2.18 Million After Two Years",
+      "url": "https://www.binance.com/en/square/post/394046966714825?utm_source=BinanceNewsRSS",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Binance News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T11:01:12+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T11:19:27.054512+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:PEPEUSD"
         ]
       }
     },
@@ -963,6 +1220,30 @@
         "urgency": 2,
         "symbols": [
           "COINBASE:ELSAUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:binance_news:f7f75f9dd094b:0",
+      "title": "Anthropic Says Claude Found Flaws in Post-Quantum Encryption Standards, No Imminent Threat",
+      "url": "https://www.binance.com/en/square/post/394046684943480?utm_source=BinanceNewsRSS",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Binance News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T11:00:03+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T11:19:27.054512+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT"
         ]
       }
     },
@@ -33980,6 +34261,25 @@
       "extra": {}
     },
     {
+      "id": "msn:b5d52ac92a0fc7226900f612ecf66d42f660a3b7",
+      "title": "Stock Market Today Live Updates: Dalal Street may open flat after clocking 11-month high",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e3cbf7dea43e8b03866b175b1d737&url=https%3a%2f%2ftimesofindia.indiatimes.com%2fbusiness%2findia-business%2fsensex-stock-market-today-01-december-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news%2fliveblog%2f136312090.cms&c=12079355385948547215&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The outlook for Dalal Street is shaped by a combination of domestic economic strength, foreign investor participation and evolving global cues. Recor ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T03:04:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T11:19:28.788549+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:780a270a63709:0",
       "title": "UFP Technologies Updates Investor Presentation, Outlines 12%–18% Growth Target",
       "url": "https://www.tradingview.com/news/tradingview:780a270a63709:0-ufp-technologies-updates-investor-presentation-outlines-12-18-growth-target/",
@@ -47694,6 +47994,25 @@
       "published_at": "2026-12-01T00:33:00+08:00",
       "published_date": "2026-12-01",
       "fetched_at": "2026-12-01T11:16:25.195503+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:fb5655e40557627e54e58de1e3bf9aea125b9001",
+      "title": "Stock Market News, Nov. 30, 2026: Tech Stocks Keep Moving Higher",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e3cbf7dea43e8b03866b175b1d737&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-11-30-2026&c=14083312376443522308&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on Nvidia, tech stocks, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:33:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T11:19:28.788549+08:00",
       "crawl_date": "2026-12-01",
       "lang": "en",
       "category": "english",
