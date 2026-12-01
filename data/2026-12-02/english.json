@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-02T00:07:38.941039+08:00",
-  "count": 10,
+  "generated_at": "2026-12-02T00:10:33.438867+08:00",
+  "count": 60,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,786 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 9,
+      "count": 50,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 1,
+      "count": 5,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47C1JD:0",
+      "title": "US Treasuries sell off after economic data while investors favor riskier bets",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47C1JD:0-us-treasuries-sell-off-after-economic-data-while-investors-favor-riskier-bets/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:09:41+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:US10Y",
+          "CBOT:ZB1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261201005557:0",
+      "title": "BWX Technologies to Process Fuel for Natura Resources MSR-1 Reactor",
+      "url": "https://www.tradingview.com/news/DJN_DN20261201005557:0-bwx-technologies-to-process-fuel-for-natura-resources-msr-1-reactor/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:09:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BWXT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47C198:0",
+      "title": "Cerebras shares surge on Nvidia tie-up to speed up AI agents",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47C198:0-cerebras-shares-surge-on-nvidia-tie-up-to-speed-up-ai-agents/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:08:40+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CBRS",
+          "NASDAQ:NVDA",
+          "NASDAQ:INTC",
+          "NASDAQ:AMD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:5275ea0cea659:0",
+      "title": "U.S. Construction Spending Jumps More Than Expected In October",
+      "url": "https://www.tradingview.com/news/dpa_afx:5275ea0cea659:0-u-s-construction-spending-jumps-more-than-expected-in-october/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:08:04+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-01:newsml_RSA4755Fa:0",
+      "title": "REG - Gana Media Group PLC - Update on Fundraising",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-01:newsml_RSA4755Fa:0-reg-gana-media-group-plc-update-on-fundraising/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:07:45+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:GANA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47C0MU:0",
+      "title": "Nvidia CEO statement ahead of congressional testimony",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47C0MU:0-nvidia-ceo-statement-ahead-of-congressional-testimony/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:06:59+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:76a006b7e094b:0",
+      "title": "These 10 consumer staples stocks fell the most in November 2026",
+      "url": "https://seekingalpha.com/news/4678067-these-10-consumer-staples-stocks-fell-the-most-in-november-2026?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:06:32+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CENT",
+          "NYSE:ADM",
+          "NYSE:PM",
+          "NYSE:DAR",
+          "NASDAQ:MNST",
+          "NASDAQ:FRPT",
+          "NYSE:INGR",
+          "NYSE:BJ",
+          "NYSE:BG",
+          "NYSE:VYLR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:4973437:0",
+      "title": "CAH: Q1 strength lifts guidance as investment and portfolio execution support durable growth",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4973437:0-cah-q1-strength-lifts-guidance-as-investment-and-portfolio-execution-support-durable-growth/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:06:26+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CAH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:f17cba7a4094b:0",
+      "title": "SPDR Wells Fargo Preferred Stock ETF declares monthly distribution of $0.1600",
+      "url": "https://seekingalpha.com/news/4678077-spdr-wells-fargo-preferred-stock-etf-declares-monthly-distribution-of-01600?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:06:22+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:PSK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-01:newsml_RSA4760Fa:0",
+      "title": "REG - Power Probe PLC - Director/PDMR Shareholding",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-01:newsml_RSA4760Fa:0-reg-power-probe-plc-director-pdmr-shareholding/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:06:15+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:PWR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:92727965642a2:0",
+      "title": "Aker ASA: Mandatory Notification of Trade",
+      "url": "https://www.tradingview.com/news/modular_finance:92727965642a2:0-aker-asa-mandatory-notification-of-trade/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:06:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OSL:AKSO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:0b4bcceec161b:0",
+      "title": "NOSA Plugs AB (publ) appoints Joel Martinsson as CFO",
+      "url": "https://www.tradingview.com/news/modular_finance:0b4bcceec161b:0-nosa-plugs-ab-publ-appoints-joel-martinsson-as-cfo/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:06:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:NOSA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:f573e6f5a4928:0",
+      "title": "loanDepot (LDI) Adds TPO Team With $1.6B in Volume Through September",
+      "url": "https://www.tradingview.com/news/tradingview:f573e6f5a4928:0-loandepot-ldi-adds-tpo-team-with-1-6b-in-volume-through-september/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:06:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LDI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:business_wire:fd99f5e4ca337:0",
+      "title": "loanDepot Partners Adds National TPO Team on Pace for $2B in 2026 Volume",
+      "url": "https://www.tradingview.com/news/business_wire:fd99f5e4ca337:0-loandepot-partners-adds-national-tpo-team-on-pace-for-2b-in-2026-volume/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BusinessWire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:06:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LDI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:e88f95958094b:0",
+      "title": "iShares 0-3 Month Treasury Bond ETF declares monthly distribution of $0.3231",
+      "url": "https://seekingalpha.com/news/4678076-ishares-0-3-month-treasury-bond-etf-declares-monthly-distribution-of-03231?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:05:39+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SGOV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:c89d95601094b:0",
+      "title": "SPDR Barclays Investment Grade Floating Rate ETF declares monthly distribution of $0.1116",
+      "url": "https://seekingalpha.com/news/4678075-spdr-barclays-investment-grade-floating-rate-etf-declares-monthly-distribution-of-01116?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:05:26+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:FLRN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:4973430:0",
+      "title": "CRSP: Promising CAR T and gene-editing data coincide with CASGEVY growth and pivotal-trial capacity",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4973430:0-crsp-promising-car-t-and-gene-editing-data-coincide-with-casgevy-growth-and-pivotal-trial-capacity/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:05:02+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CRSP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47C0N8:0",
+      "title": "Nigerian savers revel in Dangote market debut, shrug off lofty valuation",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47C0N8:0-nigerian-savers-revel-in-dangote-market-debut-shrug-off-lofty-valuation/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:04:58+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BIST:TUPRS",
+          "NYSE:DINO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:4973427:0",
+      "title": "KOP: Utility pole growth and accelerated facility actions underpin the 2027 outlook",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4973427:0-kop-utility-pole-growth-and-accelerated-facility-actions-underpin-the-2027-outlook/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:04:39+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:KOP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:30b27be21094b:0",
+      "title": "Net Asset Value(s)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3413260/0/en/net-asset-value-s.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:04:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:VTA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261201005544:0",
+      "title": "Nvidia's Kress: Our Competitive Position Hasn't Changed — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261201005544:0-nvidia-s-kress-our-competitive-position-hasn-t-changed-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:04:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:4f97e2e64eebd:0",
+      "title": "Volta Finance Limited (VTA) NAV Fell 6.6% in October to €227.5M",
+      "url": "https://www.tradingview.com/news/tradingview:4f97e2e64eebd:0-volta-finance-limited-vta-nav-fell-6-6-in-october-to-227-5m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:04:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:VTA"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/articles/broadcom-stock-jumps-potential-google-160307534.html?.tsrc=rss",
+      "title": "Broadcom Stock Jumps on Potential New Google Chip Win Through 2031",
+      "url": "https://finance.yahoo.com/technology/articles/broadcom-stock-jumps-potential-google-160307534.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Broadcom Stock Climbs as Analyst Flags Potential Google TPU Win and OpenAI Chip Boom",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:03:07+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.194570+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tradingview:088c2af7013b1:0",
+      "title": "Caliber to Meet Institutional Investors at StoneX Conference, Discussing Two Businesses and Outlook",
+      "url": "https://www.tradingview.com/news/tradingview:088c2af7013b1:0-caliber-to-meet-institutional-investors-at-stonex-conference-discussing-two-businesses-and-outlook/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:03:01+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CWD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261201005537:0",
+      "title": "Louisiana-Pacific Files 8K - Director, Officer or Compensation Filing >LPX",
+      "url": "https://www.tradingview.com/news/DJN_DN20261201005537:0-louisiana-pacific-files-8k-director-officer-or-compensation-filing-lpx/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:03:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LPX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261201005538:0",
+      "title": "Louisiana-Pacific Files 8K - Regulation FD >LPX",
+      "url": "https://www.tradingview.com/news/DJN_DN20261201005538:0-louisiana-pacific-files-8k-regulation-fd-lpx/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:03:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LPX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:e5ca97ca7969c:0",
+      "title": "U.S. Manufacturing Index Edges Slightly Lower In November",
+      "url": "https://www.tradingview.com/news/dpa_afx:e5ca97ca7969c:0-u-s-manufacturing-index-edges-slightly-lower-in-november/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:02:52+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:267d88d267b7c:0",
+      "title": "Cantourage Group SE (HIGH) Cuts 2025 EBITDA to €4.4M From €5.7M",
+      "url": "https://www.tradingview.com/news/tradingview:267d88d267b7c:0-cantourage-group-se-high-cuts-2025-ebitda-to-4-4m-from-5-7m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:02:43+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:HIGH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:59330ecf0094b:0",
+      "title": "Cantourage Group SE: Settlement of Trademark Dispute and Adjustment of Consolidated EBITDA for the 2025 Financial Year",
+      "url": "https://www.eqs-news.com/news/inside-information-ad-hoc-release/cantourage-group-se-settlement-of-trademark-dispute-and-adjustment-of-consolidated-ebitda-for-the-2025-financial-year/4f73f3bc-49c2-45ca-be5a-dec0cbb2d646_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:02:43+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:HIGH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUC3FT2XY:0",
+      "title": "Gerresheimer Appoints Michael Quirmbach As CEO",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC3FT2XY:0-gerresheimer-appoints-michael-quirmbach-as-ceo/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:02:27+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:GXI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47B113:0",
+      "title": "China tested new space weapon in orbit in October, sources say",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47B113:0-china-tested-new-space-weapon-in-orbit-in-october-sources-say/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:02:08+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:invezz:780fffb23094b:0",
+      "title": "US job openings rise to 7.7M in October, signalling labour market resilience",
+      "url": "https://invezz.com/news/2026/12/01/us-job-openings-rise-to-7-7m-in-october-signalling-labour-market-resilience/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Invezz",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:02:03+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/01/soundhound-ai-stock-is-it-a-buy-while-it-s-trading-under-3/?.tsrc=rss",
       "title": "SoundHound AI Stock: Is It a Buy While It's Trading Under $3?",
@@ -56,6 +825,380 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:globenewswire:98f793097094b:0",
+      "title": "First International Left-Hand Drive FREELANDER 8 Rolls off the Line at CJLR Changshu Plant",
+      "url": "https://www.globenewswire.com/news-release/2026/12/01/3413258/0/en/first-international-left-hand-drive-freelander-8-rolls-off-the-line-at-cjlr-changshu-plant.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:02:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:9973"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261201005526:0",
+      "title": "Ford's Closure of Nearly Century-Old Plant Shows Global Industry's Turmoil — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261201005526:0-ford-s-closure-of-nearly-century-old-plant-shows-global-industry-s-turmoil-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:02:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:F"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261201005507_20261201005525:0",
+      "title": "Gerresheimer Appoints Michael Quirmbach as CEO",
+      "url": "https://www.tradingview.com/news/DJN_DN20261201005507_20261201005525:0-gerresheimer-appoints-michael-quirmbach-as-ceo/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:02:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:GXI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261201005527:0",
+      "title": "Manufacturing Report Offers Another Reading of Strong Employment — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261201005527:0-manufacturing-report-offers-another-reading-of-strong-employment-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:02:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:4972930:0",
+      "title": "VERA: TRUTAKNA launch advances as mid-2027 full approval and broader pipeline expansion approach",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4972930:0-vera-trutakna-launch-advances-as-mid-2027-full-approval-and-broader-pipeline-expansion-approach/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:01:55+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:VERA"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorts-apple-costco-160139256.html?.tsrc=rss",
+      "title": "Michael Burry Shorts Apple, Costco and JPMorgan as Market Risks Grow",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/michael-burry-shorts-apple-costco-160139256.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The investor is betting against several established companies, citing elevated valuations and limited potential returns.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:01:39+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.194570+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:gurufocus:9748c7f8c094b:0",
+      "title": "Michael Burry Shorts Apple, Costco and JPMorgan as Market Risks Grow",
+      "url": "https://www.gurufocus.com/news/9232475/michael-burry-shorts-apple-costco-and-jpmorgan-as-market-risks-grow",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:01:39+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AAPL",
+          "NASDAQ:COST",
+          "NYSE:JPM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:4972921:0",
+      "title": "CHRW: Faster pricing, forwarding automation and RXO synergies bolster the outlook amid tight capacity",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4972921:0-chrw-faster-pricing-forwarding-automation-and-rxo-synergies-bolster-the-outlook-amid-tight-capacity/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:01:19+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CHRW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:81ad4ef48094b:0",
+      "title": "SPDR Portfolio Intermediate Term Treasury ETF declares monthly distribution of $0.0948",
+      "url": "https://seekingalpha.com/news/4678069-spdr-portfolio-intermediate-term-treasury-etf-declares-monthly-distribution-of-00948?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:01:08+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:SPTI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:efe3c8861094b:0",
+      "title": "SPDR Portfolio Mortgage Backed Bond ETF declares monthly distribution of $0.0734",
+      "url": "https://seekingalpha.com/news/4678068-spdr-portfolio-mortgage-backed-bond-etf-declares-monthly-distribution-of-00734?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:00:42+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:SPMB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:fac25b48d577c:0",
+      "title": "Gerresheimer AG (GXI) Appoints Michael Quirmbach CEO Effective January 1, 2027",
+      "url": "https://www.tradingview.com/news/tradingview:fac25b48d577c:0-gerresheimer-ag-gxi-appoints-michael-quirmbach-ceo-effective-january-1-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:00:33+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:GXI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:d3064f497094b:0",
+      "title": "Gerresheimer AG appoints Dr. Michael Quirmbach as Chief Executive Officer",
+      "url": "https://www.eqs-news.com/news/inside-information-ad-hoc-release/gerresheimer-ag-appoints-dr-michael-quirmbach-as-chief-executive-officer/8246fa14-2236-45e5-8f13-53325e78823c_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:00:33+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:GXI"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/iren-stock-plunges-38-6-160015474.html?.tsrc=rss",
+      "title": "IREN Stock Plunges 38% as $6 Billion Funding Gap Raises AI Growth Fears",
+      "url": "https://finance.yahoo.com/technology/ai/articles/iren-stock-plunges-38-6-160015474.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Funding concerns and delays in recurring revenue targets weigh on shares despite continued analyst optimism.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:00:15+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.194570+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:gurufocus:a01b49a66094b:0",
+      "title": "IREN Stock Plunges 38% as $6 Billion Funding Gap Raises AI Growth Fears",
+      "url": "https://www.gurufocus.com/news/9232495/iren-stock-plunges-38-as-6-billion-funding-gap-raises-ai-growth-fears",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:00:15+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:IREN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:fca6371fd094b:0",
+      "title": "SPDR Portfolio TIPS ETF declares monthly distribution of $0.1820",
+      "url": "https://seekingalpha.com/news/4678066-spdr-portfolio-tips-etf-declares-monthly-distribution-of-01820?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:00:15+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:SPIP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:4986672f1094b:0",
+      "title": "Snowflake Q3 earnings: What to expect",
+      "url": "https://seekingalpha.com/news/4678059-snowflake-q3-earnings-what-to-expect?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:00:09+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SNOW"
+        ]
+      }
     },
     {
       "id": "tradingview:tag:reuters.com,2026-12-01:newsml_RSA4534Fa:0",
@@ -265,6 +1408,49 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/articles/env-zero-announces-general-availability-160000245.html?.tsrc=rss",
+      "title": "env zero Announces General Availability of EZ Control, the Autonomous Cloud Control Plane, on AWS",
+      "url": "https://finance.yahoo.com/technology/articles/env-zero-announces-general-availability-160000245.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Available today for AWS, EZ Control works out who owns every cloud resource and what depends on it, so platform teams can act on what they find without first investigating it. Teams can try it free for 30 days.LAS VEGAS, Dec. 01, 2026 (GLOBE NEWSWIRE) -- env zero, the leader in cloud governance and Infrastructure as Code (IaC) orchestration, today announced at AWS re:Invent 2026 the general availability of EZ Control for Amazon Web Services (AWS). EZ Control, which entered Early Access in Septem",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:00:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.194570+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:prnewswire:54ea58aa6bb1b:0",
+      "title": "/R E P E A T -- Media Advisory - TD Bank Group to Release Fourth Quarter 2026 Results/",
+      "url": "https://www.tradingview.com/news/prnewswire:54ea58aa6bb1b:0-r-e-p-e-a-t-media-advisory-td-bank-group-to-release-fourth-quarter-2026-results/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:00:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:10:29.425176+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:TD"
+        ]
       }
     }
   ]
