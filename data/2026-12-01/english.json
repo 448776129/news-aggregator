@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T21:31:38.167221+08:00",
-  "count": 6017,
+  "generated_at": "2026-12-01T21:34:37.920652+08:00",
+  "count": 6032,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:133758048",
+      "title": "HSBC Upgrades Cemex to Buy",
+      "url": "https://www.marketscreener.com/news/hsbc-upgrades-cemex-to-buy-from-hold-price-target-is-13-30-ce7851dfdc8bf726",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "HSBC has upgraded its rating for Cemex from Hold to Buy, setting a new price target of $13.30 per share.",
+      "content": "On December 1, 2026, HSBC announced an upgrade for Cemex, S.A.B. de C.V., moving the stock rating from Hold to Buy. The firm established a price target of $13.30 per share for the company. This analyst action reflects a change in the firm's outlook on the building materials company.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T21:31:37+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T21:34:32.358726+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "CX"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:133758047",
+      "title": "HDFC Bank to Discontinue SMS Alerts for UPI Transactions Under ₹500",
+      "url": "https://www.varindia.com/news/HDFC-bank-to-stop-SMS-alerts-for-UPI-payments-up-to-%E2%82%B9500-from-Jan-1st,-2027",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "HDFC Bank has announced it will stop sending SMS alerts for UPI payments of ₹500 or less starting January 1, 2027, in accordance with updated regulatory guidelines.",
+      "content": "HDFC Bank has informed its customers that it will discontinue SMS notifications for UPI transactions valued at ₹500 or less, effective January 1, 2027. This decision aligns with revised guidelines from the Reserve Bank of India (RBI) regarding electronic banking transaction alerts. The bank has advised customers to update their registered email addresses to ensure they continue to receive transaction-related communications. This change applies to the bank's UPI payment services.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T21:31:28+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T21:34:32.358726+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "HDB"
+        ]
+      }
+    },
     {
       "id": "tradingview:business_wire:23fc4c4ead30a:0",
       "title": "Transcat to Attend Upcoming Investor Conferences in December and January",
@@ -1065,6 +1113,44 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/klarna-u-sales-32-november-133000119.html?.tsrc=rss",
+      "title": "Klarna U.S. Sales Up 32% in November on Strong Black Friday",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/klarna-u-sales-32-november-133000119.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "NEW YORK, December 01, 2026--Klarna, the everyday finance network, announced that its U.S. Gross Merchandise Value (GMV) was up 32% between November 1 - 27, 2026, compared to a comparable period last year.*",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T21:30:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T21:34:32.347616+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/saturn-cloud-brings-dedicated-inference-133000822.html?.tsrc=rss",
+      "title": "Saturn Cloud Brings Dedicated Inference for Open Models and Agents to Enterprises",
+      "url": "https://finance.yahoo.com/technology/ai/articles/saturn-cloud-brings-dedicated-inference-133000822.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Saturn Cloud, the inference platform for enterprises running open models, today announced partnerships with neoclouds to serve enterprise workloads on dedicated NVIDIA accelerated computing infrastructure. Enterprises can choose models and agents from Saturn Cloud's catalog or bring their own. Saturn Cloud runs them on capacity from its neocloud partners or on the customer's own infrastructure, keeps each deployment tuned for the customer's traffic, and commits to more tokens per dollar than the",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T21:30:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T21:34:32.347616+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:urn:summary_document_slides:quartr.com:4955816:0",
@@ -2371,6 +2457,44 @@
       }
     },
     {
+      "id": "yahoo:cdfbaf1b2a1497a47f6f0945f3317190b3cb1a63",
+      "title": "Saxo’s ‘Outrageous’ 2027 Predictions: Nvidia Could Crash 65%, S&P 500 May Enter Bear Market Even As 350 Stocks Rise",
+      "url": "https://stocktwits.com/news-articles/markets/equity/saxo-s-outrageous-2027-predictions-nvidia-could-crash-65-s-and-p-500-may-enter-bear-market-even-as-350-stocks-rise/cNP6fSxR9o8?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "In one ‘outrageous’ scenario, Saxo envisions AI shopping agents pushing goods-and-services inflation close to zero within a year, thereby squeezing retailers' margins.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T21:20:02+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T21:34:32.347616+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?.tsrc=rss",
+      "title": "Stock Futures Extend Gains as Nvidia CEO Readies for Congress",
+      "url": "https://www.wsj.com/finance/stocks/stock-futures-hold-on-to-gains-as-nvidia-ceo-readies-for-congress-d8c80e62?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "U.S. stocks were set to start December in the green, extending gains from a strong session Monday as investors eye the appearance of Nvidia Chief Executive Jensen Huang on Capitol Hill.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T21:17:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T21:34:32.347616+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-01:newsml_RSA4448Fa:0",
       "title": "REG - Squarepoint Ops LLC Bodycote PLC - Form 8.3 - Bodycote PLC",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-01:newsml_RSA4448Fa:0-reg-squarepoint-ops-llc-bodycote-plc-form-8-3-bodycote-plc/",
@@ -2879,6 +3003,25 @@
           "LSE:GAMA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/3-british-insider-owned-growth-131228969.html?.tsrc=rss",
+      "title": "3 British Insider Owned Growth Stocks To Watch In December 2026",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-british-insider-owned-growth-131228969.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia’s surge into multi trillion dollar territory on the back of AI has reminded investors how quickly new technology trends can reward early backers. That kind of momentum has pushed attention onto fast growing British businesses where founders and executives still own a lot of stock. When insiders have so much on the line, their incentives are clearer. This article highlights three such UK growth opportunities from our screener. The three stocks highlighted here offer a compelling...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T21:12:28+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T21:34:32.347616+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:prnewswire:37ffc1c5eba9c:0",
@@ -16991,6 +17134,30 @@
       }
     },
     {
+      "id": "finnhub:8836284",
+      "title": "Estonia seals Russia border with concrete blocks, razor wire amid sabotage fears - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQd053MS1Ed1l6S3N3VUVZQ05kdjU1bTZPekRwMzlrelZ6VVVkRXJIaGlqdzJLaDJwVlJUYWNUNGV4djBZM0l3bGZQaGFmeXI2U0ExNnVDd0p3NFVIOV82UW1LeFhLMW94VEplUlBRYmpzWnZTWGJNU3I5VV9oOWdNVTZvbkFmb0ZkLVFYSWhGdy1CREdhVVVLMlFiNVdBa3pXUUxfQmNVbUdOS3F6S0UxeVJ6VG9JSUNoZEREM2x3?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Estonia seals Russia border with concrete blocks, razor wire amid sabotage fears Reuters",
+      "content": "Estonia seals Russia border with concrete blocks, razor wire amid sabotage fears Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T20:01:56+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T21:34:32.468159+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "alpaca:133705812",
       "title": "Atlas Critical Minerals Corporation Announces Updated Mineral Resource Estimate for Malacacheta Graphite Project",
       "url": "https://www.globenewswire.com/news-release/2026/11/30/3411897/0/en/atlas-critical-minerals-expands-graphite-resource-to-41-2-million-tonnes-including-28-0-million-tonnes-indicated-at-5-48-graphitic-carbon-largest-reported-in-latin-america.html",
@@ -19381,6 +19548,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8836286",
+      "title": "Schumer faces verdict in US Senate Democratic leadership election - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcGxuci1wbnRZYXV5RWp3Uy1ueVdPRUhobHl3RnRFX3oxT21EbkFzNGJoRkp3RW9pSXdKYlZvQkdnNmJRSkplSlo0eVFDSGI0Sk5oa05OTnhZTFZ6Y2pSdEdvcW5adUhVdjZJZDVnV0JwVE1vaGdYMnRTWElvTGZta3VPV2RxZzQyQTAxZGxEMnVvNXhnLTl1ZFJGT1VlVzdKVUVmZ0p1RQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Schumer faces verdict in US Senate Democratic leadership election Reuters",
+      "content": "Schumer faces verdict in US Senate Democratic leadership election Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T19:46:07+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T21:34:32.468159+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_S8N4140DQ:0",
@@ -66201,6 +66392,25 @@
       "extra": {}
     },
     {
+      "id": "msn:8e32383a8f3a717d4cf6164683d2c44939bbe739",
+      "title": "Stock Market Today: Tech Futures Extend Gains; Nvidia Jumps Ahead Of Jensen Huang Hearing ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ecce8d7fe4dee9992b5fe27057d89&url=https%3a%2f%2fwww.investors.com%2fmarket-trend%2fstock-market-today%2fdow-jones-sp500-nasdaq-nvidia-nvda-stock-jensen-huang%2f&c=12253799127811523594&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Futures for the Dow Jones Industrial Average and the other major stock indexes traded higher on the first day of December, looking to add to Monday's market gains. Meanwhile, Nvidia (NVDA) was an ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T13:12:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T21:34:33.638281+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:4964755:0",
       "title": "IVZ: Musuma-1 could unlock a major eastern-basin gas and condensate play and accelerate pilot development",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4964755:0-ivz-musuma-1-could-unlock-a-major-eastern-basin-gas-and-condensate-play-and-accelerate-pilot-development/",
@@ -69417,6 +69627,25 @@
       "extra": {}
     },
     {
+      "id": "msn:4d659b133b9e0cde79189334ecfa9fdd4a2a87ec",
+      "title": "Stock Market Today: Stock Futures Advance as Markets Continue to Stabilize",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ecce8d7fe4dee9992b5fe27057d89&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-01-2026&c=2842421389245351173&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on tech stocks, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T12:06:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T21:34:33.638281+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:moodys:a02f33f30789f:0",
       "title": "Accor and Adani Realty enter into strategic management agreement encompassing four hotels",
       "url": "https://www.tradingview.com/news/moodys:a02f33f30789f:0-accor-and-adani-realty-enter-into-strategic-management-agreement-encompassing-four-hotels/",
@@ -70653,6 +70882,25 @@
       "published_at": "2026-12-01T11:41:01+08:00",
       "published_date": "2026-12-01",
       "fetched_at": "2026-12-01T21:31:34.355358+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:57cb55a10e69f965965b9b36537bc07d0507ab75",
+      "title": "Could SpaceX And Anthropic's IPOs Undermine a Pillar of The Stock Market? Investment Firm Warns Of Potential 20% Drop.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ecce8d7fe4dee9992b5fe27057d89&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fcould-spacex-and-anthropics-ipos-undermine-a-pillar-of-the-stock-market-investment-firm-warns-of-potential-20-drop%2far-AA2iCTMB&c=17368536867858318004&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Federal Reserve data shows a sharp reversal in corporate equity issuance. Investment firm GMO estimates that additional share sales could weigh on U.S. stocks.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T11:41:01+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T21:34:33.638281+08:00",
       "crawl_date": "2026-12-01",
       "lang": "en",
       "category": "english",
@@ -74606,6 +74854,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8836285",
+      "title": "Belarus president set for Vietnam visit to advance strategic partnership - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWmRqd0ZacUpYVDBUQnI3d1lJUlhCQlhPbEpfbWk4MlVSUERQTmxJTVFzTlBYdDRiRUdjVEY1YWVsWFVhWXFreGZqcFhWeDk3dzNWaGctcHVUY2RjQ0xvUkJNUmJRT09PNDQ3VlZwaW5DTEZWWXhaNWJMOU1Fc05NRm81M1dfcnVBeDQwZ3Bjai1YUVpqVXNEZ0RINHZiTEJLN3E3eHhpTTFfTWdTekdxLTZwb3dmS3N3c2V2Tw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Belarus president set for Vietnam visit to advance strategic partnership Reuters",
+      "content": "Belarus president set for Vietnam visit to advance strategic partnership Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T10:25:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T21:34:32.468159+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -93229,6 +93501,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8832233",
+      "title": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdEU4QkJsS1ZYaVY3RDRYOWQteHE5QTZPMGNEVERhMWZBeVRheFlaelJaY2tDWDVIOXEtMFpIcUNYckotNU9IUzFTQWFLd1pWemlJSjJxaFlQUG5fTnA1VTBzSVdnZFhhWGRKeEt2ejdKdFFuTmwyTVVpWU9mbjRFQkJCWDRkeEhMdnZzc0QyXzFmaU5USlE2T0NFbmpIbEdnMklxWENjNjJLSHlKYnZqNEQ3RnVNZjVkb3lV?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say Reuters",
+      "content": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T05:57:04+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T21:34:32.468159+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -134532,6 +134828,25 @@
       "published_at": "2026-12-01T00:33:00+08:00",
       "published_date": "2026-12-01",
       "fetched_at": "2026-12-01T21:31:34.355358+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:396aaccbe8e594678076d8288b1ce57af3bee07c",
+      "title": "Stock Market News, Nov. 30, 2026: Tech Stocks Keep Moving Higher",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0ecce8d7fe4dee9992b5fe27057d89&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-11-30-2026&c=14083312376443522308&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on Nvidia, tech stocks, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:33:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T21:34:33.638281+08:00",
       "crawl_date": "2026-12-01",
       "lang": "en",
       "category": "english",
