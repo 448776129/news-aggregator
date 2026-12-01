@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-02T03:28:47.811854+08:00",
-  "count": 1001,
+  "generated_at": "2026-12-02T03:31:33.440624+08:00",
+  "count": 1009,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,124 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 45,
+      "count": 46,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47C1XH:0",
+      "title": "Jamaica is preparing new stablecoin 'off-ramp' law",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47C1XH:0-jamaica-is-preparing-new-stablecoin-off-ramp-law/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T03:30:07+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T03:31:29.283011+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CRCL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:ce8df1fc27e74:0",
+      "title": "Lake Street assumes coverage of ChronoScale Holdings at Buy, sets price target at $32",
+      "url": "https://www.tradingview.com/news/tradingview:ce8df1fc27e74:0-lake-street-assumes-coverage-of-chronoscale-holdings-at-buy-sets-price-target-at-32/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T03:29:54+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T03:31:29.283011+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CHRN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47C0XO:0",
+      "title": "US House advances sweeping energy and infrastructure permitting bill",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47C0XO:0-us-house-advances-sweeping-energy-and-infrastructure-permitting-bill/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T03:29:39+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T03:31:29.283011+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-gain-2-19-192821827.html?.tsrc=rss",
+      "title": "Tesla Stocks Gain 2.19% as France Registrations Surge 478.9% in November",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-gain-2-19-192821827.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Tesla sales also rose in Spain, Denmark and Sweden, while Norway fell 30%, early European data show.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T03:28:21+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T03:31:29.192685+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:4975698:0",
+      "title": "ZTS: Apoquel share losses eased as innovation, efficiency and new therapies shape growth plans",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4975698:0-zts-apoquel-share-losses-eased-as-innovation-efficiency-and-new-therapies-shape-growth-plans/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T03:28:17+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T03:31:29.283011+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ZTS"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261201006703:0",
       "title": "Shopify's $18.1B Black Friday-Cyber Monday Weekend Eases 4Q Earnings Concerns — Market Talk",
@@ -466,6 +579,25 @@
       }
     },
     {
+      "id": "yahoo:https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow-up-as.html?.tsrc=rss",
+      "title": "Stock Market Today: Dow Up As Amazon Unveils Open AI Model; This Stock Soars On SpaceX Move (Live Coverage)",
+      "url": "https://finance.yahoo.com/m/f2e0a298-4338-38d4-9367-cf8d288fe159/stock-market-today%3A-dow-up-as.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Stock Market Today: The Dow Jones index gains Tuesday. Nvidia rises as Jensen Huang speaks on Capitol Hill. Amazon makes an AI move.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T03:19:53+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T03:31:29.192685+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:4975623:0",
       "title": "MIRM: Five U.S. filings planned next year, including H1 submissions for PSC and brelovitug",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4975623:0-mirm-five-u-s-filings-planned-next-year-including-h1-submissions-for-psc-and-brelovitug/",
@@ -777,6 +909,25 @@
       "published_at": "2026-12-02T03:15:33+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T03:16:38.242551+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.trefis.com/stock/crwv/articles/630198/what-is-driving-the-move-in-coreweave-stock/2026-12-01?.tsrc=rss",
+      "title": "What Is Driving The Move In CoreWeave Stock?",
+      "url": "https://www.trefis.com/stock/crwv/articles/630198/what-is-driving-the-move-in-coreweave-stock/2026-12-01?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "If you own CoreWeave, or nearly bought it, the past six months have been hard to watch. The stock lost more than half its value, falling from about $111 on Wednesday, June 3, to about $48 at the close on Monday, Nov 30, while the S&P 500 slipped about 2%. Over the same months the business kept growing fast, so the useful question is what changed underneath, and what did not.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T03:15:21+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T03:31:29.192685+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
@@ -1166,6 +1317,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.trefis.com/stock/mu/articles/630197/what-is-driving-micron-stock/2026-12-01?.tsrc=rss",
+      "title": "What Is Driving Micron Stock?",
+      "url": "https://www.trefis.com/stock/mu/articles/630197/what-is-driving-micron-stock/2026-12-01?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "If you own Micron Technology, Monday was another big day. The stock rose 6.7% on Monday, Nov 30, while the S&P 500 gained 0.7%. The company itself put out no earnings report or SEC filing around the move. The reason lies in the chip stocks around it, which rose almost across the board.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T03:11:09+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T03:31:29.192685+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261201006637:0",
