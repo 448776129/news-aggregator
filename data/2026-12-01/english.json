@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T10:28:33.855186+08:00",
-  "count": 2066,
+  "generated_at": "2026-12-01T10:31:25.896211+08:00",
+  "count": 2070,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,52 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261130009385_20261130009385:0",
+      "title": "LHN Target Price Cut to S$0.60 From S$0.70 by Maybank Securities >41O.SG",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130009385_20261130009385:0-lhn-target-price-cut-to-s-0-60-from-s-0-70-by-maybank-securities-41o-sg/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T10:29:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T10:31:21.332953+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SGX:41O"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261130009384:0",
+      "title": "China's Memory, Advanced Logic Chip Capacity Expected to Quadruple by 2030 — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130009384:0-china-s-memory-advanced-logic-chip-capacity-expected-to-quadruple-by-2030-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T10:27:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T10:31:21.332953+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47C04U:0",
       "title": "Thai baht/US dollar steady on Tuesday",
@@ -41798,6 +41844,25 @@
       }
     },
     {
+      "id": "msn:3e53b55a48c2f8228e0531e01805dfd230e04f4f",
+      "title": "Do Lowered Earnings Estimates Change The Bull Case For D.R. Horton Stock?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e31792d084721a5b1805ca45a78e7&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2flowered-earnings-estimates-change-bull-020803932.html&c=16287128936948723182&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "D.R. Horton recently faced weaker sentiment after analysts projected a 32.51% decline in quarterly earnings per share and a 9.68% drop in quarterly revenue compared with the same period last year. The ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:59:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T10:31:23.284651+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:37c6d42608606:0",
       "title": "HC Wainwright & Co. maintains Phathom Pharmaceuticals at Buy, keeps price target at $26",
       "url": "https://www.tradingview.com/news/tradingview:37c6d42608606:0-hc-wainwright-co-maintains-phathom-pharmaceuticals-at-buy-keeps-price-target-at-26/",
@@ -44875,6 +44940,25 @@
       "published_at": "2026-12-01T00:33:00+08:00",
       "published_date": "2026-12-01",
       "fetched_at": "2026-12-01T10:16:29.957948+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4a3273802d6bb6844f118fa1ce9ef8835553b44a",
+      "title": "Sensex Today | Stock Market Live Updates: GIFT Nifty trades lower; Asian markets mixed",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e3179d5a746e6aca9f7ce0711bb3d&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-banks-record-high-auto-tata-steel-chemicals-apl-delta-sml-zee-share-price-liveblog-20044888.htm&c=11966551575297042538&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Will today be the day that the Nifty hits a record high? That is the question the bulls are asking going into today's weekly expiry session. The market closed November on a very strong note, with a ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:33:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T10:31:23.284651+08:00",
       "crawl_date": "2026-12-01",
       "lang": "en",
       "category": "english",
