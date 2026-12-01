@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T12:31:28.266849+08:00",
-  "count": 2373,
+  "generated_at": "2026-12-01T12:34:27.929102+08:00",
+  "count": 2377,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 26,
+      "count": 27,
       "error": ""
     },
     {
@@ -215,6 +215,25 @@
           "NYSE:RBRK"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/11/30/nvidia-just-had-its-best-day-since-2003-history-says-this-is-what-happens-next/?.tsrc=rss",
+      "title": "Nvidia Just Had Its Best Day Since 2003. History Says This Is What Happens Next.",
+      "url": "https://www.fool.com/investing/2026/11/30/nvidia-just-had-its-best-day-since-2003-history-says-this-is-what-happens-next/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia is still undervalued from a historical standpoint.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T12:25:02+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:34:22.770140+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:moodys:855c1e9ca1fc3:0",
@@ -47351,6 +47370,25 @@
       "extra": {}
     },
     {
+      "id": "msn:57e6321a1d9a27d40c85d2a20be46a7af89e9498",
+      "title": "If a Stock Market Crash Is Coming, Warren Buffett Says This Is the Mistake to Avoid",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e4e4e29e34645902d829ea84f8f6b&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fstock-market-crash-coming-warren-040811948.html&c=3179780775296934034&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "It's a philosophy that's served Buffett and Berkshire Hathaway well. Buffett sought to avoid mistakes as much as he sought fantastic opportunities in the market, and the results speak for themselves.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:59:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:34:25.064088+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:37c6d42608606:0",
       "title": "HC Wainwright & Co. maintains Phathom Pharmaceuticals at Buy, keeps price target at $26",
       "url": "https://www.tradingview.com/news/tradingview:37c6d42608606:0-hc-wainwright-co-maintains-phathom-pharmaceuticals-at-buy-keeps-price-target-at-26/",
@@ -51555,6 +51593,25 @@
       "extra": {}
     },
     {
+      "id": "msn:28d7488289342ed6a759ee6056d4bea30a1a9930",
+      "title": "Stock Market News, Nov. 30, 2026: Tech Stocks Keep Moving Higher",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e4e4e29e34645902d829ea84f8f6b&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-11-30-2026&c=14083312376443522308&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on Nvidia, tech stocks, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:33:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:34:25.064088+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261130005638_20261130005638:0",
       "title": "Audioboom to Buy Sonoro Global Media Corp for Up to $29M",
       "url": "https://www.tradingview.com/news/DJN_DN20261130005638_20261130005638:0-audioboom-to-buy-sonoro-global-media-corp-for-up-to-29m/",
@@ -53418,6 +53475,30 @@
         "symbols": [
           "NYSE:QSPC"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8834710",
+      "title": "Lagarde pushes back on idea of helping France with bond scheme - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQY3hiMFFRRUVvc2lNUkhObkFmRWJGNzR6WnMzdjVRM2RzWGIzRmg1NmhUS01IbDJrYm9QRVhEbEk2UTgwS2IxdTZyZUk3dEpvMWZMTDc1dnp6VG9pSkc3UnR4eXJsQ1ZTSFpLVUZRcDVVeTJyUld5Rm9mVHJGelE3blZQQ3NQLXJxcm1ScElaU2ZtRGVwWWdRZjFuUG1xWVdQczJQYTNQdUh5WUhhdWc?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Lagarde pushes back on idea of helping France with bond scheme Reuters",
+      "content": "Lagarde pushes back on idea of helping France with bond scheme Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:18:31+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:34:23.243817+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
