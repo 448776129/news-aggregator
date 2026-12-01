@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-02T05:58:45.189217+08:00",
-  "count": 1661,
+  "generated_at": "2026-12-02T06:01:36.603268+08:00",
+  "count": 1662,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 20,
       "error": ""
     },
     {
@@ -1029,6 +1029,25 @@
           "ASX:STO"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/amd-ai-growth-could-outrun-214600050.html?.tsrc=rss",
+      "title": "AMD’s AI Growth Could Outrun Wall Street’s Forecasts",
+      "url": "https://finance.yahoo.com/technology/ai/articles/amd-ai-growth-could-outrun-214600050.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Advanced Micro Devices (AMD) has two artificial intelligence (AI) businesses gaining momentum, and I think Wall Street may still underestimate their combined earnings potential. That dual-engine growth was on full display in Q3, when the U.S. chip designer’s Data Center revenue jumped 97% to $8.5 billion. Reflecting on the quarter’s momentum, CEO Lisa Su said, “Demand for our Instinct and EPYC products continued to strengthen.” Investors already understand the huge opportunity for Instinct graph",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T05:46:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T06:01:31.893609+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://www.fool.com/coverage/charts/2026/12/01/apple-vs-asml-holding-apple-generates-more-than-10-times-asml-s-revenue-but-which-tech-giant-is-growing-faster/?.tsrc=rss",
