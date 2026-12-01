@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-02T00:01:39.182631+08:00",
-  "count": 9,
+  "generated_at": "2026-12-02T00:07:38.941039+08:00",
+  "count": 10,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/01/soundhound-ai-stock-is-it-a-buy-while-it-s-trading-under-3/?.tsrc=rss",
+      "title": "SoundHound AI Stock: Is It a Buy While It's Trading Under $3?",
+      "url": "https://www.fool.com/investing/2026/12/01/soundhound-ai-stock-is-it-a-buy-while-it-s-trading-under-3/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The stock is down nearly 80% from its 52-week high.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:02:02+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T00:07:33.613503+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-01:newsml_RSA4534Fa:0",
       "title": "REG - Eurocell plc - Holding(s) in Company",
