@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T10:16:32.855445+08:00",
-  "count": 2054,
+  "generated_at": "2026-12-01T10:19:29.112403+08:00",
+  "count": 2056,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,63 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47C01U:0",
+      "title": "Philippine peso, ringgit fall, Taiwan dollar rises among Asian currencies",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47C01U:0-philippine-peso-ringgit-fall-taiwan-dollar-rises-among-asian-currencies/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T10:18:38+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T10:19:24.439124+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX_IDC:USDIDR",
+          "FX_IDC:USDKRW",
+          "FX_IDC:USDMYR",
+          "FX_IDC:USDPHP",
+          "FTMO_OANDA:USDSGD",
+          "OANDA:USDTHB",
+          "FX_IDC:USDVND",
+          "HOSE:VNINDEX",
+          "IDX:COMPOSITE",
+          "MYX:BURSA",
+          "PSE:PSEI",
+          "TVC:STI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261130009360_20261130009360:0",
+      "title": "South Korea's Kospi Extends Gains; Last 2.3% Higher at 5341.63",
+      "url": "https://www.tradingview.com/news/DJN_DN20261130009360_20261130009360:0-south-korea-s-kospi-extends-gains-last-2-3-higher-at-5341-63/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T10:17:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T10:19:24.439124+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:urn:summary_document_report:quartr.com:4933667:0",
       "title": "IVZ: Rig acceptance cleared Musuma-1 for final pre-spud work, with drilling expected in coming days",
