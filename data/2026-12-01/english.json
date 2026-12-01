@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T13:16:35.462890+08:00",
-  "count": 2488,
+  "generated_at": "2026-12-01T13:19:28.068929+08:00",
+  "count": 2495,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,32 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47C09Z:0",
+      "title": "Nscale's Chinese AI deals face scrutiny amid new US chip controls, FT reports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47C09Z:0-nscale-s-chinese-ai-deals-face-scrutiny-amid-new-us-chip-controls-ft-reports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T13:17:11+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T13:19:23.967244+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA",
+          "HKEX:700",
+          "NYSE:NSCL"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47C0A0:0",
       "title": "Private equity group Cinven tried to blacklist law firm Gibson Dunn during $2.2 billion debt deal - FT",
@@ -159,6 +185,30 @@
         "urgency": 2,
         "symbols": [
           "ECONOMICS:IDBOT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_LUN45102Q:0",
+      "title": "Indonesia's rice output from November to January seen down 25% annually",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_LUN45102Q:0-indonesia-s-rice-output-from-november-to-january-seen-down-25-annually/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T13:12:45+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T13:19:23.967244+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZR1!"
         ]
       }
     },
@@ -304,6 +354,25 @@
           "OTC:GLGLF"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/11/30/here-s-what-would-make-me-sour-on-ibm-stock/?.tsrc=rss",
+      "title": "Here's What Would Make Me Sour on IBM Stock",
+      "url": "https://www.fool.com/investing/2026/11/30/here-s-what-would-make-me-sour-on-ibm-stock/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The tech giant's $11 billion Confluent deal needs to start lifting growth next year.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T13:08:01+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T13:19:23.868121+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:smallcaps:107c94f0a094b:0",
@@ -460,6 +529,30 @@
         "symbols": [
           "NSE:RHIM",
           "NSE:VESUVIUS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:8f2b6be93094b:0",
+      "title": "Jensen Huang will not appear before House Intelligence Committee this week",
+      "url": "https://cryptobriefing.com/jensen-huang-skips-house-intelligence-committee/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T13:04:35+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T13:19:23.967244+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
         ]
       }
     },
@@ -32942,6 +33035,25 @@
       "extra": {}
     },
     {
+      "id": "msn:5f75c9932af55e4aa640fe208c7a5f167cd83ebe",
+      "title": "If a Stock Market Crash Is Coming, Warren Buffett Says This Is the Mistake to Avoid",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e58dc6df148f6add2eee449e1aed6&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fif-a-stock-market-crash-is-coming-warren-buffett-says-this-is-the-mistake-to-avoid%2far-AA2iAp3q&c=13835663396739337607&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Avoiding this mistake will help you capitalize on more opportunities in a market crash.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T04:48:11+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T13:19:26.224663+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261130007235:0",
       "title": "Oil Futures Settles Mixed as Market Considers OPEC+ Decision — Market Talk",
       "url": "https://www.tradingview.com/news/DJN_DN20261130007235:0-oil-futures-settles-mixed-as-market-considers-opec-decision-market-talk/",
@@ -54062,6 +54174,44 @@
       "published_at": "2026-12-01T00:33:00+08:00",
       "published_date": "2026-12-01",
       "fetched_at": "2026-12-01T13:16:31.880747+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:3d68e3f8b6a0e0f4420516b6630818f151fb32c5",
+      "title": "Stock Market News, Nov. 30, 2026: Tech Stocks Keep Moving Higher",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e58dc6df148f6add2eee449e1aed6&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-11-30-2026&c=14083312376443522308&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on Nvidia, tech stocks, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:33:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T13:19:26.224663+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:53d86efe82c94722f5a292321496f6dc356f69c0",
+      "title": "Sensex Today | Stock Market Live Updates: Nifty slips below 26,000 as minor recovery gets ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e58dc6df148f6add2eee449e1aed6&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-banks-record-high-auto-tata-steel-chemicals-apl-delta-sml-zee-share-price-liveblog-20044888.htm&c=11966551575297042538&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Will today be the day that the Nifty hits a record high? That is the question the bulls are asking going into today's weekly expiry session. The market closed November on a very strong note, with a ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:33:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T13:19:26.224663+08:00",
       "crawl_date": "2026-12-01",
       "lang": "en",
       "category": "english",
