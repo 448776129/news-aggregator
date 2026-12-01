@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T08:31:40.734532+08:00",
-  "count": 1769,
+  "generated_at": "2026-12-01T08:34:28.253678+08:00",
+  "count": 1771,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 16,
+      "count": 17,
       "error": ""
     },
     {
@@ -181,6 +181,25 @@
           "TSE:4507"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-002633603.html?.tsrc=rss",
+      "title": "U.S. stock futures rise after Wall St logs deep Nov losses; Nvidia in focus",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-rise-wall-002633603.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Investing.com-- U.S. stock index futures rose on Monday evening, with Wall Street seen extending a rebound from deep losses logged in November.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T08:26:33+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T08:34:23.865653+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUABVTCZK:0",
@@ -23712,6 +23731,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8833888",
+      "title": "ECB's Lagarde urges governments to pick female central bankers - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNQ2RPUk9CZTNUWGZzM21qQ1A0TGMxcHBzeTNHSldlRGIxRUJQVjVRTDktNl9RblFFZ1VFTEMxdnZVR2cyamFhNXVjb3l2MnV6b0NhNVJOU2RKZnQtaFhwbjU4aVZUWHp2ZGRxbXdkWEF0QUN2NmRqWEdWLUVCbTkyTUI4dWlSNG9HVlB6RGhhb3dReFNDMVdUQVFIaGpSVzJjcnIxNllaeU1yLU5UWndacDV4ekhZbkk?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "ECB's Lagarde urges governments to pick female central bankers Reuters",
+      "content": "ECB's Lagarde urges governments to pick female central bankers Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T03:31:55+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T08:34:24.479157+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47B10D:0",
