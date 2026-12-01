@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-02T05:55:34.591579+08:00",
-  "count": 1656,
+  "generated_at": "2026-12-02T05:58:45.189217+08:00",
+  "count": 1661,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 20,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,25 @@
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
+      "title": "Dow Jones Futures: Market Clears Key Level As Nvidia, Bloom Energy Lead AI Rebound",
+      "url": "https://finance.yahoo.com/m/df13f027-81bb-32fa-b436-f6b13b69925c/dow-jones-futures%3A-market.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Dow Jones futures: Stock market indexes cleared a hurdle, but with more to come. Nvidia and Bloom Energy led AI stocks. Okta led earnings movers.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T05:53:48+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T05:58:40.724148+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:DJN_DN20261201008795_20261201008827:0",
       "title": "RGC Resources Raises Dividend to $0.2275 Vs. / >RGCO",
@@ -399,6 +418,44 @@
       }
     },
     {
+      "id": "yahoo:https://app.moby.co/home/research/tools/earningsCalendar/earnings-vestis-corporation-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "title": "Vestis Corporation Q4 2026 Earnings Call Summary",
+      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-vestis-corporation-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Moby summary of Vestis Corporation's Q4 2026 earnings call",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T05:49:52+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T05:58:40.724148+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:c02767b405db77f33d171f40dee1102f91e2ad81",
+      "title": "Amber International Holding Ltd Q3 2026 Earnings Call Summary",
+      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-amber-international-holding-ltd-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Moby summary of Amber International Holding Ltd's Q3 2026 earnings call",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T05:49:50+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T05:58:40.724148+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:fbdb915fd094b:0",
       "title": "XAI Octagon Floating Rate & Alternative Income Trust declares $0.225 dividend",
       "url": "https://seekingalpha.com/news/4678378-xai-octagon-floating-rate-and-alternative-income-trust-declares-0_225-dividend?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -455,6 +512,25 @@
           "COMEX:GC1!"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://app.moby.co/home/research/tools/earningsCalendar/earnings-citi-trends-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "title": "Citi Trends, Inc. Q3 2026 Earnings Call Summary",
+      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-citi-trends-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Moby summary of Citi Trends, Inc.'s Q3 2026 earnings call",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T05:49:16+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T05:58:40.724148+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_P8N44H0HI:0",
@@ -953,6 +1029,25 @@
           "ASX:STO"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/coverage/charts/2026/12/01/apple-vs-asml-holding-apple-generates-more-than-10-times-asml-s-revenue-but-which-tech-giant-is-growing-faster/?.tsrc=rss",
+      "title": "Apple vs. ASML Holding: Apple Generates More Than 10 Times ASML's Revenue. But Which Tech Giant Is Growing Faster?",
+      "url": "https://www.fool.com/coverage/charts/2026/12/01/apple-vs-asml-holding-apple-generates-more-than-10-times-asml-s-revenue-but-which-tech-giant-is-growing-faster/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Apple's quarterly revenue has outpaced ASML Holding's across the last eight quarters, though the gap is narrowing as chipmaker orders recover.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T05:45:54+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T05:58:40.724148+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:dpa_afx:efb1f41f37d7d:0",
