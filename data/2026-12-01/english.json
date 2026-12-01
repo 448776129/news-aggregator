@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-01T12:40:30.365545+08:00",
-  "count": 2396,
+  "generated_at": "2026-12-01T12:43:29.455636+08:00",
+  "count": 2406,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -38,6 +38,75 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47C07U:0",
+      "title": "Michael Palin, of 'Monty Python' fame, gets lifetime achievement award",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47C07U:0-michael-palin-of-monty-python-fame-gets-lifetime-achievement-award/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T12:41:35+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:43:24.990017+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:moodys:0fbfb6460c3f0:0",
+      "title": "Hyundai Motor, Force Motors report positive sales in November",
+      "url": "https://www.tradingview.com/news/moodys:0fbfb6460c3f0:0-hyundai-motor-force-motors-report-positive-sales-in-november/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T12:40:53+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:43:24.990017+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:HYUNDAI",
+          "NSE:FORCEMOT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:d280f5ac3094b:0",
+      "title": "AI threat overblown, Indian IT set for a comeback; these largecap, midcap stocks could see turnaround in FY28",
+      "url": "https://www.tradingview.com/news/moneycontrol:d280f5ac3094b:0-ai-threat-overblown-indian-it-set-for-a-comeback-these-largecap-midcap-stocks-could-see-turnaround-in-fy28/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T12:39:01+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:43:24.990017+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:moodys:7a8e19a8204d8:0",
       "title": "Nifty, Sensex open lower as profit-booking follows November rally",
@@ -110,6 +179,55 @@
       }
     },
     {
+      "id": "tradingview:moneycontrol:163849f7e094b:0",
+      "title": "Buzzing Stocks: Indigo Paints jumps 6% as board to consider share buyback; Corona Remedies falls 4% after block deal",
+      "url": "https://www.tradingview.com/news/moneycontrol:163849f7e094b:0-buzzing-stocks-indigo-paints-jumps-6-as-board-to-consider-share-buyback-corona-remedies-falls-4-after-block-deal/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T12:38:07+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:43:24.990017+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:INDIGOPNTS",
+          "NSE:CORONA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:19a0f6a1b094b:0",
+      "title": "The SpaceX Connection: Here's why MTAR Tech shares jumped 20% on Tuesday",
+      "url": "https://www.tradingview.com/news/cnbctv:19a0f6a1b094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T12:34:58+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:43:24.990017+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:MTARTECH"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_LUN45102M:0",
       "title": "Indonesia January-October palm oil exports up 5.9% y/y, government data shows",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_LUN45102M:0-indonesia-january-october-palm-oil-exports-up-5-9-y-y-government-data-shows/",
@@ -174,6 +292,30 @@
         "urgency": 2,
         "symbols": [
           "CBOT:ZW1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:812428394094b:0",
+      "title": "Why Mayuresh Joshi expects hotel companies to sustain strong earnings momentum",
+      "url": "https://www.tradingview.com/news/cnbctv:812428394094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T12:32:24+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:43:24.990017+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:MCX"
         ]
       }
     },
@@ -37184,6 +37326,25 @@
       "extra": {}
     },
     {
+      "id": "msn:4f79577e95f0fdbf48744b3efabc4ab20a1b7ee9",
+      "title": "Stock Market Today Live Updates: Dalal Street may open flat after clocking 11-month high",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e506d6e754fbbbabf52c055bbe326&url=https%3a%2f%2ftimesofindia.indiatimes.com%2fbusiness%2findia-business%2fsensex-stock-market-today-01-december-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news%2fliveblog%2f136312090.cms&c=12079355385948547215&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The outlook for Dalal Street is shaped by a combination of domestic economic strength, foreign investor participation and evolving global cues. Recor ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T03:04:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:43:26.921144+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:780a270a63709:0",
       "title": "UFP Technologies Updates Investor Presentation, Outlines 12%–18% Growth Target",
       "url": "https://www.tradingview.com/news/tradingview:780a270a63709:0-ufp-technologies-updates-investor-presentation-outlines-12-18-growth-target/",
@@ -47726,6 +47887,25 @@
       "extra": {}
     },
     {
+      "id": "msn:6a9238afd3bc89ddaaf18eec767ccf88f42e9729",
+      "title": "If a Stock Market Crash Is Coming, Warren Buffett Says This Is the Mistake to Avoid",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e506d6e754fbbbabf52c055bbe326&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fstock-market-crash-coming-warren-040811948.html&c=3179780775296934034&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "It's a philosophy that's served Buffett and Berkshire Hathaway well. Buffett sought to avoid mistakes as much as he sought fantastic opportunities in the market, and the results speak for themselves.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:59:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:43:26.921144+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:37c6d42608606:0",
       "title": "HC Wainwright & Co. maintains Phathom Pharmaceuticals at Buy, keeps price target at $26",
       "url": "https://www.tradingview.com/news/tradingview:37c6d42608606:0-hc-wainwright-co-maintains-phathom-pharmaceuticals-at-buy-keeps-price-target-at-26/",
@@ -52019,6 +52199,44 @@
       "published_at": "2026-12-01T00:33:00+08:00",
       "published_date": "2026-12-01",
       "fetched_at": "2026-12-01T12:40:27.856536+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:c2ccfa97b5df3297c7d7b4dd729ebdcacaf2d3ee",
+      "title": "Stock Market News, Nov. 30, 2026: Tech Stocks Keep Moving Higher",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e506d6e754fbbbabf52c055bbe326&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-11-30-2026&c=14083312376443522308&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on Nvidia, tech stocks, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:33:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:43:26.921144+08:00",
+      "crawl_date": "2026-12-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:b8c945f6c4f62c971e2280b81b99eb00957cf9c6",
+      "title": "Sensex Today | Stock Market Live Updates: Nifty slips below 26,000 as minor recovery gets ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0e506d6e754fbbbabf52c055bbe326&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-banks-record-high-auto-tata-steel-chemicals-apl-delta-sml-zee-share-price-liveblog-20044888.htm&c=11966551575297042538&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Will today be the day that the Nifty hits a record high? That is the question the bulls are asking going into today's weekly expiry session. The market closed November on a very strong note, with a ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-01T00:33:00+08:00",
+      "published_date": "2026-12-01",
+      "fetched_at": "2026-12-01T12:43:26.921144+08:00",
       "crawl_date": "2026-12-01",
       "lang": "en",
       "category": "english",
