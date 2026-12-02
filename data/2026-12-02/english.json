@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-02T14:40:35.875775+08:00",
-  "count": 3286,
+  "generated_at": "2026-12-02T14:43:31.846056+08:00",
+  "count": 3339,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 6,
       "error": ""
     },
     {
@@ -38,6 +38,936 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47D07Z:0",
+      "title": "CBOT wheat still targets $6.12-3/4 to $6.25-1/4 range",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D07Z:0-cbot-wheat-still-targets-6-12-3-4-to-6-25-1-4-range/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:42:38+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZW1!",
+          "CBOT:KE1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202000688_20261202000690:0",
+      "title": "India Sensex Down 1.4% at 83291.27",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000688_20261202000690:0-india-sensex-down-1-4-at-83291-27/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:42:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202000639_20261202000689:0",
+      "title": "Kering: Plan Leverages One of the Most Resilient Categories in Luxury",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000639_20261202000689:0-kering-plan-leverages-one-of-the-most-resilient-categories-in-luxury/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:42:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:KER"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47D0D1:0",
+      "title": "Zara owner Inditex reports strong start to peak season trading",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D0D1:0-zara-owner-inditex-reports-strong-start-to-peak-season-trading/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:41:55+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:ITX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47C1BU:0",
+      "title": "Inditex 9-Month Net Profit At €4.98 Bln",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47C1BU:0-inditex-9-month-net-profit-at-4-98-bln/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:41:14+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:ITX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_slides:quartr.com:4991738:0",
+      "title": "Japan Logistics Fund: A new two-sponsor structure backs rent growth, capital recycling and higher per-unit targets",
+      "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4991738:0-japan-logistics-fund-a-new-two-sponsor-structure-backs-rent-growth-capital-recycling-and-higher-per-unit-targets/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:41:01+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:8967"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202000688_20261202000688:0",
+      "title": "India Sensex Extends Fall; Down 1206.73 Points",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000688_20261202000688:0-india-sensex-extends-fall-down-1206-73-points/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:41:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202000639_20261202000687:0",
+      "title": "Kering Sets Mid-Term Target of a Double-Digit Recurring Operating Margin for Jewelry Division",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000639_20261202000687:0-kering-sets-mid-term-target-of-a-double-digit-recurring-operating-margin-for-jewelry-division/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:41:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:KER"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_slides:quartr.com:4991735:0",
+      "title": "Yankey Engineering : 9M revenue rose 113% YoY as outstanding obligations reached NTD59.19bn",
+      "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4991735:0-yankey-engineering-9m-revenue-rose-113-yoy-as-outstanding-obligations-reached-ntd59-19bn/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:40:36+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:6691"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_P8N46600P:0",
+      "title": "Effissimo Capital Management Raises Stake In Yamaichi Electronics To 12.63% From 10.64%, Filing Shows",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46600P:0-effissimo-capital-management-raises-stake-in-yamaichi-electronics-to-12-63-from-10-64-filing-shows/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:40:29+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:6941"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47B0OS:0",
+      "title": "Mizuho froze some commodity financing after Radiant World fallout, source and documents say",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47B0OS:0-mizuho-froze-some-commodity-financing-after-radiant-world-fallout-source-and-documents-say/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:39:12+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:GLEN",
+          "TSE:8411",
+          "LSE:BP."
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D0MG:0",
+      "title": "Is Bankasi Says It Signs Sustainable Syndicated Loan Agreement Comprising Four Tranches",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D0MG:0-is-bankasi-says-it-signs-sustainable-syndicated-loan-agreement-comprising-four-tranches/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:37:54+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BIST:ISATR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D08R:0",
+      "title": "Effissimo Capital Management Raises Stake In Towa Corp To 9.51% From 8.23%, Filing Shows",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D08R:0-effissimo-capital-management-raises-stake-in-towa-corp-to-9-51-from-8-23-filing-shows/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:37:43+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:6315"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47B0KY:0",
+      "title": "Aurubis' annual core profit lags estimates on lower refining fees, US site costs",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47B0KY:0-aurubis-annual-core-profit-lags-estimates-on-lower-refining-fees-us-site-costs/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:36:40+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:NDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202000663:0",
+      "title": "Anticipated Fed Rate Hike in December Unlikely to Move Treasurys — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000663:0-anticipated-fed-rate-hike-in-december-unlikely-to-move-treasurys-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:36:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:b583d5388189e:0",
+      "title": "Blackstone Reportedly Plans $720 Mln CMBS For Amazon-Leased Data Center",
+      "url": "https://www.tradingview.com/news/dpa_afx:b583d5388189e:0-blackstone-reportedly-plans-720-mln-cmbs-for-amazon-leased-data-center/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:35:46+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUA22NMQ6:0",
+      "title": "Argenx Says Study Meets Primary Endpoint for Empasiprubart In MMN",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA22NMQ6:0-argenx-says-study-meets-primary-endpoint-for-empasiprubart-in-mmn/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:35:29+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ARGX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:a13e4979a13cf:0",
+      "title": "Paratus Energy Services Ltd. (PLSV) Goes Ex-Dividend at $0.22 Per Share",
+      "url": "https://www.tradingview.com/news/tradingview:a13e4979a13cf:0-paratus-energy-services-ltd-plsv-goes-ex-dividend-at-0-22-per-share/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:35:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OSL:PLSV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:2f5a92303f514:0",
+      "title": "Paratus Energy: Ex Dividend USD 0.22 per share today",
+      "url": "https://www.tradingview.com/news/prnewswire:2f5a92303f514:0-paratus-energy-ex-dividend-usd-0-22-per-share-today/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:35:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OSL:PLSV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47D0BB:0",
+      "title": "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D0BB:0-buffett-s-big-bet-on-japan-trading-companies-helped-launch-world-beating-nikkei-rally/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:34:59+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BRK.A",
+          "TSE:8001",
+          "TSE:8002",
+          "TSE:8058",
+          "TSE:8031",
+          "TSE:8053",
+          "TVC:NI225"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47D07D:0",
+      "title": "Stocks wobble while dollar climbs on hawkish Fed bets",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D07D:0-stocks-wobble-while-dollar-climbs-on-hawkish-fed-bets/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:34:44+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA",
+          "KRX:KOSPI",
+          "TVC:NI225",
+          "EUREX:FESX1!",
+          "ICEEUR:Z1!",
+          "BMFBOVESPA:DAX1!",
+          "CME_MINI:NQ1!",
+          "CME_MINI:ES1!",
+          "SZSE:399300",
+          "HSI:HSI",
+          "TVC:DXY",
+          "FX_IDC:USDJPY",
+          "FX:EURUSD",
+          "FX:GBPUSD",
+          "ICEEUR:BRN1!",
+          "NYMEX:CL1!",
+          "COMEX:GC1!",
+          "TWSE:IX0001"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_report:quartr.com:3694967:0",
+      "title": "ITX: 9M sales rose 8.4% to €30.5bn; net income rose 7.8% to €5.0bn",
+      "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:3694967:0-itx-9m-sales-rose-8-4-to-30-5bn-net-income-rose-7-8-to-5-0bn/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:34:42+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:ITX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D0MF:0",
+      "title": "Dalton Investments Raises Stake In Premium Group To 7.85% From 6.74%, Filing Shows",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D0MF:0-dalton-investments-raises-stake-in-premium-group-to-7-85-from-6-74-filing-shows/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:34:14+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:7199"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D0ME:0",
+      "title": "Terveystalo Appoints Jesper Blomster As CFO",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D0ME:0-terveystalo-appoints-jesper-blomster-as-cfo/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:34:02+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXHEX:TTALO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202000641_20261202000654:0",
+      "title": "Inditex Sales Between Nov. 1 and Nov. 28 Rose 8% on Year",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000641_20261202000654:0-inditex-sales-between-nov-1-and-nov-28-rose-8-on-year/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:34:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:ITX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D0MC:0",
+      "title": "Promedex Signs Agreement To Renew Exclusive Distribution With CONMED In Saudi",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D0MC:0-promedex-signs-agreement-to-renew-exclusive-distribution-with-conmed-in-saudi/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:33:22+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TADAWUL:9574",
+          "NYSE:CNMD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202000641_20261202000650:0",
+      "title": "Inditex Backs FY27 View",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000641_20261202000650:0-inditex-backs-fy27-view/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:33:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:ITX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202000641_20261202000651:0",
+      "title": "Inditex Sees a Full-Year Stable Gross Margin Plus or Minus 50 Basis Points",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000641_20261202000651:0-inditex-sees-a-full-year-stable-gross-margin-plus-or-minus-50-basis-points/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:33:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:ITX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202000652_20261202000653:0",
+      "title": "Kospi Rises for Fifth Consecutive Session",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000652_20261202000653:0-kospi-rises-for-fifth-consecutive-session/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:33:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202000652_20261202000652:0",
+      "title": "South Korea's Kospi Ends 1.2% Higher at 5348.86",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000652_20261202000652:0-south-korea-s-kospi-ends-1-2-higher-at-5348-86/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:33:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D0MD:0",
+      "title": "Renova Inc - Notice Concerning Purchase Of Shares Of Renova By Daiwa Securities Co",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D0MD:0-renova-inc-notice-concerning-purchase-of-shares-of-renova-by-daiwa-securities-co/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:32:35+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:9519",
+          "TSE:8601"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUC6V3NKB:0",
+      "title": "Nosa Plugs Appoints Joel Martinsson As CFO",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC6V3NKB:0-nosa-plugs-appoints-joel-martinsson-as-cfo/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:32:30+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:NOSA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_report:quartr.com:4944181:0",
+      "title": "KER: Jewelry targets double the 2025 business by 2030 and a double-digit mid-term margin",
+      "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4944181:0-ker-jewelry-targets-double-the-2025-business-by-2030-and-a-double-digit-mid-term-margin/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:32:01+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:KER"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202000641_20261202000644:0",
+      "title": "Inditex 9-Mos EBIT EUR6.43B",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000641_20261202000644:0-inditex-9-mos-ebit-eur6-43b/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:32:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:ITX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202000641_20261202000647:0",
+      "title": "Inditex 9-Mos EBIT Margin 21.1%",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000641_20261202000647:0-inditex-9-mos-ebit-margin-21-1/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:32:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:ITX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202000641_20261202000648:0",
+      "title": "Inditex 9-Mos Gross Margin 59.9%",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000641_20261202000648:0-inditex-9-mos-gross-margin-59-9/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:32:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:ITX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202000641_20261202000645:0",
+      "title": "Inditex 9-Mos Net Pft EUR4.98B",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000641_20261202000645:0-inditex-9-mos-net-pft-eur4-98b/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:32:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:ITX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:217497c3cd013:0",
+      "title": "Medtronic Issues Statement On Mini-tender Offer; Recommends Shareholders Not Tender Shares",
+      "url": "https://www.tradingview.com/news/dpa_afx:217497c3cd013:0-medtronic-issues-statement-on-mini-tender-offer-recommends-shareholders-not-tender-shares/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:31:39+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MDT"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47C1BW:0",
       "title": "Rakus Co., Ltd. - To Retire Treasury Shares Worth 0.82% Of Outstanding Stock On December 30",
@@ -91,6 +1021,125 @@
       }
     },
     {
+      "id": "tradingview:moodys:7cc1ae66bf6fd:0",
+      "title": "Tata Steel Drops Rs 28,000 Cr APL Apollo Asset Sale Plan",
+      "url": "https://www.tradingview.com/news/moodys:7cc1ae66bf6fd:0-tata-steel-drops-rs-28-000-cr-apl-apollo-asset-sale-plan/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Businessworld",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:31:02+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:TATASTEEL",
+          "NSE:APLAPOLLO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202000641_20261202000641:0",
+      "title": "Inditex 9-Mos Sales EUR30.53B",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000641_20261202000641:0-inditex-9-mos-sales-eur30-53b/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:31:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:ITX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202000641_20261202000642:0",
+      "title": "Inditex 9-Mos Sales Grew 8.4% at Constant Currency",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000641_20261202000642:0-inditex-9-mos-sales-grew-8-4-at-constant-currency/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:31:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:ITX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202000643_20261202000643:0",
+      "title": "Nikkei Stock Average Closes 0.5% Higher at 60632.73, Led by Electronics, Machinery Stocks",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000643_20261202000643:0-nikkei-stock-average-closes-0-5-higher-at-60632-73-led-by-electronics-machinery-stocks/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:31:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:moodys:bcbc75644d69b:0",
+      "title": "Supreme Court Records Settlement Among Jagran Group Promoter Shareholders, Bringing Long-Standing Dispute to a Close",
+      "url": "https://www.tradingview.com/news/moodys:bcbc75644d69b:0-supreme-court-records-settlement-among-jagran-group-promoter-shareholders-bringing-long-standing-dispute-to-a-close/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Businessworld",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:31:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:JAGRAN"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUC5M5B75:0",
       "title": "Gold Fields Submits Revised Non-Binding Offer For Northern Star, Proposing 0.3125 Gold Fields Shares Plus A$9.75 Cash Per Share",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC5M5B75:0-gold-fields-submits-revised-non-binding-offer-for-northern-star-proposing-0-3125-gold-fields-shares-plus-a-9-75-cash-per-share/",
@@ -112,6 +1161,102 @@
         "symbols": [
           "JSE:GFI",
           "ASX:NST"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:0d1076efc6068:0",
+      "title": "Kering (KER) Targets Doubling Jewelry Business by 2030",
+      "url": "https://www.tradingview.com/news/tradingview:0d1076efc6068:0-kering-ker-targets-doubling-jewelry-business-by-2030/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:30:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:KER"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:3078e02db094b:0",
+      "title": "Kering Jewelry Day: Accelerating the jewelry journey",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413648/0/en/kering-jewelry-day-accelerating-the-jewelry-journey.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:30:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:KER"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:8184146ea094b:0",
+      "title": "Press Release: Sanofi appoints Khadija Ben Hammada as Chief People Officer",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3413647/0/en/press-release-sanofi-appoints-khadija-ben-hammada-as-chief-people-officer.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:30:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:SAN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:b7ea68c6ced89:0",
+      "title": "Sanofi (SAN) Appoints Khadija Ben Hammada Chief People Officer",
+      "url": "https://www.tradingview.com/news/tradingview:b7ea68c6ced89:0-sanofi-san-appoints-khadija-ben-hammada-chief-people-officer/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:30:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:27.744961+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:SAN"
         ]
       }
     },
@@ -23815,6 +24960,25 @@
       "published_at": "2026-12-02T06:16:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T14:37:31.096268+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:a14f41ebdfbfe1cc7a4e2c11a859e2bcf97fe8c0",
+      "title": "Stock Market Live Updates: Sensex tanks 1,050 pts, Nifty below 25,650; all sectors in red",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fbe0f63654494851ca3aad0a6149c&url=https%3a%2f%2feconomictimes.indiatimes.com%2fmarkets%2fstocks%2flive-blog%2fbse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-lenskart-share-price-02-december-2026%2fliveblog%2f136354615.cms&c=2069861094431548498&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "GIFT Nifty trades lower on the NSE IX, signalling a weak start for Dalal Street on Wednesday as benchmark indices brace for a negative opening.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T06:16:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:29.514844+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
@@ -48285,6 +49449,25 @@
       "extra": {}
     },
     {
+      "id": "msn:216d202f9b26b086efa962b07ffd6ac4fa7c805e",
+      "title": "Box, Inc. (BOX) Q3 2027 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fbe10fa5a4ff094f054457364163f&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4973755-box-inc-box-q3-2027-earnings-call-transcript&c=5749472685609868605&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Good afternoon, and welcome to Box's Third Quarter Fiscal 2027 Earnings Conference Call. I'm Cynthia Hiponia, Vice President, Investor Relations. On the call today, we have Aaron Levie, Box Co-Founder ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T02:41:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:29.514844+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47C18G:0",
       "title": "Audax Private Credit Fund Issues Tender Offer For Up To 1.23 Mln Shares - SEC Filing",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47C18G:0-audax-private-credit-fund-issues-tender-offer-for-up-to-1-23-mln-shares-sec-filing/",
@@ -53003,6 +54186,25 @@
       "extra": {}
     },
     {
+      "id": "msn:9a1c074cec999a71650be45400b26c54ade1efd2",
+      "title": "Credo Technology Group Holding Ltd (CRDO) Q2 2027 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fbe10fa5a4ff094f054457364163f&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4973784-credo-technology-group-holding-ltd-crdo-q2-2027-earnings-call-transcript&c=7350698388556149915&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Thanks, Dan, and thank you to everyone joining us today for Credo's fiscal '27 Second Quarter Earnings Call. Q2 was another excellent quarter for Credo. Revenue reached a record of approximately $540 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T02:01:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:29.514844+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:b40049867094b:0",
       "title": "iShares iBonds Dec 2054 Term Treasury ETF declares monthly distribution of $0.0904",
       "url": "https://seekingalpha.com/news/4678226-ishares-ibonds-dec-2054-term-treasury-etf-declares-monthly-distribution-of-00904?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -56982,6 +58184,25 @@
       "published_at": "2026-12-02T01:39:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T14:37:31.096268+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:1039f12474851f9e5c98a44a5f4f369390bfdc7b",
+      "title": "Stock market today: Legendary investor Warren Buffett dies at age 96",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fbe0f63654494851ca3aad0a6149c&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2flive%2fstock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html&c=16513135840505871046&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "US stocks rose on Tuesday as Nvidia CEO Jensen Huang faced questioning by lawmakers and the AI trade steadied, offsetting pressure from rising oil prices and Treasury yields.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T01:39:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:29.514844+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
@@ -64133,6 +65354,25 @@
       "extra": {}
     },
     {
+      "id": "msn:ae305198063caa9fc0d7f29f3e97f8b4af82b3bb",
+      "title": "Sensex Today | Stock Market LIVE Updates: Nifty IT extends losses to 900 points; TCS top loser",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fbe0f63654494851ca3aad0a6149c&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-tata-steel-apl-apollo-paytm-meesho-lenskart-emcure-poonawalla-welspun-share-price-liveblog-20045924.htm&c=9430587599906394146&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The 26,000 and beyond levels continue to remain a bugbear for the Nifty bulls as they continue to struggle to sustain above that mark. Tuesday saw Monday's CAS-led moves getting reversed and then some ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:48:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:29.514844+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L8N47C144:0",
       "title": "Henry Ford laid its foundation stone. Now German plant is closing",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47C144:0-henry-ford-laid-its-foundation-stone-now-german-plant-is-closing/",
@@ -68798,6 +70038,25 @@
       "published_at": "2026-12-02T00:33:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T14:40:33.204438+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:61dbfeba02d1ffd639fc87cb46159eabb1ffd703",
+      "title": "Stock Market News, Dec. 1, 2026: Nasdaq Climbs as Markets Continue to Stabilize",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fbe0f63654494851ca3aad0a6149c&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-01-2026&c=2842421389245351173&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on tech stocks, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:33:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:43:29.514844+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
