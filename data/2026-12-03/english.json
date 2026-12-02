@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-03T04:31:54.864971+08:00",
-  "count": 1004,
+  "generated_at": "2026-12-03T04:35:00.123992+08:00",
+  "count": 1008,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47D10P:0",
+      "title": "CBOT corn closes higher as oil prices rally",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D10P:0-cbot-corn-closes-higher-as-oil-prices-rally/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T04:32:02+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T04:34:34.585771+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZC1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47D10B:0",
       "title": "London cocoa climbs to one-month high, while sugar falls",
@@ -159,6 +183,40 @@
       }
     },
     {
+      "id": "tradingview:seekingalpha:699b49c0e094b:0",
+      "title": "Medical Properties Trust tops November's most-shorted REITs up to $2B",
+      "url": "https://seekingalpha.com/news/4678620-medical-properties-trust-tops-novembers-most-shorted-reits-up-to-2b?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T04:30:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T04:34:34.585771+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MPT",
+          "AMEX:SACH",
+          "AMEX:XLRE",
+          "NYSE:JBGS",
+          "NASDAQ:WHLR",
+          "NYSE:ABR",
+          "NYSE:DEI",
+          "NASDAQ:SQFT",
+          "AMEX:STRW",
+          "NYSE:CHMI",
+          "NYSE:LFT"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47D0U1:0",
       "title": "Judge won't block Kansas law that invalidated transgender people's state IDs",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D0U1:0-judge-won-t-block-kansas-law-that-invalidated-transgender-people-s-state-ids/",
@@ -178,6 +236,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_S0N46X00O:0",
+      "title": "Wishbone Management cuts stake in Brazil's Assai to 4.8%",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_S0N46X00O:0-wishbone-management-cuts-stake-in-brazil-s-assai-to-4-8/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T04:29:38+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T04:34:34.585771+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BMFBOVESPA:ASAI3"
+        ]
       }
     },
     {
@@ -348,6 +430,25 @@
           "NASDAQ:OMEX"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/02/tim-cook-on-warren-buffett-he-believed-in-apple-when-others-didnt/?.tsrc=rss",
+      "title": "Tim Cook on Warren Buffett: “He Believed in Apple When Others Didn’t”",
+      "url": "https://247wallst.com/investing/2026/12/02/tim-cook-on-warren-buffett-he-believed-in-apple-when-others-didnt/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Berkshire has sold more than half its Apple shares, yet the stake still dwarfs every other holding. Now that Buffett is gone, one number from the last two years hints at what Greg Abel plans to do next.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T04:22:33+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T04:34:34.434884+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261202006657:0",
