@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-03T00:16:38.610058+08:00",
-  "count": 87,
+  "generated_at": "2026-12-03T00:19:39.991353+08:00",
+  "count": 88,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -1794,6 +1794,30 @@
         "symbols": [
           "NASDAQ:IRWD"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8841547",
+      "title": "Here's why apartment rents heated up during the slowest month of the year",
+      "url": "https://www.cnbc.com/2026/12/02/apartment-rent-november-2026.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "November is traditionally the slowest month for apartment rentals, but rents are gaining, now positive annually for the second month in a row.",
+      "content": "November is traditionally the slowest month for apartment rentals, but rents are gaining, now positive annually for the second month in a row.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:00:48+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:19:35.358923+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108326338-1782325560501-gettyimages-2282597430-NYC_RENTS.jpeg?v=1787853302&w=1920&h=1080"
       }
     },
     {
