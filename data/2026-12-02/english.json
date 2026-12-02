@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-02T08:40:35.134916+08:00",
-  "count": 2179,
+  "generated_at": "2026-12-02T08:43:28.589594+08:00",
+  "count": 2185,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,80 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261201009800:0",
+      "title": "Air New Zealand Loses Bear as Fuel Pressures Ease — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261201009800:0-air-new-zealand-loses-bear-as-fuel-pressures-ease-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T08:41:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T08:43:25.249904+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NZX:AIR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47D026:0",
+      "title": "Viva Energy to receive initial insurance payment of $133 million for refinery fire",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D026:0-viva-energy-to-receive-initial-insurance-payment-of-133-million-for-refinery-fire/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T08:40:55+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T08:43:25.249904+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:VEA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:002e7702d094b:0",
+      "title": "Crude climbs nearly 5% as Iran threatens oil infrastructure across Persian Gulf",
+      "url": "https://seekingalpha.com/news/4678438-crude-climbs-nearly-5-as-iran-threatens-oil-infrastructure-across-persian-gulf?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T08:40:21+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T08:43:25.249904+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!",
+          "TVC:UKOIL",
+          "MCX:NATURALGAS1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_AZN4TXZ9W:0",
       "title": "Australian economy grows 0.3% in Q3, misses forecasts",
@@ -58,6 +132,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tmx_newsfile:52257352a094b:0",
+      "title": "Sorrento Resources Announces Appointment of Matthew Stewart as a Director",
+      "url": "https://www.newsfilecorp.com/release/326809/Sorrento-Resources-Announces-Appointment-of-Matthew-Stewart-as-a-Director",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T08:38:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T08:43:25.249904+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:SRS"
+        ]
       }
     },
     {
@@ -504,6 +602,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/does-cerebras-systems-cbrs-partnership-001918705.html?.tsrc=rss",
+      "title": "What Does Cerebras Systems (CBRS) Partnership Mean For Its AI Infrastructure Push?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/does-cerebras-systems-cbrs-partnership-001918705.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Cerebras Systems (NasdaqGS: CBRS) and Nvidia announced a multiyear partnership to integrate their AI hardware and software platforms. The agreement focuses on combining Cerebras wafer scale systems with Nvidia GPUs to support advanced AI agentic inference workloads. Both companies plan to align key software stacks so customers can run agent based AI applications across joint Cerebras and Nvidia infrastructure. The Cerebras and Nvidia AI agentic inference partnership is only one piece of the...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T08:19:18+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T08:43:25.182680+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_S0N46C037:0",
@@ -51386,6 +51503,25 @@
       "published_at": "2026-12-02T00:00:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T08:37:30.301042+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:472b5c3552104007ac928138cdb68b38eb561200",
+      "title": "Azorim Investment Development And Construction (TASE:AZRM) Earnings Improve, Is The ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f69addd7f40dd86b0f0301e9b9388&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fazorim-investment-development-construction-tase-001514434.html&c=17722388353377246384&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Third quarter and nine month results show higher net income and earnings per share, even as total revenue declined. Azorim-Investment Development & Construction’s latest earnings update has landed ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:00:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T08:43:27.306988+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
