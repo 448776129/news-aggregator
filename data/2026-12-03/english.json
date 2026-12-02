@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-03T00:25:33.944851+08:00",
-  "count": 125,
+  "generated_at": "2026-12-03T00:28:59.498787+08:00",
+  "count": 151,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,517 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 7,
+      "count": 11,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47D1VG:0",
+      "title": "Nigeria lawmakers launch probe into Chinese retailers over threat to local trade, jobs",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47D1VG:0-nigeria-lawmakers-launch-probe-into-chinese-retailers-over-threat-to-local-trade-jobs/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:28:25+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-02:newsml_RSB6729Fa:0",
+      "title": "REG - Patria Pvt Eq Trust. Aberdeen Group PLC - Holding(s) in Company",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-02:newsml_RSB6729Fa:0-reg-patria-pvt-eq-trust-aberdeen-group-plc-holding-s-in-company/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:28:07+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:ABDN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:cd700cb7f094b:0",
+      "title": "RKT Stock Eyes Third Straight Week Of Gains On Upcoming S&P 500 Inclusion",
+      "url": "https://stocktwits.com/news-articles/markets/equity/rkt-stock-eyes-third-straight-week-of-gains-on-upcoming-s-and-p-500-inclusion/cN5TFFvR9pA",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:27:49+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:RKT",
+          "SP:SPX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:4cdde226f3175:0",
+      "title": "U.S. Stocks Turning In Mixed Performance Following Recent Strength",
+      "url": "https://www.tradingview.com/news/dpa_afx:4cdde226f3175:0-u-s-stocks-turning-in-mixed-performance-following-recent-strength/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:27:21+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:DJI",
+          "SP:SPX",
+          "NASDAQ:IXIC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:4999992:0",
+      "title": "PI: Strong customer pull spans verticals, but deployment timing and execution remain key",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4999992:0-pi-strong-customer-pull-spans-verticals-but-deployment-timing-and-execution-remain-key/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:27:05+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:4999989:0",
+      "title": "EVMN: 2027 brings pivotal pipeline readouts and biomarker milestones; IL-18 data are targeted for 2028",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4999989:0-evmn-2027-brings-pivotal-pipeline-readouts-and-biomarker-milestones-il-18-data-are-targeted-for-2028/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:26:45+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:EVMN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47D0PD:0",
+      "title": "Honda turns to India for EV growth after scrapping US plans",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47D0PD:0-honda-turns-to-india-for-ev-growth-after-scrapping-us-plans/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:26:09+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:7267",
+          "NSE:TATATECH",
+          "NSE:TMPV",
+          "NSE:M&M",
+          "NSE:MARUTI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47D0P7:0",
+      "title": "Petrobras sees market sell-off as temporary, expects return of investors",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D0P7:0-petrobras-sees-market-sell-off-as-temporary-expects-return-of-investors/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:25:58+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BMFBOVESPA:IBOV",
+          "BMFBOVESPA:PETR3"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:4295e17b4d245:0",
+      "title": "Stifel maintains Okta at Buy, raises price target to $225 from $215",
+      "url": "https://www.tradingview.com/news/tradingview:4295e17b4d245:0-stifel-maintains-okta-at-buy-raises-price-target-to-225-from-215/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:25:17+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:OKTA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202005334:0",
+      "title": "Alaunos Therapeutics Initiated at Buy by Stifel",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202005334:0-alaunos-therapeutics-initiated-at-buy-by-stifel/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:24:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TCRT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:67303e950094b:0",
+      "title": "Macy’s Beats Q3 Estimates, Raises Full-Year Guidance – CEO Highlights Progress In Turnaround",
+      "url": "https://stocktwits.com/news-articles/markets/equity/macy-s-beats-q3-estimates-raises-full-year-guidance-ceo-highlights-progress-in-turnaround/cN5TFlQR9pq",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:23:45+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:M"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47D0ZU:0",
+      "title": "US says AI advances do not pose 'immediate and widespread threat' to encryption",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D0ZU:0-us-says-ai-advances-do-not-pose-immediate-and-widespread-threat-to-encryption/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:23:35+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:9005d59a4094b:0",
+      "title": "Portfolio check: The biggest SA Quant upgrades over the past week",
+      "url": "https://seekingalpha.com/news/4678774-portfolio-check-the-biggest-sa-quant-upgrades-over-the-past-week?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:23:08+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:AEM",
+          "NYSE:FDX",
+          "NYSE:URI",
+          "NASDAQ:ADSK",
+          "NYSE:COHR",
+          "NASDAQ:TER",
+          "NYSE:RJF",
+          "NYSE:PPL",
+          "NYSE:AMCR",
+          "NASDAQ:NWS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:4999984:0",
+      "title": "TECX: Early-2027 APEX and two distinct HHT studies anchor the development outlook",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4999984:0-tecx-early-2027-apex-and-two-distinct-hht-studies-anchor-the-development-outlook/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:23:07+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TECX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:cac57c93bc6aa:0",
+      "title": "Nexscient Completes 28,000-Hour In-Home Robotics Data Program",
+      "url": "https://www.tradingview.com/news/tradingview:cac57c93bc6aa:0-nexscient-completes-28-000-hour-in-home-robotics-data-program/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:23:01+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:NXNT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202005333:0",
+      "title": "Flash Heard: What Buffett's Record in Tech Can Teach Investors — Heard on the Street — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202005333:0-flash-heard-what-buffett-s-record-in-tech-can-teach-investors-heard-on-the-street-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:23:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:IBM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:023b63878ea5e:0",
+      "title": "Stifel maintains MongoDB at Buy, lowers price target to $375 from $385",
+      "url": "https://www.tradingview.com/news/tradingview:023b63878ea5e:0-stifel-maintains-mongodb-at-buy-lowers-price-target-to-375-from-385/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:22:53+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MDB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D1SC:0",
+      "title": "BNP Paribas Bank Polska Says CEO Przemysław Gdanski Not To Seek Re-Election To Management Board For Next Term",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D1SC:0-bnp-paribas-bank-polska-says-ceo-przemys-aw-gdanski-not-to-seek-re-election-to-management-board-for-next-term/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:22:43+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "GPW:BNP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-02:newsml_RSB6741Fa:0",
+      "title": "REG - British Land Co PLC Morgan Stanley - Holding(s) in Company",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-02:newsml_RSB6741Fa:0-reg-british-land-co-plc-morgan-stanley-holding-s-in-company/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:22:30+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:BLND"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:macenews:e929ccbff094b:0",
+      "title": "MORE ECB’S LANE: REDUCING FRENCH BOND YIELDS IS A JOB FOR ITS POLITICAL SYSTEM; ECB BOND-BUYING MECHANISM IS EARMARKED FOR DISORDERLY MARKET MOVEMENT",
+      "url": "https://www.tradingview.com/news/macenews:e929ccbff094b:0-more-ecb-s-lane-reducing-french-bond-yields-is-a-job-for-its-political-system-ecb-bond-buying-mechanism-is-earmarked-for-disorderly-market-movement/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Mace News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:22:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX:BOBL",
+          "FX:BUND",
+          "FX:EURIBOR3M",
+          "STOXX:SX5E",
+          "XETR:DAX",
+          "FX:SCHATZ",
+          "FX:SONIA3M",
+          "FX:EURUSD",
+          "SP:SPX",
+          "TVC:CAC40",
+          "FX:EURGBP",
+          "STOXX:SXXP"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:9c799029ad4dc:0",
       "title": "Eternal opens enterprise AI platform Ether for external businesses",
@@ -154,6 +660,49 @@
         "urgency": 2,
         "symbols": [
           "RUS:GMKN"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/02/is-nvidia-a-buy-at-usd157-here-s-my-honest-take/?.tsrc=rss",
+      "title": "Is Nvidia a Buy at $157? Here's My Honest Take.",
+      "url": "https://www.fool.com/investing/2026/12/02/is-nvidia-a-buy-at-usd157-here-s-my-honest-take/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "At about 14.5 times annualized earnings, the stock is priced for something to go wrong.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:21:01+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.321008+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tradingview:1f1f4e9a67c9a:0",
+      "title": "Stifel maintains Marvell Technology at Buy, lowers price target to $240 from $280",
+      "url": "https://www.tradingview.com/news/tradingview:1f1f4e9a67c9a:0-stifel-maintains-marvell-technology-at-buy-lowers-price-target-to-240-from-280/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:21:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MRVL"
         ]
       }
     },
@@ -545,6 +1094,30 @@
       }
     },
     {
+      "id": "tradingview:globenewswire:519ec2db2094b:0",
+      "title": "Form 8.5 (EPT/RI)-Amendment of Pollen Street Group Limited",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3414194/0/en/form-8-5-ept-ri-amendment-of-pollen-street-group-limited.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:20:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.673752+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:INVP"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tradingview:f8bb38dfdea99:0",
       "title": "JP Morgan maintains BWX Technologies at Overweight, lowers price target to $150 from $190",
       "url": "https://www.tradingview.com/news/tradingview:f8bb38dfdea99:0-jp-morgan-maintains-bwx-technologies-at-overweight-lowers-price-target-to-150-from-190/",
@@ -615,6 +1188,25 @@
           "NASDAQ:KRYS"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/articles/ansi-board-directors-names-volunteer-161900272.html?.tsrc=rss",
+      "title": "ANSI Board of Directors Names Volunteer Leaders for 2027",
+      "url": "https://finance.yahoo.com/technology/articles/ansi-board-directors-names-volunteer-161900272.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The American National Standards Institute (ANSI) Board of Directors has announced its new members and officers for the term beginning January 1, 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:19:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.321008+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:d3f3c0fc05f5b:0",
@@ -1033,6 +1625,44 @@
           "AQUIS:ECP"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/azio-ai-holdings-azio-executes-161500451.html?.tsrc=rss",
+      "title": "AZIO AI Holdings (AZIO) Executes First Enterprise GPU Cloud Compute Services Agreement",
+      "url": "https://finance.yahoo.com/technology/ai/articles/azio-ai-holdings-azio-executes-161500451.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "LOS ANGELES, CA - December 2, 2026 (NEWMEDIAWIRE) - AZIO AI Holdings (NASDAQ: AZIO) announced that it entered into its first enterprise GPU cloud compute services agreement on Nov. 19, 2026, representing approximately $90.1 million in aggregate sched...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:15:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.321008+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/bf933c9e-fe39-352c-986f-239a1aa81480/spacex%2C-nvidia-partnership.html?.tsrc=rss",
+      "title": "SpaceX, Nvidia Partnership Deepens With Orbit-Ready AI Platform. But What Will It Cost?",
+      "url": "https://finance.yahoo.com/m/bf933c9e-fe39-352c-986f-239a1aa81480/spacex%2C-nvidia-partnership.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "SpaceX, Nvidia team up on orbital AI, data center equipment. But Elon Musk's plans for 1 million Starmind satellites could cost trillions.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:14:32+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:28:54.321008+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:4b49287add184:0",
