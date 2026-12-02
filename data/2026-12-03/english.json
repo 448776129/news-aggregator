@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-03T00:43:36.057712+08:00",
-  "count": 211,
+  "generated_at": "2026-12-03T00:46:47.803945+08:00",
+  "count": 243,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 2,
       "error": ""
     },
     {
@@ -33,11 +33,571 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 17,
+      "count": 18,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tradingview:bfffd3e4a9943:0",
+      "title": "JP Morgan maintains Helios Technologies at Overweight, lowers price target to $60 from $90",
+      "url": "https://www.tradingview.com/news/tradingview:bfffd3e4a9943:0-jp-morgan-maintains-helios-technologies-at-overweight-lowers-price-target-to-60-from-90/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:45:09+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:HLIO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47D104:0",
+      "title": "German, French spot prices jump to highest since 2022 as wind output slumps",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D104:0-german-french-spot-prices-jump-to-highest-since-2022-as-wind-output-slumps/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:45:08+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEENDEX:ECF1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:4fdf7117ad58e:0",
+      "title": "RhönSprudel Group Selects Centric Software to Unify Product Data, Scale Operations and Accelerate Time to Market",
+      "url": "https://www.tradingview.com/news/prnewswire:4fdf7117ad58e:0-rh-nsprudel-group-selects-centric-software-to-unify-product-data-scale-operations-and-accelerate-time-to-market/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:45:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D1SA:0",
+      "title": "Google Announces $17 Bln Investment To Develop Data Center Campus In Columbia County",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D1SA:0-google-announces-17-bln-investment-to-develop-data-center-campus-in-columbia-county/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:44:39+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47D0VP:0",
+      "title": "Warren Buffett leaves two chasms in capitalism",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D0VP:0-warren-buffett-leaves-two-chasms-in-capitalism/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:44:37+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BRK.A"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D1UU:0",
+      "title": "FDA Issues Uniform Compliance Date For Food Labeling Regulations",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D1UU:0-fda-issues-uniform-compliance-date-for-food-labeling-regulations/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:44:35+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:moodys:d378f9bbd08c6:0",
+      "title": "Legal doubts cloud Venezuela's 2.9mn bpd oil output goal",
+      "url": "https://www.tradingview.com/news/moodys:d378f9bbd08c6:0-legal-doubts-cloud-venezuela-s-2-9mn-bpd-oil-output-goal/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "bne Intellinews",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:44:19+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202005435:0",
+      "title": "ICE Midday: Crude Oil Raises Canola Prices",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202005435:0-ice-midday-crude-oil-raises-canola-prices/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:44:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEUS:RS1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D1S8:0",
+      "title": "Silchester International Holds 10.01% Voting Rights In ITV As Of Dec 1, Filing Shows",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D1S8:0-silchester-international-holds-10-01-voting-rights-in-itv-as-of-dec-1-filing-shows/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:43:39+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:ITV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:a86eada61a108:0",
+      "title": "Truist Securities maintains Chord Energy at Buy, lowers price target to $185 from $197",
+      "url": "https://www.tradingview.com/news/tradingview:a86eada61a108:0-truist-securities-maintains-chord-energy-at-buy-lowers-price-target-to-185-from-197/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:43:05+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CHRD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:be729acf431f4:0",
+      "title": "Deere Raises Quarterly Dividend 5% to $1.70 per Share",
+      "url": "https://www.tradingview.com/news/tradingview:be729acf431f4:0-deere-raises-quarterly-dividend-5-to-1-70-per-share/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:43:04+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:DE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:a3b785a633cb2:0",
+      "title": "Fuller H B elects Mark L. Henneman director; Thomas W. Handley to retire",
+      "url": "https://www.tradingview.com/news/tradingview:a3b785a633cb2:0-fuller-h-b-elects-mark-l-henneman-director-thomas-w-handley-to-retire/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:43:04+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:FUL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D1PT:0",
+      "title": "Bostongene Unveils Biological Simulation Engine Backed By $90 Mln Series B-2 Financing",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D1PT:0-bostongene-unveils-biological-simulation-engine-backed-by-90-mln-series-b-2-financing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:42:42+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5000207:0",
+      "title": "SBUX: Customer-led service, beverage innovation and leaner formats anchor growth plans",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5000207:0-sbux-customer-led-service-beverage-innovation-and-leaner-formats-anchor-growth-plans/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:42:23+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SBUX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:2155be5243c97:0",
+      "title": "Truist Securities maintains Carnival at Hold, lowers price target to $30 from $31",
+      "url": "https://www.tradingview.com/news/tradingview:2155be5243c97:0-truist-securities-maintains-carnival-at-hold-lowers-price-target-to-30-from-31/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:41:46+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CCL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D1KD:0",
+      "title": "OpenAI Commits To Voluntary Monitoring And Reporting Scheme With ICO",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D1KD:0-openai-commits-to-voluntary-monitoring-and-reporting-scheme-with-ico/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:41:41+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/nvidia-apos-jensen-huang-seems-164124898.html?.tsrc=rss",
+      "title": "Nvidia's Jensen Huang Seems Oblivious to National Security Concerns, US Lawmakers Say",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-apos-jensen-huang-seems-164124898.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "US lawmakers said Tuesday that Nvidia (NVDA) Chief Executive Jensen Huang appeared oblivious to nati",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:41:24+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.386817+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:moodys:7d4d38258ddf3:0",
+      "title": "Two parties eye stake in SpiceJet, airline tells Govt; officials unconvinced, say sources",
+      "url": "https://www.tradingview.com/news/moodys:7d4d38258ddf3:0-two-parties-eye-stake-in-spicejet-airline-tells-govt-officials-unconvinced-say-sources/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:41:07+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BSE:SPICEJET"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:0f3f5aa2a4ca3:0",
+      "title": "JP Morgan maintains ESCO Technologies at Overweight, lowers price target to $300 from $350",
+      "url": "https://www.tradingview.com/news/tradingview:0f3f5aa2a4ca3:0-jp-morgan-maintains-esco-technologies-at-overweight-lowers-price-target-to-300-from-350/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:41:06+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ESE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D1PX:0",
+      "title": "Hugging Face Introduces MolmoWeb 2",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D1PX:0-hugging-face-introduces-molmoweb-2/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:41:01+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202005431:0",
+      "title": "Macy's Shares Slip as Divisions Post Slower Growth — 2nd Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202005431:0-macy-s-shares-slip-as-divisions-post-slower-growth-2nd-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:41:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:M"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:d0045b639b610:0",
+      "title": "Truist Securities maintains Atmos Energy at Hold, raises price target to $183 from $174",
+      "url": "https://www.tradingview.com/news/tradingview:d0045b639b610:0-truist-securities-maintains-atmos-energy-at-hold-raises-price-target-to-183-from-174/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:40:18+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ATO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-02:newsml_Tnw538rY2:0",
+      "title": "Gold Orogen Closes Second and Final Tranche of Non-Brokered Private Placement, Raising Aggregate Proceeds of $1.05 Million",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-02:newsml_Tnw538rY2:0-gold-orogen-closes-second-and-final-tranche-of-non-brokered-private-placement-raising-aggregate-proceeds-of-1-05-million/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TheNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:40:10+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:OROG",
+          "TSXV:LOD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:e94eeb0db8cd0:0",
+      "title": "Gold Orogen Resources Inc. (OROG) Raises $1.0462M in Private Placement",
+      "url": "https://www.tradingview.com/news/tradingview:e94eeb0db8cd0:0-gold-orogen-resources-inc-orog-raises-1-0462m-in-private-placement/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:40:10+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:OROG"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D1SE:0",
       "title": "Nvidia’S Rtx Pro 5500, Designed For Desktops, Is Becoming The Fallback Option For Ai Training In China - The Information",
@@ -59,6 +619,54 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5000202:0",
+      "title": "BWA: 2027 growth plans combine automotive outgrowth with expanding power-generation and electronics opportunities",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5000202:0-bwa-2027-growth-plans-combine-automotive-outgrowth-with-expanding-power-generation-and-electronics-opportunities/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:40:03+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BWA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:74b4c1397094b:0",
+      "title": "Elis receives an \"A\" rating at the CDP climate questionnaire for the third consecutive year",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3414207/0/en/elis-receives-an-a-rating-at-the-cdp-climate-questionnaire-for-the-third-consecutive-year.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:40:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ELIS"
         ]
       }
     },
@@ -205,6 +813,30 @@
       }
     },
     {
+      "id": "tradingview:seekingalpha:785a9e1d7094b:0",
+      "title": "Northwest Bio rises after long-term survival data for lead asset",
+      "url": "https://seekingalpha.com/news/4678784-northwest-bio-posts-survival-data-lead-asset?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:38:28+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:NWBO"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tradingview:b617db58b54ad:0",
       "title": "TD Cowen maintains STMicroelectronics at Hold",
       "url": "https://www.tradingview.com/news/tradingview:b617db58b54ad:0-td-cowen-maintains-stmicroelectronics-at-hold/",
@@ -225,6 +857,46 @@
         "urgency": 2,
         "symbols": [
           "EURONEXT:STMPA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:723218ba3094b:0",
+      "title": "Weekly ETFs: Six of 11 sectors record inflows; Healthcare sector leads inflows",
+      "url": "https://seekingalpha.com/news/4678776-weekly-etfs-six-of-11-sectors-record-inflows-healthcare-sector-leads-inflows?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:38:19+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:SPY",
+          "AMEX:GLD",
+          "AMEX:SLV",
+          "NASDAQ:IBIT",
+          "BITSTAMP:BTCUSD",
+          "AMEX:XLF",
+          "AMEX:XLP",
+          "AMEX:XLK",
+          "AMEX:XLV",
+          "AMEX:XLB",
+          "AMEX:XLU",
+          "AMEX:XLI",
+          "AMEX:XLE",
+          "AMEX:XLRE",
+          "AMEX:XLY",
+          "AMEX:XLC",
+          "AMEX:USO"
         ]
       }
     },
@@ -277,6 +949,31 @@
         "urgency": 2,
         "symbols": [
           "HKEX:1810"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:31ca00fd6094b:0",
+      "title": "Google building $17B data center campus in Georgia",
+      "url": "https://seekingalpha.com/news/4678778-google-building-17b-data-center-campus-in-georgia?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:37:48+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOG",
+          "NASDAQ:GOOGL"
         ]
       }
     },
@@ -452,6 +1149,30 @@
       }
     },
     {
+      "id": "tradingview:seekingalpha:0a3ba2ddb094b:0",
+      "title": "Hershey biopic stumbles at the box office but could be a brand booster",
+      "url": "https://seekingalpha.com/news/4678782-hershey-biopic-stumbles-at-the-box-office-but-could-be-brand-booster?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:36:34+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:HSY"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D0OY:0",
       "title": "OpenAI Bringing Dots To ChatGPT Plus Worldwide",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D0OY:0-openai-bringing-dots-to-chatgpt-plus-worldwide/",
@@ -561,6 +1282,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:globenewswire:79c6e969a094b:0",
+      "title": "Correction: Iceland Seafood International hf: Completes auction of bills",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3414203/0/en/correction-iceland-seafood-international-hf-completes-auction-of-bills.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:34:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.459219+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXICE:ICESEA"
+        ]
+      }
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUCBQNZS2:0",
@@ -4302,6 +5047,25 @@
           "GPW:CLE"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/arista-networks-just-gained-16-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261202-m7g2rq49&.tsrc=rss",
+      "title": "Arista Networks Just Gained 16% in a Week: Take Profits, or Buy More?",
+      "url": "https://www.tikr.com/blog/arista-networks-just-gained-16-in-a-week-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261202-m7g2rq49&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysArista Networks shares rose 16. 1% in the past week as AI networking stocks, Broadcom and Credo among them, recovered from a late-November selloff.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:05:43+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:46:40.386817+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47D1H4:0",
