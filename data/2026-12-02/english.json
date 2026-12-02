@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-02T12:40:36.754135+08:00",
-  "count": 2873,
+  "generated_at": "2026-12-02T12:43:33.666977+08:00",
+  "count": 2885,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 7,
       "error": ""
     },
     {
@@ -38,6 +38,88 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47D0EA:0",
+      "title": "Indian shares drop as high crude, US yields dampen sentiment",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47D0EA:0-indian-shares-drop-as-high-crude-us-yields-dampen-sentiment/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T12:42:36+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T12:43:29.249376+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:NIFTY",
+          "BSE:SENSEX",
+          "NSE:CNXSMALLCAP",
+          "NSE:CNXMIDCAP",
+          "ICEEUR:BRN1!",
+          "NSE:CNXIT",
+          "NSE:CNXFINANCE",
+          "NSE:APLAPOLLO",
+          "NSE:TATASTEEL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:add7f14b8ba31:0",
+      "title": "Sensex sinks 1,000 points as crude, US yields rise; Warren Buffett’s legacy in focus",
+      "url": "https://www.tradingview.com/news/moodys:add7f14b8ba31:0-sensex-sinks-1-000-points-as-crude-us-yields-rise-warren-buffett-s-legacy-in-focus/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T12:41:32+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T12:43:29.249376+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BSE:SENSEX",
+          "NSE:NIFTY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:26fc859ca094b:0",
+      "title": "WuXi Biologics to buy Hangzhou site in capacity expansion",
+      "url": "https://seekingalpha.com/news/4678450-wuxi-biologics-to-buy-hangzhou-site-in-capacity-expansion?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T12:40:05+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T12:43:29.249376+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:WXXWY",
+          "HKEX:2269"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47D0EW:0",
       "title": "Copper nudges higher on tight stocks in China; strong dollar caps gains",
@@ -171,6 +253,49 @@
         "urgency": 2,
         "symbols": [
           "OMXHEX:NOKIA"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://stocktwits.com/news-articles/markets/equity/nok-stock-nokia-nvidia-ai-ran-physical-ai-t-mobile-serve-robotics-trials/cN5T3V8R9Yl?.tsrc=rss",
+      "title": "NOK Stock Kicks Off December With A Pop — Nokia, Nvidia Push AI-RAN Forward With Real-World Physical AI Trials",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nok-stock-nokia-nvidia-ai-ran-physical-ai-t-mobile-serve-robotics-trials/cN5T3V8R9Yl?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nokia's stadium trial shows how shared networks can power AI cameras and interactive robots to support real-world Physical AI applications.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T12:34:49+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T12:43:29.143343+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:newsbtc:486c178af094b:0",
+      "title": "XRP Price Stalls Below $1 After Futures Open Interest Falls 51%",
+      "url": "https://www.newsbtc.com/altcoin-news/xrp-price-prediction-december-1-dollar/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T12:34:10+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T12:43:29.249376+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:XRPUSD"
         ]
       }
     },
@@ -33054,6 +33179,25 @@
       }
     },
     {
+      "id": "msn:6fcc4bb838298eb4a4fc7ec3c985726e3e08f74a",
+      "title": "Stock Market Live Updates: Sensex tanks over 1,000 pts, Nifty below 25,650; Kotak Bank, TCS ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fa1f1864d4e8999c84f9bb1beabe0&url=https%3a%2f%2feconomictimes.indiatimes.com%2fmarkets%2fstocks%2flive-blog%2fbse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-lenskart-share-price-02-december-2026%2fliveblog%2f136354615.cms&c=2069861094431548498&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "GIFT Nifty trades lower on the NSE IX, signalling a weak start for Dalal Street on Wednesday as benchmark indices brace for a negative opening.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T04:33:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T12:43:31.208094+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:06dd4afc2094b:0",
       "title": "YieldMax Target 12 Real Estate Option Income ETF declares $0.4724 dividend",
       "url": "https://seekingalpha.com/news/4678307-yieldmax-target-12-real-estate-option-income-etf-declares-0_4724-dividend?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -34437,6 +34581,25 @@
       "published_at": "2026-12-02T04:12:14+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T04:19:27.508733+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:728565975093783292c97a91ec5f3303acf2f742",
+      "title": "Stock Market LIVE Updates, Sensex Today: Sensex Drops 900 Points As AI Trade Rebounds, Asia ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fa1f1864d4e8999c84f9bb1beabe0&url=https%3a%2f%2fwww.ndtv.com%2fbusiness-news%2fstock-market-sensex-share-market-nifty-live-updates-today-2-december-rbi-mpc-oil-price-12404698&c=12392331297301117089&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Indian equity benchmarks opened in the red on Wednesday. At the open, Sensex fell 500 points while Nifty was down 120. The rupee opened 18 paise weaker at 92.68, compared to Tuesday's close of 92.50 a ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T04:12:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T12:43:31.208094+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
@@ -41602,6 +41765,25 @@
       "extra": {}
     },
     {
+      "id": "msn:9804ed18b7a775673cdcae7442d8567d3bba1632",
+      "title": "Box, Inc. (BOX) Q3 2027 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fa1f14aa24144a7ac703a1dfa2735&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4973755-box-inc-box-q3-2027-earnings-call-transcript&c=5749472685609868605&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Good afternoon, and welcome to Box's Third Quarter Fiscal 2027 Earnings Conference Call. I'm Cynthia Hiponia, Vice President, Investor Relations. On the call today, we have Aaron Levie, Box Co-Founder ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T02:41:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T12:43:31.208094+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47C18G:0",
       "title": "Audax Private Credit Fund Issues Tender Offer For Up To 1.23 Mln Shares - SEC Filing",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47C18G:0-audax-private-credit-fund-issues-tender-offer-for-up-to-1-23-mln-shares-sec-filing/",
@@ -45940,6 +46122,25 @@
       "extra": {}
     },
     {
+      "id": "msn:4785fc69c44486002fb5a8284945ca99e081cd88",
+      "title": "Credo Technology Group Holding Ltd (CRDO) Q2 2027 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fa1f14aa24144a7ac703a1dfa2735&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4973784-credo-technology-group-holding-ltd-crdo-q2-2027-earnings-call-transcript&c=7350698388556149915&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Thanks, Dan, and thank you to everyone joining us today for Credo's fiscal '27 Second Quarter Earnings Call. Q2 was another excellent quarter for Credo. Revenue reached a record of approximately $540 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T02:01:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T12:43:31.208094+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:b40049867094b:0",
       "title": "iShares iBonds Dec 2054 Term Treasury ETF declares monthly distribution of $0.0904",
       "url": "https://seekingalpha.com/news/4678226-ishares-ibonds-dec-2054-term-treasury-etf-declares-monthly-distribution-of-00904?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -49349,6 +49550,25 @@
       "published_at": "2026-12-02T01:39:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T12:40:35.343707+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d98c7a26536974f52c97cbcbf89e25f3fb9a238c",
+      "title": "Stock market today: Legendary investor Warren Buffett dies at age 96",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fa1f1864d4e8999c84f9bb1beabe0&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2flive%2fstock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html&c=16513135840505871046&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "US stocks rose on Tuesday as Nvidia CEO Jensen Huang faced questioning by lawmakers and the AI trade steadied, offsetting pressure from rising oil prices and Treasury yields.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T01:39:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T12:43:31.208094+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
@@ -60297,6 +60517,25 @@
       "extra": {}
     },
     {
+      "id": "msn:018d99468ea76c261c7b9064895272d076b5a37a",
+      "title": "Stock Market News, Dec. 1, 2026: Nasdaq Climbs as Markets Continue to Stabilize",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fa1f1864d4e8999c84f9bb1beabe0&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-01-2026&c=2842421389245351173&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on tech stocks, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:33:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T12:43:31.208094+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:4973553:0",
       "title": "PRMB: Service recovery sets the stage for retail expansion and expected 2027 profit growth",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4973553:0-prmb-service-recovery-sets-the-stage-for-retail-expansion-and-expected-2027-profit-growth/",
@@ -66557,6 +66796,25 @@
       "published_at": "2026-12-02T00:00:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T11:43:31.182873+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:c5e8507496a36a5c494030db200382400b4ee5e3",
+      "title": "Stock Market Crash: लो फिर क्रैश हो गया शेयर ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fa1f1864d4e8999c84f9bb1beabe0&url=https%3a%2f%2fwww.aajtak.in%2fbusiness%2fnews%2fstory%2fstock-market-crash-sensex-nifty-big-fall-after-gift-nifty-red-signal-titan-to-tcs-biggest-loser-tutc-dskc-2712047-2026-12-02&c=8600666271615713473&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Stock Market Crash: शेयर बाजार में बुधवार को ओपनिंग के साथ ही कोहराम मचा हुआ नजर आया. सेंसेक्स-निफ्टी धड़ाम हो गए और कुछ देर के कारोबार में ही निवेशकों को करीब 4 लाख करोड़ रुपये से ज्यादा का नुकसान हो ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:00:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T12:43:31.208094+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
