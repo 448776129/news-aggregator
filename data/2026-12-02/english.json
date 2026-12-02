@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-02T11:52:32.338705+08:00",
-  "count": 2750,
+  "generated_at": "2026-12-02T11:55:36.110297+08:00",
+  "count": 2757,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -38,6 +38,58 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47D0BE:0",
+      "title": "Indian shares open lower as higher crude, US yields weigh",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47D0BE:0-indian-shares-open-lower-as-higher-crude-us-yields-weigh/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T11:51:56+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T11:55:31.909651+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:NIFTY",
+          "BSE:SENSEX",
+          "NSE:CNXSMALLCAP",
+          "NSE:CNXMIDCAP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:0d02c138d094b:0",
+      "title": "APL Apollo Tubes shares rise 4%, Tata Steel flat after Rs 28,000 cr asset sale scrapped, acquisition scaled back",
+      "url": "https://www.tradingview.com/news/moneycontrol:0d02c138d094b:0-apl-apollo-tubes-shares-rise-4-tata-steel-flat-after-rs-28-000-cr-asset-sale-scrapped-acquisition-scaled-back/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T11:50:53+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T11:55:31.909651+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:APLAPOLLO",
+          "NSE:TATASTEEL"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47D0D8:0",
       "title": "APL Apollo rises as Tata Steel revamps deal, easing investor concerns",
@@ -130,6 +182,30 @@
         "urgency": 2,
         "symbols": [
           "NSE:NIFTY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:0f718d43b094b:0",
+      "title": "Lenskart shares worth ₹1,850 crore change hands in pre-open block window",
+      "url": "https://www.tradingview.com/news/cnbctv:0f718d43b094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T11:43:45+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T11:55:31.909651+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:LENSKART"
         ]
       }
     },
@@ -39690,6 +39766,25 @@
       "extra": {}
     },
     {
+      "id": "msn:8cbe2f7a97b932aa99a459bd3c9550544f799851",
+      "title": "Box, Inc. (BOX) Q3 2027 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f96b44f7f498a87a0fa198d5bbd8e&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4973755-box-inc-box-q3-2027-earnings-call-transcript&c=5749472685609868605&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Good afternoon, and welcome to Box's Third Quarter Fiscal 2027 Earnings Conference Call. I'm Cynthia Hiponia, Vice President, Investor Relations. On the call today, we have Aaron Levie, Box Co-Founder ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T02:41:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T11:55:33.333326+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47C18G:0",
       "title": "Audax Private Credit Fund Issues Tender Offer For Up To 1.23 Mln Shares - SEC Filing",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47C18G:0-audax-private-credit-fund-issues-tender-offer-for-up-to-1-23-mln-shares-sec-filing/",
@@ -43819,6 +43914,25 @@
       "extra": {}
     },
     {
+      "id": "msn:64d27787e1c62ca2ac4eceb668c63724c2207d57",
+      "title": "Credo Technology Group Holding Ltd (CRDO) Q2 2027 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f96b44f7f498a87a0fa198d5bbd8e&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4973784-credo-technology-group-holding-ltd-crdo-q2-2027-earnings-call-transcript&c=7350698388556149915&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Thanks, Dan, and thank you to everyone joining us today for Credo's fiscal '27 Second Quarter Earnings Call. Q2 was another excellent quarter for Credo. Revenue reached a record of approximately $540 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T02:01:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T11:55:33.333326+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:b40049867094b:0",
       "title": "iShares iBonds Dec 2054 Term Treasury ETF declares monthly distribution of $0.0904",
       "url": "https://seekingalpha.com/news/4678226-ishares-ibonds-dec-2054-term-treasury-etf-declares-monthly-distribution-of-00904?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -46981,6 +47095,25 @@
       "published_at": "2026-12-02T01:39:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T11:52:30.238931+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4b530058469ebd7ec3fa56dbd713c49fdb6edf53",
+      "title": "Stock market today: Legendary investor Warren Buffett dies at age 96",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f96b34ab34a2f9ec0712ff12f8f38&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2flive%2fstock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html&c=16513135840505871046&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "US stocks rose on Tuesday as Nvidia CEO Jensen Huang faced questioning by lawmakers and the AI trade steadied, offsetting pressure from rising oil prices and Treasury yields.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T01:39:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T11:55:33.333326+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
@@ -57619,6 +57752,25 @@
       "published_at": "2026-12-02T00:33:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T11:52:30.238931+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:aba13a8e6b6355d107ef2b816a3158784f37121b",
+      "title": "Stock Market News, Dec. 1, 2026: Nasdaq Climbs as Markets Continue to Stabilize",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f96b34ab34a2f9ec0712ff12f8f38&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-01-2026&c=2842421389245351173&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on tech stocks, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:33:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T11:55:33.333326+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
