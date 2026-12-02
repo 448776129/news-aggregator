@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-02T17:25:39.568211+08:00",
-  "count": 4384,
+  "generated_at": "2026-12-02T17:28:35.875601+08:00",
+  "count": 4396,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 6,
+      "count": 7,
       "error": ""
     },
     {
@@ -38,6 +38,103 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:urn:live_audio:quartr.com:705697:0",
+      "title": "ZIGUP H1 2027 Earnings Call Is Live",
+      "url": "https://www.tradingview.com/news/urn:live_audio:quartr.com:705697:0-zigup-h1-2027-earnings-call-is-live/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T17:27:03+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T17:28:31.286590+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:ZIG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:live_audio:quartr.com:741693:0",
+      "title": "discoverIE Group H1 2027 Earnings Call Is Live",
+      "url": "https://www.tradingview.com/news/urn:live_audio:quartr.com:741693:0-discoverie-group-h1-2027-earnings-call-is-live/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T17:27:03+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T17:28:31.286590+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:DSCV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202001564:0",
+      "title": "Correction to Intesa-Monte dei Paschi Regulatory Approval Article",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202001564:0-correction-to-intesa-monte-dei-paschi-regulatory-approval-article/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T17:26:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T17:28:31.286590+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MILSEDEX:I05811",
+          "MIL:BMPS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202001559:0",
+      "title": "U.K. Homebuilders Fall After Berkeley Issues Below-Consensus Guidance — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202001559:0-u-k-homebuilders-fall-after-berkeley-issues-below-consensus-guidance-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T17:25:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T17:28:31.286590+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:BKG"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D0N0:0",
       "title": "Acconeer AB And Multicoreware, Inc. Announce Partnership",
@@ -107,6 +204,31 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:7d0b7e1d0094b:0",
+      "title": "AMD, HPE expand rack-scale collaboration for AI infrastructure",
+      "url": "https://seekingalpha.com/news/4678520-amd-hpe-expand-rack-scale-collaboration-for-ai-infrastructure?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T17:23:49+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T17:28:31.286590+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMD",
+          "NYSE:HPE"
         ]
       }
     },
@@ -34404,6 +34526,25 @@
       "extra": {}
     },
     {
+      "id": "msn:69c6066415c39613b7c6c093bd3cae226f7e8b50",
+      "title": "Stock Market Live Updates: Sensex tanks over 1,050 pts, Nifty below 25,600; all sectors in red",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fe4bfa7604a618c51e4ac06b9a506&url=https%3a%2f%2feconomictimes.indiatimes.com%2fmarkets%2fstocks%2flive-blog%2fbse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-lenskart-share-price-02-december-2026%2fliveblog%2f136354615.cms&c=2069861094431548498&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "GIFT Nifty trades lower on the NSE IX, signalling a weak start for Dalal Street on Wednesday as benchmark indices brace for a negative opening.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T08:50:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T17:28:33.287180+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261201009824:0",
       "title": "Bearish Bets Could Fuel Hang Seng, Kospi Rally — Market Talk",
       "url": "https://www.tradingview.com/news/DJN_DN20261201009824:0-bearish-bets-could-fuel-hang-seng-kospi-rally-market-talk/",
@@ -35041,6 +35182,25 @@
       "published_at": "2026-12-02T08:38:07+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T17:25:28.188222+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:71074b6416b27c67db76bbef2be14178add3916f",
+      "title": "Stock Market Today: PTC Industries vs Raymond: Which Defence Stock Should Investors Consider",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fe4bfa7604a618c51e4ac06b9a506&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fstock-market-today-ptc-industries-vs-raymond-which-defence-stock-should-investors-consider%2far-AA2iGExu&c=14279434915671357888&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Stock Market News: Raymond's growing aerospace business has brought it into comparison with PTC Industries, a listed player in the space.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T08:38:07+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T17:28:33.287180+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
@@ -60481,6 +60641,25 @@
       "extra": {}
     },
     {
+      "id": "msn:8915c726784041241dba50479150afb407b573f2",
+      "title": "Okta: The Quarter Wasn't The Problem (Earnings Review)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fe4bf2f724fa8806cdb33b0b604ab&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4973795-okta-stock-quarter-wasnt-problem-earnings-review&c=16750109052887792350&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Okta has seen explosive revenue growth after the pandemic, but the growth rate is slowing down. In FY23, the company grew 42.9%, then it grew 21.8%, 15.3%, and 11.8%. For Q3, the company expected ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T04:37:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T17:28:33.287180+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:globenewswire:5f92c7945094b:0",
       "title": "Saia Earns Platinum Honor in Inaugural 2026 Fleet Safety Awards",
       "url": "https://www.globenewswire.com/news-release/2026/12/01/3413404/0/en/saia-earns-platinum-honor-in-inaugural-2026-fleet-safety-awards.html",
@@ -70201,6 +70380,25 @@
       "published_at": "2026-12-02T02:41:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T17:25:28.188222+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:216308df64fabc49cc0faf911a0afcdaea0a1e53",
+      "title": "Box, Inc. (BOX) Q3 2027 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fe4bf2f724fa8806cdb33b0b604ab&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4973755-box-inc-box-q3-2027-earnings-call-transcript&c=5749472685609868605&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Good afternoon, and welcome to Box's Third Quarter Fiscal 2027 Earnings Conference Call. I'm Cynthia Hiponia, Vice President, Investor Relations. On the call today, we have Aaron Levie, Box Co-Founder ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T02:41:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T17:28:33.287180+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
@@ -80354,6 +80552,25 @@
       "extra": {}
     },
     {
+      "id": "msn:49a37688371affa5555af174db2cbc3d695a070c",
+      "title": "Stock market today: Legendary investor Warren Buffett dies at age 96",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fe4bfa7604a618c51e4ac06b9a506&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2flive%2fstock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html&c=16513135840505871046&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "US stocks rose on Tuesday as Nvidia CEO Jensen Huang faced questioning by lawmakers and the AI trade steadied, offsetting pressure from rising oil prices and Treasury yields.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T01:39:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T17:28:33.287180+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:moodys:6c32520109785:0",
       "title": "Coal India’s Power-Sector Supplies Rise 12% To 55.8 MT In November",
       "url": "https://www.tradingview.com/news/moodys:6c32520109785:0-coal-india-s-power-sector-supplies-rise-12-to-55-8-mt-in-november/",
@@ -87784,6 +88001,25 @@
       "extra": {}
     },
     {
+      "id": "msn:2e176c37e20ed7db14a4324d060f48b48dfa9fce",
+      "title": "Sensex Today | Stock Market LIVE Updates: Nifty makes minor recovery; Afcons Infra down 4.5%",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fe4bfa7604a618c51e4ac06b9a506&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-tata-steel-apl-apollo-paytm-meesho-lenskart-emcure-poonawalla-welspun-share-price-liveblog-20045924.htm&c=9430587599906394146&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The 26,000 and beyond levels continue to remain a bugbear for the Nifty bulls as they continue to struggle to sustain above that mark. Tuesday saw Monday's CAS-led moves getting reversed and then some ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:48:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T17:28:33.287180+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L8N47C144:0",
       "title": "Henry Ford laid its foundation stone. Now German plant is closing",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47C144:0-henry-ford-laid-its-foundation-stone-now-german-plant-is-closing/",
@@ -93494,6 +93730,25 @@
       "published_at": "2026-12-02T00:33:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T17:25:28.188222+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:798a60774ff23acc0c8ca177e689348bd4c6e8b4",
+      "title": "Stock Market News, Dec. 1, 2026: Nasdaq Climbs as Markets Continue to Stabilize",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fe4bfa7604a618c51e4ac06b9a506&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-01-2026&c=2842421389245351173&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on tech stocks, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:33:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T17:28:33.287180+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
