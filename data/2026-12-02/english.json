@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-02T11:55:36.110297+08:00",
-  "count": 2757,
+  "generated_at": "2026-12-02T11:58:39.005928+08:00",
+  "count": 2763,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,105 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47D09O:0",
+      "title": "Yuan slips against dollar, climbs to strongest trade-weighted level since 2022",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47D09O:0-yuan-slips-against-dollar-climbs-to-strongest-trade-weighted-level-since-2022/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T11:58:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T11:58:35.439785+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:DXY",
+          "TVC:US10Y",
+          "FX_IDC:USDCNY",
+          "FX:USDCNH",
+          "FX_IDC:CNYUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261201010185:0",
+      "title": "Aussie Dollar Weakens Slightly as GDP Highlights Rate Dilemma — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261201010185:0-aussie-dollar-weakens-slightly-as-gdp-highlights-rate-dilemma-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T11:57:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T11:58:35.439785+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:smallcaps:7a1211da2094b:0",
+      "title": "AIC Mines Traces High-Grade Copper-Gold Shoot at Brumby Prospect in NW Queensland",
+      "url": "https://smallcaps.com.au/article/aic-mines-traces-high-grade-copper-gold-shoot-at-brumby-prospect-in-nw-queensland",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Small Caps",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T11:54:59+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T11:58:35.439785+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:A1M",
+          "ASX:S32"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_slides:quartr.com:4944339:0",
+      "title": "GDDY: Airo’s agentic expansion pairs $100M+ bookings with a 15%+ FCF-per-share CAGR target",
+      "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:4944339:0-gddy-airo-s-agentic-expansion-pairs-100m-bookings-with-a-15-fcf-per-share-cagr-target/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T11:52:26+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T11:58:35.439785+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:GDDY"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47D0BE:0",
       "title": "Indian shares open lower as higher crude, US yields weigh",
@@ -87,6 +186,30 @@
         "symbols": [
           "NSE:APLAPOLLO",
           "NSE:TATASTEEL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:newsbtc:ae8be7a9d094b:0",
+      "title": "Bitcoin Demand Is 331,000 BTC in the Red Despite Rising Whale Balances",
+      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-demand-whale-balances/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T11:50:37+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T11:58:35.439785+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
         ]
       }
     },
@@ -57771,6 +57894,25 @@
       "published_at": "2026-12-02T00:33:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T11:55:33.333326+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:832e60a4ac8cd2872543ed2add271ed24c656d81",
+      "title": "Stock Market News, Dec. 1, 2026: Nasdaq Climbs as Markets Continue to Stabilize",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f976b92994c2ba9fad2c01516b4bd&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-01-2026&c=2842421389245351173&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on tech stocks, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:33:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T11:58:37.671198+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
