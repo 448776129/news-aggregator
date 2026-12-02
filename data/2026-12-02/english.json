@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-02T16:28:33.233710+08:00",
-  "count": 4047,
+  "generated_at": "2026-12-02T16:31:33.049512+08:00",
+  "count": 4059,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 29,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 6,
       "error": ""
     },
     {
@@ -38,6 +38,127 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D09B:0",
+      "title": "Safran In Talks To Acquire Night Vision Firm Theon- Bloomberg News",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D09B:0-safran-in-talks-to-acquire-night-vision-firm-theon-bloomberg-news/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T16:30:11+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T16:31:27.914578+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:SAF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:35de588c09e5d:0",
+      "title": "Goobit Group (BTCX) Buys 4 BTC, Holdings Now 12.34 BTC",
+      "url": "https://www.tradingview.com/news/modular_finance:35de588c09e5d:0-goobit-group-btcx-buys-4-btc-holdings-now-12-34-btc/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T16:30:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T16:31:27.914578+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NGM:BTCX",
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:80c9d05d2e407:0",
+      "title": "INVISIO AB (IVSO) CEO to Retire After More Than 20 Years",
+      "url": "https://www.tradingview.com/news/tradingview:80c9d05d2e407:0-invisio-ab-ivso-ceo-to-retire-after-more-than-20-years/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T16:30:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T16:31:27.914578+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:IVSO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:ddca86d90257a:0",
+      "title": "INVISIO announces CEO retirement and commencement of successor search",
+      "url": "https://www.tradingview.com/news/modular_finance:ddca86d90257a:0-invisio-announces-ceo-retirement-and-commencement-of-successor-search/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T16:30:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T16:31:27.914578+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:IVSO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-02:newsml_RSB5786Fa:0",
+      "title": "REG - Cloudbreak Discovery - Telfer Southwest - 14 New Gold/Copper Targets",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-02:newsml_RSB5786Fa:0-reg-cloudbreak-discovery-telfer-southwest-14-new-gold-copper-targets/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T16:30:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T16:31:27.914578+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:CDL"
+        ]
+      }
+    },
     {
       "id": "tradingview:urn:summary_document_slides:quartr.com:4993109:0",
       "title": "HOC: Mara Rosa recovery, brownfield exploration and net cash support disciplined growth",
@@ -59,6 +180,30 @@
         "urgency": 2,
         "symbols": [
           "LSE:HOC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202001271:0",
+      "title": "Berkeley's Guidance Reflects Tough Housing Market — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202001271:0-berkeley-s-guidance-reflects-tough-housing-market-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T16:28:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T16:31:27.914578+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:BKG"
         ]
       }
     },
@@ -29495,6 +29640,25 @@
       "extra": {}
     },
     {
+      "id": "msn:6347d8411aa3ba0d2fb30bdb14362a62e7a4f60d",
+      "title": "Stock Market LIVE Updates, Sensex Today: Sensex Drops 930 Points As AI Trade Rebounds, Asia ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fd760c5a045faae84db86f8aeb5da&url=https%3a%2f%2fwww.ndtv.com%2fbusiness-news%2fstock-market-sensex-share-market-nifty-live-updates-today-2-december-rbi-mpc-oil-price-12404698&c=12392331297301117089&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Indian equity benchmarks opened in the red on Wednesday. At the open, Sensex fell 500 points while Nifty was down 120. The rupee opened 18 paise weaker at 92.68, compared to Tuesday's close of 92.50 a ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T08:18:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T16:31:29.711112+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tmx_newsfile:662b5512e094b:0",
       "title": "Hemisphere Energy Grants Incentive Restricted Share Units and Stock Options",
       "url": "https://www.newsfilecorp.com/release/326803/Hemisphere-Energy-Grants-Incentive-Restricted-Share-Units-and-Stock-Options",
@@ -32072,6 +32236,25 @@
       "published_at": "2026-12-02T07:39:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T16:19:39.474916+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:26ab2d91cafc5a5eaf801c98f375c540891f5c73",
+      "title": "Stock Market Live Updates: Sensex tanks over 950 pts, Nifty below 25,650; all sectors in red",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fd760c5a045faae84db86f8aeb5da&url=https%3a%2f%2feconomictimes.indiatimes.com%2fmarkets%2fstocks%2flive-blog%2fbse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-lenskart-share-price-02-december-2026%2fliveblog%2f136354615.cms&c=2069861094431548498&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "GIFT Nifty trades lower on the NSE IX, signalling a weak start for Dalal Street on Wednesday as benchmark indices brace for a negative opening.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T07:39:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T16:31:29.711112+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
@@ -63505,6 +63688,25 @@
       "extra": {}
     },
     {
+      "id": "msn:68bc5512149a7eacbb858fcc416f1afe006b91a4",
+      "title": "Box, Inc. (BOX) Q3 2027 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fd7602b4949c9af0b6d37fc820f2d&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4973755-box-inc-box-q3-2027-earnings-call-transcript&c=5749472685609868605&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Good afternoon, and welcome to Box's Third Quarter Fiscal 2027 Earnings Conference Call. I'm Cynthia Hiponia, Vice President, Investor Relations. On the call today, we have Aaron Levie, Box Co-Founder ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T02:41:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T16:31:29.711112+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47C18G:0",
       "title": "Audax Private Credit Fund Issues Tender Offer For Up To 1.23 Mln Shares - SEC Filing",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47C18G:0-audax-private-credit-fund-issues-tender-offer-for-up-to-1-23-mln-shares-sec-filing/",
@@ -73228,6 +73430,25 @@
       "published_at": "2026-12-02T01:39:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T16:28:29.319902+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:bb3cb6af6f73b3551d52b830009abee3c3d78666",
+      "title": "Stock market today: Legendary investor Warren Buffett dies at age 96",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fd760c5a045faae84db86f8aeb5da&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2flive%2fstock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html&c=16513135840505871046&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "US stocks rose on Tuesday as Nvidia CEO Jensen Huang faced questioning by lawmakers and the AI trade steadied, offsetting pressure from rising oil prices and Treasury yields.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T01:39:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T16:31:29.711112+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
@@ -85886,6 +86107,25 @@
       "extra": {}
     },
     {
+      "id": "msn:cefb48ab3f386189a747b13cf21099a804f1c109",
+      "title": "Stock Market News, Dec. 1, 2026: Nasdaq Climbs as Markets Continue to Stabilize",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fd760c5a045faae84db86f8aeb5da&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-01-2026&c=2842421389245351173&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on tech stocks, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:33:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T16:31:29.711112+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:4973553:0",
       "title": "PRMB: Service recovery sets the stage for retail expansion and expected 2027 profit growth",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4973553:0-prmb-service-recovery-sets-the-stage-for-retail-expansion-and-expected-2027-profit-growth/",
@@ -92873,6 +93113,25 @@
       "published_at": "2026-12-02T00:00:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T16:28:29.319902+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e076b7d19a7d27d082b2a3742151bdad26ea5d55",
+      "title": "Stock Market Crash: लो फिर क्रैश हो गया शेयर ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fd760c5a045faae84db86f8aeb5da&url=https%3a%2f%2fwww.aajtak.in%2fbusiness%2fnews%2fstory%2fstock-market-crash-sensex-nifty-big-fall-after-gift-nifty-red-signal-titan-to-tcs-biggest-loser-tutc-dskc-2712047-2026-12-02&c=8600666271615713473&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Stock Market Crash: शेयर बाजार में बुधवार को ओपनिंग के साथ ही कोहराम मचा हुआ नजर आया. सेंसेक्स-निफ्टी धड़ाम हो गए और कुछ देर के कारोबार में ही निवेशकों को करीब 4 लाख करोड़ रुपये से ज्यादा का नुकसान हो ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:00:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T16:31:29.711112+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
