@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-02T14:52:33.207871+08:00",
-  "count": 3368,
+  "generated_at": "2026-12-02T14:55:33.475119+08:00",
+  "count": 3378,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 5,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47C0KF:0",
+      "title": "Chalet Hotels plans 50% boost to workforce by 2030 in India expansion, CEO says",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47C0KF:0-chalet-hotels-plans-50-boost-to-workforce-by-2030-in-india-expansion-ceo-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:54:18+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:55:28.850263+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:CHALET"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47D0G2:0",
+      "title": "Farmacosmo Signs Deal To Sell Remaining 12% Stake In Baubau For €0.3 Mln",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47D0G2:0-farmacosmo-signs-deal-to-sell-remaining-12-stake-in-baubau-for-0-3-mln/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:53:37+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:55:28.850263+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MIL:COSMO"
+        ]
+      }
+    },
     {
       "id": "tradingview:stocktwits:705216d69094b:0",
       "title": "LMT Stock In Focus: Lockheed Martin CEO Says US Defense Needs A Tech Makeover, And Nvidia Is Already In The Picture",
@@ -61,6 +109,25 @@
           "NYSE:LMT"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://stocktwits.com/news-articles/markets/equity/lmt-stock-lockheed-martin-ceo-us-defense-tech-makeover-nvidia-microsoft/cN5TJB7R9Yt?.tsrc=rss",
+      "title": "LMT Stock In Focus: Lockheed Martin CEO Says US Defense Needs A Tech Makeover, And Nvidia Is Already In The Picture",
+      "url": "https://stocktwits.com/news-articles/markets/equity/lmt-stock-lockheed-martin-ceo-us-defense-tech-makeover-nvidia-microsoft/cN5TJB7R9Yt?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Jim Taiclet wants deeper tech partnerships to modernize defense, citing rising geopolitical risks.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:51:22+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:55:28.798072+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261202000425_20261202000698:0",
@@ -789,6 +856,28 @@
       }
     },
     {
+      "id": "tradingview:DJN_DN20261202000664:0",
+      "title": "Anticipated Fed Rate Hike in December Unlikely to Move Treasurys — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202000664:0-anticipated-fed-rate-hike-in-december-unlikely-to-move-treasurys-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:36:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:55:28.850263+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
       "id": "tradingview:dpa_afx:b583d5388189e:0",
       "title": "Blackstone Reportedly Plans $720 Mln CMBS For Amazon-Leased Data Center",
       "url": "https://www.tradingview.com/news/dpa_afx:b583d5388189e:0-blackstone-reportedly-plans-720-mln-cmbs-for-amazon-leased-data-center/",
@@ -1214,6 +1303,30 @@
         "urgency": 2,
         "symbols": [
           "OMXSTO:NOSA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47B0UZ:0",
+      "title": "Zara owner Inditex reports strong start to peak season trading",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47B0UZ:0-zara-owner-inditex-reports-strong-start-to-peak-season-trading/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T14:32:04+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:55:28.850263+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:ITX"
         ]
       }
     },
@@ -22651,6 +22764,25 @@
       "extra": {}
     },
     {
+      "id": "msn:94f0f9d4e8bcc27d9512a064114edef0799a0c8f",
+      "title": "Stock Market Live Updates: Sensex tanks 1,150 pts, Nifty below 25,600; all sectors in red",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fc0e1bddf45abb8329c8bdf9572a6&url=https%3a%2f%2feconomictimes.indiatimes.com%2fmarkets%2fstocks%2flive-blog%2fbse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-steel-lenskart-share-price-02-december-2026%2fliveblog%2f136354615.cms&c=2069861094431548498&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "GIFT Nifty trades lower on the NSE IX, signalling a weak start for Dalal Street on Wednesday as benchmark indices brace for a negative opening.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T06:43:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:55:30.950500+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:4978539:0",
       "title": "TMDX: 2027 growth catalysts span heart, lung, kidney and Europe, with long-term margins targeted near 30%",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4978539:0-tmdx-2027-growth-catalysts-span-heart-lung-kidney-and-europe-with-long-term-margins-targeted-near-30/",
@@ -40663,6 +40795,25 @@
       "extra": {}
     },
     {
+      "id": "msn:866b78652c207cf58a1c1318ff2904297070fc19",
+      "title": "Okta: The Quarter Wasn't The Problem (Earnings Review)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fc0e1a54a43a1916b9d861875a1c5&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4973795-okta-stock-quarter-wasnt-problem-earnings-review&c=16750109052887792350&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Okta has seen explosive revenue growth after the pandemic, but the growth rate is slowing down. In FY23, the company grew 42.9%, then it grew 21.8%, 15.3%, and 11.8%. For Q3, the company expected ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T04:37:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:55:30.950500+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:globenewswire:5f92c7945094b:0",
       "title": "Saia Earns Platinum Honor in Inaugural 2026 Fleet Safety Awards",
       "url": "https://www.globenewswire.com/news-release/2026/12/01/3413404/0/en/saia-earns-platinum-honor-in-inaugural-2026-fleet-safety-awards.html",
@@ -54731,6 +54882,25 @@
       "extra": {}
     },
     {
+      "id": "msn:bf69d4faf80ba7bfe647070188f6f5807d4b7b13",
+      "title": "Credo Technology Group Holding Ltd (CRDO) Q2 2027 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fc0e1a54a43a1916b9d861875a1c5&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4973784-credo-technology-group-holding-ltd-crdo-q2-2027-earnings-call-transcript&c=7350698388556149915&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Thanks, Dan, and thank you to everyone joining us today for Credo's fiscal '27 Second Quarter Earnings Call. Q2 was another excellent quarter for Credo. Revenue reached a record of approximately $540 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T02:01:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:55:30.950500+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:b40049867094b:0",
       "title": "iShares iBonds Dec 2054 Term Treasury ETF declares monthly distribution of $0.0904",
       "url": "https://seekingalpha.com/news/4678226-ishares-ibonds-dec-2054-term-treasury-etf-declares-monthly-distribution-of-00904?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -58767,6 +58937,25 @@
       "published_at": "2026-12-02T01:39:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T14:49:27.142659+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:12431e13142c0c9419fb4e6197b63885750e3402",
+      "title": "Stock market today: Legendary investor Warren Buffett dies at age 96",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fc0e1bddf45abb8329c8bdf9572a6&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2flive%2fstock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html&c=16513135840505871046&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "US stocks rose on Tuesday as Nvidia CEO Jensen Huang faced questioning by lawmakers and the AI trade steadied, offsetting pressure from rising oil prices and Treasury yields.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T01:39:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:55:30.950500+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
@@ -70678,6 +70867,25 @@
       "published_at": "2026-12-02T00:33:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T14:52:31.294875+08:00",
+      "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:0109cd3da4689c72242cbc2a9748e2dff489ad61",
+      "title": "Stock Market News, Dec. 1, 2026: Nasdaq Climbs as Markets Continue to Stabilize",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0fc0e1bddf45abb8329c8bdf9572a6&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-01-2026&c=2842421389245351173&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on tech stocks, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:33:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-02T14:55:30.950500+08:00",
       "crawl_date": "2026-12-02",
       "lang": "en",
       "category": "english",
