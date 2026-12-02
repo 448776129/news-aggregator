@@ -3,13 +3,13 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-02T23:58:38.593098+08:00",
-  "count": 8097,
+  "generated_at": "2026-12-03T00:01:40.504259+08:00",
+  "count": 8118,
   "sources": [
     {
       "name": "alpaca",
       "status": "ok",
-      "count": 50,
+      "count": 0,
       "error": ""
     },
     {
@@ -21,13 +21,13 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 9,
+      "count": 10,
       "error": ""
     },
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 50,
+      "count": 41,
       "error": ""
     },
     {
@@ -38,6 +38,153 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47D0LY:0",
+      "title": "London cocoa climbs to one-month high, while sugar edges up",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D0LY:0-london-cocoa-climbs-to-one-month-high-while-sugar-edges-up/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T23:59:05+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:33.620524+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEEUR:C2!",
+          "ICEUS:CC1!",
+          "ICEUS:SB1!",
+          "ICEUS:SF1!",
+          "ICEUS:KC1!",
+          "ICEEUR:RC2!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202005158_20261202005170:0",
+      "title": "Merck KGaA Sees EPS Pre Accretion and About EUR 140 M in Annual Cost Synergies by Yr Three After Closing",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202005158_20261202005170:0-merck-kgaa-sees-eps-pre-accretion-and-about-eur-140-m-in-annual-cost-synergies-by-yr-three-after-closing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T23:59:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:33.620524+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:MRK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:ac4e4f2d752f6:0",
+      "title": "JP Morgan maintains GPGI at Neutral, raises price target to $18 from $15",
+      "url": "https://www.tradingview.com/news/tradingview:ac4e4f2d752f6:0-jp-morgan-maintains-gpgi-at-neutral-raises-price-target-to-18-from-15/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T23:58:59+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:33.620524+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:GPGI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47D1CG:0",
+      "title": "India markets regulator warns investors on foreign securities risks",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47D1CG:0-india-markets-regulator-warns-investors-on-foreign-securities-risks/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T23:58:03+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:33.620524+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202005158_20261202005166:0",
+      "title": "Merck KGaA Sees Deal Immediately Accretive to Sales Growth and EBITDA Pre Margin",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202005158_20261202005166:0-merck-kgaa-sees-deal-immediately-accretive-to-sales-growth-and-ebitda-pre-margin/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T23:58:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:33.620524+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:MRK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202005165:0",
+      "title": "U.S. Crude Oil Stockpiles Extend Build to Four Weeks",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202005165:0-u-s-crude-oil-stockpiles-extend-build-to-four-weeks/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T23:58:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:33.620524+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:tradingview:b9818f222c1da:0",
       "title": "JP Morgan maintains GitLab at Neutral, raises price target to $59 from $52",
@@ -921,6 +1068,25 @@
       }
     },
     {
+      "id": "yahoo:https://www.tikr.com/blog/intel-sinks-5-as-chip-stocks-retreat-on-nvidias-china-probe-headlines?ref=yahoofinance&tlnk=yf-261202-rf5gm5cv&.tsrc=rss",
+      "title": "Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines",
+      "url": "https://www.tikr.com/blog/intel-sinks-5-as-chip-stocks-retreat-on-nvidias-china-probe-headlines?ref=yahoofinance&tlnk=yf-261202-rf5gm5cv&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysIntel fell 5% as chip stocks retreated on reports that prosecutors subpoenaed Nvidia in China export-control probes. Intel’s own news is a shortage: demand for its server chips will outrun supply even after it more than doubles capacity in 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T23:48:58+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:33.471816+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:4999113:0",
       "title": "PACB: A 2027 high-throughput launch aims to bring long reads into broader clinical use",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4999113:0-pacb-a-2027-high-throughput-launch-aims-to-bring-long-reads-into-broader-clinical-use/",
@@ -1553,6 +1719,30 @@
         "symbols": [
           "NASDAQ:QNT"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8841546",
+      "title": "Warren Buffett’s wisdom will long outlive him: ‘You’ll always get back more than you give away’",
+      "url": "https://www.cnbc.com/make-it/2026/12/02/warren-buffett-best-lessons-advice-wisdom.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Berkshire Hathaway is in itself an extraordinary legacy to leave behind, but Buffett also shared business and life lessons, like invest in yourself.",
+      "content": "Berkshire Hathaway is in itself an extraordinary legacy to leave behind, but Buffett also shared business and life lessons, like invest in yourself.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T23:44:05+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:34.994239+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108562446-1796220212664-gettyimages-2282445204-2282445204.jpeg?v=1796220293&w=1920&h=1080"
       }
     },
     {
@@ -10575,6 +10765,25 @@
       "extra": {}
     },
     {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/investors-buy-arm-ai-growth-144800263.html?.tsrc=rss",
+      "title": "Should Investors Buy ARM as AI Growth Collides With a Rich Valuation?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/investors-buy-arm-ai-growth-144800263.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Arm's accelerating cloud AI adoption and licensing growth fuel its expansion, but premium valuation and lower silicon margins raise hurdles for new investors.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T22:48:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:33.471816+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47D1BM:0",
       "title": "India's central bank proposes raising wilful defaulter reporting threshold",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47D1BM:0-india-s-central-bank-proposes-raising-wilful-defaulter-reporting-threshold/",
@@ -10755,6 +10964,30 @@
         "symbols": [
           "NSE:ANSALAPI"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8841446",
+      "title": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNDdOTm9uWFpiSS1hMjlhRW52LXZiLTB2SUZrcFByaks3SFNtcFNRdDZJb1RDWVJIWldCSFlQdUlnN1FEVjFDVWRkdV9wVUM3VVRyR2tPaDBlMkc1V3pkVWN0WFctQ2NYV3hYNDNURklzOTQ0RWFwSkE2TDhIUDhUQlJJTU1BT0xhUGxzdDR3dkxPN3ZETHE2b0dJZnZUQlczLWxEcWVuZ2tlQXRyYi1aUkNfbVI0MGszclE?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions Reuters",
+      "content": "EXCLUSIVE: US Treasury moves to block UAE branches of Pakistan's United Bank Limited over Iran transactions Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T22:45:38+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:34.994239+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -74439,6 +74672,25 @@
       "extra": {}
     },
     {
+      "id": "msn:45dada7e6d4abe743bccf598c7183a5af2a8e026",
+      "title": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1040dd87904ffabee2746703e02af4&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-02-2026&c=633365951582578259&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on stocks, bonds and markets, including the Dow Jones Industrial Average, S&P 500 and Nasdaq Composite ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T15:29:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:35.616005+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUC2K0V9R:0",
       "title": "ZIGUP Remains Confident In Achieving Medium-Term Guidance",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC2K0V9R:0-zigup-remains-confident-in-achieving-medium-term-guidance/",
@@ -75828,6 +76080,25 @@
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T23:58:33.417033+08:00",
       "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:a233a4455e7190a7b9593a63414cb114e25dc1da",
+      "title": "HORNBACH Holding KGaA (XTRA:HBH) Stock Looks Pricey As Earnings Face A Tough Test",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1040def8b841658681cdaa38779fa9&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fhornbach-holding-kgaa-xtra-hbh-151616960.html&c=10982411815442827937&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "HORNBACH Holding KGaA has given investors a mixed ride recently, with a solid multi year gain sitting alongside some short term softness. That combination puts a spotlight on whether the current share ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T15:16:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:35.616005+08:00",
+      "crawl_date": "2026-12-03",
       "lang": "en",
       "category": "english",
       "extra": {}
@@ -85980,6 +86251,25 @@
       "extra": {}
     },
     {
+      "id": "msn:baa91bc425fcd029713bfedaeb8a5e23014cf853",
+      "title": "Stock market today: Nasdaq, S&P 500 slip in early trading as AI rally takes a breather; Dow ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1040dd87904ffabee2746703e02af4&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fstock-market-today-futures-point-to-mixed-open-for-major-indexes-as-ai-rally-takes-a-breather-dow-poised-for-7th-straight-day-of-gains%2far-AA2iIm0w&c=8434652573026347717&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Futures tied to major indexes are mixed Wednesday morning after several days of big gains for AI stocks. Tech-heavy Nasdaq 100 futures were down 0.7% recently, while futures tied to the benchmark S&P ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T13:25:28+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:35.616005+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47D05L:0",
       "title": "Japan bond yields jump as Fed hike expectations, oil prices rise",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D05L:0-japan-bond-yields-jump-as-fed-hike-expectations-oil-prices-rise/",
@@ -92073,6 +92363,25 @@
       "extra": {}
     },
     {
+      "id": "msn:d4f3a0c466bcf1b99296af6d710cfdb531408f83",
+      "title": "Signet (SIG) Q3 Earnings Top Estimates",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1040def8b841658681cdaa38779fa9&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fsignet-sig-q3-earnings-top-120003541.html&c=8525056436163057840&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Signet (SIG) delivered earnings and revenue surprises of +57.14% and -4.34%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T12:00:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:35.616005+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:globenewswire:4f2633fc8094b:0",
       "title": "Galantas Gold Announces Graduation to the OTCQB Venture Market and Change of Auditor",
       "url": "https://www.globenewswire.com/news-release/2026/12/02/3413626/0/en/galantas-gold-announces-graduation-to-the-otcqb-venture-market-and-change-of-auditor.html",
@@ -95463,6 +95772,30 @@
       }
     },
     {
+      "id": "finnhub:8841447",
+      "title": "Stocks mixed as dollar holds gains on hawkish Fed bets - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbHdBNXBMNnlvcl9RYTJlQVpnZ3c5QjVDb3dySU9Jb0tUNU1HbnlFbmRmTDRtcnZsdzRUU200Uzl3c0FvRVgyUUNTdlFYMEpCUnpKZGk1TkR3UVF6VHRDOU9tcFhCNEM5QkYzU1NneVYtVUNhcV92RGV5WERTQy1WYmxsNA?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Stocks mixed as dollar holds gains on hawkish Fed bets Reuters",
+      "content": "Stocks mixed as dollar holds gains on hawkish Fed bets Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T10:53:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:34.994239+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:stocktwits:f50f71350094b:0",
       "title": "MDB Stock Drops Despite Q3 Beat: Retail Buys The Dip As MongoDB CEO Lists 3 Growth Priorities",
       "url": "https://stocktwits.com/news-articles/markets/equity/mdb-stock-drops-despite-q3-beat-retail-buys-the-dip-as-mongo-db-ceo-lists-3-growth-priorities/cN5TcwtR9YW",
@@ -97512,6 +97845,25 @@
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T23:58:33.417033+08:00",
       "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:469d53182d001332b8b2beef38843250a59dd820",
+      "title": "Marvell stock falls after earnings as details of $115 billion Lumentum bet emerge",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1040def8b841658681cdaa38779fa9&url=https%3a%2f%2fwww.msn.com%2fzh-hk%2fmoney%2f%25E4%25B8%2580%25E8%2588%25AC%2fmarvell-stock-falls-after-earnings-as-details-of-115-billion-lumentum-bet-emerge%2far-AA2iCud0&c=5482491518539856213&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Marvell reports 52% year-over-year revenue growth, but its deal to acquire Lumentum continues to take center stage.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T10:45:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:35.616005+08:00",
+      "crawl_date": "2026-12-03",
       "lang": "en",
       "category": "english",
       "extra": {}
@@ -108979,6 +109331,44 @@
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T23:58:33.417033+08:00",
       "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:797d50806205c6adb904e057a96f78bd7a07d6cb",
+      "title": "Stock Market Today: Nasdaq, S&P 500 fall as tech rally falters and Nvidia shares slip; Dow ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1040dd87904ffabee2746703e02af4&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-s-p-500-nasdaq-winning-streak-tech-rally-bond-yields-marvell-results&c=13615959951131967453&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow all the latest U.S. market action for Wednesday here as tech tech rally appears to waver.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T08:50:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:35.616005+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:faa4db48a6da6c24275dd4e80c2c72e4e8e41b31",
+      "title": "GitLab surges after earnings, and other early market movers",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1040def8b841658681cdaa38779fa9&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-s-p-500-nasdaq-winning-streak-tech-rally-bond-yields-marvell-results%2fcard%2fgitlab-surges-after-earnings-and-other-early-market-movers-iIiiBXGN4DRO4oT5lZay&c=7702057580732936752&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Here are some of the stocks making notable moves in Wednesday's premarket action: GitLab shares are surging 27% after the coding platform company beat earnings and revenue expectations and [raised its ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T08:50:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:35.616005+08:00",
+      "crawl_date": "2026-12-03",
       "lang": "en",
       "category": "english",
       "extra": {}
@@ -153178,6 +153568,25 @@
       "extra": {}
     },
     {
+      "id": "msn:33277f6141fdea127b91fc55fe7d5ff4055bd2b7",
+      "title": "Credo Technology Group Holding Ltd (CRDO) Q2 2027 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1040def8b841658681cdaa38779fa9&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4973784-credo-technology-group-holding-ltd-crdo-q2-2027-earnings-call-transcript&c=7350698388556149915&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Thanks, Dan, and thank you to everyone joining us today for Credo's fiscal '27 Second Quarter Earnings Call. Q2 was another excellent quarter for Credo. Revenue reached a record of approximately $540 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T02:01:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:35.616005+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:b40049867094b:0",
       "title": "iShares iBonds Dec 2054 Term Treasury ETF declares monthly distribution of $0.0904",
       "url": "https://seekingalpha.com/news/4678226-ishares-ibonds-dec-2054-term-treasury-etf-declares-monthly-distribution-of-00904?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -159989,6 +160398,25 @@
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T23:58:33.417033+08:00",
       "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d61ee40b02dc85b9229709d4ca178cfc38b49301",
+      "title": "Stock market today: Legendary investor Warren Buffett dies at age 96",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1040dd87904ffabee2746703e02af4&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2flive%2fstock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html&c=16513135840505871046&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "US stocks rose on Tuesday as Nvidia CEO Jensen Huang faced questioning by lawmakers and the AI trade steadied, offsetting pressure from rising oil prices and Treasury yields.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T01:39:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:35.616005+08:00",
+      "crawl_date": "2026-12-03",
       "lang": "en",
       "category": "english",
       "extra": {}
@@ -176555,6 +176983,25 @@
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-02T23:58:33.417033+08:00",
       "crawl_date": "2026-12-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:3567ac87ebb76e17a1ba85bad121c0ec9fe27c5b",
+      "title": "Stock Market News, Dec. 1, 2026: Nasdaq Climbs as Markets Continue to Stabilize",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1040dd87904ffabee2746703e02af4&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-01-2026&c=2842421389245351173&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on tech stocks, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:33:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:01:35.616005+08:00",
+      "crawl_date": "2026-12-03",
       "lang": "en",
       "category": "english",
       "extra": {}
