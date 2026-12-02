@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-03T00:01:40.504259+08:00",
-  "count": 8118,
+  "generated_at": "2026-12-03T00:04:40.693302+08:00",
+  "count": 8133,
   "sources": [
     {
       "name": "alpaca",
@@ -21,23 +21,47 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 10,
+      "count": 9,
       "error": ""
     },
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 41,
+      "count": 20,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 50,
+      "count": 49,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:c9a3a8de1094b:0",
+      "title": "AeroVironment wins Air Force space research contract with $100M ceiling",
+      "url": "https://seekingalpha.com/news/4678762-aerovironment-wins-air-force-space-research-contract-with-100m-ceiling?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T23:59:25+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AVAV"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47D0LY:0",
       "title": "London cocoa climbs to one-month high, while sugar edges up",
@@ -112,6 +136,30 @@
         "urgency": 2,
         "symbols": [
           "NYSE:GPGI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:newsbtc:ddfe6dd7a094b:0",
+      "title": "Bitcoin Price Faces a 5% Treasury Yield Problem Ahead of the Fed",
+      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-price-treasury-yields-fed-jobs-report/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T23:58:35+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
         ]
       }
     },
@@ -280,6 +328,56 @@
       }
     },
     {
+      "id": "tradingview:tradingview:abb6055ee6fd5:0",
+      "title": "Merck KGaA, Darmstadt, Germany Completes $11.3B Bio-Techne Acquisition",
+      "url": "https://www.tradingview.com/news/tradingview:abb6055ee6fd5:0-merck-kgaa-darmstadt-germany-completes-11-3b-bio-techne-acquisition/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T23:57:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:MRK",
+          "NASDAQ:TECH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:876850224094b:0",
+      "title": "Merck KGaA, Darmstadt, Germany, Completes US$ 11.3 Billion Acquisition of Bio-Techne",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3414173/0/en/merck-kgaa-darmstadt-germany-completes-us-11-3-billion-acquisition-of-bio-techne.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T23:57:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:MRK",
+          "NASDAQ:TECH"
+        ]
+      }
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:4999292:0",
       "title": "SIG: Earnings more than doubled as value-led online and holiday execution offset bridal softness",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4999292:0-sig-earnings-more-than-doubled-as-value-led-online-and-holiday-execution-offset-bridal-softness/",
@@ -373,6 +471,54 @@
         "symbols": [
           "NASDAQ:ILMN",
           "NYSE:LLY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:807ccc49bfa5a:0",
+      "title": "Knightscope (KSCP) Targets Quarterly Operating Cash Use Below $5M",
+      "url": "https://www.tradingview.com/news/tradingview:807ccc49bfa5a:0-knightscope-kscp-targets-quarterly-operating-cash-use-below-5m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T23:56:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:KSCP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:eff1ebaea094b:0",
+      "title": "Knightscope to Cut Operating Cash Costs by Approximately $24 Million Annually",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3414172/0/en/knightscope-to-cut-operating-cash-costs-by-approximately-24-million-annually.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T23:56:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:KSCP"
         ]
       }
     },
@@ -74691,6 +74837,25 @@
       "extra": {}
     },
     {
+      "id": "msn:3754ea1e38d9bc785ae89601b5272181741207a0",
+      "title": "Stock Market Today: Tech Rebound Stalls After Jensen Huang's Testimony",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b104192713b4f019086f2de61d7182a&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-02-2026&c=633365951582578259&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on stocks, bonds and markets, including the Dow Jones Industrial Average, S&P 500 and Nasdaq Composite ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T15:29:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:04:37.045100+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUC2K0V9R:0",
       "title": "ZIGUP Remains Confident In Achieving Medium-Term Guidance",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC2K0V9R:0-zigup-remains-confident-in-achieving-medium-term-guidance/",
@@ -76098,6 +76263,25 @@
       "published_at": "2026-12-02T15:16:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-03T00:01:35.616005+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e9ccce685a18f5a98ffd5183a0f8eda64b6faa29",
+      "title": "HORNBACH Holding KGaA (XTRA:HBH) Stock Looks Pricey As Earnings Face A Tough Test",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b104193ef0c42d0a75936e7234e0a81&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fhornbach-holding-kgaa-xtra-hbh-151616960.html&c=10982411815442827937&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "HORNBACH Holding KGaA has given investors a mixed ride recently, with a solid multi year gain sitting alongside some short term softness. That combination puts a spotlight on whether the current share ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T15:16:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:04:37.045100+08:00",
       "crawl_date": "2026-12-03",
       "lang": "en",
       "category": "english",
@@ -86270,6 +86454,25 @@
       "extra": {}
     },
     {
+      "id": "msn:a74c7d90713558d23530d8b7457b324137a42800",
+      "title": "Stock market today: Nasdaq, S&P 500 slip in early trading as AI rally takes a breather; Dow ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b104192713b4f019086f2de61d7182a&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fstock-market-today-futures-point-to-mixed-open-for-major-indexes-as-ai-rally-takes-a-breather-dow-poised-for-7th-straight-day-of-gains%2far-AA2iIm0w&c=8434652573026347717&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Futures tied to major indexes are mixed Wednesday morning after several days of big gains for AI stocks. Tech-heavy Nasdaq 100 futures were down 0.7% recently, while futures tied to the benchmark S&P ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T13:25:28+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:04:37.045100+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47D05L:0",
       "title": "Japan bond yields jump as Fed hike expectations, oil prices rise",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D05L:0-japan-bond-yields-jump-as-fed-hike-expectations-oil-prices-rise/",
@@ -92382,6 +92585,25 @@
       "extra": {}
     },
     {
+      "id": "msn:a4f169463305ff9459fabbc8506bc59c7fca4700",
+      "title": "Signet (SIG) Q3 Earnings Top Estimates",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b104193ef0c42d0a75936e7234e0a81&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fsignet-sig-q3-earnings-top-120003541.html&c=8525056436163057840&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Signet (SIG) delivered earnings and revenue surprises of +57.14% and -4.34%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T12:00:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:04:37.045100+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:globenewswire:4f2633fc8094b:0",
       "title": "Galantas Gold Announces Graduation to the OTCQB Venture Market and Change of Auditor",
       "url": "https://www.globenewswire.com/news-release/2026/12/02/3413626/0/en/galantas-gold-announces-graduation-to-the-otcqb-venture-market-and-change-of-auditor.html",
@@ -97863,6 +98085,25 @@
       "published_at": "2026-12-02T10:45:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-03T00:01:35.616005+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e0b2d27c0ad8bec88edb7605aad2b7a99e5eb189",
+      "title": "Marvell stock falls after earnings as details of $115 billion Lumentum bet emerge",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b104193ef0c42d0a75936e7234e0a81&url=https%3a%2f%2fwww.msn.com%2fzh-hk%2fmoney%2f%25E4%25B8%2580%25E8%2588%25AC%2fmarvell-stock-falls-after-earnings-as-details-of-115-billion-lumentum-bet-emerge%2far-AA2iCud0&c=5482491518539856213&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Marvell reports 52% year-over-year revenue growth, but its deal to acquire Lumentum continues to take center stage.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T10:45:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:04:37.045100+08:00",
       "crawl_date": "2026-12-03",
       "lang": "en",
       "category": "english",
@@ -109368,6 +109609,25 @@
       "published_at": "2026-12-02T08:50:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-03T00:01:35.616005+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:16f558676151d80ea0fa0ae3b30da0bfa9c2e6cd",
+      "title": "GitLab surges after earnings, and other early market movers",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b104193ef0c42d0a75936e7234e0a81&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-s-p-500-nasdaq-winning-streak-tech-rally-bond-yields-marvell-results%2fcard%2fgitlab-surges-after-earnings-and-other-early-market-movers-iIiiBXGN4DRO4oT5lZay&c=7702057580732936752&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Here are some of the stocks making notable moves in Wednesday's premarket action: GitLab shares are surging 27% after the coding platform company beat earnings and revenue expectations and [raised its ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T08:50:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:04:37.045100+08:00",
       "crawl_date": "2026-12-03",
       "lang": "en",
       "category": "english",
@@ -153587,6 +153847,25 @@
       "extra": {}
     },
     {
+      "id": "msn:fdaa1c04779ee9807fc6f43fe95b4a26fee45dca",
+      "title": "Credo Technology Group Holding Ltd (CRDO) Q2 2027 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b104193ef0c42d0a75936e7234e0a81&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4973784-credo-technology-group-holding-ltd-crdo-q2-2027-earnings-call-transcript&c=7350698388556149915&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Thanks, Dan, and thank you to everyone joining us today for Credo's fiscal '27 Second Quarter Earnings Call. Q2 was another excellent quarter for Credo. Revenue reached a record of approximately $540 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T02:01:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:04:37.045100+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:b40049867094b:0",
       "title": "iShares iBonds Dec 2054 Term Treasury ETF declares monthly distribution of $0.0904",
       "url": "https://seekingalpha.com/news/4678226-ishares-ibonds-dec-2054-term-treasury-etf-declares-monthly-distribution-of-00904?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -160416,6 +160695,25 @@
       "published_at": "2026-12-02T01:39:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-03T00:01:35.616005+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:1de0997c051c722ea121ecb2b2f69c138a8e6a31",
+      "title": "Stock market today: Legendary investor Warren Buffett dies at age 96",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b104192713b4f019086f2de61d7182a&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2flive%2fstock-market-today-dow-sp-500-nasdaq-rise-as-ai-trade-rebounds-jensen-huang-testifies-in-dc-194654792.html&c=16513135840505871046&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "US stocks rose on Tuesday as Nvidia CEO Jensen Huang faced questioning by lawmakers and the AI trade steadied, offsetting pressure from rising oil prices and Treasury yields.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T01:39:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:04:37.045100+08:00",
       "crawl_date": "2026-12-03",
       "lang": "en",
       "category": "english",
@@ -177001,6 +177299,25 @@
       "published_at": "2026-12-02T00:33:00+08:00",
       "published_date": "2026-12-02",
       "fetched_at": "2026-12-03T00:01:35.616005+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:23b7c87134f9cb5b4dcc65be8f6626e27d8593c7",
+      "title": "Stock Market News, Dec. 1, 2026: Nasdaq Climbs as Markets Continue to Stabilize",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b104192713b4f019086f2de61d7182a&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-01-2026&c=2842421389245351173&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on tech stocks, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-02T00:33:00+08:00",
+      "published_date": "2026-12-02",
+      "fetched_at": "2026-12-03T00:04:37.045100+08:00",
       "crawl_date": "2026-12-03",
       "lang": "en",
       "category": "english",

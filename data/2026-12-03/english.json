@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-03T00:01:40.741686+08:00",
-  "count": 9,
+  "generated_at": "2026-12-03T00:04:40.952985+08:00",
+  "count": 31,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,373 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 9,
+      "count": 30,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47D1A7:0",
+      "title": "Biggest recalls by global automakers",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47D1A7:0-biggest-recalls-by-global-automakers/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:03:30+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA",
+          "HKEX:1810",
+          "NYSE:F",
+          "NASDAQ:GM",
+          "TSE:7203",
+          "TSE:7267"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47D1AC:0",
+      "title": "Chinese firm AZSPACE launches commercial space-station prototype",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47D1AC:0-chinese-firm-azspace-launches-commercial-space-station-prototype/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:03:10+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47D0Z9:0",
+      "title": "A tale of two sectors: ADP, mortgage demand",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D0Z9:0-a-tale-of-two-sectors-adp-mortgage-demand/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:03:09+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ADP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:32de1319257a1:0",
+      "title": "AES Announced Transfer or Voluntary Withdrawal of Listing",
+      "url": "https://www.tradingview.com/news/tradingview:32de1319257a1:0-aes-announced-transfer-or-voluntary-withdrawal-of-listing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:03:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:d607f6daa529a:0",
+      "title": "AES names Ricardo Falú CEO; Andrés Gluski departs CEO role",
+      "url": "https://www.tradingview.com/news/tradingview:d607f6daa529a:0-aes-names-ricardo-fal-ceo-andr-s-gluski-departs-ceo-role/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:03:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:e1c87848added:0",
+      "title": "JP Morgan maintains KE Holdings at Overweight, raises price target to $26 from $25",
+      "url": "https://www.tradingview.com/news/tradingview:e1c87848added:0-jp-morgan-maintains-ke-holdings-at-overweight-raises-price-target-to-26-from-25/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:02:57+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:2423"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:4999322:0",
+      "title": "SYRE: 2027 readouts will test additive antibody combinations across IBD and HS",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4999322:0-syre-2027-readouts-will-test-additive-antibody-combinations-across-ibd-and-hs/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:02:45+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SYRE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:4999318:0",
+      "title": "ASPE: Phase III dosing is planned for 2027, with H1 2030 readout targeted",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:4999318:0-aspe-phase-iii-dosing-is-planned-for-2027-with-h1-2030-readout-targeted/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:02:09+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ASPE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:c74533bc05dd4:0",
+      "title": "Warren Buffett, a teacher of patience, wisdom and wealth creation",
+      "url": "https://www.tradingview.com/news/moodys:c74533bc05dd4:0-warren-buffett-a-teacher-of-patience-wisdom-and-wealth-creation/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:02:02+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:MOTILALOFS",
+          "NYSE:BRK.A"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202005212:0",
+      "title": "Airbus's Plane Delivery Goal Looks Increasingly Less Plausible — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202005212:0-airbus-s-plane-delivery-goal-looks-increasingly-less-plausible-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:02:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:AIR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202005205:0",
+      "title": "ECB's Lane Says Financial Tightening May Ease Need for Rate Rises — Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202005205:0-ecb-s-lane-says-financial-tightening-may-ease-need-for-rate-rises-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:02:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261202005204:0",
+      "title": "Treasury, Eurozone Bond Yields Rise on Equity Gains, Interest-Rate Hike Prospects — 2nd Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202005204:0-treasury-eurozone-bond-yields-rise-on-equity-gains-interest-rate-hike-prospects-2nd-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:02:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:951ff5a21ea58:0",
+      "title": "Susquehanna maintains NetApp at Neutral, raises price target to $205 from $195",
+      "url": "https://www.tradingview.com/news/tradingview:951ff5a21ea58:0-susquehanna-maintains-netapp-at-neutral-raises-price-target-to-205-from-195/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:01:18+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NTAP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:74a8ff03e094b:0",
+      "title": "Apple Wins Crucial Round in Long-Running Legal Battle",
+      "url": "https://www.gurufocus.com/news/9234911/apple-wins-crucial-round-in-longrunning-legal-battle",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:01:09+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AAPL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:6c3f1a1b9094b:0",
+      "title": "Ironwood rises as Jefferies upgrades to Buy on bowel disease drugs",
+      "url": "https://seekingalpha.com/news/4678729-ironwood-pharma-stock-gains-jefferies-upgrade?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:01:04+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:IRWD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-02:newsml_RSB6730Fa:0",
       "title": "REG - ASOS PLC Goldman Sachs Group. - Holding(s) in Company",
@@ -109,6 +465,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:30edc9d6b53349f17e88fcae9e3d9ff19c05f59b",
+      "title": "Warren Buffett Said Games Are Won on the Playing Field, Not the Scoreboard. The S&P 500 Came Back From All 28 of Its Earlier 10% Drops Since 1974.",
+      "url": "https://www.fool.com/investing/2026/12/02/warren-buffett-said-games-are-won-on-the-playing-field-not-the-scoreboard-the-s-and-p-500-came-back-from-all-28-of-its-earlier-10-drops-since-1974/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Don’t let yourself become so distracted by the size of the sell-off so far that you forget you’re ultimately positioning your portfolio for its inevitable end.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:00:01+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:35.033880+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:modular_finance:e5f94c0a9d9b2:0",
@@ -250,6 +625,151 @@
         "symbols": [
           "LSE:PSON",
           "NYSE:BLK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:acceswire:a67499d30094b:0",
+      "title": "Cosmos Health Launches New Corporate Website",
+      "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/cosmos-health-launches-new-corporate-website-1547157",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "ACCESS Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:COSM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:9b62e3aef094b:0",
+      "title": "E-Power’s Joint Venture Receives Merit Award at National Finals of China’s 2026 Industrial Data Competition",
+      "url": "https://www.globenewswire.com/news-release/2026/12/02/3414174/0/en/e-power-s-joint-venture-receives-merit-award-at-national-finals-of-china-s-2026-industrial-data-competition.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:EPOW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:acceswire:0ab7a8da9094b:0",
+      "title": "Goldstake Mine Claim Package Moves to Drill Preparation as an independent Geoscience Firm Is Authorized for Stage 2A; Sonic Drilling Targeted for January 2027",
+      "url": "https://www.accessnewswire.com/newsroom/en/clean-technology/goldstake-mine-claim-package-moves-to-drill-preparation-as-an-independent-geoscien-1548300",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "ACCESS Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:DRNK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:acceswire:db0e7fe14094b:0",
+      "title": "Impauer Technologies Broadens Desktop Browser Reach with Launch of PauerOne Wallet V2 and PauerEarn Extensions for Mozilla Firefox",
+      "url": "https://www.accessnewswire.com/newsroom/en/blockchain-and-cryptocurrency/impauer-technologies-broadens-desktop-browser-reach-with-launch-of-pa-1548237",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "ACCESS Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:IMPR",
+          "OTC:IMPTF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tmx_newsfile:c60c4b9a9094b:0",
+      "title": "Pioneer AI Foundry Announces Early Warning Report",
+      "url": "https://www.newsfilecorp.com/release/326890/Pioneer-AI-Foundry-Announces-Early-Warning-Report",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NEO:JPEG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:82af7c71ce8d4:0",
+      "title": "Pioneer AI Foundry Inc. (JPEG) Insider Raises Stake to 17.61%",
+      "url": "https://www.tradingview.com/news/tradingview:82af7c71ce8d4:0-pioneer-ai-foundry-inc-jpeg-insider-raises-stake-to-17-61/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T00:04:34.679059+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NEO:JPEG"
         ]
       }
     }
