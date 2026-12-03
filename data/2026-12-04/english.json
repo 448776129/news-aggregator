@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T01:46:38.285576+08:00",
-  "count": 559,
+  "generated_at": "2026-12-04T01:49:41.312350+08:00",
+  "count": 590,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,584 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 32,
+      "count": 36,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_SN20261203005362:0",
+      "title": "Stocks are bouncing - but bonds are still stressed out about the AI trade",
+      "url": "https://www.tradingview.com/news/DJN_SN20261203005362:0-stocks-are-bouncing-but-bonds-are-still-stressed-out-about-the-ai-trade/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketWatch",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:48:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOG",
+          "NASDAQ:AMZN",
+          "NASDAQ:CRWV",
+          "NASDAQ:META",
+          "NYSE:ORCL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:0906b72cbe761:0",
+      "title": "Craig-Hallum maintains Blue Bird at Buy, lowers price target to $67 from $93",
+      "url": "https://www.tradingview.com/news/tradingview:0906b72cbe761:0-craig-hallum-maintains-blue-bird-at-buy-lowers-price-target-to-67-from-93/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:47:58+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:BLBD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5019122:0",
+      "title": "SAIC: Q3 margins strengthened; FY27 guidance rose as strategy pivots to differentiated growth",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5019122:0-saic-q3-margins-strengthened-fy27-guidance-rose-as-strategy-pivots-to-differentiated-growth/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:47:55+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SAIC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:004fd8f2c094b:0",
+      "title": "Yorkville Ives Initiates Coverage Of RKLB Stock – Highlights Market’s Recognition Of Generational Shift In US Military, Space Technology",
+      "url": "https://stocktwits.com/news-articles/markets/equity/yorkville-ives-initiates-coverage-of-rklb-stock-highlights-market-s-recognition-of-generational-shift-in-us-military-space-technology/cN55DxCR9A1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:47:20+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:RKLB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:9924874ba094b:0",
+      "title": "Nvidia’s Jensen Huang Expected To Survive Senate Grilling, Stay As CEO, Says Gary Black",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-jensen-huang-expected-to-survive-senate-grilling-stay-as-ceo-says-gary-black/cN55DxUR9AK",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:47:17+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA",
+          "NASDAQ:TSLA",
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:96272ed0273b3:0",
+      "title": "Craig-Hallum maintains Five Below at Buy, raises price target to $355 from $325",
+      "url": "https://www.tradingview.com/news/tradingview:96272ed0273b3:0-craig-hallum-maintains-five-below-at-buy-raises-price-target-to-355-from-325/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:47:14+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:FIVE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:fc47026798845:0",
+      "title": "Craig-Hallum maintains Zeta Global Holdings at Buy, raises price target to $44 from $38",
+      "url": "https://www.tradingview.com/news/tradingview:fc47026798845:0-craig-hallum-maintains-zeta-global-holdings-at-buy-raises-price-target-to-44-from-38/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:46:27+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ZETA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5019118:0",
+      "title": "CRDF: Phase II results support a planned Phase III trial of onvansertib plus FOLFIRI/bev",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5019118:0-crdf-phase-ii-results-support-a-planned-phase-iii-trial-of-onvansertib-plus-folfiri-bev/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:46:03+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CRDF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:e76405a353ada:0",
+      "title": "Craig-Hallum maintains Magnite at Buy, raises price target to $35 from $32",
+      "url": "https://www.tradingview.com/news/tradingview:e76405a353ada:0-craig-hallum-maintains-magnite-at-buy-raises-price-target-to-35-from-32/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:45:35+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MGNI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:f252356d7094b:0",
+      "title": "Carter Bankshares upgraded to Buy at Freedom Broker on expanding margins",
+      "url": "https://seekingalpha.com/news/4679246-carter-bankshares-upgraded-to-buy-at-freedom-broker-on-expanding-margins?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:45:29+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CARE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47E16L:0",
+      "title": "Faxes and analogue phones: Europe's largest fund manager readies for cyber risks",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47E16L:0-faxes-and-analogue-phones-europe-s-largest-fund-manager-readies-for-cyber-risks/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:45:11+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:AMUN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203007297_20261203007297:0",
+      "title": "DJIA Falls 148.02 Points (0.29%)",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203007297_20261203007297:0-djia-falls-148-02-points-0-29/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:45:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203007299_20261203007299:0",
+      "title": "Nasdaq Composite Rises 142.19 Points (0.58%)",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203007299_20261203007299:0-nasdaq-composite-rises-142-19-points-0-58/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:45:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203007298_20261203007298:0",
+      "title": "S&P 500 Rises 13.42 Points (0.18%)",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203007298_20261203007298:0-s-p-500-rises-13-42-points-0-18/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:45:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SP:SPX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:b81135de121f2:0",
+      "title": "White Pearl Technology Group AB (publ) (WPTG_B) Cancels EGM, Defers Items to 2027 AGM",
+      "url": "https://www.tradingview.com/news/tradingview:b81135de121f2:0-white-pearl-technology-group-ab-publ-wptg_b-cancels-egm-defers-items-to-2027-agm/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:45:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:WPTG_B"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:32a6d475ef79d:0",
+      "title": "White Pearl Technology Group cancels the Extraordinary General Meeting scheduled for 8 December 2026",
+      "url": "https://www.tradingview.com/news/modular_finance:32a6d475ef79d:0-white-pearl-technology-group-cancels-the-extraordinary-general-meeting-scheduled-for-8-december-2026/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:45:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:WPTG_B"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:05dbed24e2ae4:0",
+      "title": "BMO Capital maintains Salesforce at Outperform, lowers price target to $200 from $285",
+      "url": "https://www.tradingview.com/news/tradingview:05dbed24e2ae4:0-bmo-capital-maintains-salesforce-at-outperform-lowers-price-target-to-200-from-285/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:44:42+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CRM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47E1VQ:0",
+      "title": "Cameroon projects wider 2027 budget deficit, financing needs rise to $6 billion",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47E1VQ:0-cameroon-projects-wider-2027-budget-deficit-financing-needs-rise-to-6-billion/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:44:16+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47E11L:0",
+      "title": "Rolls-Royce replaces faulty part on some Trent 7000 engines powering Airbus A330s",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47E11L:0-rolls-royce-replaces-faulty-part-on-some-trent-7000-engines-powering-airbus-a330s/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:44:07+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:RR.",
+          "EURONEXT:AIR",
+          "NYSE:DAL"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/03/tesla-s-robot-bet-just-got-bigger-what-investors-should-watch-next/?.tsrc=rss",
+      "title": "Tesla’s Robot Bet Just Got Bigger. What Investors Should Watch Next.",
+      "url": "https://www.fool.com/investing/2026/12/03/tesla-s-robot-bet-just-got-bigger-what-investors-should-watch-next/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Tesla's EMAG deal shows Optimus is moving from demo to factory floor.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:44:02+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:36.625000+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:DJN_DN20261203007296:0",
+      "title": "Nvidia CEO Confirms Secret China Deal Related to Acquisition — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203007296:0-nvidia-ceo-confirms-secret-china-deal-related-to-acquisition-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:44:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E26A:0",
+      "title": "Nvidia Says New Nvidia RTX Spark Compact Desktops From ASUS, Dell And MSI Are Available Today",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E26A:0-nvidia-says-new-nvidia-rtx-spark-compact-desktops-from-asus-dell-and-msi-are-available-today/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:43:46+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:3898cc2800a83:0",
+      "title": "BMO Capital maintains American Eagle Outfitters at Market Perform, lowers price target to $19 from $20",
+      "url": "https://www.tradingview.com/news/tradingview:3898cc2800a83:0-bmo-capital-maintains-american-eagle-outfitters-at-market-perform-lowers-price-target-to-19-from-20/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:43:38+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:AEO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E182:0",
+      "title": "Eviso CEO Lucia Fracassi Assumes Interim CFO Role At Eviso",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E182:0-eviso-ceo-lucia-fracassi-assumes-interim-cfo-role-at-eviso/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:43:35+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MIL:EVISO"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUC9Y1KCH:0",
       "title": "Carvolix Wins Nearly €2 Mln In Government Funding For Artedrone",
@@ -59,6 +632,30 @@
         "urgency": 2,
         "symbols": [
           "EURONEXT:CVX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5019106:0",
+      "title": "CGNX: Structural margin gains and AI-led growth underpin 2027 priorities, alongside RealSense expansion",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5019106:0-cgnx-structural-margin-gains-and-ai-led-growth-underpin-2027-priorities-alongside-realsense-expansion/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:42:40+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:37.354304+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CGNX"
         ]
       }
     },
@@ -85,6 +682,25 @@
           "NASDAQ:NTSK"
         ]
       }
+    },
+    {
+      "id": "yahoo:f8e118268ab5acfc59ab472850ea041089e76c18",
+      "title": "Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The AI trade is taking a turn as cybersecurity stocks surge and Nvidia faces congressional scrutiny over chip exports to China.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:42:31+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:36.625000+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E269:0",
@@ -226,6 +842,25 @@
       }
     },
     {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/03/why-micron-stock-is-up-today/?.tsrc=rss",
+      "title": "Why Micron Stock Is Up Today",
+      "url": "https://www.fool.com/investing/2026/12/03/why-micron-stock-is-up-today/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Chip stocks are jumping, but a new rating is helping.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:40:02+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:36.625000+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261203007263:0",
       "title": "Senators Scrutinize Huang's Security Clearance — WSJ",
       "url": "https://www.tradingview.com/news/DJN_DN20261203007263:0-senators-scrutinize-huang-s-security-clearance-wsj/",
@@ -296,6 +931,25 @@
           "NASDAQ:LABT"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/03/bitcoin-hasnt-traded-this-low-since-july-is-it-time-to-buy-the-dip-on-bitcoin/?.tsrc=rss",
+      "title": "Bitcoin Hasn't Traded This Low Since July. Is It Time to Buy the Dip on Bitcoin?",
+      "url": "https://www.fool.com/investing/2026/12/03/bitcoin-hasnt-traded-this-low-since-july-is-it-time-to-buy-the-dip-on-bitcoin/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "If the coin doesn't repeat its history, buyers on the dip will be in pain.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:39:02+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:36.625000+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:modular_finance:616e6f2ea1c6c:0",
@@ -908,6 +1562,44 @@
       }
     },
     {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/03/apple-is-now-the-only-5-trillion-company-but-is-it-a-buy/?.tsrc=rss",
+      "title": "Apple Is Now the Only $5 Trillion Company. But Is It a Buy?",
+      "url": "https://www.fool.com/investing/2026/12/03/apple-is-now-the-only-5-trillion-company-but-is-it-a-buy/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Apple's back in the top spot as it offers safety against uncertainty in AI.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:35:03+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:36.625000+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/03/will-greg-abel-keep-berkshire-hathaway-s-stakes-in-apple-american-express-coca-cola-and-alphabet-after-warren-buffett/?.tsrc=rss",
+      "title": "Will Greg Abel Keep Berkshire Hathaway’s Stakes in Apple, American Express, Coca-Cola, and Alphabet After Warren Buffett?",
+      "url": "https://www.fool.com/investing/2026/12/03/will-greg-abel-keep-berkshire-hathaway-s-stakes-in-apple-american-express-coca-cola-and-alphabet-after-warren-buffett/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Greg Abel's first year as CEO suggests Berkshire's biggest stock bets aren't going anywhere.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:35:02+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:36.625000+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261203007231:0",
       "title": "EXCLUSIVE: Nigeria's Dangote Eyes Egypt for New 700,000 b/d Refinery — OPIS",
       "url": "https://www.tradingview.com/news/DJN_DN20261203007231:0-exclusive-nigeria-s-dangote-eyes-egypt-for-new-700-000-b-d-refinery-opis/",
@@ -1024,6 +1716,25 @@
           "NASDAQ:NVDA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.cryptoprowl.com/releases/tesla-and-spacex-race-to-strike-merger-deal-before-christmas-8199?.tsrc=rss",
+      "title": "Tesla and SpaceX Race to Strike Merger Deal Before Christmas",
+      "url": "https://www.cryptoprowl.com/releases/tesla-and-spacex-race-to-strike-merger-deal-before-christmas-8199?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Tesla (NASDAQ: $TSLA) and SpaceX (NASDAQ: $SPCX) are racing to agree on terms for a merger of Elon Musk's two l...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:34:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:49:36.625000+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:25c2ea599c891:0",
