@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-03T09:40:34.959071+08:00",
-  "count": 2079,
+  "generated_at": "2026-12-03T09:43:48.620440+08:00",
+  "count": 2084,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,86 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:cnbctv:eba3c44c8094b:0",
+      "title": "Snowflake lifts annual product revenue forecast, deepens Microsoft partnership",
+      "url": "https://www.tradingview.com/news/cnbctv:eba3c44c8094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T09:41:28+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T09:43:42.458787+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SNOW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47E028:0",
+      "title": "Asian market rebound battles into sixth day as Nvidia and Fed loom large",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47E028:0-asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T09:40:35+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T09:43:42.458787+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CME_MINI:ES1!",
+          "NASDAQ:NVDA",
+          "TVC:DXY",
+          "FX_IDC:USDJPY",
+          "ICEEUR:BRN1!",
+          "BITSTAMP:BTCUSD",
+          "BITSTAMP:ETHUSD",
+          "TVC:NI225"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:ffce2cd6d094b:0",
+      "title": "First Tick: Top global cues to watch in today's trade",
+      "url": "https://www.tradingview.com/news/moneycontrol:ffce2cd6d094b:0-first-tick-top-global-cues-to-watch-in-today-s-trade/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T09:39:25+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T09:43:42.458787+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:NIFTY",
+          "BSE:SENSEX"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261202009279:0",
       "title": "Long-Term JGB Yields Rise as AI Stocks Gain — Market Talk",
@@ -80,6 +160,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:smallcaps:5e7a88029094b:0",
+      "title": "AuMEGA Metals Extends Cape Ray Gold Mineralisation Ahead of Resource Estimate Update",
+      "url": "https://smallcaps.com.au/article/aumega-metals-extends-cape-ray-gold-mineralisation-ahead-of-resource-estimate-update",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Small Caps",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T09:38:37+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T09:43:42.458787+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:AAM"
+        ]
       }
     },
     {
@@ -44036,6 +44140,25 @@
       "published_at": "2026-12-03T00:40:00+08:00",
       "published_date": "2026-12-03",
       "fetched_at": "2026-12-03T09:31:32.283092+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:1dbc4b4a8129fa01d4b343dcdf62118fc0f51c9f",
+      "title": "Waterdrop (WDH) Q3 2026 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10c94f971b495fb1384dc27c73081d&url=https%3a%2f%2fwww.fool.com%2fearnings%2fcall-transcripts%2f2026%2f12%2f02%2fwaterdrop-wdh-q3-2026-earnings-call-transcript%2f&c=14532793649795542250&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Waterdrop reported filing 109 Large Language Model patents, including 10 overseas, to support unified deployment of AI in presales consultation, claims, and customer service. Shen stated that the ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:40:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T09:43:44.576301+08:00",
       "crawl_date": "2026-12-03",
       "lang": "en",
       "category": "english",
