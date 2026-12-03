@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-03T09:55:41.471909+08:00",
-  "count": 2104,
+  "generated_at": "2026-12-03T09:58:34.003907+08:00",
+  "count": 2106,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,34 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261202009308:0",
+      "title": "Asian Stocks Rise as Tech Rally Resumes",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202009308:0-asian-stocks-rise-as-tech-rally-resumes/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T09:57:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T09:58:30.808724+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:KOSPI",
+          "TVC:NI225",
+          "TWSE:IX0001",
+          "NYMEX:CL1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261202009302:0",
       "title": "CSL's Share-Price Rally Leaves No Room for New Bull — Market Talk",
@@ -44613,6 +44641,25 @@
       "published_at": "2026-12-03T00:40:00+08:00",
       "published_date": "2026-12-03",
       "fetched_at": "2026-12-03T09:55:36.851325+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:dec0b5faba84719dbec6dfce9067835b216dec6c",
+      "title": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty hints at 170-point gap-up start as ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10ccc693ae4313b488c68f51ddc2a7&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-it-stocks-jio-platforms-bse-idbi-bank-fortis-apl-apollo-share-price-liveblog-20046933.htm&c=14012373708506274939&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Today is the weekly expiry of the Sensex contracts. After a strong start to the week, the Nifty bulls have been on the backfoot over the last two sessions. Plenty of supply, coupled with global cues ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:40:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T09:58:32.715364+08:00",
       "crawl_date": "2026-12-03",
       "lang": "en",
       "category": "english",
