@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T00:16:38.893129+08:00",
-  "count": 108,
+  "generated_at": "2026-12-04T00:19:42.056409+08:00",
+  "count": 127,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -33,11 +33,348 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 7,
+      "count": 8,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47E0Q8:0",
+      "title": "India's SpiceJet to operate no more than two flights on Thursday, source says",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E0Q8:0-india-s-spicejet-to-operate-no-more-than-two-flights-on-thursday-source-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:18:43+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.507111+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BSE:SPICEJET"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:478c9b8eb2e66:0",
+      "title": "Piper Sandler maintains Shell at Neutral, raises price target to $112 from $100",
+      "url": "https://www.tradingview.com/news/tradingview:478c9b8eb2e66:0-piper-sandler-maintains-shell-at-neutral-raises-price-target-to-112-from-100/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:18:20+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.507111+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:SHEL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203006455_20261203006455:0",
+      "title": "Athabasca Oil Announces Closing of Arrangement With Cenovus and Form of Consideration to Be Received by Athabasca Hldrs",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203006455_20261203006455:0-athabasca-oil-announces-closing-of-arrangement-with-cenovus-and-form-of-consideration-to-be-received-by-athabasca-hldrs/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:18:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.507111+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:ATH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203006458:0",
+      "title": "Canada PM Carney Reveals Climate Plan Focused on Clean-Energy Incentives — Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203006458:0-canada-pm-carney-reveals-climate-plan-focused-on-clean-energy-incentives-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:18:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.507111+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203006453:0",
+      "title": "FTC Release: FTC, States Move to Block Cintas's Acquisition of Rival UniFirst",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203006453:0-ftc-release-ftc-states-move-to-block-cintas-s-acquisition-of-rival-unifirst/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:18:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.507111+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CTAS",
+          "NYSE:UNF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203006457:0",
+      "title": "Huang Says He Learned of Possible Megaspeed Chip Diversion During Affair — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203006457:0-huang-says-he-learned-of-possible-megaspeed-chip-diversion-during-affair-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:18:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.507111+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203006452:0",
+      "title": "Money Quote: Explaining Bitcoin's Big Move — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203006452:0-money-quote-explaining-bitcoin-s-big-move-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:18:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.507111+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203006461:0",
+      "title": "Royal Bank's Underlying Earnings Trend Seen Positive Despite 4Q Miss — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203006461:0-royal-bank-s-underlying-earnings-trend-seen-positive-despite-4q-miss-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:18:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.507111+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:RY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203006456:0",
+      "title": "Santacruz Silver Mining to Buy Southern Silver for $144M to Bolster Position in Latin America",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203006456:0-santacruz-silver-mining-to-buy-southern-silver-for-144m-to-bolster-position-in-latin-america/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:18:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.507111+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:SCZ",
+          "TSXV:SSV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E1Y1:0",
+      "title": "Baseten Raises $3 Billion In Series G Financing Led By Sands Capital, Altimeter Capital",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E1Y1:0-baseten-raises-3-billion-in-series-g-financing-led-by-sands-capital-altimeter-capital/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:17:39+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.507111+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:06293007be9e8:0",
+      "title": "JP Morgan maintains C3.ai at Underweight, lowers price target to $6 from $7",
+      "url": "https://www.tradingview.com/news/tradingview:06293007be9e8:0-jp-morgan-maintains-c3-ai-at-underweight-lowers-price-target-to-6-from-7/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:16:25+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.507111+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:AI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:6811eff57094b:0",
+      "title": "Former Google chief scientist Dean raises $1.2B for new AI-focused startup",
+      "url": "https://seekingalpha.com/news/4679217-former-google-chief-scientist-dean-raises-1_2b-for-new-ai-focused-startup?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:16:02+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.507111+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOG",
+          "NASDAQ:GOOGL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203006441:0",
+      "title": "Huang's Unique Leadership Style — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203006441:0-huang-s-unique-leadership-style-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:16:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.507111+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203006446:0",
+      "title": "Royal Bank of Canada Quarterly Numbers Seen Mixed — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203006446:0-royal-bank-of-canada-quarterly-numbers-seen-mixed-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:16:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.507111+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:RY"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-03:newsml_APNBSBLQY:0",
       "title": "POLONIA Rate rises 0.30 pp.",
@@ -103,6 +440,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/meta-considers-smartphone-device-muse-161511167.html?.tsrc=rss",
+      "title": "Meta considers smartphone-like device as Muse AI reshapes hardware strategy",
+      "url": "https://finance.yahoo.com/technology/ai/articles/meta-considers-smartphone-device-muse-161511167.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Investing.com -- Meta Platforms (NASDAQ: META) is considering developing a smartphone-like device and reviving shelved hardware projects as it looks to build a broader consumer electronics ecosystem around its Muse artificial intelligence agent, Bloomberg reported Thursday.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:15:11+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.370937+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261203006433:0",
@@ -173,6 +529,30 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:TROW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:4f4b0749f3e60:0",
+      "title": "Piper Sandler maintains Occidental Petroleum at Neutral, raises price target to $90 from $69",
+      "url": "https://www.tradingview.com/news/tradingview:4f4b0749f3e60:0-piper-sandler-maintains-occidental-petroleum-at-neutral-raises-price-target-to-90-from-69/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:14:59+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.507111+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:OXY"
         ]
       }
     },
@@ -254,6 +634,31 @@
       }
     },
     {
+      "id": "tradingview:the_block:7c125631c094b:0",
+      "title": "Sky co-founder Rune Christensen resigns from foundation board, stays on as advisor",
+      "url": "https://www.theblock.co/news/defi/2026-12-03-sky-co-founder-rune-christensen-resigns-from-foundation-board-stays-on-advisor-449690?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:14:36+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.507111+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SET:SKY",
+          "COINBASE:SKYUSD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tradingview:f7fce9c8adf90:0",
       "title": "JP Morgan maintains Anglogold Ashanti at Overweight, lowers price target to $112 from $139",
       "url": "https://www.tradingview.com/news/tradingview:f7fce9c8adf90:0-jp-morgan-maintains-anglogold-ashanti-at-overweight-lowers-price-target-to-112-from-139/",
@@ -274,6 +679,30 @@
         "urgency": 2,
         "symbols": [
           "NYSE:AU"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:4bdd248f4094b:0",
+      "title": "Signature Global signs deal to develop 1.28-acre land parcel in Gurugram",
+      "url": "https://www.tradingview.com/news/cnbctv:4bdd248f4094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:14:26+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:34.507111+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:SIGNATURE"
         ]
       }
     },
@@ -1587,6 +2016,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8846277",
+      "title": "Victoria’s Secret to wind down operations of Adore Me brand",
+      "url": "https://www.cnbc.com/2026/12/03/victorias-secret-adore-me-wind-down.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Victoria's Secret has announced it will wind down its Adore Me brand to focus on its Victoria's Secret and Pink brands.",
+      "content": "Victoria's Secret has announced it will wind down its Adore Me brand to focus on its Victoria's Secret and Pink brands.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:03:07+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:19:35.557360+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "business",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108274479-1772746404370-gettyimages-2264986680-dsc08261_dgasbgjf.jpeg?v=1772746679&w=1920&h=1080"
+      }
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E16J:0",
