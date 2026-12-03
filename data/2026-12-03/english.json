@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-03T08:04:36.692982+08:00",
-  "count": 1882,
+  "generated_at": "2026-12-03T08:07:33.529825+08:00",
+  "count": 1884,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261202009087:0",
+      "title": "China Pork Sector Consolidation Seems Inevitable Amid Downturn — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202009087:0-china-pork-sector-consolidation-seems-inevitable-amid-downturn-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T08:05:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T08:07:28.007493+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SZSE:002714",
+          "HKEX:288"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261202009085:0",
       "title": "Boston Scientific Gets FDA OK for Coronary Intravascular Lithotripsy Catheter",
@@ -492,6 +517,30 @@
         "source": "fiscal.ai",
         "symbols": [
           "AAPL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_P8N42X06D:0",
+      "title": "Novo Says Nice Recommends Wegovy Up To 2.4MG Once Weekly Alongside Diet And Exercise For Adults With Mash And Moderate To Advanced Liver Fibrosis",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N42X06D:0-novo-says-nice-recommends-wegovy-up-to-2-4mg-once-weekly-alongside-diet-and-exercise-for-adults-with-mash-and-moderate-to-advanced-liver-fibrosis/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T08:01:01+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T08:07:28.007493+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXCOP:NOVO_B"
         ]
       }
     },
