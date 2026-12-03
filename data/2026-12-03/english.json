@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-03T19:01:44.722565+08:00",
-  "count": 4527,
+  "generated_at": "2026-12-03T19:04:36.556957+08:00",
+  "count": 4577,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 23,
+      "count": 0,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 5,
       "error": ""
     },
     {
@@ -38,6 +38,883 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E14F:0",
+      "title": "Okea's Production From Bestla Ahead Of Schedule",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E14F:0-okea-s-production-from-bestla-ahead-of-schedule/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:04:11+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OSL:OKEA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203002394_20261203002527:0",
+      "title": "BRP 3Q North Amer Powersports Retail Sales Decreased by 4% >DOO.T",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203002394_20261203002527:0-brp-3q-north-amer-powersports-retail-sales-decreased-by-4-doo-t/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:04:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:DOO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203002403_20261203002528:0",
+      "title": "Royal Bank of Canada 4Q Personal Banking Net C$1.97B >RY.T",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203002403_20261203002528:0-royal-bank-of-canada-4q-personal-banking-net-c-1-97b-ry-t/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:04:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 1,
+        "symbols": [
+          "TSX:RY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-03:newsml_RSC8046Fa:0",
+      "title": "RCS - World Chess PLC - New Chess Research Published",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-03:newsml_RSC8046Fa:0-rcs-world-chess-plc-new-chess-research-published/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:03:56+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:CHSS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47E0OA:0",
+      "title": "Crypto's $2-billion encryption wipeout",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47E0OA:0-crypto-s-2-billion-encryption-wipeout/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:03:50+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MSTR",
+          "NASDAQ:COIN",
+          "NASDAQ:ARQQ",
+          "NASDAQ:RGTI",
+          "NASDAQ:QBTS",
+          "BITSTAMP:BTCUSD",
+          "BITSTAMP:ETHUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47E0M0:0",
+      "title": "Polish stocks surrender early gains after rate pause",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47E0M0:0-polish-stocks-surrender-early-gains-after-rate-pause/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:03:30+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "GPW:GPW",
+          "OANDA:EURPLN",
+          "FX_IDC:USDKRW",
+          "KRX:KOSPI",
+          "FX_IDC:USDIDR",
+          "NSE:NIFTY",
+          "BSE:SENSEX",
+          "FX_IDC:USDINR",
+          "FX_IDC:USDZAR",
+          "BET:BUX",
+          "FX:EURHUF",
+          "FX_IDC:USDILS",
+          "TASE:TA35"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47E0S1:0",
+      "title": "Shanghai AtHub Plans Share Private Placement",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47E0S1:0-shanghai-athub-plans-share-private-placement/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:03:22+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SSE:603881"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47E0L9:0",
+      "title": "Spain tightens poultry restrictions to prevent bird flu spread",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47E0L9:0-spain-tightens-poultry-restrictions-to-prevent-bird-flu-spread/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:03:17+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47E0BB:0",
+      "title": "Tunisia to expand main airport capacity to 18.5 million passengers per year",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E0BB:0-tunisia-to-expand-main-airport-capacity-to-18-5-million-passengers-per-year/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:03:13+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E1BM:0",
+      "title": "Copenhagen Infrastructure Partners And Vattenfall Take Final Investment Decision On Zeevonk Phase I",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E1BM:0-copenhagen-infrastructure-partners-and-vattenfall-take-final-investment-decision-on-zeevonk-phase-i/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:03:08+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203002394_20261203002525:0",
+      "title": "BRP 3Q Normalized EBITDA C$252.5M >DOO.T",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203002394_20261203002525:0-brp-3q-normalized-ebitda-c-252-5m-doo-t/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:03:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:DOO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:d61b859685312:0",
+      "title": "Brink's Prices $3.626 Billion Senior Notes to Help Fund NCR Atleos Acquisition",
+      "url": "https://www.tradingview.com/news/tradingview:d61b859685312:0-brink-s-prices-3-626-billion-senior-notes-to-help-fund-ncr-atleos-acquisition/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:03:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BCO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:5a9cf64bb3598:0",
+      "title": "Hormel Foods Posts Fiscal 2026 Growth and $1.44 Adjusted EPS",
+      "url": "https://www.tradingview.com/news/tradingview:5a9cf64bb3598:0-hormel-foods-posts-fiscal-2026-growth-and-1-44-adjusted-eps/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:03:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:HRL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203002403_20261203002524:0",
+      "title": "Royal Bank of Canada 4Q Provision for Credit Losses C$913M >RY.T",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203002403_20261203002524:0-royal-bank-of-canada-4q-provision-for-credit-losses-c-913m-ry-t/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:03:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 1,
+        "symbols": [
+          "TSX:RY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:22cd3d129f257:0",
+      "title": "Toro director D. Christian Koch to resign from board",
+      "url": "https://www.tradingview.com/news/tradingview:22cd3d129f257:0-toro-director-d-christian-koch-to-resign-from-board/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:03:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:TTC"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:135714582",
+      "title": "GSK Initiates Phase 3 Trial of Shingrix for Cardiovascular Event Prevention",
+      "url": "https://www.marketscreener.com/news/gsk-starts-phase-3-trial-of-shingrix-vaccine-for-heart-attack-stroke-prevention-ce7851dddb8ef525",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "GSK has launched a Phase 3 clinical trial, designated ZOSTER-133, to evaluate whether its Shingrix vaccine can reduce the risk of major adverse cardiovascular events, including heart attacks and strokes.",
+      "content": "GSK has officially commenced a Phase 3 clinical trial, known as ZOSTER-133, to investigate the potential cardiovascular benefits of its Shingrix vaccine. The study aims to determine if the vaccine, currently used for shingles prevention, can effectively reduce the incidence of major adverse cardiovascular events such as heart attacks and strokes in patients. This trial represents a strategic effort by the company to expand the clinical utility of its vaccine portfolio. The announcement was reported on December 3, 2026.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:02:49+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.509665+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "GSK"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:135714581",
+      "title": "Bank of China Lists 2 Billion Yuan and 300 Million Euro Bonds in Luxembourg",
+      "url": "https://www.marketscreener.com/news/bank-of-china-lists-2-billion-yuan-300-million-euro-bonds-in-luxembourg-ce7851dddb81fe20",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Bank of China has listed 2 billion yuan and 300 million euro bonds on the Luxembourg Stock Exchange.",
+      "content": "Bank of China Limited has officially listed 2 billion yuan and 300 million euro bonds in Luxembourg. This listing represents a significant step in the bank's international capital market activities. The event highlights the bank's ongoing efforts to diversify its funding sources and expand its global financial footprint. The bonds are part of the bank's broader strategy to facilitate cross-border financing and support its international operations.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:02:13+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.509665+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "601988"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:135714580",
+      "title": "MediaTek Automotive Chips Collaboration With Denso Stalls",
+      "url": "https://www.marketscreener.com/news/mediatek-automotive-chips-collaboration-with-denso-stalls-ce7851dddb8efe20",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "MediaTek's automotive chip collaboration with Denso has reportedly stalled.",
+      "content": "MediaTek's automotive chip collaboration with Denso has encountered difficulties and is currently stalled. This development marks a shift in the partnership between the two companies regarding their joint efforts in the automotive semiconductor space. The report provides no further details on the specific reasons for the stall or the future status of the collaboration.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:02:12+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.509665+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "2454"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203002386_20261203002485:0",
+      "title": "Canadian Solar Sees 4Q Rev $1.7B-$1.9B >CSIQ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203002386_20261203002485:0-canadian-solar-sees-4q-rev-1-7b-1-9b-csiq/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:02:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CSIQ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47E0RB:0",
+      "title": "RBC quarterly profit jumps on lower loan loss funds",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47E0RB:0-rbc-quarterly-profit-jumps-on-lower-loan-loss-funds/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:02:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:RY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203002403_20261203002483:0",
+      "title": "Royal Bank of Canada 4Q Pre-Provision Pretax Earnings C$8.3B >RY.T",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203002403_20261203002483:0-royal-bank-of-canada-4q-pre-provision-pretax-earnings-c-8-3b-ry-t/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:02:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 1,
+        "symbols": [
+          "TSX:RY"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:135714246",
+      "title": "Goldman Sachs Downgrades Seagate Technology to Neutral From Buy",
+      "url": "https://www.marketscreener.com/news/goldman-sachs-downgrades-seagate-technology-to-neutral-from-buy-ce7851ddda88f522",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Goldman Sachs has downgraded Seagate Technology Holdings plc from a 'Buy' rating to a 'Neutral' rating.",
+      "content": "Goldman Sachs issued a research note on December 3, 2026, downgrading Seagate Technology Holdings plc from a 'Buy' rating to a 'Neutral' rating. This analyst action represents a change in the firm's outlook on the company's stock. The downgrade was reported by financial news services on the same day.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:01:56+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.509665+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "STX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-03:newsml_PLXF5BKRH:0",
+      "title": "BRIEF-Hormel Foods Q4 Sales USD 3,100 Million Vs. IBES Estimate USD 3,128 Million",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-03:newsml_PLXF5BKRH:0-brief-hormel-foods-q4-sales-usd-3-100-million-vs-ibes-estimate-usd-3-128-million/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:01:52+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:HRL"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:135714245",
+      "title": "Temu Signs Memorandum of Understanding with ASAJA to Support Spanish Agriculture",
+      "url": "https://www.finanznachrichten.de/nachrichten-2026-12/70293499-temu-and-asaja-sign-mou-to-support-farmers-and-advance-the-digitalisation-of-spain-s-agricultural-sector-008.htm",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Temu has entered into a partnership with the Spanish agricultural association ASAJA to promote the digitalization and international market access for local farmers and agri-food producers.",
+      "content": "Temu, the global e-commerce platform owned by PDD Holdings, has signed a memorandum of understanding (MoU) with ASAJA (Asociación Agraria Jóvenes Agricultores) to support the digitalization, competitiveness, and internationalization of Spain's agricultural sector. The collaboration aims to leverage Temu's e-commerce expertise to help Spanish farmers and livestock producers expand their online presence and reach new international markets. Through this partnership, the organizations plan to explore joint activities, including training and knowledge-sharing on digital commerce. This initiative is part of Temu's broader efforts to support local businesses, as highlighted in its 2026 Small Business Insight Report, which noted that many sellers on the platform have successfully increased capacity or expanded internationally.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:01:34+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.509665+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "PDD"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:135714244",
+      "title": "Barclays Raises Target Price for Telecom Italia",
+      "url": "https://www.milanofinanza.it/newsmarketdriver/market-driver-tim-barclays-alza-target-price-202612031116015362",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Barclays has increased its price target for Telecom Italia (Tim) while maintaining an overweight rating.",
+      "content": "Barclays analysts have raised the target price for Telecom Italia (Tim) from 6.25 euros to 6.4 euros. The firm has maintained its overweight recommendation for the stock. This adjustment reflects the bank's updated valuation assessment of the telecommunications company.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:01:33+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.509665+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "BCS"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:135714243",
+      "title": "Unilever Hellas Partners with Pop2See to Improve Product Accessibility",
+      "url": "https://www.euro2day.gr/amp/news/enterprises/article/2383115/unilever-hellas-synergasia-me-pop2see-gia-atoma-me.html",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Unilever Hellas has launched a strategic partnership with the AI-driven startup Pop2See to make product packaging information accessible to individuals with visual impairments.",
+      "content": "Unilever Hellas announced a partnership with the Greek startup Pop2See to integrate over 520 product codes from 17 of its brands into the Pop2See application. This initiative allows visually impaired users to scan product barcodes to receive audio guidance regarding product names, ingredients, usage instructions, and expiration dates. By providing this information through the app, the company aims to enhance the autonomy of visually impaired consumers in their daily shopping and product usage. Unilever Hellas is the first company to make such information available across its entire portfolio through this platform.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:01:31+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.509665+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "UL"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:135714242",
+      "title": "Ayar Labs and MediaTek Tape Out Optical Engines on TSMC's COUPE Platform",
+      "url": "https://www.businesswire.com/newsroom/industry/technology/semiconductor",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Ayar Labs and MediaTek have successfully taped out a portfolio of optical engines using TSMC's Compact Universal Photonic Engine (COUPE) platform.",
+      "content": "Ayar Labs and MediaTek announced the successful tape-out of a jointly developed portfolio of optical engines on TSMC's COUPE (Compact Universal Photonic Engine) platform. This milestone represents a significant step toward delivering first silicon for customer evaluations. The portfolio covers multiple generations of the Optical Compute Interconnect Multi-Source Agreement (OCI-MSA) specification, including 200 Gbps per wavelength variants.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:01:26+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.509665+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "TSM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-03:newsml_PLXZ6WXGS:0",
+      "title": "BRIEF-BRP Inc Q3 Adjusted EBITDA CAD 252.5 Million",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-03:newsml_PLXZ6WXGS:0-brief-brp-inc-q3-adjusted-ebitda-cad-252-5-million/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:01:03+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:DOO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-03:newsml_PLXPNJHWC:0",
+      "title": "BRIEF-BRP Inc Q3 Adjusted EPS CAD 0.84 Vs. IBES Estimate CAD 0.76",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-03:newsml_PLXPNJHWC:0-brief-brp-inc-q3-adjusted-eps-cad-0-84-vs-ibes-estimate-cad-0-76/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:01:03+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:DOO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-03:newsml_PLXRQ8SKB:0",
+      "title": "BRIEF-Canadian Solar Q3 EPS USD -4.92",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-03:newsml_PLXRQ8SKB:0-brief-canadian-solar-q3-eps-usd-4-92/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:01:03+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CSIQ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-03:newsml_PLXPQFTFN:0",
+      "title": "BRIEF-Royal Bank of Canada Q4 Adjusted EPS CAD 4.13 Vs. IBES Estimate CAD 4.14",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-03:newsml_PLXPQFTFN:0-brief-royal-bank-of-canada-q4-adjusted-eps-cad-4-13-vs-ibes-estimate-cad-4-14/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:01:03+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:RY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203002386_20261203002470:0",
+      "title": "Canadian Solar 3Q Rev $1.41B >CSIQ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203002386_20261203002470:0-canadian-solar-3q-rev-1-41b-csiq/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:01:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CSIQ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:3866b1c7366e9:0",
+      "title": "Royal Bank of Canada (RY) Raises Quarterly Dividend 7% to $1.89",
+      "url": "https://www.tradingview.com/news/tradingview:3866b1c7366e9:0-royal-bank-of-canada-ry-raises-quarterly-dividend-7-to-1-89/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:01:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:RY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203002403_20261203002479:0",
+      "title": "Royal Bank of Canada Raises Quarterly Dividend to C$1.89 From C$1.76 >RY.T",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203002403_20261203002479:0-royal-bank-of-canada-raises-quarterly-dividend-to-c-1-89-from-c-1-76-ry-t/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:01:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 1,
+        "symbols": [
+          "TSX:RY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:112f86d533824:0",
+      "title": "Royal Bank of Canada declares dividends",
+      "url": "https://www.tradingview.com/news/prnewswire:112f86d533824:0-royal-bank-of-canada-declares-dividends/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:01:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:RY",
+          "NYSE:RY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47E0S0:0",
+      "title": "Alpha Compute Corp expected to post a loss of $3.50 a share - Earnings Preview",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47E0S0:0-alpha-compute-corp-expected-to-post-a-loss-of-3-50-a-share-earnings-preview/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:00:56+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ALP"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261203002394_20261203002397:0",
       "title": "BRP 3Q Adj EPS C$0.84 >DOO",
@@ -830,6 +1707,212 @@
         "urgency": 2,
         "symbols": [
           "NYSE:CRI"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/articles/luware-adds-north-america-multi-110000642.html?.tsrc=rss",
+      "title": "Luware Adds North America Multi-Tenant Instance for Compliance Recording",
+      "url": "https://finance.yahoo.com/technology/articles/luware-adds-north-america-multi-110000642.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "New deployment option for Luware Recording enables firms to process recorded communications in-region without dedicated infrastructure Luware Recording helps regulated organizations securely capture and analyze voice, chat, video, and screen sharing. Centralized dashboards and speech analytics make it easier to monitor communications, find recordings, and support audits. NEW YORK, Dec. 03, 2026 (GLOBE NEWSWIRE) -- Luware, a leading provider of compliance recording and customer service solutions,",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:00:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.052272+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:e40b5d33b2b18f562d3f7fca639cb63112c30f55",
+      "title": "Nvidia's circular financing unwind could do the work of two Fed rate hikes, Apollo's Sløk says: Chart of the Day",
+      "url": "https://finance.yahoo.com/markets/article/nvidias-circular-financing-unwind-could-do-the-work-of-two-fed-rate-hikes-apollos-sl%C3%B8k-says-chart-of-the-day-110000964.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The Fed is set to hike next week, but the Bank of Nvidia may already be doing some of the braking.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:00:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.052272+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tradingview:51cde140c1596:0",
+      "title": "ALZAI Health Corp. (ALZI) Reports Up To 6x Dementia Diagnosis Enrichment",
+      "url": "https://www.tradingview.com/news/tradingview:51cde140c1596:0-alzai-health-corp-alzi-reports-up-to-6x-dementia-diagnosis-enrichment/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:00:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:ALZI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tmx_newsfile:490c4c9d1094b:0",
+      "title": "ALZAI Health Corp. Expands AI Platform with New All-Cause Dementia Risk Identification Model",
+      "url": "https://www.newsfilecorp.com/release/327033/ALZAI-Health-Corp.-Expands-AI-Platform-with-New-AllCause-Dementia-Risk-Identification-Model",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:00:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:ALZI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:1f23dc3bd49ae:0",
+      "title": "Canadian Solar Inc. (CSIQ) Reports $321M Q3 Loss and Recurrent Energy Liquidity Risk",
+      "url": "https://www.tradingview.com/news/tradingview:1f23dc3bd49ae:0-canadian-solar-inc-csiq-reports-321m-q3-loss-and-recurrent-energy-liquidity-risk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:00:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CSIQ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:3321e7a74a351:0",
+      "title": "DNO ASA (DNO) Starts Bestla Production; 10,000 Boepd Net Expected",
+      "url": "https://www.tradingview.com/news/tradingview:3321e7a74a351:0-dno-asa-dno-starts-bestla-production-10-000-boepd-net-expected/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:00:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OSL:DNO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:c0f89967c094b:0",
+      "title": "DNO Announces First Oil from Bestla Field",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3414542/0/en/dno-announces-first-oil-from-bestla-field.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:00:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OSL:DNO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:3b9c05455b811:0",
+      "title": "Happy Belly Food Group Inc. (HBFG) Secures Heal Wellness’ First Drive-Thru Site",
+      "url": "https://www.tradingview.com/news/tradingview:3b9c05455b811:0-happy-belly-food-group-inc-hbfg-secures-heal-wellness-first-drive-thru-site/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:00:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:HBFG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tmx_newsfile:995bdf649094b:0",
+      "title": "Happy Belly Food Group's Heal Wellness QSR Secures First Drive-Thru Real Estate Location in Edmonton, Alberta",
+      "url": "https://www.newsfilecorp.com/release/327013/Happy-Belly-Food-Groups-Heal-Wellness-QSR-Secures-First-DriveThru-Real-Estate-Location-in-Edmonton-Alberta",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T19:00:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:31.216047+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:HBFG"
         ]
       }
     },
@@ -40644,6 +41727,25 @@
       "extra": {}
     },
     {
+      "id": "msn:731b4709c58f2938e3fbd37db82d1df3dd768141",
+      "title": "Stock Market Highlights: Sensex ends 263 pts lower, Nifty near 25,650; UltraTech, HDFC Life ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114cbfaa4346b7b0309fa050df314d&url=https%3a%2f%2feconomictimes.indiatimes.com%2fmarkets%2fstocks%2flive-blog%2fbse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-jio-platforms-bse-share-price-03-december-2026%2fliveblog%2f136396931.cms&c=8509852950389114408&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "GIFT Nifty trades higher in early deals, signalling a positive start for D-St on Thursday, with domestic equities set to open on a firm note.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T10:25:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:33.304138+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:cnbctv:436160699094b:0",
       "title": "Jio Platforms shares in focus on $480 million JV with Accenture; Motilal Oswal sees further upside",
       "url": "https://www.tradingview.com/news/cnbctv:436160699094b:0/",
@@ -51336,6 +52438,25 @@
       "published_at": "2026-12-03T07:15:00+08:00",
       "published_date": "2026-12-03",
       "fetched_at": "2026-12-03T19:01:40.917186+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:5754c6b2dc5e21293c20247fd2320c47ed5c566b",
+      "title": "STMicroelectronics (ENXTPA:STMPA) Stock Trades At A Premium To Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114cbfb5ea441c88d328443a8613b9&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fstmicroelectronics-enxtpa-stmpa-stock-trades-071546807.html&c=10977788196435580225&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "STMicroelectronics has delivered a sharp share price swing over the past year, which puts a fresh spotlight on whether today's valuation is supported by its earnings power. After that kind of move, ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T07:15:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:33.304138+08:00",
       "crawl_date": "2026-12-03",
       "lang": "en",
       "category": "english",
@@ -77378,6 +78499,25 @@
       "extra": {}
     },
     {
+      "id": "msn:822c5d4689ec8fc6c43077c73fa8248e43b22ae1",
+      "title": "If a Stock Market Crash Is Coming, Warren Buffett Would Say to Do This 1 Thing",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114cbfaa4346b7b0309fa050df314d&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fif-a-stock-market-crash-is-coming-warren-buffett-would-say-to-do-this-1-thing%2far-AA2iK6G0&c=2182252221542301380&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500 just posted its third losing month in a row, with big tech stocks taking the worst of it. Buffett's advice for a stretch like this is simpler than you might expect.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T03:28:02+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:33.304138+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:cryptobriefing:89f9e9b45094b:0",
       "title": "Renn Finance wants to take the margin call out of onchain lending",
       "url": "https://cryptobriefing.com/renn-finance-onchain-loans-no-liquidations/?utm_source=tickers&utm_medium=rss",
@@ -81611,6 +82751,25 @@
       "published_at": "2026-12-03T02:44:30+08:00",
       "published_date": "2026-12-03",
       "fetched_at": "2026-12-03T18:46:29.276194+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:9164f4357932c3af1933e2785bafa51e5a45dc00",
+      "title": "Global economy to add 89 million net new jobs by 2032 — but worker skills gap looms",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114cbf5e0740d29f26a49beeaf892e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fmarkets%2fglobal-economy-to-add-89-million-net-new-jobs-by-2032-but-worker-skills-gap-looms%2far-AA2iKPEt&c=17952369072618652332&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "AI will reshape millions of roles by 2032, while 64% of workers may need training to keep pace with changing job demands.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T02:44:30+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:33.304138+08:00",
       "crawl_date": "2026-12-03",
       "lang": "en",
       "category": "english",
@@ -104734,6 +105893,25 @@
       "published_at": "2026-12-03T00:00:00+08:00",
       "published_date": "2026-12-03",
       "fetched_at": "2026-12-03T18:46:29.276194+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:1fcce216c9c6b82760c2ac680a77b5f332ede651",
+      "title": "Ecovyst (ECVT) Stock Looks About Right Given Its Current Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b114cbfb5ea441c88d328443a8613b9&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fecovyst-ecvt-stock-looks-given-021300855.html&c=9160620824011919188&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Ecovyst shares have delivered a 9.3% gain over the past year, which naturally raises the question of whether that move is supported by the company’s earnings power. With the stock last closing at US$9 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T19:04:33.304138+08:00",
       "crawl_date": "2026-12-03",
       "lang": "en",
       "category": "english",
