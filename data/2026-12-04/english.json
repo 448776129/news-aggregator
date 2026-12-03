@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T02:22:47.916427+08:00",
-  "count": 733,
+  "generated_at": "2026-12-04T02:25:43.377083+08:00",
+  "count": 734,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 6,
+      "count": 0,
       "error": ""
     },
     {
@@ -1199,6 +1199,25 @@
           "NASDAQ:IXIC"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/video/jensen-huang-denies-alice-huang-180600480.html?.tsrc=rss",
+      "title": "Jensen Huang Denies He and Alice Huang Were in Love",
+      "url": "https://finance.yahoo.com/video/jensen-huang-denies-alice-huang-180600480.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia CEO Jensen Huang was questioned by Sen. Kevin Cramer on his relationship with Alice Huang.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:06:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:25:36.349544+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:cb7858781094b:0",
