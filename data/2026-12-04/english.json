@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T01:43:39.068134+08:00",
-  "count": 558,
+  "generated_at": "2026-12-04T01:46:38.285576+08:00",
+  "count": 559,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 33,
+      "count": 32,
       "error": ""
     }
   ],
@@ -157,6 +157,25 @@
           "TSX:DSG"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/minimax-unveils-m4-ai-model-174115844.html?.tsrc=rss",
+      "title": "MiniMax unveils M4 AI model engineered for domestic chips",
+      "url": "https://finance.yahoo.com/technology/ai/articles/minimax-unveils-m4-ai-model-174115844.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Investing.com -- Shares of Hong Kong-listed MiniMax Group Inc (HK:0100) surged 19% on Thursday as the Shanghai-based developer unveiled its latest foundation model, MiniMax M4, signaling a potential turning point in China’s artificial intelligence race. The release marks the first major model upgrade from a Chinese lab since Washington tightened export restrictions on cutting-edge AI accelerators, underscoring the industry's push to decouple software advancement from Western silicon.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:41:15+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:46:33.901469+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261203007273:0",
