@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T01:25:39.593884+08:00",
-  "count": 483,
+  "generated_at": "2026-12-04T01:28:37.743055+08:00",
+  "count": 484,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 4,
       "error": ""
     },
     {
@@ -396,6 +396,25 @@
           "TSE:6758"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/03/why-bitcoin-just-dropped-again/?.tsrc=rss",
+      "title": "Why Bitcoin Just Dropped Again",
+      "url": "https://www.fool.com/investing/2026/12/03/why-bitcoin-just-dropped-again/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Bitcoin is plunging after a government warning on encryption.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:20:02+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:28:32.810201+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261203007107:0",
