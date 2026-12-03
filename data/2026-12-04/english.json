@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T02:55:40.128390+08:00",
-  "count": 791,
+  "generated_at": "2026-12-04T02:58:44.290076+08:00",
+  "count": 815,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,582 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 43,
+      "count": 44,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html?.tsrc=rss",
+      "title": "Meta considers smartphone and \"constellation\" of other AI devices",
+      "url": "https://finance.yahoo.com/technology/article/meta-considers-smartphone-and-constellation-of-other-ai-devices-185735414.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Meta is open to developing a smartphone-like device.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:57:35+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:39.055875+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E1YH:0",
+      "title": "DEMIRE Deutsche Mittelstand Decides Against Early Partial Bond Repayment At Year-End",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E1YH:0-demire-deutsche-mittelstand-decides-against-early-partial-bond-repayment-at-year-end/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:56:37+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:DMRE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:84b122bda5256:0",
+      "title": "Hormel Foods FY 2026: Revenue $12.06B, EPS $0.92 — 10-K Summary",
+      "url": "https://www.tradingview.com/news/tradingview:84b122bda5256:0-hormel-foods-fy-2026-revenue-12-06b-eps-0-92-10-k-summary/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:55:07+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:HRL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:660cbf512942c:0",
+      "title": "DEMIRE Deutsche Mittelstand Real Estate AG (DMRE) Will Not Repay €50M of Bond Early",
+      "url": "https://www.tradingview.com/news/tradingview:660cbf512942c:0-demire-deutsche-mittelstand-real-estate-ag-dmre-will-not-repay-50m-of-bond-early/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:55:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:DMRE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:a88cb81f1094b:0",
+      "title": "DEMIRE Deutsche Mittelstand Real Estate AG decides against early partial bond repayment at year-end following initial preparations for an updated financial plan",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3415210/0/en/demire-deutsche-mittelstand-real-estate-ag-decides-against-early-partial-bond-repayment-at-year-end-following-initial-preparations-for-an-updated-financial-plan.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:55:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:DMRE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203007695:0",
+      "title": "Trump Set to Attend Chip-Plant Groundbreaking Friday — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203007695:0-trump-set-to-attend-chip-plant-groundbreaking-friday-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:55:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:2330"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203007694:0",
+      "title": "Twenty One Capital Buys $5M in Bitcoin Amid Low Crypto Prices",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203007694:0-twenty-one-capital-buys-5m-in-bitcoin-amid-low-crypto-prices/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:55:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:XXI",
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:9bdf239d8a6f7:0",
+      "title": "Jefferies maintains Signet Jewelers at Buy, raises price target to $200 from $175",
+      "url": "https://www.tradingview.com/news/tradingview:9bdf239d8a6f7:0-jefferies-maintains-signet-jewelers-at-buy-raises-price-target-to-200-from-175/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:54:40+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SIG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:dd566444e0123:0",
+      "title": "Freedom Broker maintains Five Below at Buy, raises price target to $360 from $346",
+      "url": "https://www.tradingview.com/news/tradingview:dd566444e0123:0-freedom-broker-maintains-five-below-at-buy-raises-price-target-to-360-from-346/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:51:35+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:FIVE"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/video/key-takeaways-from-nvidia-ceo-jensen-huangs-day-on-capitol-hill-185111735.html?.tsrc=rss",
+      "title": "Key takeaways from Nvidia CEO Jensen Huang's day on Capitol Hill",
+      "url": "https://finance.yahoo.com/video/key-takeaways-from-nvidia-ceo-jensen-huangs-day-on-capitol-hill-185111735.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Following Nvidia (NVDA) CEO Jensen Huang's three-and-a-half-hour Senate Banking Committee hearing, the Yahoo Finance team hits the set to share their main takeaways. The panel includes Yahoo Finance Executive Editor Brian Sozzi, \"The 8:30\" Hosts Julie Hyman, Pras Subramanian, and Jake Conley, and Senior Business Reporter Brooke DiPalma.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:51:11+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:39.055875+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:DJN_DN20261203007680:0",
+      "title": "Schumer: 'Today is Just the Start for Jensen Huang' — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203007680:0-schumer-today-is-just-the-start-for-jensen-huang-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:51:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:c15e676b4d159:0",
+      "title": "Gold Soars Amid Plunge In Cryptocurrency, Slump In Crude Oil",
+      "url": "https://www.tradingview.com/news/dpa_afx:c15e676b4d159:0-gold-soars-amid-plunge-in-cryptocurrency-slump-in-crude-oil/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:50:40+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N41B0Z4:0",
+      "title": "Tesla could owe millions after judge tentatively finds it discriminated against Black workers",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N41B0Z4:0-tesla-could-owe-millions-after-judge-tentatively-finds-it-discriminated-against-black-workers/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:50:12+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-03:newsml_Tnw617dRJ:0",
+      "title": "Global Power Solutions Cancels Non-Brokered LIFE Offering",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-03:newsml_Tnw617dRJ:0-global-power-solutions-cancels-non-brokered-life-offering/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TheNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:50:06+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:PWER"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:ada50aeeb95a7:0",
+      "title": "Global Power Solutions Corp. (PWER) Cancels LIFE Offering, Seeks Alternative Financing",
+      "url": "https://www.tradingview.com/news/tradingview:ada50aeeb95a7:0-global-power-solutions-corp-pwer-cancels-life-offering-seeks-alternative-financing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:50:06+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:PWER"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:308f280f4e281:0",
+      "title": "Broadridge's DLR Records $397 Bln In November Average Daily Repo Volume",
+      "url": "https://www.tradingview.com/news/dpa_afx:308f280f4e281:0-broadridge-s-dlr-records-397-bln-in-november-average-daily-repo-volume/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:49:44+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_report:quartr.com:3955704:0",
+      "title": "HRL: Adjusted earnings rose in FY26 as Foodservice gains offset Retail declines; FY27 outlook remains cautious",
+      "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:3955704:0-hrl-adjusted-earnings-rose-in-fy26-as-foodservice-gains-offset-retail-declines-fy27-outlook-remains-cautious/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:49:23+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:HRL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5019736:0",
+      "title": "SWK: 2027 priorities pair market outgrowth with margin gains from pricing, platforming and footprint work",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5019736:0-swk-2027-priorities-pair-market-outgrowth-with-margin-gains-from-pricing-platforming-and-footprint-work/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:49:17+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SWK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cointelegraph:cf986d76a094b:0",
+      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+      "url": "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Cointelegraph",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:49:01+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD",
+          "NASDAQ:MSTR",
+          "NASDAQ:COIN",
+          "NYSE:NET"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:123fa7b501de6:0",
+      "title": "Freedom Broker upgrades Carter Bankshares to Buy from Hold, lowers price target to $33.50 from $35",
+      "url": "https://www.tradingview.com/news/tradingview:123fa7b501de6:0-freedom-broker-upgrades-carter-bankshares-to-buy-from-hold-lowers-price-target-to-33-50-from-35/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:47:54+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CARE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:84a6e4033cc88:0",
+      "title": "Plesio Says Brazilian Court Rejected Recognition of French Proceedings",
+      "url": "https://www.tradingview.com/news/tradingview:84a6e4033cc88:0-plesio-says-brazilian-court-rejected-recognition-of-french-proceedings/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:47:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:b94e2ae73094b:0",
+      "title": "Plesio communication",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3415208/0/en/plesio-communication.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:47:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:81bdf7a0e094b:0",
+      "title": "Google releases Pillowfort, an AI tool for building 2D and 3D games",
+      "url": "https://seekingalpha.com/news/4679270-google-releases-pillowfort-an-ai-tool-for-building-2d-and-3d-games?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:46:58+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOGL",
+          "NASDAQ:GOOG",
+          "NYSE:U",
+          "NASDAQ:TTWO",
+          "NASDAQ:NTES"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:9d8db01d6094b:0",
+      "title": "Gold surges as Bitcoin selloff sparks investor flight to safety",
+      "url": "https://www.tradingview.com/news/moneycontrol:9d8db01d6094b:0-gold-surges-as-bitcoin-selloff-sparks-investor-flight-to-safety/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:46:21+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T02:58:38.904407+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BINANCE:BTCUSDT",
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261203007655:0",
       "title": "Beta Bionics Gets FDA Clearance for Insulin-Dosing Algorithm",
