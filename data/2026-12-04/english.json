@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T00:08:38.440249+08:00",
-  "count": 60,
+  "generated_at": "2026-12-04T00:13:49.559670+08:00",
+  "count": 90,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,578 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 17,
+      "count": 50,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 1,
+      "count": 7,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-03:newsml_RSC8639Fa:0",
+      "title": "REG - Touchstar PLC - Director/PDMR Shareholding",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-03:newsml_RSC8639Fa:0-reg-touchstar-plc-director-pdmr-shareholding/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:12:35+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:TST"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:8a87fdea381f0:0",
+      "title": "JP Morgan maintains American Eagle Outfitters at Neutral, lowers price target to $20 from $21",
+      "url": "https://www.tradingview.com/news/tradingview:8a87fdea381f0:0-jp-morgan-maintains-american-eagle-outfitters-at-neutral-lowers-price-target-to-20-from-21/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:12:32+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:AEO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c691086a2bf62:0",
+      "title": "Piper Sandler maintains BP at Neutral, raises price target to $53 from $46",
+      "url": "https://www.tradingview.com/news/tradingview:c691086a2bf62:0-piper-sandler-maintains-bp-at-neutral-raises-price-target-to-53-from-46/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:12:04+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:BP."
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203006411:0",
+      "title": "Warner Presses Huang on His Responsibility as CEO — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203006411:0-warner-presses-huang-on-his-responsibility-as-ceo-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:12:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:c6b9b70ce094b:0",
+      "title": "Prediction markets post record volume even as legal and regulatory challenges emerge",
+      "url": "https://seekingalpha.com/news/4679125-prediction-markets-post-record-volume-even-as-legal-and-regulatory-challenges-emerge?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:11:21+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:KALSHI",
+          "NASDAQ:POLYMARKET",
+          "NASDAQ:DKNG",
+          "NYSE:MGM",
+          "OTC:GMVHF",
+          "NASDAQ:CZR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47E1UN:0",
+      "title": "W.Africa Crude-Market boosted by decline in freight rates",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47E1UN:0-w-africa-crude-market-boosted-by-decline-in-freight-rates/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:11:05+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:UKOIL",
+          "NYMEX:CL1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:b9578f4c05279:0",
+      "title": "JP Morgan maintains Alnylam Pharmaceuticals at Overweight, lowers price target to $237 from $254",
+      "url": "https://www.tradingview.com/news/tradingview:b9578f4c05279:0-jp-morgan-maintains-alnylam-pharmaceuticals-at-overweight-lowers-price-target-to-237-from-254/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:10:04+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ALNY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203006403:0",
+      "title": "Huang Says He Didn't Discuss Trump's Nvidia Investment With Him — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203006403:0-huang-says-he-didn-t-discuss-trump-s-nvidia-investment-with-him-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:10:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-03:newsml_RSC8638Fa:0",
+      "title": "REG - Brown Advisory US - Result of Elections",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-03:newsml_RSC8638Fa:0-reg-brown-advisory-us-result-of-elections/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:09:55+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:BASC"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/03/jim-cramer-just-weighed-in-on-warren-buffetts-5-biggest-stock-bets-he-likes-this-one-better-than-all-of-them/?.tsrc=rss",
+      "title": "Jim Cramer Just Weighed In on Warren Buffett’s 5 Biggest Stock Bets. He Likes This One Better Than All of Them.",
+      "url": "https://247wallst.com/investing/2026/12/03/jim-cramer-just-weighed-in-on-warren-buffetts-5-biggest-stock-bets-he-likes-this-one-better-than-all-of-them/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Warren Buffett built his reputation by identifying exceptional businesses and buying them at reasonable prices. Over six decades, that deceptively simple strategy transformed a struggling textile manufacturer into one of the world’s most valuable companies. Yet with the stock market facing renewed volatility and investors questioning the valuations of even some of Wall Street’s most […]",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:09:20+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:43.563272+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:baystreet:b4750b77b094b:0",
+      "title": "ATCO, ADENTRA, TransAlta at 52-Week Highs on News",
+      "url": "https://www.baystreet.ca/articles/breakoutstocks/125871/atco-adentra-transalta-at-52-week-highs-on-news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BayStreet",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:09:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203006386:0",
+      "title": "Home Buyers Will Shop for Convenience in 2027 — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203006386:0-home-buyers-will-shop-for-convenience-in-2027-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:09:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:RKT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203006381:0",
+      "title": "Huang Confirms He Spoke With Trump, Vance Before Return as CEO — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203006381:0-huang-confirms-he-spoke-with-trump-vance-before-return-as-ceo-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:09:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5018463:0",
+      "title": "HUMA: Commercial momentum is building as dialysis access advances toward a potential 2027 launch",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5018463:0-huma-commercial-momentum-is-building-as-dialysis-access-advances-toward-a-potential-2027-launch/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:08:50+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:HUMA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E1B9:0",
+      "title": "TWL Holdings Says Unit Accepts 30.6 Million RGT Banking Facility",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E1B9:0-twl-holdings-says-unit-accepts-30-6-million-rgt-banking-facility/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:08:39+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MYX:TWL",
+          "MYX:RHBBANK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUCXSY2V:0",
+      "title": "Hamborner REIT AG - Forecasts Income From Rents And Leases Of €84.0–88.0 Million For 2027",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUCXSY2V:0-hamborner-reit-ag-forecasts-income-from-rents-and-leases-of-84-0-88-0-million-for-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:08:21+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:HABA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:1740003f8c5e7:0",
+      "title": "JP Morgan maintains Alexandria Real Estate at Underweight, lowers price target to $42 from $45",
+      "url": "https://www.tradingview.com/news/tradingview:1740003f8c5e7:0-jp-morgan-maintains-alexandria-real-estate-at-underweight-lowers-price-target-to-42-from-45/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:08:16+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ARE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:1b0326491d28d:0",
+      "title": "B. Riley Securities maintains Zeta Global Holdings at Buy, raises price target to $43 from $39",
+      "url": "https://www.tradingview.com/news/tradingview:1b0326491d28d:0-b-riley-securities-maintains-zeta-global-holdings-at-buy-raises-price-target-to-43-from-39/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:08:07+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ZETA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E0VE:0",
+      "title": "TSR Capital Appoints Lim Dian Hoong As Group CEO",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E0VE:0-tsr-capital-appoints-lim-dian-hoong-as-group-ceo/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:08:05+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MYX:TSRCAP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203006375:0",
+      "title": "ECB Unlikely to Cut Rates in 2027 Due to Solid Growth — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203006375:0-ecb-unlikely-to-cut-rates-in-2027-due-to-solid-growth-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:08:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:7aa5143e6094b:0",
+      "title": "Bitcoin sinks to the lowest level since August 2024; SA analysts weigh In",
+      "url": "https://seekingalpha.com/news/4679221-bitcoin-sinks-to-lowest-level-since-august-2024-sa-analysts-weigh-in?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:07:48+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47E0M4:0",
+      "title": "Mergers and acquisitions",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47E0M4:0-mergers-and-acquisitions/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:07:39+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CNM",
+          "NYSE:APO",
+          "TSX:CPX",
+          "NYSE:HSY",
+          "EURONEXT:INGA",
+          "SET:TTB",
+          "EURONEXT:STMPA",
+          "EURONEXT:SAF",
+          "EURONEXT:THEON",
+          "ASX:NST",
+          "JSE:GFI",
+          "NYSE:BCSF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E13Z:0",
+      "title": "CRCC High-Tech Equipment Says Chen Yongxiang Resigns As Executive Director",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E13Z:0-crcc-high-tech-equipment-says-chen-yongxiang-resigns-as-executive-director/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:07:37+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:1786"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E25X:0",
       "title": "Erste Group Bank AG - Shareholders Tender 3,624,287 Shares Of Erste Bank Polska In Voluntary Offer",
@@ -60,6 +621,73 @@
         "symbols": [
           "VIE:EBS",
           "GPW:EBP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:e88288b7a094b:0",
+      "title": "November's nonfarm payrolls may surprise to the upside as labor demand strengthens",
+      "url": "https://seekingalpha.com/news/4678298-novembers-nonfarm-payrolls-may-surprise-to-the-upside-as-labor-demand-strengthens?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:07:06+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:C"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/energy/articles/trends-strategies-solar-powered-ev-160700430.html?.tsrc=rss",
+      "title": "Trends & Strategies in the Solar Powered EV Charging Station Market 2026-2035 Featuring Tesla, ChargePoint, ABB, SolarEdge Technologies, Beam Global, and Blink Charging",
+      "url": "https://finance.yahoo.com/energy/articles/trends-strategies-solar-powered-ev-160700430.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Dublin, Dec. 03, 2026 (GLOBE NEWSWIRE) -- \"Solar Powered EV Charging Station Market Size and Share - Growth Analysis Report and Forecast Trends (2026-2035)\" has been added to ResearchAndMarkets.com's offering. The Global Solar Powered EV Charging Station Market was valued at USD 1.62 Billion in 2025 and is projected to reach USD 3.02 Billion by 2035, expanding at a CAGR of approximately 8.0% from 2026-2035. According to the report, market growth is being supported by rising electric vehicle adop",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:07:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:43.563272+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:globenewswire:6c99a4c4c094b:0",
+      "title": "HPQ and Novacium: Their Silicon-Enhanced Battery Technology Wins the 2026 Bref Eco Innovation Award",
+      "url": "https://www.globenewswire.com/news-release/2026/12/03/3415044/0/en/hpq-and-novacium-their-silicon-enhanced-battery-technology-wins-the-2026-bref-eco-innovation-award.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:07:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:44.004158+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:HPQ"
         ]
       }
     },
@@ -136,6 +764,25 @@
           "EURONEXT:OR"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/?.tsrc=rss",
+      "title": "AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing",
+      "url": "https://247wallst.com/investing/2026/12/03/amd-rises-6-intel-advances-4-as-chip-traders-pick-winners-nvidia-dips-as-jensen-huang-faces-senate-hearing/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Chip traders are sorting the semiconductor group into winners and losers, and one AI giant is stuck under a Washington spotlight. Is this a lasting rotation, or just one morning of nervous selling before a Phoenix ceremony and a Fed meeting?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:05:59+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:43.563272+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E160:0",
@@ -494,6 +1141,25 @@
       }
     },
     {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/03/prediction-alphabet-stock-could-deliver-30-gains-over-the-next-12-months/?.tsrc=rss",
+      "title": "Prediction: Alphabet Stock Could Deliver 30% Gains Over the Next 12 Months",
+      "url": "https://247wallst.com/investing/2026/12/03/prediction-alphabet-stock-could-deliver-30-gains-over-the-next-12-months/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Alphabet posted a half-trillion dollar revenue run rate, yet the stock tumbled on earnings day and still trails its high. A one-time loss hid a cloud business that is doubling, and the setup may be stronger than the headline suggests.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:03:30+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:43.563272+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E16J:0",
       "title": "BII Railway Transportation Technology Appoints Shao Gang As Chairman",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E16J:0-bii-railway-transportation-technology-appoints-shao-gang-as-chairman/",
@@ -815,6 +1481,25 @@
       }
     },
     {
+      "id": "yahoo:https://finance.yahoo.com/technology/articles/desktop-virtualization-manufacturing-market-forecast-160200051.html?.tsrc=rss",
+      "title": "Desktop Virtualization in Manufacturing Market Forecast to Grow from $1.55 Billion (2025) to $5.26 Billion by 2035, Profiling Microsoft, AWS, Citrix, VMware, Nutanix, Dell & Other Key Players",
+      "url": "https://finance.yahoo.com/technology/articles/desktop-virtualization-manufacturing-market-forecast-160200051.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Virtual desktop infrastructure leads and desktop-as-a-service grows fastest, as GPU-accelerated CAD workloads, cloud delivery and multi-hypervisor options gain ground, with Asia-Pacific the fastest-growing region.Dublin, Dec. 03, 2026 (GLOBE NEWSWIRE) -- \"Desktop Virtualization in Manufacturing Market Size and Share - Growth Analysis Report and Forecast Trends (2026-2035)\" has been added to ResearchAndMarkets.com's offering. Desktop Virtualization in Manufacturing Market to Reach USD 5.26 Billio",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:02:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:43.563272+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:dpa_afx:ab2b4310f87db:0",
       "title": "Bp Sets Up $6.1 Bln Trust To Cover Remaining Deepwater Horizon Payments",
       "url": "https://www.tradingview.com/news/dpa_afx:ab2b4310f87db:0-bp-sets-up-6-1-bln-trust-to-cover-remaining-deepwater-horizon-payments/",
@@ -912,6 +1597,25 @@
           "HKEX:660"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/articles/brazil-digital-transformation-market-forecast-160100505.html?.tsrc=rss",
+      "title": "Brazil Digital Transformation Market Forecast to Grow from $14.50 Billion (2025) to $51.44 Billion by 2035, Profiling TOTVS, Microsoft, Vivo, Itau Unibanco, Stefanini, Nubank & Other Key Players",
+      "url": "https://finance.yahoo.com/technology/articles/brazil-digital-transformation-market-forecast-160100505.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Cloud computing leads and AI and advanced analytics grow fastest at an 18.2% CAGR, as Pix adoption, a R$ 23 billion federal AI plan and data center capacity expansion accelerate investment.Dublin, Dec. 03, 2026 (GLOBE NEWSWIRE) -- \"Brazil Digital Transformation Market Size and Share - Growth Analysis Report and Forecast Trends (2026-2035)\" has been added to ResearchAndMarkets.com's offering. Brazil digital transformation market set to reach USD 51.44 billion by 2035 The Brazil digital transforma",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:01:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T00:13:43.563272+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5018107:0",
