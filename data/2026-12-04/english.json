@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T05:46:41.818229+08:00",
-  "count": 1435,
+  "generated_at": "2026-12-04T05:49:39.817250+08:00",
+  "count": 1438,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 11,
+      "count": 12,
       "error": ""
     },
     {
@@ -708,6 +708,25 @@
       }
     },
     {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/dow-7-day-rally-ends-213817417.html?.tsrc=rss",
+      "title": "Update: Dow 7-Day Rally Ends as Nvidia Falls After CEO's Testimony",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/dow-7-day-rally-ends-213817417.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "(Updates with market moves at the end of the day, and other changes, if any.) The Dow Jones Indus",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T05:38:17+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T05:49:33.764740+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:15c6a028d7d5d:0",
       "title": "Agility Robotics, Inc. (AGLT) Digit Joins Multi-Million-Dollar Air Force Contract",
       "url": "https://www.tradingview.com/news/tradingview:15c6a028d7d5d:0-agility-robotics-inc-aglt-digit-joins-multi-million-dollar-air-force-contract/",
@@ -847,6 +866,30 @@
         "symbols": [
           "NYSE:AXS"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8847415",
+      "title": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+      "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
+      "content": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T05:37:14+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T05:49:34.355900+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108013466-1722342640910-gettyimages-1726779631-AUSTRALIA_SXSW.jpeg?v=1722342663&w=1920&h=1080"
       }
     },
     {
@@ -7970,6 +8013,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/249e0142-86ec-3658-b060-f971d6dcee98/anthropic-eyes-new-high-after.html?.tsrc=rss",
+      "title": "Anthropic Eyes New High After Joint Statement",
+      "url": "https://finance.yahoo.com/m/249e0142-86ec-3658-b060-f971d6dcee98/anthropic-eyes-new-high-after.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Anthropic stock is rallying, on track to hit a new high, after the Claude maker showed support for a push from the U.S. government for organizations to use improved encryption methods.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T04:48:15+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T05:49:33.764740+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E26N:0",
