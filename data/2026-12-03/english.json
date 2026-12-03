@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-03T17:16:33.041434+08:00",
-  "count": 3980,
+  "generated_at": "2026-12-03T17:19:38.546921+08:00",
+  "count": 3995,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 5,
+      "count": 4,
       "error": ""
     },
     {
@@ -38,6 +38,122 @@
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html?.tsrc=rss",
+      "title": "Stock market today: Dow futures slip, S&P 500 and Nasdaq futures fall ahead of Nvidia CEO hearing",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-091840533.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia CEO Jensen Huang returns to Capitol Hill for more testimony, while oil prices remained little changed.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T17:18:40+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T17:19:33.568373+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:DJN_DN20261203001746:0",
+      "title": "Table: AV Tech Corp Nov Rev NT$98.3M Vs NT$114.7M",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203001746:0-table-av-tech-corp-nov-rev-nt-98-3m-vs-nt-114-7m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T17:18:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T17:19:33.483643+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:8072"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47E0HD:0",
+      "title": "Hungarian prosecutors reopen EU funds case linked to Orban's son-in-law",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47E0HD:0-hungarian-prosecutors-reopen-eu-funds-case-linked-to-orban-s-son-in-law/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T17:17:05+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T17:19:33.483643+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261203001709_20261203001740:0",
+      "title": "Eni: Junin-5 Is a Heavy Oil Field Containing Approximately 35 Billion Barrels of Certified Oil in Place",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203001709_20261203001740:0-eni-junin-5-is-a-heavy-oil-field-containing-approximately-35-billion-barrels-of-certified-oil-in-place/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T17:17:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T17:19:33.483643+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MIL:ENI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47E0C6:0",
+      "title": "Standard Bank's Liberty to sell Sandton City, other property assets to Pareto for $823 million",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47E0C6:0-standard-bank-s-liberty-to-sell-sandton-city-other-property-assets-to-pareto-for-823-million/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T17:15:59+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T17:19:33.483643+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "JSE:SBK",
+          "JSE:OMU",
+          "JSE:VKE",
+          "NYSE:LBRT"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-03:newsml_RSC7785Fa:0",
       "title": "REG - APG Asset Management SEGRO PLC Prologis, Inc. - Form 8.3 Dealing Disclosure - Prologis Inc",
@@ -136,6 +252,30 @@
       }
     },
     {
+      "id": "tradingview:DJN_DN20261203001737:0",
+      "title": "Chip Maker STMicroelectronics to Buy Photonics Specialist PICadvanced to Meet AI Demand — 2nd Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203001737:0-chip-maker-stmicroelectronics-to-buy-photonics-specialist-picadvanced-to-meet-ai-demand-2nd-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T17:15:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T17:19:33.483643+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:STMPA"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_P8N46C062:0",
       "title": "India's parliament approves landmark bill to expand legislatures",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46C062:0-india-s-parliament-approves-landmark-bill-to-expand-legislatures/",
@@ -226,6 +366,55 @@
         "urgency": 2,
         "symbols": [
           "EURONEXT:FR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:d62047c54a5d0:0",
+      "title": "Piper Sandler maintains Salesforce at Overweight, lowers price target to $230 from $280",
+      "url": "https://www.tradingview.com/news/tradingview:d62047c54a5d0:0-piper-sandler-maintains-salesforce-at-overweight-lowers-price-target-to-230-from-280/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T17:13:46+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T17:19:33.483643+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CRM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cointelegraph:6c60e151f094b:0",
+      "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
+      "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Cointelegraph",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T17:13:18+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T17:19:33.483643+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT",
+          "NYSE:NET"
         ]
       }
     },
@@ -1148,6 +1337,54 @@
         "source": "fiscal.ai",
         "symbols": [
           "UJO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:d32e4e185094b:0",
+      "title": "TPG Sells Auto Parts Division",
+      "url": "https://www.eqs-news.com/news/corporate-news/tpg-sells-auto-parts-division/98a02ee3-fd24-4402-8b0c-bb2426cd28cd_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T17:02:23+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T17:19:33.483643+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:TPG0"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:4e554dd273c5d:0",
+      "title": "The Platform Group (TPG0) Sells Auto Parts Division",
+      "url": "https://www.tradingview.com/news/tradingview:4e554dd273c5d:0-the-platform-group-tpg0-sells-auto-parts-division/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T17:02:23+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T17:19:33.483643+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:TPG0"
         ]
       }
     },
@@ -37093,6 +37330,25 @@
       }
     },
     {
+      "id": "yahoo:6b1f7c4359f658876f3601369c216dbe545a23cd",
+      "title": "Morgan Stanley Sees Humanoid Deployments Rising “5 to 10x” in 2027. Tesla’s Fremont Optimus Line Is the Test",
+      "url": "https://www.tikr.com/blog/morgan-stanley-sees-humanoid-deployments-rising-5-to-10x-in-2027-teslas-fremont-optimus-line-is-the-test?ref=yahoofinance&tlnk=yf-261203-w334gwfh&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysMorgan Stanley’s Adam Jonas sees US and China deployments of autonomous cars, trucks and sidewalk robots rising fivefold to tenfold in 2027. Tesla guides about $20 billion of 2026 capex, more than twice 2025’s $8.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T08:31:41+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T17:19:33.568373+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D1QX:0",
       "title": "Tesla Cancels AI Chip For Vehicles, Leaving A Gap In Its Hardware Roadmap - The Information",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D1QX:0-tesla-cancels-ai-chip-for-vehicles-leaving-a-gap-in-its-hardware-roadmap-the-information/",
@@ -40937,6 +41193,25 @@
       "published_at": "2026-12-03T07:15:00+08:00",
       "published_date": "2026-12-03",
       "fetched_at": "2026-12-03T17:16:30.881235+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:87096bb8f08971d17a5a4a80af84db050e5b8313",
+      "title": "STMicroelectronics (ENXTPA:STMPA) Stock Trades At A Premium To Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b113425f46646ae8ad3ccefe180ef74&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fstmicroelectronics-enxtpa-stmpa-stock-trades-071546807.html&c=10977788196435580225&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "STMicroelectronics has delivered a sharp share price swing over the past year, which puts a fresh spotlight on whether today's valuation is supported by its earnings power. After that kind of move, ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T07:15:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T17:19:35.496521+08:00",
       "crawl_date": "2026-12-03",
       "lang": "en",
       "category": "english",
@@ -66328,6 +66603,25 @@
       "extra": {}
     },
     {
+      "id": "msn:616486a7a038a0957a8d5994640735753ba6faa3",
+      "title": "If a Stock Market Crash Is Coming, Warren Buffett Would Say to Do This 1 Thing",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b113425a5ce412fb36fc4e676f77e90&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fif-a-stock-market-crash-is-coming-warren-buffett-would-say-to-do-this-1-thing%2far-AA2iK6G0&c=2182252221542301380&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500 just posted its third losing month in a row, with big tech stocks taking the worst of it. Buffett's advice for a stretch like this is simpler than you might expect.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T03:28:02+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T17:19:35.496521+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:cryptobriefing:89f9e9b45094b:0",
       "title": "Renn Finance wants to take the margin call out of onchain lending",
       "url": "https://cryptobriefing.com/renn-finance-onchain-loans-no-liquidations/?utm_source=tickers&utm_medium=rss",
@@ -82127,6 +82421,25 @@
       "extra": {}
     },
     {
+      "id": "msn:016ade315cf013a55745bf913c528e1af1187bdf",
+      "title": "Stock Market News From Dec. 2, 2026: Healthcare Shines, Helping Dow Notch a 7-Day Gain",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b113425a5ce412fb36fc4e676f77e90&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-120226&c=17121166607338910646&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The stock market was set to open lower Wednesday as the AI trade was hit by fears over Jensen Huang's next appearance in front of Congress. Investors are also remembering Warren Buffett who died ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:44:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T17:19:35.496521+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47D1S8:0",
       "title": "Silchester International Holds 10.01% Voting Rights In ITV As Of Dec 1, Filing Shows",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D1S8:0-silchester-international-holds-10-01-voting-rights-in-itv-as-of-dec-1-filing-shows/",
@@ -92487,6 +92800,25 @@
       "published_at": "2026-12-03T00:00:00+08:00",
       "published_date": "2026-12-03",
       "fetched_at": "2026-12-03T17:16:30.881235+08:00",
+      "crawl_date": "2026-12-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:1b77d3b75b2a9ee466819b19776e4a9bd48b728b",
+      "title": "Ecovyst (ECVT) Stock Looks About Right Given Its Current Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b113425f46646ae8ad3ccefe180ef74&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fecovyst-ecvt-stock-looks-given-021300855.html&c=9160620824011919188&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Ecovyst shares have delivered a 9.3% gain over the past year, which naturally raises the question of whether that move is supported by the company’s earnings power. With the stock last closing at US$9 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-03T00:00:00+08:00",
+      "published_date": "2026-12-03",
+      "fetched_at": "2026-12-03T17:19:35.496521+08:00",
       "crawl_date": "2026-12-03",
       "lang": "en",
       "category": "english",
