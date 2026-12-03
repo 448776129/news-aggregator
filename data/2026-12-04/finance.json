@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T01:01:48.189819+08:00",
-  "count": 109,
+  "generated_at": "2026-12-04T01:04:39.837949+08:00",
+  "count": 112,
   "sources": [
     {
       "name": "cls",
@@ -15,17 +15,36 @@
     {
       "name": "jin10",
       "status": "ok",
-      "count": 45,
+      "count": 46,
       "error": ""
     },
     {
       "name": "sina",
       "status": "ok",
-      "count": 11,
+      "count": 12,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkawvxy9897606.shtml",
+      "title": "人们缅怀巴菲特：他远不止是一位伟大的投资者",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkawvxy9897606.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "巴菲特享年 96 岁，全世界纷纷表达敬意与缅怀。 一个共同的评价反复出现：巴菲特不只是一名顶级投资者，他为人慷慨、坚守原则，把诚信看得比金钱更重；他始终承认...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:03:13+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:04:29.413018+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-04/doc-inkawvxu8811407.shtml",
       "title": "消息称特斯拉与 SpaceX 拟于圣诞节前宣布超级合并",
@@ -44,6 +63,48 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261204010037483800",
+      "title": "房地美：截至12月3日当周，美国30年期固定利率抵押贷款平均利率为7.21%，前一周为7.21%。",
+      "url": "https://www.jin10.com/#/flash/20261204010037483800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "房地美：截至12月3日当周，美国30年期固定利率抵押贷款平均利率为7.21%，前一周为7.21%。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T01:00:37+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:04:28.643399+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261204005915251800",
+      "title": "French, German and British national security advisers are meeting in Washington ",
+      "url": "https://www.jin10.com/#/flash/20261204005915251800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "French, German and British national security advisers are meeting in Washington to discuss Ukraine and the European-Russian security architecture, Axios reported, citing three people familiar with the matter.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:59:15+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T01:04:28.643399+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
     },
     {
       "id": "jin10:20261204005912966800",
