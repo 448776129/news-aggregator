@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T01:34:58.147467+08:00",
-  "count": 359,
+  "generated_at": "2026-12-05T01:37:45.200212+08:00",
+  "count": 361,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 29,
+      "count": 30,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/us-equity-indexes-drop-openai-173212165.html?.tsrc=rss",
+      "title": "Update: US Equity Indexes Drop as OpenAI Revenue Slowdown Rumors Hit Technology",
+      "url": "https://finance.yahoo.com/technology/ai/articles/us-equity-indexes-drop-openai-173212165.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:32:12+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:37:39.339758+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUCB8FRLL:0",
       "title": "Eurobattery Minerals Appoints Ilari Kinnunen As CEO With Immediate Effect",
@@ -438,6 +457,25 @@
           "NGM:BAT"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/king-charles-worked-silicon-valley-172500272.html?.tsrc=rss",
+      "title": "King Charles worked with Silicon Valley on 10 AI guardrails days after the UK's PM warned of a 'dangerous tipping point'",
+      "url": "https://finance.yahoo.com/technology/ai/articles/king-charles-worked-silicon-valley-172500272.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The 78-year-old monarch developed the principles with Nvidia, OpenAI, Google DeepMind and Anthropic.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:25:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:37:39.339758+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F1XN:0",
