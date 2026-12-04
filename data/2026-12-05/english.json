@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T00:49:39.646947+08:00",
-  "count": 187,
+  "generated_at": "2026-12-05T00:52:40.435819+08:00",
+  "count": 192,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 17,
+      "count": 20,
       "error": ""
     }
   ],
@@ -85,6 +85,25 @@
           "MIL:ADB"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/ab741ddd-753f-3629-a770-be733b57a690/nvidia%2C-microsoft%2C-oracle%2C.html?.tsrc=rss",
+      "title": "Nvidia, Microsoft, Oracle, CoreWeave, Anthropic, and More Stocks That Explain Today’s Market",
+      "url": "https://finance.yahoo.com/m/ab741ddd-753f-3629-a770-be733b57a690/nvidia%2C-microsoft%2C-oracle%2C.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The AI trade takes a hit after The Wall Street Journal reports OpenAI is in danger of missing its internal fourth-quarter revenue targets.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:46:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:52:34.075539+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:3adc3bd2b7d10:0",
@@ -654,6 +673,49 @@
       }
     },
     {
+      "id": "tradingview:globenewswire:b3f187861094b:0",
+      "title": "Alvotech Receives U.S. FDA Approval for AVT05, its Biosimilar to Simponi® and Simponi Aria®",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415763/0/en/alvotech-receives-u-s-fda-approval-for-avt05-its-biosimilar-to-simponi-and-simponi-aria.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:40:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:52:34.032596+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ALVO"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.ibtimes.com/report-nvidia-partner-vstecs-china-military-ties-3810529?.tsrc=rss",
+      "title": "Nvidia Remains Under Heavy Scrutiny. A New Investigation Claims a 'Core' Partner Has Ties to the Chinese Military.",
+      "url": "https://www.ibtimes.com/report-nvidia-partner-vstecs-china-military-ties-3810529?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "VSTECS has close ties with others that have been blacklisted by the U.S. government for their ties to the Chinese military.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:39:04+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:52:34.075539+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47F0UU:0",
       "title": "TSX inches higher as strong jobs data offsets energy, tech weakness",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47F0UU:0-tsx-inches-higher-as-strong-jobs-data-offsets-energy-tech-weakness/",
@@ -1094,6 +1156,25 @@
           "NYSE:PATH"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/04/salesforce-beat-earnings-but-is-down-10-and-nearly-35-this-year-where-does-the-stock-go-from-here/?.tsrc=rss",
+      "title": "Salesforce Beat Earnings but Is Down 10% and Nearly 28% This Year. Where Does the Stock Go From Here?",
+      "url": "https://247wallst.com/investing/2026/12/04/salesforce-beat-earnings-but-is-down-10-and-nearly-35-this-year-where-does-the-stock-go-from-here/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Salesforce has now beaten earnings seven quarters running, yet investors keep selling as if the growth story is over. One soft guidance range, a pile of new debt, and a bold AI bet leave a stark question about what the market is missing.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:33:14+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:52:34.075539+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47F0VZ:0",
@@ -2859,6 +2940,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/9900a7f3-3e7b-3e51-82f3-004bf6283a99/ge-vernova-stock-drops-as.html?.tsrc=rss",
+      "title": "GE Vernova Stock Drops as Analyst Cuts Price Target by More Than Half",
+      "url": "https://finance.yahoo.com/m/9900a7f3-3e7b-3e51-82f3-004bf6283a99/ge-vernova-stock-drops-as.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Rothschild & Co Redburn cut its target to $590 from $1,200, citing the risk of a gas turbine glut. A report on OpenAI’s revenue also weighed on AI stocks.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:13:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:52:34.075539+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F15V:0",
