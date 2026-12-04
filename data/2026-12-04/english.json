@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T17:34:36.686988+08:00",
-  "count": 3713,
+  "generated_at": "2026-12-04T17:37:36.377684+08:00",
+  "count": 3727,
   "sources": [
     {
       "name": "alpaca",
@@ -39,6 +39,55 @@
   ],
   "items": [
     {
+      "id": "tradingview:tag:reuters.com,2026-12-04:newsml_RSD9785Fa:0",
+      "title": "REG - Workspace Grp PLC Bank of America Corp - Holding(s) in Company",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-04:newsml_RSD9785Fa:0-reg-workspace-grp-plc-bank-of-america-corp-holding-s-in-company/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:35:49+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:37:32.061688+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:WKP",
+          "NYSE:BAC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47F0HV:0",
+      "title": "German day-ahead electricity price falls as wind power picks up",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47F0HV:0-german-day-ahead-electricity-price-falls-as-wind-power-picks-up/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:34:01+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:37:32.061688+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEENDEX:ECF1!"
+        ]
+      }
+    },
+    {
       "id": "alpaca:136715369",
       "title": "Jazz Pharmaceuticals Insider Sold Shares Worth $1,488,120",
       "url": "https://www.marketscreener.com/news/jazz-pharmaceuticals-insider-sold-shares-worth-1-488-120-according-to-a-recent-sec-filing-ce7851d2d88ef622",
@@ -59,6 +108,30 @@
         "source": "fiscal.ai",
         "symbols": [
           "JAZZ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204001760:0",
+      "title": "Swiss Re Guidance Signals More Pricing Pressure to Come — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204001760:0-swiss-re-guidance-signals-more-pricing-pressure-to-come-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:32:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:37:32.061688+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SIX:SREN"
         ]
       }
     },
@@ -227,6 +300,102 @@
         "source": "fiscal.ai",
         "symbols": [
           "AZN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47F07Q:0",
+      "title": "China central bank official says trade imbalance debate too focused on surpluses",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F07Q:0-china-central-bank-official-says-trade-imbalance-debate-too-focused-on-surpluses/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:31:01+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:37:32.061688+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX_IDC:USDCNY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204001757:0",
+      "title": "BMW Margins Face Lasting Pressure — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204001757:0-bmw-margins-face-lasting-pressure-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:31:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:37:32.061688+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:BMW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204001749:0",
+      "title": "NIO's Reliance on Two Premium Models Poses 4Q Risk — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204001749:0-nio-s-reliance-on-two-premium-models-poses-4q-risk-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:31:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:37:32.061688+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NIO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204001748:0",
+      "title": "Swiss Re Shares Fall After Profit Outlook Disappoints",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204001748:0-swiss-re-shares-fall-after-profit-outlook-disappoints/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:31:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:37:32.061688+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SIX:SREN"
         ]
       }
     },
@@ -417,6 +586,31 @@
         "urgency": 2,
         "symbols": [
           "NSENG:DANGREF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:5bea57e18094b:0",
+      "title": "Japan's memory chip maker Kioxia files draft registration for U.S. listing",
+      "url": "https://seekingalpha.com/news/4679433-japans-memory-chip-maker-kioxia-files-draft-registration-for-us-listing?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:29:17+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:37:32.061688+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:KXIAY",
+          "TSE:285A"
         ]
       }
     },
@@ -693,6 +887,31 @@
       }
     },
     {
+      "id": "tradingview:cnbctv:dcde531cf094b:0",
+      "title": "Gold, silver prices crash up to 5.6%: Key factors behind the fresh sell-off",
+      "url": "https://www.tradingview.com/news/cnbctv:dcde531cf094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:23:30+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:37:32.061688+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OANDA:XAUUSD",
+          "COMEX:SI1!"
+        ]
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261204001694:0",
       "title": "Swiss Re Might Have Set a Low Bar With 2027 Guidance — Market Talk",
       "url": "https://www.tradingview.com/news/DJN_DN20261204001694:0-swiss-re-might-have-set-a-low-bar-with-2027-guidance-market-talk/",
@@ -713,6 +932,30 @@
         "urgency": 2,
         "symbols": [
           "SIX:SREN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:fffe23565094b:0",
+      "title": "HCC bags ₹204.5 crore order from Hindalco for Odisha aluminium project",
+      "url": "https://www.tradingview.com/news/cnbctv:fffe23565094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:22:54+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:37:32.061688+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:HCC"
         ]
       }
     },
@@ -870,6 +1113,32 @@
       }
     },
     {
+      "id": "tradingview:cnbctv:d0acb406f094b:0",
+      "title": "IDFC First Bank, Strides Pharma, Orkla India: Should you hold or sell? Experts answer",
+      "url": "https://www.tradingview.com/news/cnbctv:d0acb406f094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:21:25+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:37:32.061688+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:IDFCFIRSTB",
+          "NSE:STAR",
+          "NSE:ORKLAINDIA"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tradingview:029f1bdd02f6b:0",
       "title": "Dampskibsselskabet NORDEN A/S (DNORD) Motortramp Sells Shares to Maintain Just Under 32% Stake",
       "url": "https://www.tradingview.com/news/tradingview:029f1bdd02f6b:0-dampskibsselskabet-norden-a-s-dnord-motortramp-sells-shares-to-maintain-just-under-32-stake/",
@@ -914,6 +1183,30 @@
         "urgency": 2,
         "symbols": [
           "OMXCOP:DNORD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:512f461d1094b:0",
+      "title": "IREDA QIP: Board approves proposal to raise funds up to ₹2,994 crore",
+      "url": "https://www.tradingview.com/news/cnbctv:512f461d1094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:20:39+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:37:32.061688+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:IREDA"
         ]
       }
     },
@@ -1335,6 +1628,25 @@
           "TVC:DXY"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html?.tsrc=rss",
+      "title": "Nvidia Export Rules Could Lift Dell Stock And Other AI Data Center Picks",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-export-rules-could-lift-091342724.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "AI data centers are suddenly in the political spotlight, with US and Singapore regulators probing alleged Nvidia chip smuggling and tightening export rules that could reshape where computing power gets built. That kind of disruption can punish some stocks while opening doors for others. This piece looks at three companies exposed to the same headlines as Nvidia and explains why their AI infrastructure stories might deserve a closer look today. The stocks covered below are just a small sample,...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:13:42+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:37:34.398754+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:cnbctv:c9212ac26094b:0",
@@ -86122,6 +86434,25 @@
       "published_at": "2026-12-04T00:00:00+08:00",
       "published_date": "2026-12-04",
       "fetched_at": "2026-12-04T17:34:32.996134+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:555c38dc68dee472d431d0939197b29b25fcd641",
+      "title": "Is Sterling Infrastructure (STRL) Still A Bargain On Earnings?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1289dc950b4294bd10d21d6ef867d0&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fsterling-infrastructure-strl-still-bargain-001442209.html&c=14394609886031754472&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Sterling Infrastructure has been on a remarkable multi year share price run, which now raises a simple but important issue for you as an investor: whether the current valuation is adequately explained ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:37:34.360070+08:00",
       "crawl_date": "2026-12-04",
       "lang": "en",
       "category": "english",
