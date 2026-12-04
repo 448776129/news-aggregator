@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T04:25:40.441920+08:00",
-  "count": 804,
+  "generated_at": "2026-12-05T04:34:52.629462+08:00",
+  "count": 854,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,981 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 42,
+      "count": 45,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47F1IE:0",
+      "title": "Anthropic and OpenAI systems vulnerable to Chinese state hackers, FT reports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47F1IE:0-anthropic-and-openai-systems-vulnerable-to-chinese-state-hackers-ft-reports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:34:02+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT",
+          "NASDAQ:OPENAI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006575:0",
+      "title": "CFTC Commitments: ICE U.S. Dollar Index Futures/Options - Dec 04",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006575:0-cftc-commitments-ice-u-s-dollar-index-futures-options-dec-04/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:34:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006564:0",
+      "title": "CFTC Commitments: Comex Gold Futures/Options - Dec 04",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006564:0-cftc-commitments-comex-gold-futures-options-dec-04/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:33:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006569:0",
+      "title": "Corn Futures Decline on Canadian Crop Data — Daily Grain Highlights",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006569:0-corn-futures-decline-on-canadian-crop-data-daily-grain-highlights/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:33:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZC1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47F0UW:0",
+      "title": "LatAm assets set for weekly losses on economic concerns; Colombia in focus",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F0UW:0-latam-assets-set-for-weekly-losses-on-economic-concerns-colombia-in-focus/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:32:38+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX_IDC:USDCOP",
+          "BVC:ICAP",
+          "BMFBOVESPA:IBOV",
+          "FX_IDC:USDBRL",
+          "BCBA:YPDCB",
+          "BMV:ME",
+          "FX_IDC:USDMXN",
+          "FX_IDC:USDCLP",
+          "FX_IDC:USDPEN",
+          "FX_IDC:USDARS",
+          "FOREXCOM:USDBRL",
+          "FX:USDMXN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006542:0",
+      "title": "CFTC Commitments: NYMEX Crude Oil Futures - Dec 04",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006542:0-cftc-commitments-nymex-crude-oil-futures-dec-04/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:32:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006544:0",
+      "title": "CFTC Commitments: NYMEX Platinum/Palladium Futures - Dec 04",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006544:0-cftc-commitments-nymex-platinum-palladium-futures-dec-04/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:32:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:PA1!",
+          "NYMEX:PL1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006545:0",
+      "title": "CFTC Commitments: Nymex Harbor RBOB Gasoline Futures - Dec 04",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006545:0-cftc-commitments-nymex-harbor-rbob-gasoline-futures-dec-04/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:32:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:RB1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006541:0",
+      "title": "CFTC Commitments: Nymex Propane Futures - Dec 04",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006541:0-cftc-commitments-nymex-propane-futures-dec-04/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:32:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:244baa6ccb91d:0",
+      "title": "TD Securities initiates coverage of International Paper at Buy, sets price target at $40",
+      "url": "https://www.tradingview.com/news/tradingview:244baa6ccb91d:0-td-securities-initiates-coverage-of-international-paper-at-buy-sets-price-target-at-40/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:31:57+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:IP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006539:0",
+      "title": "CFTC Commitments: Nymex Ethanol Futures - Dec 04",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006539:0-cftc-commitments-nymex-ethanol-futures-dec-04/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:31:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006536:0",
+      "title": "CFTC Commitments: Nymex Harbor ULSD Futures - Dec 04",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006536:0-cftc-commitments-nymex-harbor-ulsd-futures-dec-04/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:31:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:HO1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006538:0",
+      "title": "CFTC Commitments: Nymex Natural Gas Futures - Dec 04",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006538:0-cftc-commitments-nymex-natural-gas-futures-dec-04/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:31:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:NG1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006526:0",
+      "title": "CFTC Disaggregated Commitments: Comex Gold Futs/Opts",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006526:0-cftc-disaggregated-commitments-comex-gold-futs-opts/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:31:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006522:0",
+      "title": "CFTC Disaggregated Commitments: Nymex & ICE Crude Oil Futs/Opts",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006522:0-cftc-disaggregated-commitments-nymex-ice-crude-oil-futs-opts/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:31:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006520:0",
+      "title": "CFTC Disaggregated Commitments: Nymex Harbor ULSD Futs/Opts",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006520:0-cftc-disaggregated-commitments-nymex-harbor-ulsd-futs-opts/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:31:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:RB1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006521:0",
+      "title": "CFTC Disaggregated Commitments: Nymex Natural Gas Futs/Opts",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006521:0-cftc-disaggregated-commitments-nymex-natural-gas-futs-opts/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:31:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:NG1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006531:0",
+      "title": "CFTC Disaggregated Commitments: Nymex Palladium Futures/Options",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006531:0-cftc-disaggregated-commitments-nymex-palladium-futures-options/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:31:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:PLATINUM",
+          "NYMEX:PL1!",
+          "BIST:XPTUSD1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006530:0",
+      "title": "CFTC Disaggregated Commitments: Nymex Platinum Futures/Options",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006530:0-cftc-disaggregated-commitments-nymex-platinum-futures-options/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:31:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:PLATINUM",
+          "NYMEX:PL1!",
+          "BIST:XPTUSD1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006523:0",
+      "title": "CFTC Disaggregated Commitments: Nymex RBOB Gas Futs/Opts",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006523:0-cftc-disaggregated-commitments-nymex-rbob-gas-futs-opts/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:31:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:RB1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006537:0",
+      "title": "ICE Review: StatCan Report Briefly Lifts Canola",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006537:0-ice-review-statcan-report-briefly-lifts-canola/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:31:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEUS:RS1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006495:0",
+      "title": "CFTC Commitments: Comex Gold Futures - Dec 04",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006495:0-cftc-commitments-comex-gold-futures-dec-04/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:30:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006484:0",
+      "title": "CFTC Disaggregated Commitments: Comex Gold Futures",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006484:0-cftc-disaggregated-commitments-comex-gold-futures/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:30:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006481:0",
+      "title": "CFTC Disaggregated Commitments: NYMEX RBOB Gas Futures",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006481:0-cftc-disaggregated-commitments-nymex-rbob-gas-futures/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:30:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:RB1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006480:0",
+      "title": "CFTC Disaggregated Commitments: Nymex & ICE Crude Oil Futures",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006480:0-cftc-disaggregated-commitments-nymex-ice-crude-oil-futures/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:30:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006478:0",
+      "title": "CFTC Disaggregated Commitments: Nymex Harbor ULSD Futures",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006478:0-cftc-disaggregated-commitments-nymex-harbor-ulsd-futures/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:30:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:HO1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006479:0",
+      "title": "CFTC Disaggregated Commitments: Nymex Natural Gas Futures",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006479:0-cftc-disaggregated-commitments-nymex-natural-gas-futures/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:30:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:NG1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006489:0",
+      "title": "CFTC Disaggregated Commitments: Nymex Palladium Futures",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006489:0-cftc-disaggregated-commitments-nymex-palladium-futures/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:30:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:PA1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006488:0",
+      "title": "CFTC Disaggregated Commitments: Nymex Platinum Futures",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006488:0-cftc-disaggregated-commitments-nymex-platinum-futures/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:30:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:PL1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:764ad2b57d5a4:0",
+      "title": "Founder Group (FGL) Plans Up To $100M Solar Investment Over Three Years",
+      "url": "https://www.tradingview.com/news/tradingview:764ad2b57d5a4:0-founder-group-fgl-plans-up-to-100m-solar-investment-over-three-years/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:30:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:FGL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:fbb0918fd094b:0",
+      "title": "Founder Group Accelerates Solar Asset Ownership Strategy with Proposed US$100 Million Investment Program",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415842/0/en/founder-group-accelerates-solar-asset-ownership-strategy-with-proposed-us-100-million-investment-program.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:30:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:FGL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006453:0",
+      "title": "Paymentus Holdings Initiated at Neutral by DA Davidson",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006453:0-paymentus-holdings-initiated-at-neutral-by-da-davidson/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:27:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:PAY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:8d1f656bd6ec0:0",
+      "title": "TD Securities maintains Canadian Imperial Bank at Buy, raises price target to $176 from $174",
+      "url": "https://www.tradingview.com/news/tradingview:8d1f656bd6ec0:0-td-securities-maintains-canadian-imperial-bank-at-buy-raises-price-target-to-176-from-174/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:26:23+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:CM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47E16F:0",
+      "title": "Few clients report cost savings from law firms' AI use",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47E16F:0-few-clients-report-cost-savings-from-law-firms-ai-use/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:25:07+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:e54fe3bf8094b:0",
+      "title": "Bitcoin falls below $50,000 for first time since 2024",
+      "url": "https://www.tradingview.com/news/moneycontrol:e54fe3bf8094b:0-bitcoin-falls-below-50-000-for-first-time-since-2024/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:24:56+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD",
+          "BINANCE:BTCUSDT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c4d20bd9cf813:0",
+      "title": "TD Securities maintains Royal Bank of Canada at Buy, raises price target to $307 from $306",
+      "url": "https://www.tradingview.com/news/tradingview:c4d20bd9cf813:0-td-securities-maintains-royal-bank-of-canada-at-buy-raises-price-target-to-307-from-306/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:24:23+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:RY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tmx_newsfile:aa9fa9877094b:0",
+      "title": "Neural Therapeutics Announces Issuance of Management Cease Trade Order",
+      "url": "https://www.newsfilecorp.com/release/327368/Neural-Therapeutics-Announces-Issuance-of-Management-Cease-Trade-Order",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:24:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:NURL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:34dad5796e6bd:0",
+      "title": "Neural Therapeutics Inc. (NURL) Receives MCTO Over Delayed Annual Filings",
+      "url": "https://www.tradingview.com/news/tradingview:34dad5796e6bd:0-neural-therapeutics-inc-nurl-receives-mcto-over-delayed-annual-filings/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:24:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:NURL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204006433:0",
+      "title": "Oil Posts Back-to-Back Losses on Abundant Supply Outlook — 2nd Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204006433:0-oil-posts-back-to-back-losses-on-abundant-supply-outlook-2nd-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:24:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:UKOIL",
+          "NYMEX:CL1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_S0N451055:0",
+      "title": "Trump says Fed has to change its way of thinking",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_S0N451055:0-trump-says-fed-has-to-change-its-way-of-thinking/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:23:01+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tradingview:ba2e5b6eb4db6:0",
       "title": "Ambarella 4Q 2026: Revenue $115.22M, EPS ($0.29) — 10-Q Summary",
@@ -136,6 +1106,123 @@
       }
     },
     {
+      "id": "tradingview:gurufocus:1f7d0cb92094b:0",
+      "title": "Warner Bros. Employees Face Sobering Reality in 2027(edit1)",
+      "url": "https://www.gurufocus.com/news/9239832/warner-bros-employees-face-sobering-reality-in-2027edit1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:16:25+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SKYD",
+          "NASDAQ:NFLX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:9344904e6094b:0",
+      "title": "Google's Waymo eyes a staggering $140 billion milestone",
+      "url": "https://www.gurufocus.com/news/9239827/googles-waymo-eyes-a-staggering-140-billion-milestone",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:16:21+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOG"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/articles/apples-biggest-cash-cow-faces-201619883.html?.tsrc=rss",
+      "title": "Apple's Biggest Cash Cow Faces Bold New Threat From Meta",
+      "url": "https://finance.yahoo.com/technology/articles/apples-biggest-cash-cow-faces-201619883.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A former Apple executive is helping reshape Meta's ambitions.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:16:19+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.122766+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:gurufocus:b4c242697094b:0",
+      "title": "Apple's Biggest Cash Cow Faces Bold New Threat From Meta",
+      "url": "https://www.gurufocus.com/news/9239764/apples-biggest-cash-cow-faces-bold-new-threat-from-meta",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:16:19+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:META",
+          "NASDAQ:AAPL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:390cb31ba094b:0",
+      "title": "U.S. Housing Market Faces Troubling 27-Year Milestone",
+      "url": "https://www.gurufocus.com/news/9239752/us-housing-market-faces-troubling-27year-milestone",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:16:16+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:QQQ"
+        ]
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261204006392:0",
       "title": "ICE Review: StatCan Report Briefly Lifts Canola",
       "url": "https://www.tradingview.com/news/DJN_DN20261204006392:0-ice-review-statcan-report-briefly-lifts-canola/",
@@ -184,6 +1271,75 @@
       }
     },
     {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-tumbles-fresh-filing-201539990.html?.tsrc=rss",
+      "title": "Nvidia stock tumbles as a fresh filing concern rattles Wall Street",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-tumbles-fresh-filing-201539990.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Regulatory scrutiny and export-control concerns add pressure to the AI chipmaker.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:15:39+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.122766+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:gurufocus:a2887d03e094b:0",
+      "title": "Nvidia stock tumbles as a fresh filing concern rattles Wall Street",
+      "url": "https://www.gurufocus.com/news/9240238/nvidia-stock-tumbles-as-a-fresh-filing-concern-rattles-wall-street",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:15:39+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:798322f68094b:0",
+      "title": "Anthropic Gets a Fast Track Into the Nasdaq-100",
+      "url": "https://www.gurufocus.com/news/9239831/anthropic-gets-a-fast-track-into-the-nasdaq100",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:15:34+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.501447+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT",
+          "NASDAQ:SPCX",
+          "NASDAQ:NDX"
+        ]
+      }
+    },
+    {
       "id": "tradingview:dpa_afx:3217822477269:0",
       "title": "Bill Gates Urges US Congress To Prioritize AI Regulation; Warns Of Cybersecurity Threats And Risks",
       "url": "https://www.tradingview.com/news/dpa_afx:3217822477269:0-bill-gates-urges-us-congress-to-prioritize-ai-regulation-warns-of-cybersecurity-threats-and-risks/",
@@ -206,6 +1362,25 @@
           "NASDAQ:MSFT"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/bill-gates-drops-sobering-prediction-201520027.html?.tsrc=rss",
+      "title": "Bill Gates Drops Sobering Prediction About American Jobs",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bill-gates-drops-sobering-prediction-201520027.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "America's technological transformation could come with a painful cost.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:15:20+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.122766+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:cointelegraph:bceed0a43094b:0",
@@ -422,6 +1597,25 @@
           "TSXV:COCO"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/googles-anthropic-bet-takes-another-201242538.html?.tsrc=rss",
+      "title": "Google's Anthropic Bet Takes Another Surprising Turn",
+      "url": "https://finance.yahoo.com/technology/ai/articles/googles-anthropic-bet-takes-another-201242538.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The AI spending boom is creating deeper financial ties.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:12:42+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T04:34:46.122766+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:972d61fcfb777:0",
