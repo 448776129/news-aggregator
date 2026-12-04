@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T05:01:46.818413+08:00",
-  "count": 902,
+  "generated_at": "2026-12-05T05:04:44.778592+08:00",
+  "count": 904,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 15,
+      "count": 17,
       "error": ""
     },
     {
@@ -425,6 +425,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8852081",
+      "title": "CFTC finalizes rules for reviewing prediction-market event contracts",
+      "url": "https://www.cnbc.com/2026/12/04/cftc-prediction-market-event-contract-rule.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
+      "content": "The CFTC finalized a framework for deciding when prediction-market event contracts, including sports contracts, are contrary to the public interest.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:42:26+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T05:04:39.347262+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108228651-1763585732393-gettyimages-2246902897-ah808798.jpeg?v=1779394127&w=1920&h=1080"
+      }
     },
     {
       "id": "tradingview:dpa_afx:c8efaea9b1330:0",
@@ -2221,6 +2245,30 @@
           "NYSE:SKYD",
           "NASDAQ:NFLX"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8848351",
+      "title": "Oil falls after US employment declines, crude inventories build - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Oil falls after US employment declines, crude inventories build Reuters",
+      "content": "Oil falls after US employment declines, crude inventories build Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:16:22+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T05:04:39.347262+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
