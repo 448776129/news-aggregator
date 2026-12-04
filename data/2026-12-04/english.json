@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T17:28:37.493375+08:00",
-  "count": 3680,
+  "generated_at": "2026-12-04T17:31:43.057887+08:00",
+  "count": 3702,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 26,
+      "count": 27,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,406 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_ZRN00EZGN:0",
+      "title": "UK housebuilding slump hits broader construction sector, PMI shows",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_ZRN00EZGN:0-uk-housebuilding-slump-hits-broader-construction-sector-pmi-shows/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:30:18+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5031436:0",
+      "title": "SPP: H2 operations improved, but credit losses drove a steep FY26 earnings decline",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5031436:0-spp-h2-operations-improved-but-credit-losses-drove-a-steep-fy26-earnings-decline/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:30:04+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "JSE:SPP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:fd7c646bf463f:0",
+      "title": "Bioextrax: Pieces falling into place",
+      "url": "https://www.tradingview.com/news/modular_finance:fd7c646bf463f:0-bioextrax-pieces-falling-into-place/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:30:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:BIOEX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204001744_20261204001745:0",
+      "title": "Everlight Electronics Nov Rev NT$1.83B Vs NT$1.56B",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204001744_20261204001745:0-everlight-electronics-nov-rev-nt-1-83b-vs-nt-1-56b/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:30:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:2393"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-04:newsml_RSD8633Fa:0",
+      "title": "RCS - IP Group PLC - Investor presentation",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-04:newsml_RSD8633Fa:0-rcs-ip-group-plc-investor-presentation/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:30:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:IPO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204001744:0",
+      "title": "Table: Everlight Electronics Nov Rev NT$1.83B Vs NT$1.56B",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204001744:0-table-everlight-electronics-nov-rev-nt-1-83b-vs-nt-1-56b/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:30:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:2393"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47F0I5:0",
+      "title": "Warburg-backed fintech MoMo is said to consider Vietnam IPO- Bloomberg News",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47F0I5:0-warburg-backed-fintech-momo-is-said-to-consider-vietnam-ipo-bloomberg-news/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:29:46+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MOMO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E28B:0",
+      "title": "Dangote Refinery Announces Names Of Board Members After Admission To Nigerian Exchange",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E28B:0-dangote-refinery-announces-names-of-board-members-after-admission-to-nigerian-exchange/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:29:20+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSENG:DANGREF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204001710:0",
+      "title": "Table: Transcend Information Nov Rev NT$3.91B Vs NT$2.02B",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204001710:0-table-transcend-information-nov-rev-nt-3-91b-vs-nt-2-02b/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:28:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:2451"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47F0ME:0",
+      "title": "Taiwan Surface Mounting Technology Says November Sales Up 24.59% Y/Y",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47F0ME:0-taiwan-surface-mounting-technology-says-november-sales-up-24-59-y-y/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:27:45+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:6278"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47F0HT:0",
+      "title": "European gas prices fall amid strong LNG supply",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47F0HT:0-european-gas-prices-fall-amid-strong-lng-supply/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:26:40+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-04:newsml_RSD9756Fa:0",
+      "title": "REG - City of London IT - Dividend Declaration",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-04:newsml_RSD9756Fa:0-reg-city-of-london-it-dividend-declaration/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:26:36+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:CTY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204001705:0",
+      "title": "Table: Kinsus Interconnect Tech Nov Rev NT$5.47B Vs NT$3.52B",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204001705:0-table-kinsus-interconnect-tech-nov-rev-nt-5-47b-vs-nt-3-52b/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:26:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:3189"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:1d3d2f91aef13:0",
+      "title": "French Industrial Output Rebounds",
+      "url": "https://www.tradingview.com/news/dpa_afx:1d3d2f91aef13:0-french-industrial-output-rebounds/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:25:55+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47F07F:0",
+      "title": "Czech inflation stalls in November, Q3 wage growth cooler than expected",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F07F:0-czech-inflation-stalls-in-november-q3-wage-growth-cooler-than-expected/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:25:44+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47F0MC:0",
+      "title": "Merry Electronics Says November Sales Down 9.39% Y/Y",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47F0MC:0-merry-electronics-says-november-sales-down-9-39-y-y/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:25:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:2439"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:86eb7f10e094b:0",
+      "title": "Indigo Paints shares rally 14% after board approves Rs 200 crore share buyback at Rs 1,400 apiece; offers 42% premium",
+      "url": "https://www.tradingview.com/news/moneycontrol:86eb7f10e094b:0-indigo-paints-shares-rally-14-after-board-approves-rs-200-crore-share-buyback-at-rs-1-400-apiece-offers-42-premium/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:24:33+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:INDIGOPNTS"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261204001698:0",
       "title": "Table: Nuvoton Technology Nov Rev NT$3.30B Vs NT$2.29B",
@@ -131,6 +531,30 @@
         "urgency": 2,
         "symbols": [
           "TWSE:3665"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:688586899094b:0",
+      "title": "Tesla gets a golden cross; the last one sparked a 12% two-week jump",
+      "url": "https://seekingalpha.com/news/4679461-tesla-gets-a-golden-cross-last-one-sparked-a-12-two-week-jump?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:22:23+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.014402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA"
         ]
       }
     },
@@ -54057,6 +54481,25 @@
       "extra": {}
     },
     {
+      "id": "msn:74faeef83db72b7fd888b15645dce691a709e110",
+      "title": "Zumiez Inc. (ZUMZ) Q3 2026 Earnings Call Prepared Remarks Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b128879f2534d60b2c41a1bfdfed566&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4974695-zumiez-inc-zumz-q3-2026-earnings-call-prepared-remarks-transcript&c=9422080633413611829&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Now to our fourth quarter-to-date results. Net sales for the 31-day period ended December 1, 2026, decreased 11.6% compared to the 31-day period ended December 2, 2025. Total comparable sales for the ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T04:31:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:38.716642+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:ef4046b91094b:0",
       "title": "Waymo in talks for $140B valuation in tender offer - Bloomberg",
       "url": "https://seekingalpha.com/news/4679290-waymo-in-talks-for-140b-valuation-in-tender-offer-bloomberg?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -58857,6 +59300,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8849681",
+      "title": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNNFBXQlJUeDhRUnViVjZPbUVENnhJZHljNmR6SnI0Z0VsTkg5TE4tQWU1dzhmUDFyREpob2pVblBnQnQtdFVFRWxkUGpQdlFIdG94eDhuTkVSOXhBZ2czTUFmRU51RGVydWsxX1dTNVRfZHFvQlVjZ09jZjZjbVJpSU04emU5LTYzOFJUenh3?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low Reuters",
+      "content": "US labor market resilient as weekly jobless claims drop to 57-1/2-year low Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T03:15:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:37.388351+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "tradingview:seekingalpha:033506628094b:0",
@@ -76217,6 +76684,25 @@
       "extra": {}
     },
     {
+      "id": "msn:45c657952ac14d085a4ee935c726d9a464eef87f",
+      "title": "Stock Market News From Dec. 3, 2026: What the S&P 500’s Midday Comeback Says About This ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b128879c3c44dc9a185f2a30a0d3469&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-120326&c=7139959463144943857&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Big Tech issued an urgent call to upgrade encryption standards amid AI threats to security. Nvidia's Jensen Huang will give public testimony today and Salesforce is dragging down the Dow.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:36:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:38.716642+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:9e062988c0767:0",
       "title": "Needham maintains Upstart Holdings at Buy, lowers price target to $28 from $30",
       "url": "https://www.tradingview.com/news/tradingview:9e062988c0767:0-needham-maintains-upstart-holdings-at-buy-lowers-price-target-to-28-from-30/",
@@ -85368,6 +85854,25 @@
       "published_at": "2026-12-04T00:00:00+08:00",
       "published_date": "2026-12-04",
       "fetched_at": "2026-12-04T17:28:33.918013+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:16f3b4e7b982c11119d29abb24778e60c2ea72b4",
+      "title": "Is Sterling Infrastructure (STRL) Still A Bargain On Earnings?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b128879f2534d60b2c41a1bfdfed566&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fsterling-infrastructure-strl-still-bargain-001442209.html&c=14394609886031754472&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Sterling Infrastructure has been on a remarkable multi year share price run, which now raises a simple but important issue for you as an investor: whether the current valuation is adequately explained ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T17:31:38.716642+08:00",
       "crawl_date": "2026-12-04",
       "lang": "en",
       "category": "english",
