@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T18:16:50.670529+08:00",
-  "count": 3884,
+  "generated_at": "2026-12-04T18:19:42.471379+08:00",
+  "count": 3887,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 27,
+      "count": 28,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261204002001:0",
+      "title": "AI Encryption Warnings Could Pose Small Cost Increase to European Banks — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204002001:0-ai-encryption-warnings-could-pose-small-cost-increase-to-european-banks-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T18:18:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T18:19:36.431463+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "STOXX:SX7E"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-04:newsml_RSD9935Fa:0",
       "title": "REG - Pineapple Power Corp - Notification of Major Holdings",
@@ -1160,6 +1184,25 @@
       }
     },
     {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/?.tsrc=rss",
+      "title": "1 Stat That Makes Apple Hard to Ignore This December",
+      "url": "https://www.fool.com/investing/2026/12/04/1-stat-that-makes-apple-hard-to-ignore-this-december/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The consumer tech juggernaut is joining the AI race without the huge construction bills its rivals are paying.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T18:05:02+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T18:19:36.762812+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261204001935:0",
       "title": "Safran's Theon Buy Broadens Its Portfolio and Scale — Market Talk",
       "url": "https://www.tradingview.com/news/DJN_DN20261204001935:0-safran-s-theon-buy-broadens-its-portfolio-and-scale-market-talk/",
@@ -2258,6 +2301,30 @@
           "TVC:UKOIL",
           "NYMEX:CL1!"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8849887",
+      "title": "Treasury yields move lower as investors await jobs data",
+      "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Treasury yields were lower on Friday, as investors await crucial jobs data ahead of the Federal Reserve's final interest rate decision of 2026 next week.",
+      "content": "Treasury yields were lower on Friday, as investors await crucial jobs data ahead of the Federal Reserve's final interest rate decision of 2026 next week.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T17:51:03+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T18:19:36.939867+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108559384-1795622917249-108559384-1795622825736-gettyimages-2306838308-anotherday43813121_bpoilpto.jpg?v=1796047804&w=1920&h=1080"
       }
     },
     {
