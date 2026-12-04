@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T09:04:40.215913+08:00",
-  "count": 1987,
+  "generated_at": "2026-12-04T09:07:37.951050+08:00",
+  "count": 1996,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261203010774:0",
+      "title": "Malaysia Utilities' Data Center Risks Likely Manageable or Priced In — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203010774:0-malaysia-utilities-data-center-risks-likely-manageable-or-priced-in-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T09:03:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T09:07:33.466183+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MYX:TENAGA",
+          "MYX:YTLPOWR"
+        ]
+      }
+    },
     {
       "id": "alpaca:136678713",
       "title": "Magic Empire Global Completes First Timber Transaction Under Strategic Cooperation Framework",
@@ -59,6 +84,32 @@
         "source": "fiscal.ai",
         "symbols": [
           "MEGL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E1Z9:0",
+      "title": "Nasdaq Says Anthropic, PBC To Join Nasdaq-100 Index Effective December 21, 2026",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E1Z9:0-nasdaq-says-anthropic-pbc-to-join-nasdaq-100-index-effective-december-21-2026/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T09:02:03+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T09:07:33.466183+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NDAQ",
+          "NASDAQ:NDX",
+          "NASDAQ:ANT"
         ]
       }
     },
@@ -423,6 +474,28 @@
       }
     },
     {
+      "id": "tradingview:tag:reuters.com,2026:newsml_P8N46C009:0",
+      "title": "Philippine annual inflation at 7.4% in November",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46C009:0-philippine-annual-inflation-at-7-4-in-november/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T09:01:32+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T09:07:33.466183+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
       "id": "alpaca:136678673",
       "title": "Gravity Ranked 19th on 2026 Deloitte Technology Fast 500",
       "url": "https://www.morningstar.com/news/pr-newswire/20261203sf11338/gravity-ranked-19-fastest-growing-company-in-north-america-on-the-2026-deloitte-technology-fast-500",
@@ -539,6 +612,30 @@
       }
     },
     {
+      "id": "tradingview:urn:summary_document_report:quartr.com:4955155:0",
+      "title": "AZY: Martu ILUA authorisation advances Minyari with cultural and economic commitments",
+      "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4955155:0-azy-martu-ilua-authorisation-advances-minyari-with-cultural-and-economic-commitments/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T09:00:50+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T09:07:33.466183+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:AZY"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47F00A:0",
       "title": "Sydney swelters as Australia's first major bushfire-season heatwave takes hold",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F00A:0-sydney-swelters-as-australia-s-first-major-bushfire-season-heatwave-takes-hold/",
@@ -581,6 +678,56 @@
         "urgency": 2,
         "symbols": [
           "LSE:BP."
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:4276e8235094b:0",
+      "title": "Anthropic, PBC to Join the Nasdaq-100 Index®; Inclusion to Coincide with Annual December Reconstitution",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415341/6948/en/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T09:00:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T09:07:33.466183+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NDAQ",
+          "NASDAQ:ANT",
+          "NASDAQ:NDX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:97e24c746bbe5:0",
+      "title": "Nasdaq, Inc. (NDAQ) Adds Anthropic to Nasdaq-100 on Dec. 21",
+      "url": "https://www.tradingview.com/news/tradingview:97e24c746bbe5:0-nasdaq-inc-ndaq-adds-anthropic-to-nasdaq-100-on-dec-21/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T09:00:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T09:07:33.466183+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NDAQ"
         ]
       }
     },
@@ -693,6 +840,28 @@
       "published_at": "2026-12-04T08:53:00+08:00",
       "published_date": "2026-12-04",
       "fetched_at": "2026-12-04T08:59:16.251413+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E1Z8:0",
+      "title": "Indonesia central bank says in the market to stabilise rupiah",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47E1Z8:0-indonesia-central-bank-says-in-the-market-to-stabilise-rupiah/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T08:51:06+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T09:07:33.466183+08:00",
       "crawl_date": "2026-12-04",
       "lang": "en",
       "category": "english",
@@ -40092,6 +40261,25 @@
       "extra": {}
     },
     {
+      "id": "msn:0085758a9efa7ec9ddfbebe5c05684b9c06b9bba",
+      "title": "Sensex Today | Stock Market LIVE Updates: Nifty bulls in wait-and-watch mode on RBI policy day",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1212559885425fb9e041a4fc800d2d&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-rbi-policy-today-banks-nbfc-auto-realty-stocks-paras-iex-idfc-first-share-price-liveblog-20047859.htm&c=16530317959238618818&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Catch live stock market updates as the RBI Monetary Policy Committee announces its interest rate decision today, keeping rate-sensitives in focus.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:42:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T09:07:35.585257+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47E0RV:0",
       "title": "US Henry Hub monthly natgas prices average two-year low in November",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E0RV:0-us-henry-hub-monthly-natgas-prices-average-two-year-low-in-november/",
@@ -46716,6 +46904,25 @@
       "published_at": "2026-12-04T00:00:00+08:00",
       "published_date": "2026-12-04",
       "fetched_at": "2026-12-04T09:04:37.214293+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4d521e799b32f34ef125a865b16b7a7b1f75a8c8",
+      "title": "Is Sterling Infrastructure (STRL) Still A Bargain On Earnings?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b121256421e41cfad82fa5b83a4f58d&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fsterling-infrastructure-strl-still-bargain-001442209.html&c=14394609886031754472&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Sterling Infrastructure has been on a remarkable multi year share price run, which now raises a simple but important issue for you as an investor: whether the current valuation is adequately explained ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T09:07:35.585257+08:00",
       "crawl_date": "2026-12-04",
       "lang": "en",
       "category": "english",
