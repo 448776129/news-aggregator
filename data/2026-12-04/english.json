@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T18:31:50.259457+08:00",
-  "count": 3949,
+  "generated_at": "2026-12-04T18:34:51.321994+08:00",
+  "count": 3955,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 28,
+      "count": 30,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:136730606",
+      "title": "LATAM Airlines Discontinues ClearPath Service for Long-Haul Fleet",
+      "url": "https://www.finanznachrichten.de/nachrichten-medien/globenewswire-europe.htm",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "LATAM Airlines Group S.A. has decided to discontinue the use of the ClearPath service across its long-haul aircraft fleet.",
+      "content": "AVTECH Sweden AB announced that LATAM Airlines Group S.A. has opted to end its use of the ClearPath service for its long-haul fleet. This decision marks the conclusion of the airline's remaining utilization of the platform. No further details regarding the rationale or financial impact of this discontinuation were provided in the announcement.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T18:31:40+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T18:34:45.910080+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "LTM"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-04:newsml_PLX6R65J0:0",
       "title": "BRIEF-National Bank of Canada Q4 Adjusted EPS CAD 3.29 Vs. IBES Estimate CAD 3.26",
@@ -1676,6 +1700,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html?.tsrc=rss",
+      "title": "3 Canadian AI Stocks To Own In December 2026",
+      "url": "https://finance.yahoo.com/technology/ai/articles/3-canadian-ai-stocks-own-101305911.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "AI adoption is moving fast and policy makers are trying to catch up. The Trump AI task force has pushed major tech groups like Alphabet, Microsoft and Nvidia to bring in external auditors for their models by year end, which puts real scrutiny on the systems that run in big cloud environments. That focus on governance keeps attention on AI infrastructure providers. This article walks through three Canadian listed stocks linked to global cloud and AI platforms from this screener. The stocks...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T18:13:05+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T18:34:45.595983+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261204001975:0",
@@ -14837,6 +14880,30 @@
       }
     },
     {
+      "id": "finnhub:8849889",
+      "title": "How an Omani smugglers' cove became front line in Iran's war on shipping - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNcUw1cHVNQVRLTlRtUGtuelFvYXd1ZnNsT0FkeExXWTFCVllDUmdSa0VwY3RhRkZOejNvZUtQeUZqLXd0dkVrYi1ISVlHSF8zQ1E4RXNkM3NyLVgwZXBmWXJ0MTFJcV9zSWR0WS1IQ3c3bkJIQlQwTnVkQUV2VDU1WVhZQmp1UFhacFZ5REFmRFR6ekdiaHFkOUVZeEhfNXZHU1k3TGxRNXZtTkxCMGZpOVNjSlRFc185d3c?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "How an Omani smugglers' cove became front line in Iran's war on shipping Reuters",
+      "content": "How an Omani smugglers' cove became front line in Iran's war on shipping Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T15:46:27+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T18:34:46.412479+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47F06E:0",
       "title": "Dalian iron ore notches biggest weekly gain since March on policy hopes",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F06E:0-dalian-iron-ore-notches-biggest-weekly-gain-since-march-on-policy-hopes/",
@@ -15680,6 +15747,30 @@
           "TSE:6702",
           "TSE:4307"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8849891",
+      "title": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV0padkNUZEIwMTM1djFYeUYwTGEwRE9GbHV3NElHbEM1cUhQZkpZQ25OWUEzYkFGXzItYndkTWlPSDF6UmZ4TUpOQWZ0SkRISGxRQlIwRnpNUFVLeUN0MDlHVnNuLTBoRzFRay1CME5QNmIyeV9PVmNTNm1lYUo4Rk5ITkQ2NW1CaGVQRHBxNjJkT0tNX05qU1NINEFaWTlJSERjcDc3RG1Ydw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators Reuters",
+      "content": "Takeaways from Nvidia CEO Jensen Huang's grilling by US senators Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T15:36:14+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T18:34:46.412479+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -36778,6 +36869,25 @@
       "published_at": "2026-12-04T09:15:00+08:00",
       "published_date": "2026-12-04",
       "fetched_at": "2026-12-04T18:31:47.196866+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:b874dc87105eb0c9fa96e9a9deeea7ced00ef971",
+      "title": "New Oriental Education (EDU) Stock May Trade At A Discount On Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12974688c64307af7c238ff563f94c&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2foriental-education-edu-stock-may-091528285.html&c=16927869559490593356&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "New Oriental Education & Technology Group has seen its share price move around over recent years, and that raises a straightforward question for you as an investor. Is the current US$48.43 price tag ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T09:15:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T18:34:47.758560+08:00",
       "crawl_date": "2026-12-04",
       "lang": "en",
       "category": "english",
@@ -60135,6 +60245,25 @@
       "published_at": "2026-12-04T04:31:00+08:00",
       "published_date": "2026-12-04",
       "fetched_at": "2026-12-04T18:25:43.073401+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:8f95fd1d6cd04308d80be494a56eea2e54ee59a2",
+      "title": "Zumiez Inc. (ZUMZ) Q3 2026 Earnings Call Prepared Remarks Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12974688c64307af7c238ff563f94c&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4974695-zumiez-inc-zumz-q3-2026-earnings-call-prepared-remarks-transcript&c=9422080633413611829&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Now to our fourth quarter-to-date results. Net sales for the 31-day period ended December 1, 2026, decreased 11.6% compared to the 31-day period ended December 2, 2025. Total comparable sales for the ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T04:31:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T18:34:47.758560+08:00",
       "crawl_date": "2026-12-04",
       "lang": "en",
       "category": "english",
