@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T08:22:41.133879+08:00",
-  "count": 1906,
+  "generated_at": "2026-12-04T08:26:08.515283+08:00",
+  "count": 1908,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261203010700_20261203010700:0",
+      "title": "Fonterra Shareholders' Fund Price Target Raised 1.1% to NZ$9.10/Share by Forsyth Barr",
+      "url": "https://www.tradingview.com/news/DJN_DN20261203010700_20261203010700:0-fonterra-shareholders-fund-price-target-raised-1-1-to-nz-9-10-share-by-forsyth-barr/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T08:25:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T08:26:02.610734+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NZX:FCG",
+          "NZX:FSF"
+        ]
+      }
+    },
     {
       "id": "tradingview:tradingview:18f51ae2a65d8:0",
       "title": "Zidane Capital Corp. (ZZE.H) Signs LOI to Acquire NorthLight Properties",
@@ -880,6 +905,30 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:TSLA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:e390a84ee094b:0",
+      "title": "Redwood AI Targets Next Frontier of Post-Quantum Cybersecurity as NSA and Global Technology Leaders Call for Urgent Transition to Quantum-Resistant Cryptography",
+      "url": "https://www.eqs-news.com/news/corporate-news/redwood-ai-targets-next-frontier-of-post-quantum-cybersecurity-as-nsa-and-global-technology-leaders-call-for-urgent-transition-to-quantum-resistant-cryptography/3910ea17-ef18-4650-aba4-13232aeabe99_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T07:51:23+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T08:26:02.610734+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:AIRX"
         ]
       }
     },
