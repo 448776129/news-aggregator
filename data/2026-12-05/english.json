@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T00:31:43.094638+08:00",
-  "count": 123,
+  "generated_at": "2026-12-05T00:34:37.058233+08:00",
+  "count": 141,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,321 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 8,
+      "count": 12,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-04:newsml_RSD0594Ga:0",
+      "title": "REG - Polar Cap Glb Health - Issue of Equity",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-04:newsml_RSD0594Ga:0-reg-polar-cap-glb-health-issue-of-equity/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:34:16+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.187575+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:PCGH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47F0VZ:0",
+      "title": "Corn basis steady-firm as farmer grain sales lag",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47F0VZ:0-corn-basis-steady-firm-as-farmer-grain-sales-lag/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:32:44+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.187575+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZS1!",
+          "CBOT:ZC1!",
+          "NYMEX:CL1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F175:0",
+      "title": "John Deere Is Bringing Back About 100 Employees To Des Moines Works",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F175:0-john-deere-is-bringing-back-about-100-employees-to-des-moines-works/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:30:05+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.187575+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:DE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47F0X4:0",
+      "title": "Ukraine’s ex defense chief plans to raise $1 billion for startup Mission Defense Partners - Bloomberg News",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47F0X4:0-ukraine-s-ex-defense-chief-plans-to-raise-1-billion-for-startup-mission-defense-partners-bloomberg-news/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:30:02+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.187575+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PLTR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:c2dc0c3af46f1:0",
+      "title": "Norcod secures NOK 150 million facility from DNB to support strong growth",
+      "url": "https://www.tradingview.com/news/modular_finance:c2dc0c3af46f1:0-norcod-secures-nok-150-million-facility-from-dnb-to-support-strong-growth/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:30:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.187575+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OSL:DNB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-04:newsml_RSD0472Ga:0",
+      "title": "REG - Oxford Nanopore Tech - Holding(s) in Company",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-04:newsml_RSD0472Ga:0-reg-oxford-nanopore-tech-holding-s-in-company/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:30:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.187575+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:ONT",
+          "HKEX:700"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-04:newsml_RSD9936Fa:0",
+      "title": "REG - Vistry Group PLC JPMorgan Chase & Co - Holding(s) in Company",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-04:newsml_RSD9936Fa:0-reg-vistry-group-plc-jpmorgan-chase-co-holding-s-in-company/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:30:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.187575+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:VTY",
+          "NYSE:JPM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:b760de22c094b:0",
+      "title": "Class 8 truck sales spike as pent-up demand finally uncoils",
+      "url": "https://seekingalpha.com/news/4679653-class-8-truck-sales-spike-as-pent-up-demand-finally-uncoils?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:28:55+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.187575+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PCAR",
+          "OTC:DTRUY",
+          "OTC:TRATF",
+          "OTC:VLVLY",
+          "NYSE:CMI",
+          "NYSE:KNX",
+          "NASDAQ:MRTN",
+          "NASDAQ:ODFL",
+          "NYSE:UHAL",
+          "NASDAQ:LSTR",
+          "NASDAQ:WERN",
+          "NYSE:XPO",
+          "NYSE:RXO",
+          "NASDAQ:ULH",
+          "NYSE:SNDR",
+          "NASDAQ:JBHT",
+          "NASDAQ:HTLD",
+          "NASDAQ:SAIA",
+          "NYSE:UPS",
+          "NYSE:FDXF",
+          "NASDAQ:ARCB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:the_block:bcbcdbe71094b:0",
+      "title": "F2Pool cofounder backs post-quantum bitcoin upgrade as developers target January proposals",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-04-f2pool-cofounder-backs-post-quantum-bitcoin-upgrade-developers-target-january-proposals-450176?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:28:51+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.187575+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F12A:0",
+      "title": "Adani Ports Says NCLT Mumbai Approves Adani Ports' Resolution Plan For KTLPL On December 4, 2026",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F12A:0-adani-ports-says-nclt-mumbai-approves-adani-ports-resolution-plan-for-ktlpl-on-december-4-2026/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:28:30+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.187575+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:ADANIPORTS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:029d8e999196c:0",
+      "title": "BLACKROCK SMALLER COMPANIES TRUST PLC Reports Jefferies Holdings Notification",
+      "url": "https://www.tradingview.com/news/tradingview:029d8e999196c:0-blackrock-smaller-companies-trust-plc-reports-jefferies-holdings-notification/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:28:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.187575+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204004953:0",
+      "title": "NYSE and Nasdaq Are About to Open Overnight. It's Only the Beginning.",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204004953:0-nyse-and-nasdaq-are-about-to-open-overnight-it-s-only-the-beginning/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:28:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.187575+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NDAQ"
+        ]
+      }
+    },
     {
       "id": "finnhub:8851248",
       "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
@@ -82,6 +392,31 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:baystreet:8140ab927094b:0",
+      "title": "BlackBerry Stock: Should You Buy Before Earnings?",
+      "url": "https://www.baystreet.ca/articles/techinsider/125912/blackberry-stock-should-you-buy-before-earnings",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BayStreet",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:26:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.187575+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:BB",
+          "NYSE:BB"
+        ]
       }
     },
     {
@@ -171,6 +506,52 @@
       }
     },
     {
+      "id": "tradingview:gurufocus:10aca2b87094b:0",
+      "title": "OpenAI's Revenue Shortfall Exposes Major Risk for AI Stocks",
+      "url": "https://www.gurufocus.com/news/9239859/openais-revenue-shortfall-exposes-major-risk-for-ai-stocks",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:25:04+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.187575+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA",
+          "NASDAQ:MSFT",
+          "NYSE:ORCL",
+          "NASDAQ:OPENAI"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/nvidia-sinks-8-on-report-openai-revenue-stalled-nearly-20-below-target?ref=yahoofinance&tlnk=yf-261204-42wcxcc8&.tsrc=rss",
+      "title": "Nvidia Sinks 8% on Report OpenAI Revenue Stalled Nearly 20% Below Target",
+      "url": "https://www.tikr.com/blog/nvidia-sinks-8-on-report-openai-revenue-stalled-nearly-20-below-target?ref=yahoofinance&tlnk=yf-261204-42wcxcc8&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysNVIDIA fell 8% today after a report that OpenAI’s annualized revenue stalled at about $50 billion in November, nearly 20% below its own target. Analysts expect NVIDIA’s revenue to more than triple by fiscal 2028, and that forecast leans on AI labs like OpenAI paying for the computing capacity they’ve committed to.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:24:38+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.050610+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5035367:0",
       "title": "MDI: Record revenue and stronger earnings position operations for a busy 2027",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5035367:0-mdi-record-revenue-and-stronger-earnings-position-operations-for-a-busy-2027/",
@@ -242,6 +623,25 @@
           "NASDAQ:NDAQ"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.thestreet.com/investing/stocks/portfolio-manager-shares-top-stock-picks-in-energy-tech-consumer-products?.tsrc=rss",
+      "title": "4 top stock picks in tech, energy & consumer products",
+      "url": "https://www.thestreet.com/investing/stocks/portfolio-manager-shares-top-stock-picks-in-energy-tech-consumer-products?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "This stock picker favors a balance of growth, value, and quality, even as he sees risks in both a market rally and the artificial intelligence trade.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:23:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.050610+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:baystreet:7e97d2a2f094b:0",
@@ -912,6 +1312,25 @@
           "NASDAQ:KRAKEN"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/tesla-falls-3-as-chair-says-no-spacex-merger-yet-we-cannot-guarantee-that-we-will?ref=yahoofinance&tlnk=yf-261204-hf7fq6qp&.tsrc=rss",
+      "title": "Tesla Falls 3% as Chair Says No SpaceX Merger Yet: “We Cannot Guarantee That We Will”",
+      "url": "https://www.tikr.com/blog/tesla-falls-3-as-chair-says-no-spacex-merger-yet-we-cannot-guarantee-that-we-will?ref=yahoofinance&tlnk=yf-261204-hf7fq6qp&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysTesla fell 3% today after chair Robyn Denholm said it has no merger agreement with SpaceX and can’t guarantee one. Tesla had climbed about 11% in a week on merger hopes, yet even bull Gary Black sees only a 15%-20% premium in a deal.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:18:21+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.050610+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:e2b49f4f3248f:0",
@@ -1688,6 +2107,25 @@
           "HKEX:1037"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/articles/3-funds-software-exposure-washingtons-161028728.html?.tsrc=rss",
+      "title": "3 Funds With Software Exposure For Washingtons Quantum Scramble",
+      "url": "https://finance.yahoo.com/technology/articles/3-funds-software-exposure-washingtons-161028728.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "XSW allocates almost 89% of its portfolio to software, while XLK keeps most of its assets in semiconductors and hardware, even though both funds sound broadly tech focused. That difference matters more now that cybersecurity companies are tied to a costly quantum encryption push sparked by the NSA. This dynamic only benefits investors if clients spend with listed vendors rather than building tools in house. If you want to explore that theme, three ETFs on the roster are XSW, XLK and...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:10:28+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:34:31.050610+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:c2e41e929094b:0",
