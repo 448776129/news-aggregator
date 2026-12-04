@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T05:25:45.531185+08:00",
-  "count": 1051,
+  "generated_at": "2026-12-05T05:28:39.670147+08:00",
+  "count": 1056,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,28 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:dpa_afx:28d7e63905931:0",
+      "title": "AnkerWork S500 Speakers Recalled Over Battery Fire Hazard",
+      "url": "https://www.tradingview.com/news/dpa_afx:28d7e63905931:0-ankerwork-s500-speakers-recalled-over-battery-fire-hazard/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T05:21:44+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T05:28:34.943627+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F12M:0",
       "title": "Yimutian Agrees To Acquire 5% Equity Stake In Bloom Apex Limited For $80.0M In Share Issuance - Filing",
@@ -321,6 +343,30 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:TLN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:2cc8a2df1094b:0",
+      "title": "GCC Announces U.S. Division Leadership Transition",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415881/0/en/gcc-announces-u-s-division-leadership-transition.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T05:20:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T05:28:34.943627+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BMV:GCC"
         ]
       }
     },
@@ -804,6 +850,25 @@
           "NASDAQ:FWDI"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-cloud-momentum-appears-211600384.html?.tsrc=rss",
+      "title": "Microsoft’s (MSFT) Cloud Momentum Appears Priced In for 2027",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-cloud-momentum-appears-211600384.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Microsoft’s (MSFT) strong cloud momentum appears adequately priced heading into 2027. Shares of the software and cloud services giant have recovered from their early-2026 lows, which were driven by fears of artificial intelligence (AI) disruption. Microsoft’s strong cloud growth and Azure performance have now persuaded investors that the company will navigate the AI transition well, even if legacy Windows sales continue to come under pressure. However, Microsoft has still underperformed the Nasd",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T05:16:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T05:28:34.217976+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:stocktwits:df527b589094b:0",
@@ -1308,6 +1373,30 @@
       }
     },
     {
+      "id": "tradingview:prnewswire:3f9054c7aef15:0",
+      "title": "Century Casinos, Inc. Receives Nasdaq Notice Related to Delayed Q3 2026 Form 10-Q Filing",
+      "url": "https://www.tradingview.com/news/prnewswire:3f9054c7aef15:0-century-casinos-inc-receives-nasdaq-notice-related-to-delayed-q3-2026-form-10-q-filing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T05:15:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T05:28:34.943627+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CNTY"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47F13H:0",
       "title": "Wall Street slides to end tumultuous week where it started",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47F13H:0-wall-street-slides-to-end-tumultuous-week-where-it-started/",
@@ -1361,6 +1450,25 @@
           "KRX:005930"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/04/tesla-s-robotaxi-bet-only-pays-off-if-these-things-are-true/?.tsrc=rss",
+      "title": "Tesla's Robotaxi Bet Only Pays Off if These Things Are True",
+      "url": "https://www.fool.com/investing/2026/12/04/tesla-s-robotaxi-bet-only-pays-off-if-these-things-are-true/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Tesla's driverless miles are growing fast from a small base. Here are the three conditions that separate a promising pilot from a successful business.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T05:14:08+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T05:28:34.217976+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47F0J2:0",
