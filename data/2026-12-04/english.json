@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T10:40:44.437829+08:00",
-  "count": 2238,
+  "generated_at": "2026-12-04T10:43:35.564513+08:00",
+  "count": 2245,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,81 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47F01N:0",
+      "title": "Japan futures on track for second weekly gain on yen slump, Tokyo equity rally",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F01N:0-japan-futures-on-track-for-second-weekly-gain-on-yen-slump-tokyo-equity-rally/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T10:41:41+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T10:43:31.140482+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TOCOM:TRB1!",
+          "SHFE:RU1!",
+          "FX_IDC:USDJPY",
+          "TVC:NI225"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:a0b9c2d0d094b:0",
+      "title": "Jash Engineering shares in focus after announcing controlling stake buy in Quest Flow Controls",
+      "url": "https://www.tradingview.com/news/cnbctv:a0b9c2d0d094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T10:41:24+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T10:43:31.140482+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:JASH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:c0ef6795d094b:0",
+      "title": "Bitcoin falls to two-year low: Factors driving the latest crypto market correction",
+      "url": "https://www.tradingview.com/news/cnbctv:c0ef6795d094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T10:40:50+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T10:43:31.140482+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:stocktwits:2a9ad80d3094b:0",
       "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
@@ -62,6 +137,25 @@
           "NYSE:ORCL"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
+      "title": "Michael Burry Can’t Find A Price To Buy Oracle, Calls It A Potential ‘WorldCom’ — MSFT Tops His Cloud Picks Ahead Of AMZN, META, GOOG",
+      "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-cant-find-price-buy-oracle-potential-worldcom-msft-tops-cloud-picks-amzn-meta-goog/cN540uNR9Az?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Michael Burry's warning on Oracle comes after his model found no positive entry price that met his 15% annual return hurdle.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T10:39:11+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T10:43:31.024975+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47F042:0",
@@ -33315,6 +33409,25 @@
       "extra": {}
     },
     {
+      "id": "msn:d23dd3f14fe4118b69eddb07abac98405dbce063",
+      "title": "Stock Market Today Live Updates: GIFT Nifty signals positive start for Dalal Street ahead ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1228d3991344fab9601ba29f0a5ae2&url=https%3a%2f%2ftimesofindia.indiatimes.com%2fbusiness%2findia-business%2fsensex-stock-market-today-04-december-2026-live-updates-nse-bse-gift-nifty-50-top-gainers-losers-mcx-stocks-in-focus-market-news%2fliveblog%2f136437965.cms&c=4101880950385722413&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Dalal Street's near-term direction is likely to hinge on the RBI's monetary policy stance, particularly as inflation has breached the central bank's ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:24:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T10:43:33.148402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:f801645561b01:0",
       "title": "DA Davidson maintains GitLab at Neutral, keeps price target at $55",
       "url": "https://www.tradingview.com/news/tradingview:f801645561b01:0-da-davidson-maintains-gitlab-at-neutral-keeps-price-target-at-55/",
@@ -45076,6 +45189,25 @@
       "extra": {}
     },
     {
+      "id": "msn:a6005e4dad33426eff02bd6dc6f219eaa9c86652",
+      "title": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty trades lower; KOSPI surges on chip stocks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1228d3991344fab9601ba29f0a5ae2&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-rbi-policy-today-banks-nbfc-auto-realty-stocks-paras-iex-idfc-first-share-price-liveblog-20047859.htm&c=16530317959238618818&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Catch live stock market updates as the RBI Monetary Policy Committee announces its interest rate decision today, keeping rate-sensitives in focus.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:42:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T10:43:33.148402+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47E0RV:0",
       "title": "US Henry Hub monthly natgas prices average two-year low in November",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E0RV:0-us-henry-hub-monthly-natgas-prices-average-two-year-low-in-november/",
@@ -52384,6 +52516,25 @@
       "published_at": "2026-12-04T00:00:00+08:00",
       "published_date": "2026-12-04",
       "fetched_at": "2026-12-04T10:40:40.880123+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:138c45af7264f116a0c37ec12d04332e4ff9d495",
+      "title": "Ladder Capital (LADR) Stock May Trade At A Premium On Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1228d312b044c38b9f931fdc4906af&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fladder-capital-ladr-stock-may-021456114.html&c=5662169831044507008&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Ladder Capital has seen its share price fall year to date, and that slide raises a clear question for you as an investor. Is the current valuation really backed up by the earnings power of the ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T10:43:33.148402+08:00",
       "crawl_date": "2026-12-04",
       "lang": "en",
       "category": "english",
