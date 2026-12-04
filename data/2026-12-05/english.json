@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T00:28:40.370078+08:00",
-  "count": 120,
+  "generated_at": "2026-12-05T00:31:43.094638+08:00",
+  "count": 123,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -33,11 +33,35 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 6,
+      "count": 8,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "finnhub:8851248",
+      "title": "John Bolton, former Trump advisor, set for sentencing for retaining defense info",
+      "url": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Prosecutors are seeking a prison term of five years for Bolton, who also served as U.S. ambassador to the United Nations.",
+      "content": "Prosecutors are seeking a prison term of five years for Bolton, who also served as U.S. ambassador to the United Nations.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:27:39+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:31:36.163268+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108564541-1796391899999-gettyimages-2308240543-_s014492_3s7nezyz.jpeg?v=1796391922&w=1920&h=1080"
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261204004946:0",
       "title": "UBS Sees $323B in Global Cyber Spending By 2029 — Market Talk",
@@ -418,6 +442,44 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/04/2-artificial-intelligence-ai-chip-stocks-to-buy-hand-over-fist-before-2027/?.tsrc=rss",
+      "title": "2 Artificial Intelligence (AI) Chip Stocks to Buy Hand Over Fist Before 2027",
+      "url": "https://www.fool.com/investing/2026/12/04/2-artificial-intelligence-ai-chip-stocks-to-buy-hand-over-fist-before-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia and Micron's stock buyback programs could make these beaten-down AI chip stocks two of the biggest winners in 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:20:03+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:31:36.028161+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/04/the-dividend-etf-id-choose-if-i-could-only-own-1-income-etf-for-the-rest-of-my-life/?.tsrc=rss",
+      "title": "The Dividend ETF I'd Choose if I Could Only Own 1 Income ETF for the Rest of My Life",
+      "url": "https://www.fool.com/investing/2026/12/04/the-dividend-etf-id-choose-if-i-could-only-own-1-income-etf-for-the-rest-of-my-life/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Investors looking for growing, long-term equity income should consider the Vanguard Dividend Appreciation ETF.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:20:02+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:31:36.028161+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:93d5f6e6a0ec4:0",
