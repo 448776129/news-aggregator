@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T03:31:41.961186+08:00",
-  "count": 711,
+  "generated_at": "2026-12-05T03:37:43.105793+08:00",
+  "count": 712,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 39,
+      "count": 40,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-fall-2-9-192519013.html?.tsrc=rss",
+      "title": "Microsoft Stocks Fall 2.9% as OpenAI Revenue Report Clouds Its 27% Stake",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-stocks-fall-2-9-192519013.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "OpenAI's contracted $250 billion of incremental Azure purchases looks less certain after a report that its revenue run rate has flattened.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T03:25:19+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T03:37:39.779088+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "yahoo:https://finance.yahoo.com/technology/articles/york-loses-shot-thousands-good-192500432.html?.tsrc=rss",
       "title": "New York loses a shot at ‘thousands of good-paying jobs’ as SK Hynix pulls the plug on a roughly $45B chip project",
