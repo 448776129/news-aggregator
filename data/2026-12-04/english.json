@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T11:04:35.612719+08:00",
-  "count": 2303,
+  "generated_at": "2026-12-04T11:07:37.219100+08:00",
+  "count": 2308,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,59 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47F01Z:0",
+      "title": "US oil may fall into $82.79-$83.36 range",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F01Z:0-us-oil-may-fall-into-82-79-83-36-range/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T11:07:08+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T11:07:30.437569+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:92fdc5f442df2:0",
+      "title": "Asian Shares Mostly Higher In Cautious Trade",
+      "url": "https://www.tradingview.com/news/dpa_afx:92fdc5f442df2:0-asian-shares-mostly-higher-in-cautious-trade/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T11:05:41+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T11:07:30.437569+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SP:XJO",
+          "TVC:DJI",
+          "NASDAQ:IXIC",
+          "OANDA:XAUUSD",
+          "TVC:UKOIL",
+          "NYMEX:CL1!"
+        ]
+      }
+    },
     {
       "id": "alpaca:136681748",
       "title": "Cintas Appoints United Rentals CEO Matthew Flannery to Board of Directors",
@@ -33985,6 +34038,25 @@
       }
     },
     {
+      "id": "msn:952819ae990c546bf8f0c49f6d43916b22d62759",
+      "title": "EQB Inc. (EQB:CA) Q4 2026 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b122e72b3ad49d48845fceee4a126ac&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4974563-eqb-inc-eqb-ca-q4-2026-earnings-call-transcript&c=7255502445008928236&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Welcome to EQB's Earnings Call for the Fourth Quarter of 2026. This call is being recorded on Thursday, December 3, 2026. It is now my pleasure to turn the call over to Lemar Persaud, Senior Vice ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T02:31:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T11:07:32.462691+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47E13Z:0",
       "title": "Jensen Huang's hearing offers early glimpse of a 2028 issue: AI",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47E13Z:0-jensen-huang-s-hearing-offers-early-glimpse-of-a-2028-issue-ai/",
@@ -53841,6 +53913,44 @@
       "published_at": "2026-12-04T00:00:00+08:00",
       "published_date": "2026-12-04",
       "fetched_at": "2026-12-04T11:04:33.433845+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:fb3effe4289e006052d6cb523f44a0fd84cedf64",
+      "title": "SentinelOne Q3 Earnings Call Highlights",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b122e72b3ad49d48845fceee4a126ac&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fsentinelone-q3-earnings-call-highlights-001428012.html&c=10510393666658567675&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "SentinelOne (NYSE:S) said it raised its full-year revenue and operating income outlook after reporting record third-quarter net new annual recurring revenue and improved profitability. Executives gave ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T11:07:32.462691+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:5003a06176b3204caab226eb120c5c5fa020e767",
+      "title": "Is Sterling Infrastructure (STRL) Still A Bargain On Earnings?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b122e72b3ad49d48845fceee4a126ac&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fsterling-infrastructure-strl-still-bargain-001442209.html&c=14394609886031754472&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Sterling Infrastructure has been on a remarkable multi year share price run, which now raises a simple but important issue for you as an investor: whether the current valuation is adequately explained ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T11:07:32.462691+08:00",
       "crawl_date": "2026-12-04",
       "lang": "en",
       "category": "english",
