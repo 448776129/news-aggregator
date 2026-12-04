@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-04T20:16:44.413759+08:00",
-  "count": 4519,
+  "generated_at": "2026-12-04T20:19:38.865404+08:00",
+  "count": 4529,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 36,
+      "count": 38,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,52 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261204002754:0",
+      "title": "The Logistics Report: Small Importers Worry About Customs Crackdown — WSJ Newsletter",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204002754:0-the-logistics-report-small-importers-worry-about-customs-crackdown-wsj-newsletter/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T20:18:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T20:19:33.964055+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:5b9435d8f046e:0",
+      "title": "BTIG maintains Guidewire Software at Buy, keeps price target at $220",
+      "url": "https://www.tradingview.com/news/tradingview:5b9435d8f046e:0-btig-maintains-guidewire-software-at-buy-keeps-price-target-at-220/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T20:16:50+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T20:19:33.964055+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:GWRE"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47F0RT:0",
       "title": "Forward prices head for second weekly drop as lower gas prices weigh",
@@ -87,6 +133,30 @@
       }
     },
     {
+      "id": "tradingview:cryptobriefing:6791a3384094b:0",
+      "title": "Bitcoin flirts with $50,000 after largest capitulation day ever",
+      "url": "https://cryptobriefing.com/bitcoin-50000-record-capitulation-day/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T20:15:28+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T20:19:33.964055+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:dpa_afx:5fa9265c3ca10:0",
       "title": "Escalating Conflicts Turning Vital Waterways Into Deadly Zones For Seafarers",
       "url": "https://www.tradingview.com/news/dpa_afx:5fa9265c3ca10:0-escalating-conflicts-turning-vital-waterways-into-deadly-zones-for-seafarers/",
@@ -132,6 +202,25 @@
           "NYSE:BLK"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/3-money-managers-told-bloomberg-121500933.html?.tsrc=rss",
+      "title": "3 money managers told Bloomberg where they'd put $10K — and none picked the biggest AI stocks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/3-money-managers-told-bloomberg-121500933.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Investors worried about an AI bubble may find better value elsewhere. Three pros see opportunities in precious metals, high-yielding bonds and overlooked chip stocks.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T20:15:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T20:19:33.830188+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026-12-04:newsml_RSD0238Ga:0",
@@ -249,6 +338,54 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:22b435f73094b:0",
+      "title": "Prospectiva Announces Upsize of Brokered Private Placement for Gross Proceeds of up to C$3.2 Million",
+      "url": "https://www.globenewswire.com/news-release/2026/12/04/3415457/0/en/prospectiva-announces-upsize-of-brokered-private-placement-for-gross-proceeds-of-up-to-c-3-2-million.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T20:13:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T20:19:33.964055+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:PSVA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:f020ccc96fcf8:0",
+      "title": "Prospectiva Resources Ltd. (PSVA) Upsizes Private Placement to C$3.2M",
+      "url": "https://www.tradingview.com/news/tradingview:f020ccc96fcf8:0-prospectiva-resources-ltd-psva-upsizes-private-placement-to-c-3-2m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T20:13:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T20:19:33.964055+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:PSVA"
+        ]
       }
     },
     {
@@ -694,6 +831,30 @@
           "OMXCOP:SDIOFF",
           "OMXCOP:SDIBAL"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8850303",
+      "title": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+      "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+      "content": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T20:04:29+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T20:19:34.035391+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108268515-1771860022960-gettyimages-2260000027-raa-trumpmem260208_npy20.jpeg?v=1771860130&w=1920&h=1080"
       }
     },
     {
@@ -1610,6 +1771,30 @@
         "symbols": [
           "IEX"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8850304",
+      "title": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17.",
+      "content": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T20:01:29+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T20:19:34.035391+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108564013-1796329859278-gettyimages-2308110806-kbd17903_lsdz8eqd.jpeg?v=1796329887&w=1920&h=1080"
       }
     },
     {
@@ -49546,6 +49731,25 @@
       "published_at": "2026-12-04T09:15:00+08:00",
       "published_date": "2026-12-04",
       "fetched_at": "2026-12-04T20:16:40.802901+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:8163d7064827e066e655ef5079c082104c8966a1",
+      "title": "New Oriental Education (EDU) Stock May Trade At A Discount On Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12afd61ed94dc5827aaa2b8a78d74a&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2foriental-education-edu-stock-may-091528285.html&c=16927869559490593356&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "New Oriental Education & Technology Group has seen its share price move around over recent years, and that raises a straightforward question for you as an investor. Is the current US$48.43 price tag ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T09:15:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T20:19:35.771233+08:00",
       "crawl_date": "2026-12-04",
       "lang": "en",
       "category": "english",
@@ -104729,6 +104933,25 @@
       "published_at": "2026-12-04T00:00:00+08:00",
       "published_date": "2026-12-04",
       "fetched_at": "2026-12-04T20:13:35.562333+08:00",
+      "crawl_date": "2026-12-04",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:f4d24a0fdb61a7e4542598939f678fcb812f3484",
+      "title": "Is Sterling Infrastructure (STRL) Still A Bargain On Earnings?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12afd61ed94dc5827aaa2b8a78d74a&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fsterling-infrastructure-strl-still-bargain-001442209.html&c=14394609886031754472&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Sterling Infrastructure has been on a remarkable multi year share price run, which now raises a simple but important issue for you as an investor: whether the current valuation is adequately explained ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-04T00:00:00+08:00",
+      "published_date": "2026-12-04",
+      "fetched_at": "2026-12-04T20:19:35.771233+08:00",
       "crawl_date": "2026-12-04",
       "lang": "en",
       "category": "english",
