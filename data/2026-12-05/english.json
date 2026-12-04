@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T01:43:43.660465+08:00",
-  "count": 399,
+  "generated_at": "2026-12-05T01:49:47.141767+08:00",
+  "count": 424,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 4,
+      "count": 6,
       "error": ""
     },
     {
@@ -33,11 +33,446 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 30,
+      "count": 32,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:stocktwits:fab797e11094b:0",
+      "title": "MP, USAR Stocks Slide: Pentagon Reportedly Allows Waivers On Chinese Critical Minerals Procurement",
+      "url": "https://stocktwits.com/news-articles/markets/equity/mp-usar-stocks-slide-pentagon-reportedly-allows-waivers-on-chinese-critical-minerals-procurement/cN5IPc5R9sL",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:47:27+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.696416+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MP",
+          "NASDAQ:USAR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204005543:0",
+      "title": "World Economic Forum Offers Chair Job to Christine Lagarde",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204005543:0-world-economic-forum-offers-chair-job-to-christine-lagarde/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:47:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.696416+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:55bea18502ddf:0",
+      "title": "UBS maintains Darden Restaurants at Buy, raises price target to $276 from $240",
+      "url": "https://www.tradingview.com/news/tradingview:55bea18502ddf:0-ubs-maintains-darden-restaurants-at-buy-raises-price-target-to-276-from-240/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:46:38+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.696416+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:DRI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:e78d845f70958:0",
+      "title": "UBS maintains Docusign at Neutral, raises price target to $90 from $85",
+      "url": "https://www.tradingview.com/news/tradingview:e78d845f70958:0-ubs-maintains-docusign-at-neutral-raises-price-target-to-90-from-85/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:45:09+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.696416+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:DOCU"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/?.tsrc=rss",
+      "title": "Why Nvidia Stock Just Dropped Again",
+      "url": "https://www.fool.com/investing/2026/12/04/why-nvidia-just-dropped-again/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia stock is sliding on a string of bad news.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:45:02+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.623630+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:DJN_DN20261204005613_20261204005613:0",
+      "title": "DJIA Falls 156.35 Points (0.31%)",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204005613_20261204005613:0-djia-falls-156-35-points-0-31/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:45:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.696416+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204005615_20261204005615:0",
+      "title": "Nasdaq Composite Falls 552.81 Points (2.23%)",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204005615_20261204005615:0-nasdaq-composite-falls-552-81-points-2-23/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:45:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.696416+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261204005614_20261204005614:0",
+      "title": "S&P 500 Falls 95.50 Points (1.29%)",
+      "url": "https://www.tradingview.com/news/DJN_DN20261204005614_20261204005614:0-s-p-500-falls-95-50-points-1-29/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:45:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.696416+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SP:SPX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-04:newsml_RSD0676Ga:0",
+      "title": "REG - HendersonFarE IncLtd - Issue of Equity",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-04:newsml_RSD0676Ga:0-reg-hendersonfare-incltd-issue-of-equity/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:43:40+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.696416+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:HFEL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:913f22c7901a0:0",
+      "title": "UBS maintains CME Group at Neutral, raises price target to $330 from $310",
+      "url": "https://www.tradingview.com/news/tradingview:913f22c7901a0:0-ubs-maintains-cme-group-at-neutral-raises-price-target-to-330-from-310/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:43:22+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.696416+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CME"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:e9651c0bebbe7:0",
+      "title": "Tetragon Financial Group Limited (TFG) Buys 2.99M Shares for $50.0M",
+      "url": "https://www.tradingview.com/news/tradingview:e9651c0bebbe7:0-tetragon-financial-group-limited-tfg-buys-2-99m-shares-for-50-0m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:43:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.696416+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:TFG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:dbc90ae565a47:0",
+      "title": "Tetragon Financial Group Limited Announcement of Final Results of Tender Offer to Purchase Tetragon Non-Voting Shares",
+      "url": "https://www.tradingview.com/news/prnewswire:dbc90ae565a47:0-tetragon-financial-group-limited-announcement-of-final-results-of-tender-offer-to-purchase-tetragon-non-voting-shares/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:43:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.696416+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:TFG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F1XQ:0",
+      "title": "Xcimer Energy Raises $110.2 Mln In Equity Offering From Total Offering Of About $500 Mln",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F1XQ:0-xcimer-energy-raises-110-2-mln-in-equity-offering-from-total-offering-of-about-500-mln/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:42:15+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.696416+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/?.tsrc=rss",
+      "title": "Stock Market Midday, Dec. 4: Nasdaq Plunges Nearly 2% as Nvidia and AMD Lead AI Sell-Off",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/04/stock-market-midday-dec-4-nasdaq-plunges-nearly-2-as-nvidia-and-amd-lead-ai-sell-off/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The Nasdaq tumbled amid a sharp semiconductor sell-off, fueling renewed concerns over AI profitability and a surprisingly weak jobs report.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:40:51+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.623630+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tradingview:86b6d7c977079:0",
+      "title": "UBS maintains Choice Hotels Intl at Neutral, raises price target to $130 from $120",
+      "url": "https://www.tradingview.com/news/tradingview:86b6d7c977079:0-ubs-maintains-choice-hotels-intl-at-neutral-raises-price-target-to-130-from-120/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:40:46+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.696416+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CHH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-04:newsml_RSD0671Ga:0",
+      "title": "REG - iShares IV PLC - iShres $ Ultrshrt Bnd ESG SRI UCITS ETF - USD Acc",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-04:newsml_RSD0671Ga:0-reg-ishares-iv-plc-ishres-ultrshrt-bnd-esg-sri-ucits-etf-usd-acc/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:40:44+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.696416+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-04:newsml_RSD0668Ga:0",
+      "title": "REG - iShares IV PLC - iShres $ Ultrshrt Bnd ESG SRI UCITS ETF - USD Dist",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-04:newsml_RSD0668Ga:0-reg-ishares-iv-plc-ishres-ultrshrt-bnd-esg-sri-ucits-etf-usd-dist/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:40:38+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.696416+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F1XP:0",
+      "title": "Atrys Extends Bond Maturity To Sept 2033",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F1XP:0-atrys-extends-bond-maturity-to-sept-2033/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:40:36+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.696416+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:ATRY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:6eb29bdede3f3:0",
+      "title": "RBC Capital maintains ChargePoint Hldgs at Sector Perform, raises price target to $9 from $6.50",
+      "url": "https://www.tradingview.com/news/tradingview:6eb29bdede3f3:0-rbc-capital-maintains-chargepoint-hldgs-at-sector-perform-raises-price-target-to-9-from-6-50/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:39:42+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.696416+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CHPT"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUC6JXCT8:0",
       "title": "Cardiogeni Receives IND Approval For Heartcel/CLXR001 In UAE",
@@ -60,6 +495,49 @@
         "symbols": [
           "AQUIS:CGNI"
         ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/04/rivian-s-r2-is-a-hit-is-that-enough-to-buy-the-stock-before-profits-arrive/?.tsrc=rss",
+      "title": "Rivian's R2 Is a Hit. Is That Enough to Buy the Stock Before Profits Arrive?",
+      "url": "https://www.fool.com/investing/2026/12/04/rivian-s-r2-is-a-hit-is-that-enough-to-buy-the-stock-before-profits-arrive/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The SUV outsold every other Rivian vehicle in its first full quarter, yet the EV company still posted a gross loss.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:39:33+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.623630+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "finnhub:8851453",
+      "title": "How cryptography guards what matters most: Visualization",
+      "url": "https://www.cnbc.com/cryptography-explainer/",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
+      "content": "An explainer on cryptography and quantum security, amid the growing security concerns posed by advancing artificial intelligence models.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:38:35+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:42.058141+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108564766-1796404164716-image.png?v=1796404211&w=1920&h=1080"
       }
     },
     {
@@ -251,6 +729,30 @@
       }
     },
     {
+      "id": "finnhub:8851454",
+      "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
+      "url": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Vanguard is developing target-date investments with private assets alongside Blackstone, raising questions about fees, performance and liquidity.",
+      "content": "Vanguard is developing target-date investments with private assets alongside Blackstone, raising questions about fees, performance and liquidity.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:36:40+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:42.058141+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108564053-1796332137027-gettyimages-2292375241-US_STOCKS.jpeg?v=1796332155&w=1920&h=1080"
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F12G:0",
       "title": "Gemini Is Confident That Elliptic Curve Cryptography Is Not Broken",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F12G:0-gemini-is-confident-that-elliptic-curve-cryptography-is-not-broken/",
@@ -370,6 +872,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/04/the-best-3-utility-stocks-to-buy-and-hold-for-the-next-20-years/?.tsrc=rss",
+      "title": "The Best 3 Utility Stocks to Buy and Hold for the Next 20 Years",
+      "url": "https://www.fool.com/investing/2026/12/04/the-best-3-utility-stocks-to-buy-and-hold-for-the-next-20-years/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Electricity demand is surging, and these three utility stocks are in an excellent position to benefit over the next couple of decades.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:35:02+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.623630+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261204005543_20261204005558:0",
@@ -508,6 +1029,25 @@
       }
     },
     {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/04/prediction-the-ai-boom-is-just-getting-started-for-this-magnificent-7-stock/?.tsrc=rss",
+      "title": "Prediction: The AI Boom Is Just Getting Started for This Magnificent 7 Stock",
+      "url": "https://247wallst.com/investing/2026/12/04/prediction-the-ai-boom-is-just-getting-started-for-this-magnificent-7-stock/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Alphabet's cloud unit is outgrowing Microsoft and Amazon, yet the stock trades at a fraction of their earnings multiples. A fall sell-off opened a strange gap, and one risk in the spending numbers could keep it from closing.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:33:58+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.623630+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F12E:0",
       "title": "Honda Motor Finalized Plan To Appoint Mahito Shikama As President, Nikkei Reports",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F12E:0-honda-motor-finalized-plan-to-appoint-mahito-shikama-as-president-nikkei-reports/",
@@ -554,6 +1094,25 @@
           "NYSE:NFG"
         ]
       }
+    },
+    {
+      "id": "yahoo:be2f6cbc26c70f53a2a220ed7e14cde6f274dfc4",
+      "title": "This Fidelity Value ETF Counts Nvidia, Apple and Microsoft as Its Top Three Holdings and Trades at About 17 Times Earnings",
+      "url": "https://247wallst.com/investing/etf/2026/12/04/this-fidelity-value-etf-counts-nvidia-apple-and-microsoft-as-its-top-three-holdings-and-trades-at-about-17-times-earnings/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Most people expect a value fund to be full of banks and oil producers. This one leans on the market's biggest tech names yet still undercuts the S&P 500 on price, and the tradeoffs are easy to miss.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T01:33:17+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T01:49:41.623630+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:a89369c35d458:0",
