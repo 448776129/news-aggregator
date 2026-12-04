@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T02:40:54.236659+08:00",
-  "count": 590,
+  "generated_at": "2026-12-05T02:49:49.329391+08:00",
+  "count": 592,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 9,
+      "count": 10,
       "error": ""
     },
     {
@@ -38,6 +38,25 @@
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/video/why-jensen-huang-will-always-be-a-lingering-threat-to-nvidia-184242463.html?.tsrc=rss",
+      "title": "Why Jensen Huang will always be a 'lingering threat' to Nvidia",
+      "url": "https://finance.yahoo.com/video/why-jensen-huang-will-always-be-a-lingering-threat-to-nvidia-184242463.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Kevin Kelly and his panel of experts weigh in on what Jensen Huang's presence means for Nvidia (NVDA) going forward, especially in light of this week's congressional testimonies.Today's panel includes Plancorp Wealth Management chief investment officer Peter Lazaroff, Laffer Tengler Investments CEO and CIO Nancy Tengler, Annandale Capital founder and chairman George Seay, and Yahoo Finance anchor Julie Hyman.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T02:42:42+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T02:49:42.055932+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47E2B5:0",
       "title": "National Bank of Canada CEO Says Higher Interest Rates Affecting Housing Affordability, Housing Activity Has Softened",
@@ -157,6 +176,30 @@
         "symbols": [
           "NYSE:WTS"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8851661",
+      "title": "Government shutdown threat could derail holiday travel",
+      "url": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
+      "content": "Over half of Americans with holiday travel plans said they would change or cancel those plans if the government shuts down, per a survey by Morning Consult.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T02:37:32+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T02:49:42.899165+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "business",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108558471-1795534994205-gettyimages-2306153007-THANKSGIVING_TRAVEL.jpeg?v=1795535042&w=1920&h=1080"
       }
     },
     {
