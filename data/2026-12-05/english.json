@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T00:22:41.994673+08:00",
-  "count": 76,
+  "generated_at": "2026-12-05T00:25:59.231119+08:00",
+  "count": 78,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 2,
+      "count": 4,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/article/what-a-combined-tesla-and-spacex-would-look-like-in-one-chart-162156624.html?.tsrc=rss",
+      "title": "What a combined Tesla and SpaceX would look like in one chart",
+      "url": "https://finance.yahoo.com/technology/article/what-a-combined-tesla-and-spacex-would-look-like-in-one-chart-162156624.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Tesla and SpaceX, together worth about $3.6 trillion, are still in talks to merge. Their latest results show what Tesla shareholders would be buying into.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:21:56+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:25:44.532421+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/04/what-you-have-to-believe-for-coreweave-to-be-a-buy-now-even-at-65-off-today-and-why-i-still-don-t-believe-it/?.tsrc=rss",
       "title": "What You Have to Believe for CoreWeave to Be a Buy Now Even at 65% Off Today (And Why I Still Don't Believe It)",
@@ -439,6 +458,25 @@
           "OTC:CBDD"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/articles/retail-analytics-market-report-2026-161200737.html?.tsrc=rss",
+      "title": "Retail Analytics Market Report 2026-2034 Forecasts Growth from $12.1 Billion (2025) to $46.3 Billion by 2034, Profiling Microsoft, Oracle, SAP, IBM, Adobe, SAS & Other Key Players",
+      "url": "https://finance.yahoo.com/technology/articles/retail-analytics-market-report-2026-161200737.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Customer management, software, cloud deployment and large enterprises lead the market, with North America the largest region, as personalization, e-commerce growth and AI-driven forecasting expand analytics use.Dublin, Dec. 04, 2026 (GLOBE NEWSWIRE) -- \"Retail Analytics Market Report by Function, Component, Deployment Mode, End User, and Region 2026-2034\" has been added to ResearchAndMarkets.com's offering. Global Retail Analytics Market to Reach USD 46.3 Billion by 2034 as AI and Cloud Adoption",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T00:12:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T00:25:44.532421+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F16N:0",
