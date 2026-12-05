@@ -3,8 +3,8 @@
   "category": "reddit",
   "category_name": "Reddit 社区",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T01:43:36.631978+08:00",
-  "count": 22,
+  "generated_at": "2026-12-06T01:46:38.527972+08:00",
+  "count": 23,
   "sources": [
     {
       "name": "reddit",
@@ -14,6 +14,29 @@
     }
   ],
   "items": [
+    {
+      "id": "reddit:1ydnm1y",
+      "title": "DJT’s $450M Bitcoin backed loans and estimated liquidation levels",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1ydnm1y/djts_450m_bitcoin_backed_loans_and_estimated/",
+      "source": "reddit",
+      "source_name": "Reddit",
+      "author": "Iamthegoat77",
+      "summary": "Went through the SEC filings and recent on-chain transfers following Reuters’ report of a $25M margin call. **Blockchain.com – $200M loan (87% liquidation LTV)** Estimated collateral transfers and updated liquidation prices: Nov 30: Initial 4,660 BTC — Liquidation at $49,332. Dec 3: Added 481.3 BTC — Liquidation at $44,713. Dec 4: Added 425.5 BTC — Liquidation at $41,296. Dec 4: Added another 467 BTC — Liquidation at $38,100. Dec 5: Added 400 BTC — Liquidation at $35,731. Estimated total collateral: 6,433.8 BTC. **Coinbase – $250M loan** Estimated initial collateral: 6,158 BTC. Unhedged LTV at $42.3K BTC: 96%. Below $40.6K, the Bitcoin collateral alone would be worth less than the outstanding loan. However, Coinbase’s loan includes a put/call collar. The strike prices and actual liquidation threshold are undisclosed. Interestingly, both loan agreements contain cross-default provisions. A Blockchain.com default could potentially trigger a Coinbase default despite its downside protection. **Remaining Bitcoin reserves:** Arkham shows approximately 2,340 BTC ($99M) remaining in DJT-tagged wallets. Assuming all these coins are available as additional collateral for Blockchain.com: Below $30,805, they would no longer have enough tracked BTC to restore the required 74% LTV. At $26,202, they would reach the 87% liquidation threshold even after pledging all remaining tracked BTC. This excludes additional cash, untracked holdings or loan repayments. Neither liquidation is confirmed, and the collateral wallet attribution remains unverified. Would the administration intervene if DJT faced a significant liquidation event or would market forces be allowed to play out?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:44:55+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:46:36.423786+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "reddit",
+      "extra": {
+        "subreddit": "wallstreetbets",
+        "score": 1,
+        "num_comments": 0
+      }
+    },
     {
       "id": "reddit:1ydnjzs",
       "title": "I was told AI is what I should invest in",
