@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T15:16:39.261219+08:00",
-  "count": 1802,
+  "generated_at": "2026-12-05T15:19:40.708121+08:00",
+  "count": 1804,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 25,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,56 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tradingview:4d86b2ac489d5:0",
+      "title": "Dr. Reddy’s Laboratories Ltd. (DRREDDY) Wins FDA Approval for Two Denosumab Biosimilars",
+      "url": "https://www.tradingview.com/news/tradingview:4d86b2ac489d5:0-dr-reddy-s-laboratories-ltd-drreddy-wins-fda-approval-for-two-denosumab-biosimilars/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T15:17:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T15:19:36.035874+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:DRREDDY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:business_wire:cb48c16e7a74b:0",
+      "title": "Dr. Reddy’s Receives U.S. FDA Approval for denosumab Biosimilars SYBDENSI™ and FIDONCY™",
+      "url": "https://www.tradingview.com/news/business_wire:cb48c16e7a74b:0-dr-reddy-s-receives-u-s-fda-approval-for-denosumab-biosimilars-sybdensi-and-fidoncy/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BusinessWire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T15:17:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T15:19:36.035874+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:RDY",
+          "NSE:DRREDDY",
+          "NASDAQ:ALVO"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F20D:0",
       "title": "Coal India - To Infuse Equity Of 62.54 Billion Rupees For Coal Gasification Project",
