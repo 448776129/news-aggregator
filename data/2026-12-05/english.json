@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T11:07:40.374677+08:00",
-  "count": 1712,
+  "generated_at": "2026-12-05T11:10:42.451011+08:00",
+  "count": 1713,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 23,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,28 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47G01Z:0",
+      "title": "Truck fire in China's Fujian highway tunnel kills 26 people, CCTV reports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47G01Z:0-truck-fire-in-china-s-fujian-highway-tunnel-kills-26-people-cctv-reports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T11:09:50+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T11:10:36.457037+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47G016:0",
       "title": "Icahn Enterprises is working with White & Case as restructuring counsel - WSJ",
