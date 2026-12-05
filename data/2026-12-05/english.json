@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T09:52:47.038359+08:00",
-  "count": 1651,
+  "generated_at": "2026-12-05T09:55:44.831159+08:00",
+  "count": 1652,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 23,
       "error": ""
     },
     {
@@ -244,6 +244,25 @@
           "NYSE:BA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/sec-filing-nvidia-faults-own-012908626.html?.tsrc=rss",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sec-filing-nvidia-faults-own-012908626.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T09:29:08+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T09:55:38.548385+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47G00G:0",
