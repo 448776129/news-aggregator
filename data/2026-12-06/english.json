@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T01:07:40.967224+08:00",
-  "count": 26,
+  "generated_at": "2026-12-06T01:13:37.141878+08:00",
+  "count": 28,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 13,
+      "count": 15,
       "error": ""
     },
     {
@@ -38,6 +38,57 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47G0BE:0",
+      "title": "Mercedes reaches labour deal, taking German site closures off the table",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47G0BE:0-mercedes-reaches-labour-deal-taking-german-site-closures-off-the-table/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:12:43+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:13:33.001496+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:MBG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:ff09df2fde190:0",
+      "title": "Holdco discounts: Indian market’s unsolved puzzle",
+      "url": "https://www.tradingview.com/news/moodys:ff09df2fde190:0-holdco-discounts-indian-market-s-unsolved-puzzle/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:10:52+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:13:33.001496+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:TATAINVEST",
+          "NSE:BAJFINANCE",
+          "NSE:BAJAJHLDNG",
+          "NSE:BAJAJFINSV"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:4b6ad2304094b:0",
       "title": "Real estate stocks gain in November despite sharp selloff in broader markets",
