@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T00:52:40.175523+08:00",
-  "count": 18,
+  "generated_at": "2026-12-06T00:55:45.169321+08:00",
+  "count": 21,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 7,
+      "count": 10,
       "error": ""
     }
   ],
@@ -61,6 +61,44 @@
           "TVC:DXY"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/05/is-openai-s-pain-anthropic-s-gain/?.tsrc=rss",
+      "title": "Is OpenAI's Pain Anthropic's Gain?",
+      "url": "https://www.fool.com/investing/2026/12/05/is-openai-s-pain-anthropic-s-gain/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "AI stocks plunged on Friday on downbeat news from OpenAI, but Anthropic was a winner.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:50:01+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T00:55:34.784923+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/05/prediction-this-will-be-microsoft-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
+      "title": "Prediction: This Will Be Microsoft's Stock Price by the End of 2027",
+      "url": "https://www.fool.com/investing/2026/12/05/prediction-this-will-be-microsoft-s-stock-price-by-the-end-of-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Microsoft looks like a safe stock pick for 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:47:02+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T00:55:34.784923+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:the_block:5f0b07371094b:0",
@@ -131,6 +169,25 @@
           "XETR:MBG"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/a5ec9f55-807b-33f6-b28e-b0ffd51f2c63/bitcoin-plunges-to-nearly.html?.tsrc=rss",
+      "title": "Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears",
+      "url": "https://finance.yahoo.com/m/a5ec9f55-807b-33f6-b28e-b0ffd51f2c63/bitcoin-plunges-to-nearly.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "On Saturday, Bitcoin fell some 17% from a day earlier to $42,300, around the lowest point since January 2024, according to CoinDesk data.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:29:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T00:55:34.784923+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/musk-says-large-ai-chip-162830455.html?.tsrc=rss",
