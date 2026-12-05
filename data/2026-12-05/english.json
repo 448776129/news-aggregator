@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T13:10:39.035049+08:00",
-  "count": 1733,
+  "generated_at": "2026-12-05T13:22:44.177446+08:00",
+  "count": 1734,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 24,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:dpa_afx:048d0ce0a4105:0",
+      "title": "Nasdaq Moves To Nearly Round-The-Clock Trading With New 23/5 Schedule Starting Dec. 6",
+      "url": "https://www.tradingview.com/news/dpa_afx:048d0ce0a4105:0-nasdaq-moves-to-nearly-round-the-clock-trading-with-new-23-5-schedule-starting-dec-6/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T13:14:23+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T13:22:39.589590+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NDAQ"
+        ]
+      }
+    },
     {
       "id": "tradingview:stocktwits:6e719fbb9094b:0",
       "title": "Jensen Huang Reveals Nvidia’s New Chip-Tracking Technology Is Monitoring 100K GPUs Amid China Smuggling Concerns",
