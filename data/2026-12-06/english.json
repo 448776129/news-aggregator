@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T00:34:37.978994+08:00",
-  "count": 12,
+  "generated_at": "2026-12-06T00:43:39.979633+08:00",
+  "count": 15,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,39 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 6,
+      "count": 7,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 6,
+      "count": 7,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:db447300500b8:0",
+      "title": "Who Am I? December 6, 2026",
+      "url": "https://www.tradingview.com/news/moodys:db447300500b8:0-who-am-i-december-6-2026/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:40:53+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T00:43:30.255394+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/musk-says-large-ai-chip-162830455.html?.tsrc=rss",
       "title": "Musk says large AI chip rental prices are rising as small-cluster rates fall",
@@ -71,6 +93,25 @@
       "published_at": "2026-12-06T00:27:54+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T00:31:35.483637+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/05/f5s-900-million-zenity-deal-is-a-bet-that-ai-agents-need-bodyguards/?.tsrc=rss",
+      "title": "F5’s $900 Million Zenity Deal Is a Bet That AI Agents Need Bodyguards",
+      "url": "https://247wallst.com/investing/2026/12/05/f5s-900-million-zenity-deal-is-a-bet-that-ai-agents-need-bodyguards/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "F5 just paid a startup's founders roughly $100 million each to police software that acts with an employee's authority. The growth boost looks tiny, the margin hit is real, and one upcoming earnings report will show whether the gamble works.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:27:29+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T00:43:30.056089+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
