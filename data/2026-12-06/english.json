@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T01:58:40.482474+08:00",
-  "count": 38,
+  "generated_at": "2026-12-06T02:01:40.731067+08:00",
+  "count": 39,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 21,
+      "count": 23,
       "error": ""
     },
     {
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:174b16997094b:0",
+      "title": "Anthropic, OpenAI to speed up migration to post-quantum cryptography",
+      "url": "https://seekingalpha.com/news/4679772-anthropic-openai-ready-post-quantum-cryptography?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:52:57+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T02:01:34.428120+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT",
+          "NASDAQ:OPENAI"
+        ]
+      }
+    },
     {
       "id": "tradingview:cryptobriefing:fabd559a7094b:0",
       "title": "Bitcoin bids on Coinbase reach highest level since February",
