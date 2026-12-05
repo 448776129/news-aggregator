@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T20:01:40.727853+08:00",
-  "count": 2280,
+  "generated_at": "2026-12-05T20:04:39.486046+08:00",
+  "count": 2294,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 31,
+      "count": 30,
       "error": ""
     },
     {
@@ -39,6 +39,150 @@
   ],
   "items": [
     {
+      "id": "alpaca:137605185",
+      "title": "SK Hynix Scraps Plans for NAND Factory in New York",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F16_9ffe2bd2-3f67-42d1-900b-f9e8f72d951d",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "SK Hynix has reportedly abandoned its plans to construct a NAND flash memory manufacturing facility in upstate New York.",
+      "content": "SK Hynix has decided to cancel its previously considered project to build a NAND memory chip factory in upstate New York. The decision marks a shift in the company's expansion strategy regarding its manufacturing footprint in the United States. The report, citing sources, indicates that the company will not proceed with the planned facility.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T20:02:03+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T20:04:33.524986+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "SKHY"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:137605184",
+      "title": "IMC Rare Earths Ltd Files Post-Effective Amendment to Form F-1",
+      "url": "https://www.quantisnow.com/insight/sec-form-pos-am-filed-by-imc-rare-earths-ltd-6817438",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "IMC Rare Earths Ltd filed a post-effective amendment to its Form F-1 registration statement, disclosing a net loss of $24.1 million and a shareholders' deficit of $8.4 million as of September 30, 2026.",
+      "content": "On December 4, 2026, IMC Rare Earths Ltd filed a post-effective amendment to its Form F-1 registration statement. The filing disclosed that the company, which currently has no operating revenue, reported a net loss of $24.1 million and a shareholders' deficit of $8.4 million for the period ending September 30, 2026. The company stated that it does not expect to generate operating revenue in the foreseeable future.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T20:01:59+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T20:04:33.524986+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "IMC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:fbd1f0f00d70d:0",
+      "title": "Cochin Shipyard to invest ₹14.47 crore in three Keralam deep-tech start-ups",
+      "url": "https://www.tradingview.com/news/moodys:fbd1f0f00d70d:0-cochin-shipyard-to-invest-14-47-crore-in-three-keralam-deep-tech-start-ups/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T20:01:56+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T20:04:33.463608+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:COCHINSHIP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:d6bc05fb3094b:0",
+      "title": "Impossible Cloud Network Token: ICNT Vesting Unlock Releases Up to 16.37 Million Tokens - Sep 2027",
+      "url": "https://coinmarketcal.com/event/token-unlock-da69c863-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T20:00:27+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T20:04:33.463608+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:ICNTUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:c17e7c260094b:0",
+      "title": "Impossible Cloud Network Token: Vesting Unlocks Up to 16.37 Million ICNT - Aug 2027",
+      "url": "https://coinmarketcal.com/event/token-unlock-ec7f5b4a-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T20:00:22+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T20:04:33.463608+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:ICNTUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:350e84e2a094b:0",
+      "title": "deBridge: Unlocks at least 116.34 million DBR for investors - Jan 2027",
+      "url": "https://coinmarketcal.com/event/token-unlock-8f454454-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T20:00:16+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T20:04:33.463608+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:DBRDUSD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47F0AO:0",
       "title": "World Bank aims to match record $100 billion funding round for poorest nations",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F0AO:0-world-bank-aims-to-match-record-100-billion-funding-round-for-poorest-nations/",
@@ -58,6 +202,54 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:9f8bf6d670e10:0",
+      "title": "Key facts: BTCUSD Below $50,000; Standard Chartered Cuts Targets",
+      "url": "https://www.tradingview.com/news/tradingview:9f8bf6d670e10:0-key-facts-btcusd-below-50-000-standard-chartered-cuts-targets/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T20:00:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T20:04:33.463608+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:d958cb9ec17cd:0",
+      "title": "Key facts: XRP Ledger moves quantum target to 2027; tests ML-DSA",
+      "url": "https://www.tradingview.com/news/tradingview:d958cb9ec17cd:0-key-facts-xrp-ledger-moves-quantum-target-to-2027-tests-ml-dsa/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T20:00:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T20:04:33.463608+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:XRPUSD"
+        ]
       }
     },
     {
@@ -155,6 +347,44 @@
           "NASDAQ:TSLA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/05/2-oil-giants-2-different-bets-heading-into-2027-which-one-should-you-buy/?.tsrc=rss",
+      "title": "2 Oil Giants, 2 Different Bets Heading Into 2027. Which One Should You Buy?",
+      "url": "https://www.fool.com/investing/2026/12/05/2-oil-giants-2-different-bets-heading-into-2027-which-one-should-you-buy/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Chevron and ExxonMobil Holdings are looking at growth in different ways.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T19:51:02+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T20:04:33.355706+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/05/prediction-apple-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+      "title": "Prediction: Apple Stock Will Be Worth This Much by the End of 2027",
+      "url": "https://www.fool.com/investing/2026/12/05/prediction-apple-stock-will-be-worth-this-much-by-the-end-of-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Is Apple stock priced for perfection, or can it crush analysts' expectations and head higher in 2027?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T19:50:02+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T20:04:33.355706+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:dpa_afx:a18d7cfcae851:0",
@@ -374,6 +604,25 @@
           "CRYPTO:ARKMUSD"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/05/want-usd500-month-dividend-income-how-to-do-it-fidelity-etf/?.tsrc=rss",
+      "title": "Want $500 a Month in Dividend Income? Here's How to Do It With 3 Fidelity ETFs",
+      "url": "https://www.fool.com/investing/2026/12/05/want-usd500-month-dividend-income-how-to-do-it-fidelity-etf/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The starting balance you need depends on how much of the portfolio you put in each of the three funds.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T19:05:02+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T20:04:33.355706+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:moodys:9a70c8294a951:0",
@@ -9522,6 +9771,25 @@
       "extra": {}
     },
     {
+      "id": "msn:f2cd0b0c7afc1d904cf968d23d8f65092fcaa565",
+      "title": "Should Earnings Guidance Raise Require Action From STERIS (STE) Investors?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13fdd182b74c109086c88c4eb1dd64&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fearnings-guidance-raise-require-action-111031366.html&c=16593732757368693638&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "STERIS reported fiscal 2027 Q2 adjusted earnings per share of US$2.94, which was 19% higher year over year and above prior estimates, and raised full year adjusted earnings per share guidance to US$11 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T11:10:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T20:04:35.301205+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47G01Z:0",
       "title": "Truck fire in China's Fujian highway tunnel kills 26 people, CCTV reports",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47G01Z:0-truck-fire-in-china-s-fujian-highway-tunnel-kills-26-people-cctv-reports/",
@@ -12245,6 +12513,25 @@
       "extra": {}
     },
     {
+      "id": "msn:780bf528d72640743fe8bd2ed8bd19c6de1b6f47",
+      "title": "Earnings Beat Change The Bull Case For CVS Health Stock (CVS)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13fdd182b74c109086c88c4eb1dd64&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2fearnings-beat-change-bull-case-091315017.html&c=17133060846905316833&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "CVS Health recently reported third quarter results with adjusted earnings per share and revenue above expectations, supported by its Health Services and Health Care Benefits operations, and raised ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T09:13:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T20:04:35.301205+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/12/04/musk-says-taxi-life-is-hard-that-s-exactly-why-cybercab-might-work/?.tsrc=rss",
       "title": "Musk Says Taxi Life Is Hard. That's Exactly Why Cybercab Might Work.",
       "url": "https://www.fool.com/investing/2026/12/04/musk-says-taxi-life-is-hard-that-s-exactly-why-cybercab-might-work/?.tsrc=rss",
@@ -14824,6 +15111,25 @@
       "published_at": "2026-12-05T08:56:00+08:00",
       "published_date": "2026-12-05",
       "fetched_at": "2026-12-05T20:01:36.316872+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:9b3aa405d6ca38d2b132d8f87798a7d1224f77e0",
+      "title": "Flexsteel: The Earnings Recovery Is Already In The Price",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13fdd182b74c109086c88c4eb1dd64&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4975082-flexsteel-the-earnings-recovery-is-already-in-the-price&c=6032039514939797817&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Flexsteel is rated Hold, as the $69 per-share fair value estimate assumes growth and margin improvement but leaves insufficient upside.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:56:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T20:04:35.301205+08:00",
       "crawl_date": "2026-12-05",
       "lang": "en",
       "category": "english",
