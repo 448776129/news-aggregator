@@ -3,13 +3,13 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T08:01:44.383823+08:00",
-  "count": 1514,
+  "generated_at": "2026-12-05T08:04:41.421972+08:00",
+  "count": 1532,
   "sources": [
     {
       "name": "alpaca",
       "status": "ok",
-      "count": 0,
+      "count": 10,
       "error": ""
     },
     {
@@ -38,6 +38,343 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47F14C:0",
+      "title": "Corn, soy basis mostly flat; farmer selling slow",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47F14C:0-corn-soy-basis-mostly-flat-farmer-selling-slow/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:03:43+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.683803+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZC1!",
+          "CBOT:ZS1!"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:137509471",
+      "title": "Moderna Insider Sells $220 Million in Company Stock",
+      "url": "https://www.marketscreener.com/news/moderna-insider-sold-shares-worth-220-161-180-according-to-a-recent-sec-filing-ce7851d2df8af320",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Moderna officer Stephen Hoge sold approximately 917,400 shares of common stock for a total value of roughly $220.16 million.",
+      "content": "According to a recent SEC filing, Moderna officer Stephen Hoge executed a sale of 917,400 shares of the company's common stock. The transaction occurred at an average price of $239.98 per share, resulting in a total transaction value of approximately $220.16 million. This disclosure follows standard regulatory requirements for corporate insiders to report changes in their equity holdings.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:02:07+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.855314+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "MRNA"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:137509470",
+      "title": "Scotiabank Acts as Financial Advisor for Baytex Energy Transaction",
+      "url": "https://www.newsfilecorp.com/release/327243/Baytex-Announces-Sale-of-NonCore-Viking-Assets",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Scotiabank served as the financial advisor to Baytex Energy in the sale of its non-core Viking assets.",
+      "content": "Scotiabank acted as the financial advisor to Baytex Energy in connection with the company's sale of its non-core Viking assets. The transaction is part of Baytex's strategy to focus its portfolio and reallocate capital toward higher-returning organic opportunities.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:02:06+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.855314+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "BNS"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:137509469",
+      "title": "Analyst Coverage Updates for Broadcom Inc.",
+      "url": "https://www.marketscreener.com/news/fubon-securities-adjusts-price-target-on-broadcom-to-450-from-600-ce7851d2db81f222",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Financial analysts from Fubon Securities and J.P. Morgan issued updated price targets and ratings for Broadcom Inc. on December 4, 2026.",
+      "content": "On December 4, 2026, financial analysts provided updated outlooks for Broadcom Inc. Fubon Securities adjusted its price target for the company's stock to $450 from a previous target of $600. Separately, J.P. Morgan maintained its Buy rating on Broadcom shares and established a price target of $580. These updates reflect ongoing analyst assessment of the company's market position and valuation.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:02:03+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.855314+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "AVGO"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:137509461",
+      "title": "Perpetuals.com Launches World-First MiFID II Regulated Compute Futures Market",
+      "url": "https://www.fidelity.com/news/article/default/202612030630BIZWIRE_USPR_____20261203_BW554709",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Perpetuals.com Ltd has launched the first MiFID II-regulated market for futures linked to compute prices, providing a venue for market participants to hedge against compute price volatility.",
+      "content": "Perpetuals.com Ltd announced the listing of the world's first MiFID II-regulated market for futures linked to the price of compute, available on computemarkets.eu. The venue utilizes Perpetuals.com's proprietary technology to enable eligible market participants to manage compute price exposure and hedge against volatility. These US dollar-denominated contracts are cash-settled against Compute Desk's GPU offtake price index series. Perpetuals.com operates the venue's technology and shares in the trading-fee revenue generated by the platform. Management highlighted the launch as a response to the growing demand for financial tools to manage compute costs amid increasing AI-driven compute requirements.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:01:56+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.855314+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "PDC"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:137509460",
+      "title": "Marvell Technology Receives Analyst Upgrade",
+      "url": "https://stocktwits.com/symbol/MRVL/news",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Marvell Technology (NASDAQ: MRVL) stock experienced a 4.9% increase following a positive analyst upgrade.",
+      "content": "Marvell Technology's stock price rose by 4.9% on December 4, 2026, following an analyst upgrade. The upgrade highlights the company's growth drivers and strategic opportunities within the infrastructure sector. This development reflects positive market sentiment regarding the company's recent performance and future outlook.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:01:56+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.855314+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "MRVL"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:137509459",
+      "title": "BlackRock, Inc. Discloses Voting Rights in HENSOLDT AG",
+      "url": "https://www.eqs-news.com/news/voting-rights/blackrock-inc-wilmington-delaware-united-states-of-america-usa/87158eb7-53bf-4977-8343-c670577e8d6c_en",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "BlackRock, Inc. filed a regulatory notification regarding its major holdings in HENSOLDT AG, reporting a total voting rights position of 4.90%.",
+      "content": "On December 4, 2026, BlackRock, Inc. submitted a regulatory filing disclosing its voting rights in HENSOLDT AG. The company reported a total position of 4.90% as of December 1, 2026, consisting of 3.10% in voting rights attached to shares and 1.80% through financial instruments. This disclosure was made in accordance with the German Securities Trading Act (WpHG) regarding major holdings.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:01:51+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.855314+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "BLK"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:137509458",
+      "title": "LEIFRAS Co., Ltd. Announces Auditor Engagement Termination and Financial Review Update",
+      "url": "https://www.prnewswire.com/news-releases/progress-on-change-of-independent-auditor-and-revision-to-transition-schedule-302952733.html",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "LEIFRAS Co., Ltd. has terminated its audit engagement with WWC, P.C. effective November 24, 2026, and will disclose its third-quarter 2026 financial results on a preliminary basis without an auditor's review.",
+      "content": "LEIFRAS Co., Ltd. announced changes to its audit transition schedule, confirming the termination of its engagement with WWC, P.C. as of November 24, 2026. The company decided against having WWC conduct a review of its financial information for the third quarter of 2026. Instead, the company plans to release its third-quarter financial results on a preliminary basis without an auditor's review. This adjustment follows the company's previously announced change of auditor in August 2026. The transition to the company's new independent registered public accounting firm, Forvis Mazars Japan Audit LLC, remains on schedule.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:01:50+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.855314+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "LFS"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:137509457",
+      "title": "Parker Aerospace Named Sponsor for Zeigler Kalamazoo Marathon 5K Course",
+      "url": "https://www.prnewswire.com/news-releases/zeigler-kalamazoo-marathon-announces-new-naming-sponsors-for-its-5k-and-10k-parker-aerospace-and-imperial-beverage-302958191.html",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Parker Aerospace, a division of Parker-Hannifin Corporation, has been announced as the naming sponsor for the enhanced 5K course at the 48th annual Zeigler Kalamazoo Marathon.",
+      "content": "Parker Aerospace, a division of Parker-Hannifin Corporation, has entered into a sponsorship agreement for the Zeigler Kalamazoo Marathon, scheduled for April 24-25, 2027. As part of this partnership, the event's newly enhanced 5K course will be officially branded as the 'Parker Aerospace 5K.' The sponsorship was announced on December 4, 2026, alongside a separate naming sponsorship for the marathon's 10K course by Imperial Beverage.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:01:47+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.855314+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "PH"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:137509456",
+      "title": "RBC Investor Services Wins Four Industry Awards",
+      "url": "https://www.newswire.ca/news-releases/rbc-investor-services-wins-four-industry-awards-for-fund-administration-client-service-sub-custody-and-etf-administration-804704880.html",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "RBC Investor Services has received four industry awards for 2026, recognizing its performance in fund administration, client service, sub-custody, and ETF administration.",
+      "content": "RBC Investor Services (RBCIS) was honored with four industry awards in 2026, reflecting excellence in fund administration, client service, sub-custody, and ETF administration. The recognition follows strong performance in the 2026 Global Custodian Agent Banks in Major Markets Survey, where the firm achieved high scores in relationship management and client service. These awards underscore the firm's service capabilities within the Canadian market.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:01:47+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.855314+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "RY"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:137509455",
+      "title": "JPMorgan Chase in Talks to Sell Barclays' Paris Headquarters",
+      "url": "https://www.moomoo.com/news/post/1006736864/market-chatter-jpmorgan-in-talks-to-sell-barclays-paris-office",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "JPMorgan Chase's asset management division is reportedly in negotiations to sell the Paris office building currently occupied by Barclays.",
+      "content": "JPMorgan Chase & Co.'s asset management division is in discussions to sell the Paris headquarters of Barclays, located at 52 Avenue Hoche. The property had been listed for approximately 250 million euros, or roughly $271 million. Barclays is reportedly interested in acquiring the building, though the transaction remains in the negotiation phase.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:01:35+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.855314+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "JPM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:8afcfeb17094b:0",
+      "title": "Celestia: v13 Adds Post-Quantum Signatures for Validators - Q1 2027",
+      "url": "https://coinmarketcal.com/event/post-quantum-signature-support-39266671-2",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:00:31+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.683803+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COINBASE:TIAUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:af572a6d3094b:0",
+      "title": "NEAR Protocol: Launches hybrid consensus - Q1 2027",
+      "url": "https://coinmarketcal.com/event/hybrid-consensus-launch-32179690-2",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:00:22+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.683803+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COINBASE:NEARUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:bd94db0f9094b:0",
+      "title": "Score: yuBot opens to the public - By 13 Dec 2026",
+      "url": "https://coinmarketcal.com/event/public-app-launch-94060982-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:00:15+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.683803+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRAKEN:SN44USD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-05:newsml_Tnw7g9k84:0",
       "title": "Armory Mining Announces Appointment of Ram Kumar as CEO and Director and $300,000 Private Placement",
@@ -132,6 +469,102 @@
         "symbols": [
           "NASDAQ:GOOG",
           "NASDAQ:ANT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tmx_newsfile:823f67f42094b:0",
+      "title": "Argentina Metals Announces Closing of Second Tranche of Private Placement",
+      "url": "https://www.newsfilecorp.com/release/327356/Argentina-Metals-Announces-Closing-of-Second-Tranche-of-Private-Placement",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.683803+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:VLLC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:eaa357280da27:0",
+      "title": "Argentina Metals Corp. (VLLC) Raises $518.5K in Second Placement Tranche",
+      "url": "https://www.tradingview.com/news/tradingview:eaa357280da27:0-argentina-metals-corp-vllc-raises-518-5k-in-second-placement-tranche/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.683803+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:VLLC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:443f68c0d094b:0",
+      "title": "DEEP SEA MINERALS ANNOUNCES AMENDED TERMS OF PROPOSED U.S. LISTING AND PUBLIC OFFERING",
+      "url": "https://www.globenewswire.com/news-release/2026/12/05/3415914/0/en/deep-sea-minerals-announces-amended-terms-of-proposed-u-s-listing-and-public-offering.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.683803+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:SEAS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:fd8fc61c325c1:0",
+      "title": "Deep Sea Minerals Corp. (SEAS) Expects Approximately $5.7M Offering for Proposed Nasdaq Listing",
+      "url": "https://www.tradingview.com/news/tradingview:fd8fc61c325c1:0-deep-sea-minerals-corp-seas-expects-approximately-5-7m-offering-for-proposed-nasdaq-listing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:00:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T08:04:36.683803+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:SEAS"
         ]
       }
     },
