@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T22:19:43.209108+08:00",
-  "count": 2600,
+  "generated_at": "2026-12-05T22:22:37.465592+08:00",
+  "count": 2608,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 31,
+      "count": 32,
       "error": ""
     },
     {
@@ -38,6 +38,103 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:9d67ac43fda5d:0",
+      "title": "IOC approves four projects worth ₹16,659 crore",
+      "url": "https://www.tradingview.com/news/moodys:9d67ac43fda5d:0-ioc-approves-four-projects-worth-16-659-crore/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T22:17:51+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T22:22:32.234034+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:IOC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:e4bdedd17094b:0",
+      "title": "Bank of America investors privately question if it’s time for CEO Moynihan to resign: WSJ",
+      "url": "https://seekingalpha.com/news/4679767-bank-of-america-investors-query-if-ceo-should-resign?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T22:11:58+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T22:22:32.234034+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BAC",
+          "NYSE:JPM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:b785452ed094b:0",
+      "title": "Bitcoin confirms death cross as price slides toward $50K",
+      "url": "https://cryptobriefing.com/bitcoin-death-cross-price-slides-50k/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T22:07:44+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T22:22:32.234034+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:d79bc7843094b:0",
+      "title": "Bitdeer mines 258.6 Bitcoin in a week, sells every last coin",
+      "url": "https://cryptobriefing.com/bitdeer-mines-258-bitcoin-sells-all/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T22:06:29+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T22:22:32.234034+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:BTDR"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:7829965dd094b:0",
       "title": "Communication services sector rebounds in November; AppLovin leads gains",
@@ -2470,6 +2567,30 @@
         "symbols": [
           "BLRK"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8855326",
+      "title": "AI notetakers are spreading at work. The legal risks are growing",
+      "url": "https://www.cnbc.com/2026/12/05/ai-notetaker-workplace-legal-risks.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
+      "content": "AI from Otter, Zoom and Granola make it easy to record and transcribe work meetings. Consent, privacy, biometric and employment-law risk may be underestimated.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T22:00:01+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T22:22:32.517639+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108561889-1796162279489-gettyimages-2263885726-dag01588copy2.jpeg?v=1796162298&w=1920&h=1080"
       }
     },
     {
@@ -14706,6 +14827,25 @@
       "extra": {}
     },
     {
+      "id": "msn:e7ae3fed85b736c7376df61329d377a72ea8c325",
+      "title": "Should Earnings Guidance Raise Require Action From STERIS (STE) Investors?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b141e28aeaf417b8b9a84bc4fb30302&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fearnings-guidance-raise-require-action-111031366.html&c=16593732757368693638&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "STERIS reported fiscal 2027 Q2 adjusted earnings per share of US$2.94, which was 19% higher year over year and above prior estimates, and raised full year adjusted earnings per share guidance to US$11 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T11:10:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T22:22:34.099521+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47G01Z:0",
       "title": "Truck fire in China's Fujian highway tunnel kills 26 people, CCTV reports",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47G01Z:0-truck-fire-in-china-s-fujian-highway-tunnel-kills-26-people-cctv-reports/",
@@ -18126,6 +18266,25 @@
       "published_at": "2026-12-05T09:13:00+08:00",
       "published_date": "2026-12-05",
       "fetched_at": "2026-12-05T22:19:39.833869+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e9644cfd311bc720618f28040bf103afd2fbe844",
+      "title": "Earnings Beat Change The Bull Case For CVS Health Stock (CVS)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b141e28aeaf417b8b9a84bc4fb30302&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2fearnings-beat-change-bull-case-091315017.html&c=17133060846905316833&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "CVS Health recently reported third quarter results with adjusted earnings per share and revenue above expectations, supported by its Health Services and Health Care Benefits operations, and raised ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T09:13:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T22:22:34.099521+08:00",
       "crawl_date": "2026-12-05",
       "lang": "en",
       "category": "english",
@@ -21585,6 +21744,25 @@
       "published_at": "2026-12-05T08:56:00+08:00",
       "published_date": "2026-12-05",
       "fetched_at": "2026-12-05T22:19:39.833869+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:ca6a7d06176e1f2c94e757a75a2e177a3e418490",
+      "title": "Flexsteel: The Earnings Recovery Is Already In The Price",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b141e28aeaf417b8b9a84bc4fb30302&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4975082-flexsteel-the-earnings-recovery-is-already-in-the-price&c=6032039514939797817&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Flexsteel is rated Hold, as the $69 per-share fair value estimate assumes growth and margin improvement but leaves insufficient upside.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:56:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T22:22:34.099521+08:00",
       "crawl_date": "2026-12-05",
       "lang": "en",
       "category": "english",
