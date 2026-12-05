@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T15:49:39.760629+08:00",
-  "count": 1831,
+  "generated_at": "2026-12-05T15:52:37.867161+08:00",
+  "count": 1833,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUA8HMWHH:0",
+      "title": "Dr. Reddy’S Receives U.S. FDA Approval For Denosumab Biosimilars Sybdensi™ And Fidoncy™",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA8HMWHH:0-dr-reddy-s-receives-u-s-fda-approval-for-denosumab-biosimilars-sybdensi-and-fidoncy/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T15:50:22+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T15:52:32.881363+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:DRREDDY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cointelegraph:52ad776bb094b:0",
+      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "url": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Cointelegraph",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T15:46:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T15:52:32.881363+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:DJT"
+        ]
+      }
+    },
     {
       "id": "tradingview:coindar:f2b70fec0094b:0",
       "title": "Gnosis to Hold AMA on YouTube and X on December 10",
