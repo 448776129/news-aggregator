@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T18:52:36.966077+08:00",
-  "count": 2198,
+  "generated_at": "2026-12-05T18:56:36.198863+08:00",
+  "count": 2202,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:cryptobriefing:5bbff0c1f094b:0",
+      "title": "Nic Carter and Adam Back clash over Bitcoin's post-quantum upgrade pace",
+      "url": "https://cryptobriefing.com/nic-carter-adam-back-bitcoin-post-quantum/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T18:53:29+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T18:55:31.415400+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47G02X:0",
       "title": "Google, Mozilla move to ditch widely used cryptographic standard after NSA warning",
@@ -991,6 +1015,31 @@
         "category": "business",
         "related": "",
         "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
+      "id": "tradingview:coinpedia:b2fb62fdd094b:0",
+      "title": "Trump Media Sends $25M After Bitcoin Loan Margin Call as BTC Dips to $42K",
+      "url": "https://coinpedia.org/news/trump-media-sends-25m-after-bitcoin-loan-margin-call-as-btc-dips-to-42k/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Coinpedia",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T17:06:08+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T18:55:31.415400+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:DJT",
+          "BITSTAMP:BTCUSD"
+        ]
       }
     },
     {
@@ -11042,6 +11091,25 @@
       "extra": {}
     },
     {
+      "id": "msn:f58b4f223dabd9cbaf1e3dcd5ce1476c8cea48d2",
+      "title": "Earnings Beat Change The Bull Case For CVS Health Stock (CVS)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13eda3383f4add8ce3535768f283f8&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2fearnings-beat-change-bull-case-091315017.html&c=17133060846905316833&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "CVS Health recently reported third quarter results with adjusted earnings per share and revenue above expectations, supported by its Health Services and Health Care Benefits operations, and raised ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T09:13:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T18:55:33.422769+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/12/04/musk-says-taxi-life-is-hard-that-s-exactly-why-cybercab-might-work/?.tsrc=rss",
       "title": "Musk Says Taxi Life Is Hard. That's Exactly Why Cybercab Might Work.",
       "url": "https://www.fool.com/investing/2026/12/04/musk-says-taxi-life-is-hard-that-s-exactly-why-cybercab-might-work/?.tsrc=rss",
@@ -13184,6 +13252,25 @@
       "published_at": "2026-12-05T08:56:00+08:00",
       "published_date": "2026-12-05",
       "fetched_at": "2026-12-05T18:52:33.312934+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:f11f04cb5285e0f54be7f407d2c26a866237c3ad",
+      "title": "Flexsteel: The Earnings Recovery Is Already In The Price",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13eda3383f4add8ce3535768f283f8&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4975082-flexsteel-the-earnings-recovery-is-already-in-the-price&c=6032039514939797817&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Flexsteel is rated Hold, as the $69 per-share fair value estimate assumes growth and margin improvement but leaves insufficient upside.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:56:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T18:55:33.422769+08:00",
       "crawl_date": "2026-12-05",
       "lang": "en",
       "category": "english",
