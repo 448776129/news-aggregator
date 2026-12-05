@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T01:04:39.120811+08:00",
-  "count": 23,
+  "generated_at": "2026-12-06T01:07:40.967224+08:00",
+  "count": 26,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 10,
+      "count": 13,
       "error": ""
     },
     {
@@ -38,6 +38,72 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:4b6ad2304094b:0",
+      "title": "Real estate stocks gain in November despite sharp selloff in broader markets",
+      "url": "https://seekingalpha.com/news/4679700-real-estate-stocks-gain-in-november-despite-sharp-selloff-in-broader-markets?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:00:08+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:07:35.978663+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:XLRE",
+          "NASDAQ:EQIX",
+          "NASDAQ:HST",
+          "NYSE:PK",
+          "NASDAQ:DRH",
+          "NASDAQ:AGNC",
+          "NASDAQ:GLPI",
+          "NASDAQ:CSGP",
+          "NYSE:ARE",
+          "NYSE:RITM",
+          "NYSE:RLJ",
+          "NYSE:XRN",
+          "NYSE:HPP",
+          "NASDAQ:OPEN",
+          "NASDAQ:AGNT",
+          "NASDAQ:SRET",
+          "NASDAQ:KBWY",
+          "NASDAQ:DTCR",
+          "NASDAQ:REIT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:a43b2f20a094b:0",
+      "title": "River moves 32,231 Bitcoin into a new in-house custody system",
+      "url": "https://cryptobriefing.com/river-moves-32231-bitcoin-new-custody/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:53:33+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:07:35.978663+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:90009d51d4142:0",
       "title": "Can the Dollar Index-Rupee tango continue?",
@@ -549,6 +615,30 @@
           "NASDAQ:AMZN",
           "NASDAQ:GOOG",
           "NASDAQ:GOOGL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:4cdddbe02094b:0",
+      "title": "Warren Buffett Once Dared Trump to Reveal His Tax Returns After ‘Massive’ Tax Deduction Claim: ‘Nobody Is Going to Arrest Us’",
+      "url": "https://www.tradingview.com/news/benzinga:4cdddbe02094b:0-warren-buffett-once-dared-trump-to-reveal-his-tax-returns-after-massive-tax-deduction-claim-nobody-is-going-to-arrest-us/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:00:06+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:07:35.978663+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:BRK"
         ]
       }
     }
