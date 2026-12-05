@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T15:10:38.248329+08:00",
-  "count": 1799,
+  "generated_at": "2026-12-05T15:13:40.635164+08:00",
+  "count": 1801,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 25,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F20D:0",
+      "title": "Coal India - To Infuse Equity Of 62.54 Billion Rupees For Coal Gasification Project",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F20D:0-coal-india-to-infuse-equity-of-62-54-billion-rupees-for-coal-gasification-project/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T15:11:01+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T15:13:34.614078+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:COALINDIA"
+        ]
+      }
+    },
     {
       "id": "alpaca:137534928",
       "title": "Tecnotree Corporation Announces Change in Holding of Treasury Shares",
@@ -14398,6 +14422,25 @@
       "published_at": "2026-12-05T05:44:00+08:00",
       "published_date": "2026-12-05",
       "fetched_at": "2026-12-05T15:10:34.463771+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:736a05ce3c895a2da0ae1b1d1f41d17e4f96eb50",
+      "title": "ExxonMobil: Peak Earnings Are Priced In, Downgrade To Hold",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13b99fdade44fc812599fd75a08532&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4975053-exxonmobil-peak-earnings-are-priced-in-downgrade-to-hold&c=6812656681108774357&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "ExxonMobil's strong business faces potentially peak earnings, with shares at 12x expected earnings and consensus EPS forecast to fall 8.6% in 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T05:44:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T15:13:36.843897+08:00",
       "crawl_date": "2026-12-05",
       "lang": "en",
       "category": "english",
