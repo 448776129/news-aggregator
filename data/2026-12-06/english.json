@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T03:53:13.316488+08:00",
-  "count": 66,
+  "generated_at": "2026-12-06T03:55:40.311060+08:00",
+  "count": 68,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 3,
+      "count": 0,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 40,
+      "count": 42,
       "error": ""
     },
     {
@@ -38,6 +38,28 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:bravenewcoin:10181be86094b:0",
+      "title": "‘Potentially Catastrophic’ AI Threats: MI6 Chief Issues Warning at Doha Forum",
+      "url": "https://bravenewcoin.com/insights/potentially-catastrophic-ai-threats-mi6-chief-issues-warning-at-doha-forum",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Brave New Coin",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T03:45:11+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T03:55:34.378134+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:seekingalpha:523df213f094b:0",
       "title": "Trump Media pays $25M to cover Blockchain.com margin call: Reuters",
@@ -62,6 +84,25 @@
           "BITSTAMP:BTCUSD"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/05/down-27-in-the-past-month-is-nvidia-a-no-brainer-buy-after-its-latest-earnings-report/?.tsrc=rss",
+      "title": "Down 27% in the Past Month, Is Nvidia a No-Brainer Buy After Its Latest Earnings Report?",
+      "url": "https://www.fool.com/investing/2026/12/05/down-27-in-the-past-month-is-nvidia-a-no-brainer-buy-after-its-latest-earnings-report/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The chip giant's finances are getting stronger, yet its stock is trading like the party is over.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T03:38:02+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T03:55:34.282643+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:cryptobriefing:38d0ae42c094b:0",
