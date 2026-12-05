@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T04:25:40.854491+08:00",
-  "count": 80,
+  "generated_at": "2026-12-06T04:28:41.645266+08:00",
+  "count": 86,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,122 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 49,
+      "count": 50,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tradingview:165a388ec4734:0",
+      "title": "Quantinuum LLC (QNT) Selected for UK Quantum Computing Platform Contract",
+      "url": "https://www.tradingview.com/news/tradingview:165a388ec4734:0-quantinuum-llc-qnt-selected-for-uk-quantum-computing-platform-contract/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T04:24:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:28:35.717610+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:QNT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:2879686789b26:0",
+      "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+      "url": "https://www.tradingview.com/news/prnewswire:2879686789b26:0-uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T04:24:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:28:35.717610+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:QNT"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/05/what-usd5000-invested-in-enterprise-products-partners-pays-you-in-dividends-every-year/?.tsrc=rss",
+      "title": "What $5,000 Invested in Enterprise Products Partners Pays You in Dividends Every Year",
+      "url": "https://www.fool.com/investing/2026/12/05/what-usd5000-invested-in-enterprise-products-partners-pays-you-in-dividends-every-year/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The company has raised its dividend for 28 consecutive years.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T04:20:02+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:28:35.725655+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/?.tsrc=rss",
+      "title": "Microsoft Stock Just Lost $320 Billion in a Week, More Than Nvidia. Here's What Investors Should Do",
+      "url": "https://www.fool.com/investing/2026/12/05/microsoft-stock-just-lost-usd320-billion-in-a-week-more-than-nvidia-here-s-what-investors-should-do/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "An embarrassing outage and fresh doubts about OpenAI sent the software giant's stock down nearly 9% in five days. The business behind it hasn't changed nearly as much.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T04:19:47+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:28:35.725655+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/05/nvidia-is-37-off-its-all-time-high-what-would-make-this-dip-worth-buying/?.tsrc=rss",
+      "title": "Nvidia Is 42% Off Its All-Time High. What Would Make This Dip Worth Buying?",
+      "url": "https://www.fool.com/investing/2026/12/05/nvidia-is-37-off-its-all-time-high-what-would-make-this-dip-worth-buying/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A better entry price only helps if the company's earnings power holds up.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T04:18:02+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:28:35.725655+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:seekingalpha:02d523f1d094b:0",
       "title": "Key deals this week: HSY, TRGP, SSNLF and more",
@@ -98,6 +203,25 @@
           "NYSE:HII"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/apple-shareholders-got-200951763.html?.tsrc=rss",
+      "title": "What Apple Shareholders Got Right",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-shareholders-got-200951763.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "If you had chosen Apple on the first trading day of 2026 instead of sitting on the sidelines, the decision now looks worth re-examining. For Apple shareholders, the return from the start of the year was 28.1%, including dividends. Early in that period, investors were weighing bullish AI and services forecasts against worries about hardware maturity, regulation, and supply chains. Which of those competing storylines looked stronger to you when the calendar still read 2026-01-01? A Narrative on...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T04:09:51+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:28:35.725655+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:0c9bcead2094b:0",
