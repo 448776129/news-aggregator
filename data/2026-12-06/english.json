@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T01:28:43.281248+08:00",
-  "count": 30,
+  "generated_at": "2026-12-06T01:31:42.992030+08:00",
+  "count": 32,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 15,
+      "count": 17,
       "error": ""
     },
     {
@@ -38,6 +38,32 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:a63d738b8094b:0",
+      "title": "Bitcoin heading to worst weekly drop since 2020",
+      "url": "https://seekingalpha.com/news/4679771-bitcoin-heading-worst-weekly-drop-since-2020?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:25:09+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:31:37.287175+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD",
+          "NASDAQ:AAPL",
+          "NASDAQ:GOOG"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/05/prediction-this-consumer-stock-will-beat-the-sp-500-through-2030-heres-why-im-buying/?.tsrc=rss",
       "title": "Prediction: This Consumer Stock Will Beat the S&P 500 Through 2030. Here's Why I'm Buying.",
@@ -679,6 +705,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:coinpedia:a1745d51a094b:0",
+      "title": "BTC Price Faces $30K Risk as Satoshi-Era Coin Rumors Return",
+      "url": "https://coinpedia.org/price-analysis/btc-price-faces-30k-risk-as-satoshi-era-coin-rumors-return/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Coinpedia",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:00:33+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:31:37.287175+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
     },
     {
       "id": "tradingview:seekingalpha:81fbfd55d094b:0",
