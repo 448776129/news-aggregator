@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T01:49:39.926222+08:00",
-  "count": 36,
+  "generated_at": "2026-12-06T01:52:44.911324+08:00",
+  "count": 37,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 21,
+      "count": 22,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:cryptobriefing:fabd559a7094b:0",
+      "title": "Bitcoin bids on Coinbase reach highest level since February",
+      "url": "https://cryptobriefing.com/bitcoin-bids-coinbase-highest-since-february/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:45:50+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:52:40.303731+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5050296:0",
       "title": "RGLD: A debt-free, diversified portfolio targets 17% GEO growth over five years",

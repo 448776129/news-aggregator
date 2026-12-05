@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T01:43:36.631076+08:00",
-  "count": 25,
+  "generated_at": "2026-12-06T01:52:44.912992+08:00",
+  "count": 27,
   "sources": [
     {
       "name": "cls",
@@ -15,17 +15,57 @@
     {
       "name": "jin10",
       "status": "ok",
-      "count": 24,
+      "count": 25,
       "error": ""
     },
     {
       "name": "sina",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/7x24/2026-12-06/doc-inkcckek4543243.shtml",
+      "title": "Anthropic和OpenAI将把后量子密码技术迁移提前至2027年上半年",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-06/doc-inkcckek4543243.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "Anthropic和OpenAI在一份联合声明中表示，两家公司分别发现了用于保护互联网的一些加密技术存在弱点。两家公司迅速向美国政府报告了这些弱点，此后一直与政府密切合作...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:43:33+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:52:40.368011+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
+    {
+      "id": "jin10:20261206013931230800",
+      "title": "Rosatom CEO: Power supply to the Zaporizhzhia Nuclear Plant has been restored.",
+      "url": "https://www.jin10.com/#/flash/20261206013931230800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "Rosatom CEO: Power supply to the Zaporizhzhia Nuclear Plant has been restored.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:39:31+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:52:39.267991+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
     {
       "id": "jin10:20261206013929035800",
       "title": "俄罗斯国家原子能公司总干事：扎波罗热核电站的供电已恢复。",
