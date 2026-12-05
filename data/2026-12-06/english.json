@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T04:28:41.645266+08:00",
-  "count": 86,
+  "generated_at": "2026-12-06T04:31:43.721676+08:00",
+  "count": 89,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
@@ -33,11 +33,35 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 21,
+      "count": 22,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F20G:0",
+      "title": "Quantinuum Says UK Government Selects Co To Advance Fault-Tolerant Quantum Computing",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F20G:0-quantinuum-says-uk-government-selects-co-to-advance-fault-tolerant-quantum-computing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T04:30:12+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:31:39.067157+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:QNT"
+        ]
+      }
+    },
     {
       "id": "tradingview:tradingview:165a388ec4734:0",
       "title": "Quantinuum LLC (QNT) Selected for UK Quantum Computing Platform Contract",
@@ -76,6 +100,30 @@
       "published_at": "2026-12-06T04:24:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T04:28:35.717610+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:QNT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:50cb965d6429e:0",
+      "title": "UK Government Selects Quantinuum to Advance Fault-Tolerant Quantum Computing",
+      "url": "https://www.tradingview.com/news/prnewswire:50cb965d6429e:0-uk-government-selects-quantinuum-to-advance-fault-tolerant-quantum-computing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T04:24:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:31:39.067157+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
@@ -1265,6 +1313,30 @@
         "symbols": [
           "XETR:MBG"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8856540",
+      "title": "Hezbollah chief vows more protests against Lebanese government - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTk9GS1IyVll2VHBTeUUwT282eHVnRHpWVzNjV2dEZUJSUzZxeDhMYVRQTUl0eWZUZlhwc2djTkFmSUNyZnJINDNnNkNxRFFhc29SNjdTV1Y1cE5JM1ZhV0lraDBONXJIWnl0a3g1N1VSMjVLdEc1dWI5X0d0d1ZCNVc5UlV3QXBEcVVxRGN2cTFndE9SdmNYWV9UYkdYOS1KQ1l0V3duVnRoUGdhb3RKaWI2T3hUck0?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Hezbollah chief vows more protests against Lebanese government Reuters",
+      "content": "Hezbollah chief vows more protests against Lebanese government Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:12:19+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:31:39.597249+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
