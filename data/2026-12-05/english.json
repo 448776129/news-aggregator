@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T00:49:40.100932+08:00",
-  "count": 2837,
+  "generated_at": "2026-12-06T00:52:40.080440+08:00",
+  "count": 2840,
   "sources": [
     {
       "name": "alpaca",
@@ -21,13 +21,13 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "error": ""
     },
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 43,
+      "count": 40,
       "error": ""
     },
     {
@@ -52,6 +52,30 @@
       "published_at": "2026-12-05T23:52:33+08:00",
       "published_date": "2026-12-05",
       "fetched_at": "2026-12-06T00:34:32.221570+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:XRPUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:beincrypto:214098a77094b:0",
+      "title": "XRP Could Face Another Major Crash Because of Institutional Debt",
+      "url": "https://beincrypto.com/xrp-price-crash-risk-institutional-debt/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Beincrypto",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T23:51:31+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-06T00:52:35.193343+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
@@ -21761,6 +21785,25 @@
       "extra": {}
     },
     {
+      "id": "msn:8a168a17778220f5ee4742db99783d6fa4024c75",
+      "title": "Earnings Beat Change The Bull Case For CVS Health Stock (CVS)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1441539414498d9b74026e9e629e6f&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2fearnings-beat-change-bull-case-091315017.html&c=17133060846905316833&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "CVS Health recently reported third quarter results with adjusted earnings per share and revenue above expectations, supported by its Health Services and Health Care Benefits operations, and raised ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T09:13:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-06T00:52:36.924325+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/12/04/musk-says-taxi-life-is-hard-that-s-exactly-why-cybercab-might-work/?.tsrc=rss",
       "title": "Musk Says Taxi Life Is Hard. That's Exactly Why Cybercab Might Work.",
       "url": "https://www.fool.com/investing/2026/12/04/musk-says-taxi-life-is-hard-that-s-exactly-why-cybercab-might-work/?.tsrc=rss",
@@ -26183,6 +26226,25 @@
       "published_at": "2026-12-05T08:56:00+08:00",
       "published_date": "2026-12-05",
       "fetched_at": "2026-12-06T00:49:35.323969+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:a0a1ea1997627d41d0d1bb6511c91156abcbf8cd",
+      "title": "Flexsteel: The Earnings Recovery Is Already In The Price",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1441539414498d9b74026e9e629e6f&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4975082-flexsteel-the-earnings-recovery-is-already-in-the-price&c=6032039514939797817&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Flexsteel is rated Hold, as the $69 per-share fair value estimate assumes growth and margin improvement but leaves insufficient upside.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:56:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-06T00:52:36.924325+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",

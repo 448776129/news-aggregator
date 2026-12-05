@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T00:43:39.979633+08:00",
-  "count": 15,
+  "generated_at": "2026-12-06T00:52:40.175523+08:00",
+  "count": 18,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 7,
+      "count": 10,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:90009d51d4142:0",
+      "title": "Can the Dollar Index-Rupee tango continue?",
+      "url": "https://www.tradingview.com/news/moodys:90009d51d4142:0-can-the-dollar-index-rupee-tango-continue/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:50:50+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T00:52:35.193343+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:DXY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:the_block:5f0b07371094b:0",
+      "title": "Kraken parent Payward wins conditional OCC approval for national trust bank",
+      "url": "https://www.theblock.co/news/business/2026-12-05-kraken-parent-payward-wins-conditional-occ-approval-for-national-trust-bank-450777?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:46:36+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T00:52:35.193343+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:KRAKEN"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:db447300500b8:0",
       "title": "Who Am I? December 6, 2026",
@@ -58,6 +106,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47F0MA:0",
+      "title": "Mercedes reaches labour deal to secure German sites in cost row",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47F0MA:0-mercedes-reaches-labour-deal-to-secure-german-sites-in-cost-row/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:34:47+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T00:52:35.193343+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:MBG"
+        ]
       }
     },
     {
