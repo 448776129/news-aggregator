@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T04:16:39.468409+08:00",
-  "count": 78,
+  "generated_at": "2026-12-06T04:25:40.854491+08:00",
+  "count": 80,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 47,
+      "count": 49,
       "error": ""
     },
     {
@@ -38,6 +38,67 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:02d523f1d094b:0",
+      "title": "Key deals this week: HSY, TRGP, SSNLF and more",
+      "url": "https://seekingalpha.com/news/4679773-key-deals-this-week-hsy-trgp-ssnlf-and-more?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T04:15:42+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:25:34.095433+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MOD",
+          "OTC:SSNLF",
+          "OTC:CPXWF",
+          "NYSE:APO",
+          "NYSE:CNM",
+          "NYSE:HSY",
+          "OTC:TNIPF",
+          "OTC:SAFRF",
+          "OTC:SAFRY",
+          "NYSE:KNTK",
+          "NYSE:TRGP",
+          "NYSE:ASH",
+          "NYSE:PINS",
+          "KRX:005930"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:713bbfbca094b:0",
+      "title": "HII Ceremoniously Lays Keel of Doris Miller (CVN 81) Aircraft Carrier at Newport News Shipbuilding",
+      "url": "https://www.globenewswire.com/news-release/2026/12/05/3415955/14858/en/hii-ceremoniously-lays-keel-of-doris-miller-cvn-81-aircraft-carrier-at-newport-news-shipbuilding.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T04:15:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:25:34.095433+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:HII"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:0c9bcead2094b:0",
       "title": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides",
