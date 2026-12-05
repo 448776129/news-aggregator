@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T04:04:40.771770+08:00",
-  "count": 71,
+  "generated_at": "2026-12-06T04:07:40.788292+08:00",
+  "count": 77,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 3,
+      "count": 5,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 42,
+      "count": 47,
       "error": ""
     },
     {
@@ -38,6 +38,65 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:0c9bcead2094b:0",
+      "title": "Utilities sector posts modest November gain as PG&E rallies and Vistra slides",
+      "url": "https://seekingalpha.com/news/4679659-utilities-sector-posts-modest-november-gain-as-pge-rallies-and-vistra-slides?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T04:05:32+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:07:35.617159+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:XLU",
+          "NYSE:PCG",
+          "NYSE:VST",
+          "NYSE:AWK",
+          "NYSE:WTRG",
+          "NYSE:ES",
+          "NYSE:EIX",
+          "NYSE:D",
+          "NASDAQ:CEG",
+          "NYSE:SRE",
+          "NYSE:CNP",
+          "NYSE:PNW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:b72a84dd9094b:0",
+      "title": "Michael Burry labels Bitcoin 'rat poison,' cites valuation concerns",
+      "url": "https://cryptobriefing.com/michael-burry-bitcoin-rat-poison-quantum/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T04:00:40+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:07:35.617159+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261205001129:0",
       "title": "The Boss Behind the Ikon Ski Pass Bets There Is Still Room to Grow — WSJ",
@@ -58,6 +117,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8856538",
+      "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
+      "url": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+      "content": "The U.S. Army executed Nidal Hasan by firing squad at 2 p.m. EST on Saturday at Fort Hood, Texas. The Supreme Court denied his bid to delay the execution.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T03:53:50+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:07:35.754280+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108372953-1791245442647-2012-07-24T110000Z_96427114_TM3E87P1D1001_RTRMADP_3_FBI-REPORT-FORTHOOD.JPG?v=1792076287&w=1920&h=1080"
       }
     },
     {
@@ -83,6 +166,25 @@
           "BITSTAMP:BTCUSD"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/05/pepsico-stock-lagged-the-sp-500-in-2026-heres-why-id-buy-it-before-the-year-ends/?.tsrc=rss",
+      "title": "PepsiCo Stock Lagged the S&P 500 in 2026. Here's Why I'd Buy It Before the Year Ends.",
+      "url": "https://www.fool.com/investing/2026/12/05/pepsico-stock-lagged-the-sp-500-in-2026-heres-why-id-buy-it-before-the-year-ends/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The fat dividend is one attraction, and the stock's valuation is another.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T03:50:02+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:07:35.154966+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:bravenewcoin:10181be86094b:0",
@@ -387,6 +489,30 @@
       }
     },
     {
+      "id": "finnhub:8856539",
+      "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+      "url": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
+      "content": "Cybersecurity stocks kept rolling, Nvidia took another round of hits, and Salesforce came up short.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T03:16:29+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:07:35.754280+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108558481-1795535711803-gettyimages-2306152896-US_STOCKS.jpeg?v=1795535744&w=1920&h=1080"
+      }
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/12/05/3-dividend-stocks-to-double-up-before-the-end-of-the-year/?.tsrc=rss",
       "title": "3 Dividend Stocks to Double Up Before the End of the Year",
       "url": "https://www.fool.com/investing/2026/12/05/3-dividend-stocks-to-double-up-before-the-end-of-the-year/?.tsrc=rss",
@@ -486,6 +612,31 @@
           "NYSE:RDY",
           "NASDAQ:ALNY",
           "NYSE:NVS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:015514ebf094b:0",
+      "title": "Anthony Scaramucci Says ‘Don’t Look Down’ on the Wealthy, but Don’t Worship Them Either: Here’s What the Bitcoin Bull Does Instead",
+      "url": "https://www.tradingview.com/news/benzinga:015514ebf094b:0-anthony-scaramucci-says-don-t-look-down-on-the-wealthy-but-don-t-worship-them-either-here-s-what-the-bitcoin-bull-does-instead/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T03:00:07+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:07:35.617159+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD",
+          "AMEX:BTC"
         ]
       }
     },
