@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T07:37:40.650568+08:00",
-  "count": 126,
+  "generated_at": "2026-12-06T07:46:38.521784+08:00",
+  "count": 128,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 25,
+      "count": 26,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://247wallst.com/investing/etf/2026/12/05/vti-owns-about-3500-stocks-this-sp-fund-owns-about-1500-for-the-same-0-03-fee/?.tsrc=rss",
+      "title": "VTI Owns About 3,500 Stocks. This S&P Fund Owns About 1,500 for the Same 0.03% Fee",
+      "url": "https://247wallst.com/investing/etf/2026/12/05/vti-owns-about-3500-stocks-this-sp-fund-owns-about-1500-for-the-same-0-03-fee/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A fund older than VTI charges the identical fee, filters out unprofitable companies, and quietly kept pace over five years. So why do less people talk about it, and what trade-offs come with skipping thousands of stocks?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T07:33:04+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T07:46:32.230749+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/05/costco-has-beaten-the-market-for-years-can-it-keep-going-in-2027/?.tsrc=rss",
       "title": "Costco Has Beaten the Market for Years. Can It Keep Going in 2027?",
@@ -135,6 +154,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/6d78d3e2-1995-3655-9cbc-580ff46b31fc/%E2%80%98i-don%E2%80%99t-dispute-that-there.html?.tsrc=rss",
+      "title": "‘I Don’t Dispute That There Is Smuggling’: 5 Takeaways From Nvidia CEO Jensen Huang’s House Interview",
+      "url": "https://finance.yahoo.com/m/6d78d3e2-1995-3655-9cbc-580ff46b31fc/%E2%80%98i-don%E2%80%99t-dispute-that-there.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Late on Friday, two U.S. House committees published a redacted, 253-page transcript of a closed-door interview that took place on Tuesday between Huang and lawmakers.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T06:38:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T07:46:32.230749+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://finance.yahoo.com/technology/articles/maybe-wed-see-guys-broken-223005021.html?.tsrc=rss",
