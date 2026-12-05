@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T19:01:37.884916+08:00",
-  "count": 2207,
+  "generated_at": "2026-12-05T19:04:37.000975+08:00",
+  "count": 2216,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 29,
+      "count": 31,
       "error": ""
     },
     {
@@ -38,6 +38,124 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:9a70c8294a951:0",
+      "title": "US naval vessel completes voyage repairs at L&T’s Kattupalli shipyard near Chennai",
+      "url": "https://www.tradingview.com/news/moodys:9a70c8294a951:0-us-naval-vessel-completes-voyage-repairs-at-l-t-s-kattupalli-shipyard-near-chennai/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T19:02:59+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T19:04:32.950132+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:LT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47E0NY:0",
+      "title": "As crisis bites, Cuba`s endangered sea turtles fend for themselves",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E0NY:0-as-crisis-bites-cuba-s-endangered-sea-turtles-fend-for-themselves/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T19:00:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T19:04:32.950132+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:24a73da906b0a:0",
+      "title": "Key facts: Barrick Mining Slows Reko Diq Work; Returns $1.04B",
+      "url": "https://www.tradingview.com/news/tradingview:24a73da906b0a:0-key-facts-barrick-mining-slows-reko-diq-work-returns-1-04b/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T19:00:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T19:04:32.950132+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:ABX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:ae08abe00484f:0",
+      "title": "Key facts: Net Income Up 13%; CIBC Upgrade; $120B SEC Shelf Filing",
+      "url": "https://www.tradingview.com/news/tradingview:ae08abe00484f:0-key-facts-net-income-up-13-cibc-upgrade-120b-sec-shelf-filing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T19:00:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T19:04:32.950132+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:RY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:c4beaa894094b:0",
+      "title": "Deribit volatility index hits highest level since May 2021 as Bitcoin options traders brace for turbulence",
+      "url": "https://cryptobriefing.com/deribit-dvol-highest-since-may-2021/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T18:54:17+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T19:04:32.950132+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:cryptobriefing:5bbff0c1f094b:0",
       "title": "Nic Carter and Adam Back clash over Bitcoin's post-quantum upgrade pace",
@@ -2695,6 +2813,30 @@
           "NASDAQ:OPENAI",
           "NASDAQ:ANT"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8854716",
+      "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
+      "content": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T16:52:09+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T19:04:33.126405+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -8161,6 +8303,30 @@
       }
     },
     {
+      "id": "finnhub:8854717",
+      "title": "Trump appoints Michael Waltz as White House press secretary - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPampjQmRXWk5ScnphblpmNGgzNURzRm1aR09MZVRmUTQtakFBNFRXblRROTdjZjUwdktjNFlBSG9zRXdfTkR0dkVhaE5MNkV2ellwQU5kOTAxbTlUd01WUVJRNEpLSU5CNlMwV19mQkI2VUhNY0ZWUXRsWnBZd0dfUlE1aGQxeGF2QUFmU000RWViWXh2ZlVldXVoYnlBbDNKV0NN?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Trump appoints Michael Waltz as White House press secretary Reuters",
+      "content": "Trump appoints Michael Waltz as White House press secretary Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T13:20:48+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T19:04:33.126405+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "yahoo:9bc1d48827ae1f549a47d20ce04a50a032327d2a",
       "title": "Musk’s Terafab Could Need 100 EUV Machines. ASML Sees It as “Too Ambitious.” Here’s the Upside if It Isn’t",
       "url": "https://www.tikr.com/blog/musks-terafab-could-need-100-euv-machines-asml-sees-it-as-too-ambitious-heres-the-upside-if-it-isnt?ref=yahoofinance&tlnk=yf-261205-whp4fx3p&.tsrc=rss",
@@ -11167,6 +11333,25 @@
       "extra": {}
     },
     {
+      "id": "msn:e2187b6525b657dbfe19ff682bb63c5752c08c46",
+      "title": "Earnings Beat Change The Bull Case For CVS Health Stock (CVS)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13efc1942b4dc9a4478d0a2ede9119&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2fearnings-beat-change-bull-case-091315017.html&c=17133060846905316833&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "CVS Health recently reported third quarter results with adjusted earnings per share and revenue above expectations, supported by its Health Services and Health Care Benefits operations, and raised ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T09:13:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T19:04:34.527898+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/12/04/musk-says-taxi-life-is-hard-that-s-exactly-why-cybercab-might-work/?.tsrc=rss",
       "title": "Musk Says Taxi Life Is Hard. That's Exactly Why Cybercab Might Work.",
       "url": "https://www.fool.com/investing/2026/12/04/musk-says-taxi-life-is-hard-that-s-exactly-why-cybercab-might-work/?.tsrc=rss",
@@ -13366,6 +13551,25 @@
       "published_at": "2026-12-05T08:56:00+08:00",
       "published_date": "2026-12-05",
       "fetched_at": "2026-12-05T19:01:35.343170+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:becc8e77c40b1e2e76ffd267b24979646d44a786",
+      "title": "Flexsteel: The Earnings Recovery Is Already In The Price",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13efc1942b4dc9a4478d0a2ede9119&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4975082-flexsteel-the-earnings-recovery-is-already-in-the-price&c=6032039514939797817&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Flexsteel is rated Hold, as the $69 per-share fair value estimate assumes growth and margin improvement but leaves insufficient upside.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:56:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T19:04:34.527898+08:00",
       "crawl_date": "2026-12-05",
       "lang": "en",
       "category": "english",
