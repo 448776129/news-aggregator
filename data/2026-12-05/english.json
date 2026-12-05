@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T11:04:47.831834+08:00",
-  "count": 1710,
+  "generated_at": "2026-12-05T11:07:40.374677+08:00",
+  "count": 1712,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 22,
+      "count": 23,
       "error": ""
     },
     {
@@ -1496,6 +1496,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/f0363f37-a907-3488-80bd-cb1c375d4eb1/nvidia-stock-extends-losses.html?.tsrc=rss",
+      "title": "Nvidia Stock Extends Losses as Lawmakers Release Huang’s House Testimony",
+      "url": "https://finance.yahoo.com/m/f0363f37-a907-3488-80bd-cb1c375d4eb1/nvidia-stock-extends-losses.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The stock closed at its lowest levels since the reinstatement of CEO Jensen Huang.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T09:27:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T11:07:35.520715+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261204008465:0",
@@ -19485,6 +19504,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8853202",
+      "title": "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNXlzRzZhRzZLMWE4d0JfTnZuTHdwT1NkY25aQlVaOV9HRGFHMHBWbnBZb0tsTTR4N2xGR2EzUF9sMFh1Y0JRX2lTMktLN1RsSGpBWU91YkdkOHBKVUptNEpMVkdOQmlCcWU5VnRqektyVnFPN2JlbFJkalExa08tcjBhbGpaRFkzNWwzMXluckVvYkJCVTB5Y3p6bE56cC02WmNoZkpMYUplRllGSUl3R3oxZFpBcUpLOHFQTDRn?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza Reuters",
+      "content": "Qatar's emir, Trump discuss regional diplomacy, maritime security and Gaza Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T04:39:26+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T11:07:35.919297+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
