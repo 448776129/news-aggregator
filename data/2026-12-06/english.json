@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T05:37:35.326351+08:00",
-  "count": 104,
+  "generated_at": "2026-12-06T05:43:42.520554+08:00",
+  "count": 106,
   "sources": [
     {
       "name": "alpaca",
@@ -39,6 +39,30 @@
   ],
   "items": [
     {
+      "id": "tradingview:cryptonews:0d796ccae094b:0",
+      "title": "Bitcoin Falls to $40,833, Its Lowest Price Since January 2024",
+      "url": "https://cryptonews.com/exclusives/bitcoin-falls-40833-lowest-since-january-2024/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CryptoNews",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T05:35:30+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T05:43:37.113078+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261205001149:0",
       "title": "U.S. Investigating Whether Friendly Fire Brought Down F-16 Near Iran — WSJ",
       "url": "https://www.tradingview.com/news/DJN_DN20261205001149:0-u-s-investigating-whether-friendly-fire-brought-down-f-16-near-iran-wsj/",
@@ -59,6 +83,30 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:ANDURIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:2e3c39284094b:0",
+      "title": "Bitcoin bear market hits 425 days, the longest on record",
+      "url": "https://cryptobriefing.com/bitcoin-bear-market-longest-on-record/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T05:31:31+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T05:43:37.113078+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
         ]
       }
     },
