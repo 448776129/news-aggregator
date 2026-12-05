@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T01:31:42.992030+08:00",
-  "count": 32,
+  "generated_at": "2026-12-06T01:37:38.443821+08:00",
+  "count": 34,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 17,
+      "count": 19,
       "error": ""
     },
     {
@@ -390,6 +390,74 @@
       "extra": {}
     },
     {
+      "id": "tradingview:benzinga:67f7556b6094b:0",
+      "title": "Consumer Tech (Nov 30-Dec 4): Nvidia CEO Admits Affair, Trump Wants AI Data Centers & Bitcoin To Pay More For Electricity & More",
+      "url": "https://www.tradingview.com/news/benzinga:67f7556b6094b:0-consumer-tech-nov-30-dec-4-nvidia-ceo-admits-affair-trump-wants-ai-data-centers-bitcoin-to-pay-more-for-electricity-more/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:30:09+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:37:32.298768+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD",
+          "NASDAQ:NVDA",
+          "NYSE:LHX",
+          "NYSE:GME",
+          "NASDAQ:EBAY",
+          "NASDAQ:ULTA",
+          "NASDAQ:FFIV",
+          "NYSE:VEEV",
+          "NASDAQ:DOCU",
+          "NYSE:PATH",
+          "NYSE:S",
+          "NASDAQ:GOOGL",
+          "NYSE:STM",
+          "NASDAQ:GFS",
+          "NASDAQ:QXL",
+          "NASDAQ:AAPL",
+          "NASDAQ:MSFT",
+          "NYSE:SNOW",
+          "NYSE:NET",
+          "NYSE:CRM",
+          "NASDAQ:NTSK",
+          "NASDAQ:FATN",
+          "NYSE:MS",
+          "NASDAQ:NTAP",
+          "OTC:TCEHY",
+          "NYSE:BABA",
+          "NASDAQ:META",
+          "NASDAQ:SPCX",
+          "NYSE:ASAN",
+          "NASDAQ:OKTA",
+          "NYSE:INFQ",
+          "NASDAQ:CBRS",
+          "NASDAQ:NBIS",
+          "NYSE:HPE",
+          "NYSE:NOK",
+          "NASDAQ:TMUS",
+          "NYSE:RBRK",
+          "NYSE:F",
+          "NYSE:XPEV",
+          "NASDAQ:TSLA",
+          "NASDAQ:DASH",
+          "NYSE:BE",
+          "NASDAQ:ANT",
+          "NYSE:DIS",
+          "NYSE:AI"
+        ]
+      }
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/m/a5ec9f55-807b-33f6-b28e-b0ffd51f2c63/bitcoin-plunges-to-nearly.html?.tsrc=rss",
       "title": "Bitcoin Plunges to Nearly Three-Year Low as AI and Quantum Warnings Spark Encryption Fears",
       "url": "https://finance.yahoo.com/m/a5ec9f55-807b-33f6-b28e-b0ffd51f2c63/bitcoin-plunges-to-nearly.html?.tsrc=rss",
@@ -510,6 +578,30 @@
           "NASDAQ:BSIN",
           "OTC:TRXA",
           "NASDAQ:ACXP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:u_today:c3b12074f094b:0",
+      "title": "Cardano (ADA) Hit With 3474% Liquidation Imbalance Amid Longs Unwinding",
+      "url": "https://u.today/cardano-ada-hit-with-3474-liquidation-imbalance-amid-longs-unwinding",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:15:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:37:32.298768+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COINBASE:ADAUSD"
         ]
       }
     },
