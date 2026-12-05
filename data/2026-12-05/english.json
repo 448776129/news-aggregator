@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T21:04:38.848150+08:00",
-  "count": 2383,
+  "generated_at": "2026-12-05T21:07:44.265520+08:00",
+  "count": 2386,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,32 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_SN20261205001005:0",
+      "title": "These big stocks have enticing dividend yields - but are those payouts safe?",
+      "url": "https://www.tradingview.com/news/DJN_SN20261205001005:0-these-big-stocks-have-enticing-dividend-yields-but-are-those-payouts-safe/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketWatch",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T21:02:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T21:07:38.915856+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:GIS",
+          "NASDAQ:KMB",
+          "NYSE:NKE"
+        ]
+      }
+    },
     {
       "id": "alpaca:137621949",
       "title": "Aspen Insurance Holdings Limited Declares Regular Preferred Dividend",
@@ -227,6 +253,49 @@
         "source": "fiscal.ai",
         "symbols": [
           "BIDU"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:cd12fc54d094b:0",
+      "title": "Cheniere, Roivant to replace Alexandria Real Estate and Mosaic in S&P 500",
+      "url": "https://seekingalpha.com/news/4679766-cheniere-roivant-to-join-sp-500?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T20:58:48+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T21:07:38.915856+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LNG",
+          "NASDAQ:ROIV",
+          "NYSE:ARE",
+          "NYSE:MOS",
+          "AMEX:MDY",
+          "NYSE:LTH",
+          "NASDAQ:TGTX",
+          "NYSE:WHR",
+          "NASDAQ:QDEL",
+          "NYSE:COLD",
+          "NYSE:KOP",
+          "NASDAQ:GTX",
+          "NASDAQ:NAVI",
+          "NASDAQ:MGNI",
+          "NYSE:FMC",
+          "NASDAQ:CDNA",
+          "NASDAQ:ADAM",
+          "NASDAQ:FIGR",
+          "NASDAQ:AGNT",
+          "SP:SPX"
         ]
       }
     },
@@ -16947,6 +17016,25 @@
       "published_at": "2026-12-05T08:56:00+08:00",
       "published_date": "2026-12-05",
       "fetched_at": "2026-12-05T21:04:35.026011+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:605d1dd025df7110e6ba153f82b83462fe3dcf1a",
+      "title": "Flexsteel: The Earnings Recovery Is Already In The Price",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b140c9b25a04f4bb76fcc3b566b5598&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4975082-flexsteel-the-earnings-recovery-is-already-in-the-price&c=6032039514939797817&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Flexsteel is rated Hold, as the $69 per-share fair value estimate assumes growth and margin improvement but leaves insufficient upside.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T08:56:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T21:07:40.589502+08:00",
       "crawl_date": "2026-12-05",
       "lang": "en",
       "category": "english",
