@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T03:55:40.311060+08:00",
-  "count": 68,
+  "generated_at": "2026-12-06T04:01:44.033263+08:00",
+  "count": 70,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 3,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 42,
+      "count": 44,
       "error": ""
     },
     {
@@ -38,6 +38,52 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261205001129:0",
+      "title": "The Boss Behind the Ikon Ski Pass Bets There Is Still Room to Grow — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261205001129:0-the-boss-behind-the-ikon-ski-pass-bets-there-is-still-room-to-grow-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T04:00:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:01:37.118397+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:6cd03b1e2094b:0",
+      "title": "Bitcoin holders realize $9 billion in losses over two days, Glassnode data shows",
+      "url": "https://cryptobriefing.com/bitcoin-holders-realize-9b-losses-glassnode/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T03:53:02+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T04:01:37.118397+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:bravenewcoin:10181be86094b:0",
       "title": "‘Potentially Catastrophic’ AI Threats: MI6 Chief Issues Warning at Doha Forum",
