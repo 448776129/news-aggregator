@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T14:04:38.515847+08:00",
-  "count": 1746,
+  "generated_at": "2026-12-05T14:07:40.036489+08:00",
+  "count": 1749,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -83,6 +83,78 @@
         "source": "fiscal.ai",
         "symbols": [
           "MARU"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:f826c0088094b:0",
+      "title": "Cronos: Treasury unlock releases 1.17 billion CRO - 17 Jul 2027",
+      "url": "https://coinmarketcal.com/event/token-unlock-68125a03-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T14:00:28+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T14:07:36.119672+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:CRON"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:371de9f30094b:0",
+      "title": "Cronos: Treasury unlock releases 1.17 billion CRO - 17 Jun 2027",
+      "url": "https://coinmarketcal.com/event/token-unlock-2b9f14e7-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T14:00:22+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T14:07:36.119672+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:CRON"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:3353359ca094b:0",
+      "title": "IoTeX: ioPay Adds Support for Post-Quantum Account Upgrades - Mar 2027",
+      "url": "https://coinmarketcal.com/event/post-quantum-account-upgrade-77679660-4",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T14:00:16+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T14:07:36.119672+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:IOTXUSD"
         ]
       }
     },
