@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T01:43:36.629639+08:00",
-  "count": 35,
+  "generated_at": "2026-12-06T01:49:39.926222+08:00",
+  "count": 36,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5050296:0",
+      "title": "RGLD: A debt-free, diversified portfolio targets 17% GEO growth over five years",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5050296:0-rgld-a-debt-free-diversified-portfolio-targets-17-geo-growth-over-five-years/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:43:53+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:49:35.045464+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:RGLD"
+        ]
+      }
+    },
     {
       "id": "tradingview:cryptobriefing:b1bed3b3f094b:0",
       "title": "OpenAI, Anthropic and the Trump administration move to calm encryption fears",
