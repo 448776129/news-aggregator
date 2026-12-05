@@ -3,17 +3,63 @@
   "category": "reddit",
   "category_name": "Reddit 社区",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T01:31:42.994315+08:00",
-  "count": 17,
+  "generated_at": "2026-12-06T01:34:41.598989+08:00",
+  "count": 19,
   "sources": [
     {
       "name": "reddit",
       "status": "ok",
-      "count": 16,
+      "count": 19,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "reddit:1ydncbl",
+      "title": "an AI just found a quantum attack on the new encryption standards and the experts basically said \"cool, still safe\"",
+      "url": "https://www.reddit.com/r/stocks/comments/1ydncbl/an_ai_just_found_a_quantum_attack_on_the_new/",
+      "source": "reddit",
+      "source_name": "Reddit",
+      "author": "RespondFragrant2409",
+      "summary": "so apparently on nov 30 anthropic dropped 4 math papers that an unreleased claude model basically discovered on its own. the big one is a quantum algorithm that attacks the lattice math under ML-KEM and ML-DSA, which are the new post-quantum encryption standards banks and governments are switching to right now. 21 cryptographers (stanford, mit, ibm, even one of the guys who designed ML-KEM) reviewed it the same day and their verdict was funny honestly: the attack is real but \"galactic.\" like even 2\\^1000 quantum operations wouldnt be enough against the smallest settings, and at real key sizes its slower than the attacks people already knew about. so nothing you use today got weaker. still kinda wild to me that the shortcut was found by an AI and not a human. and two days later the NSA and basically every big tech company put out statements pushing everyone to migrate to post-quantum faster. am i the only one who thinks the AI finding the attack is the actual story here, not the attack itself?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:33:15+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:34:40.053823+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "reddit",
+      "extra": {
+        "subreddit": "stocks",
+        "score": 1,
+        "num_comments": 0
+      }
+    },
+    {
+      "id": "reddit:1ydnbc9",
+      "title": "LETS GO Whataburger!!!!",
+      "url": "https://www.reddit.com/r/wallstreetbets/comments/1ydnbc9/lets_go_whataburger/",
+      "source": "reddit",
+      "source_name": "Reddit",
+      "author": "isaacdeleon01",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:32:01+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:34:40.053823+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "reddit",
+      "extra": {
+        "subreddit": "wallstreetbets",
+        "score": 1,
+        "num_comments": 0
+      }
+    },
     {
       "id": "reddit:1ydn97h",
       "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
