@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T14:28:37.708562+08:00",
-  "count": 1757,
+  "generated_at": "2026-12-05T14:31:37.828277+08:00",
+  "count": 1759,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 24,
+      "count": 25,
       "error": ""
     },
     {
@@ -293,6 +293,32 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:benzinga:f1847bb90094b:0",
+      "title": "'I Was Wrong': Gene Munster Surprised by Nvidia's Stock Rout After Huang's Hearing, Warns OpenAI Revenue Concerns Have Shaken AI Trade",
+      "url": "https://www.tradingview.com/news/benzinga:f1847bb90094b:0-i-was-wrong-gene-munster-surprised-by-nvidia-s-stock-rout-after-huang-s-hearing-warns-openai-revenue-concerns-have-shaken-ai-trade/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T13:22:58+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T14:31:33.252951+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA",
+          "NYSE:ORCL",
+          "NASDAQ:CRWV"
+        ]
       }
     },
     {
@@ -13446,6 +13472,25 @@
       "published_at": "2026-12-05T05:44:00+08:00",
       "published_date": "2026-12-05",
       "fetched_at": "2026-12-05T14:28:34.988111+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:6548fcc7d3bf0aefae9f95e10631580d71effa78",
+      "title": "ExxonMobil: Peak Earnings Are Priced In, Downgrade To Hold",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b13afc5e3184f31905609746ac32071&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4975053-exxonmobil-peak-earnings-are-priced-in-downgrade-to-hold&c=6812656681108774357&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "ExxonMobil's strong business faces potentially peak earnings, with shares at 12x expected earnings and consensus EPS forecast to fall 8.6% in 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T05:44:00+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T14:31:35.253090+08:00",
       "crawl_date": "2026-12-05",
       "lang": "en",
       "category": "english",
