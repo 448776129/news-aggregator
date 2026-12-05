@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T00:55:45.169321+08:00",
-  "count": 21,
+  "generated_at": "2026-12-06T01:01:39.545751+08:00",
+  "count": 22,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 10,
+      "count": 11,
       "error": ""
     }
   ],
@@ -169,6 +169,25 @@
           "XETR:MBG"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/video/pointed-bloombergs-weekly-news-quiz-163034129.html?.tsrc=rss",
+      "title": "Pointed! Bloomberg's Weekly News Quiz For Risk-Takers",
+      "url": "https://finance.yahoo.com/video/pointed-bloombergs-weekly-news-quiz-163034129.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Pointed offers a strategic twist to the news quiz format, testing not just players' knowledge of the news but also their confidence in their answers. Join Bloomberg's Lisa Mateo, Christina Ruffini and Tim Stenovec as they play and check out the quiz for yourself at Bloomberg.com",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:30:34+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:01:33.764083+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://finance.yahoo.com/m/a5ec9f55-807b-33f6-b28e-b0ffd51f2c63/bitcoin-plunges-to-nearly.html?.tsrc=rss",
