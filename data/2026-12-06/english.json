@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T03:34:38.626814+08:00",
-  "count": 59,
+  "generated_at": "2026-12-06T03:37:39.590298+08:00",
+  "count": 61,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 35,
+      "count": 36,
       "error": ""
     },
     {
@@ -38,6 +38,33 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:macenews:251bff6ba094b:0",
+      "title": "Japan Data Preview: Forecasters See Another Weak Household Spending Report as Inflation Dampens Consumer Demand",
+      "url": "https://www.tradingview.com/news/macenews:251bff6ba094b:0-japan-data-preview-forecasters-see-another-weak-household-spending-report-as-inflation-dampens-consumer-demand/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Mace News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T03:36:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T03:37:33.090199+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX:JPYBASKET",
+          "FX:USDJPY",
+          "TVC:NI225",
+          "FX:EURJPY"
+        ]
+      }
+    },
     {
       "id": "tradingview:the_block:445c03a4b094b:0",
       "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
@@ -233,6 +260,30 @@
           "NASDAQ:ALNY",
           "NYSE:NVS"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8852496",
+      "title": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack Reuters",
+      "content": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T02:58:12+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T03:37:33.696724+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
