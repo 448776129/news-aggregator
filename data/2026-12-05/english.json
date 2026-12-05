@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-05T12:19:37.777347+08:00",
-  "count": 1726,
+  "generated_at": "2026-12-05T12:40:41.284932+08:00",
+  "count": 1729,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,47 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F1YQ:0",
+      "title": "Trump appoints Michael Waltz as White House press secretary",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F1YQ:0-trump-appoints-michael-waltz-as-white-house-press-secretary/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T12:18:21+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T12:40:36.422058+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-investors-041321943.html?.tsrc=rss",
+      "title": "3 AI Chip Stocks Investors May Watch After Nvidia Control Weakness Disclosure",
+      "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-chip-stocks-investors-041321943.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia’s surprise disclosure of accounting control “material weaknesses” and an internal probe into senior leadership has cracked open a story that runs far beyond one ticker. When confidence wobbles around a market leader, attention often shifts quickly to other places capital can flow. This piece walks through three AI and semiconductor stocks exposed to the same headlines that could either benefit from, or be challenged by, the fallout. The stocks covered below are just a small sample, and...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T12:13:21+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T12:40:36.327347+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:stocktwits:72f69673b094b:0",
       "title": "Cathie Wood-Led ARK Invest Sells PLTR, AMZN, SHOP, NET Stocks — But Loads Up On This Biotech Company Working On CRISPR Tech",
@@ -175,6 +216,37 @@
         "source": "fiscal.ai",
         "symbols": [
           "SSII"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:fd94c4594094b:0",
+      "title": "Trump Claims TSMC Pledged $365 Billion in US, But Chipmaker Insists Investment Remains $265 Billion After Groundbreaking Ceremony for New Arizona Facility",
+      "url": "https://www.tradingview.com/news/benzinga:fd94c4594094b:0-trump-claims-tsmc-pledged-365-billion-in-us-but-chipmaker-insists-investment-remains-265-billion-after-groundbreaking-ceremony-for-new-arizona-facility/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-05T11:28:06+08:00",
+      "published_date": "2026-12-05",
+      "fetched_at": "2026-12-05T12:40:36.422058+08:00",
+      "crawl_date": "2026-12-05",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:TSM",
+          "NASDAQ:AAPL",
+          "NASDAQ:AMD",
+          "NASDAQ:AVGO",
+          "NASDAQ:QCOM",
+          "NASDAQ:INTC",
+          "NASDAQ:NVDA",
+          "TWSE:2330"
         ]
       }
     },
