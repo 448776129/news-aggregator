@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T05:31:44.571510+08:00",
-  "count": 97,
+  "generated_at": "2026-12-06T05:34:46.883829+08:00",
+  "count": 98,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 6,
+      "count": 5,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 22,
+      "count": 23,
       "error": ""
     }
   ],
@@ -62,6 +62,25 @@
           "NASDAQ:ANT"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/microsoft-msft-deepens-ai-tie-210829951.html?.tsrc=rss",
+      "title": "Microsoft (MSFT) Deepens AI Tie With Multiyear Azure Commitment",
+      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-deepens-ai-tie-210829951.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Microsoft (NasdaqGS:MSFT) and Snowflake announced a deepened AI partnership that includes a multi billion dollar commitment to Azure infrastructure. The multi year agreement expands interoperability between Snowflake data and Microsoft's Copilot and Foundry AI tools. Both companies plan broader go to market coordination aimed at joint AI and data customers across industries. The Azure infrastructure commitment and tighter Copilot integration are only one part of the Microsoft story that...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T05:08:29+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T05:34:43.381787+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/05/spacex-starlink-doubled-subscribers-while-revenue-per-user-slid-17/?.tsrc=rss",
