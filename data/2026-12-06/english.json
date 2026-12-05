@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T01:37:38.443821+08:00",
-  "count": 34,
+  "generated_at": "2026-12-06T01:43:36.629639+08:00",
+  "count": 35,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 19,
+      "count": 20,
       "error": ""
     },
     {
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:cryptobriefing:b1bed3b3f094b:0",
+      "title": "OpenAI, Anthropic and the Trump administration move to calm encryption fears",
+      "url": "https://cryptobriefing.com/openai-anthropic-trump-encryption-fears/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:35:52+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T01:43:30.273275+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:OPENAI",
+          "NASDAQ:ANT"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:a63d738b8094b:0",
       "title": "Bitcoin heading to worst weekly drop since 2020",
