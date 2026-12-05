@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T03:07:40.835669+08:00",
-  "count": 52,
+  "generated_at": "2026-12-06T03:10:37.649503+08:00",
+  "count": 53,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 31,
+      "count": 32,
       "error": ""
     },
     {
@@ -405,6 +405,31 @@
         "symbols": [
           "NASDAQ:OPENAI",
           "NASDAQ:ANT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_P8N44H0HS:0",
+      "title": "Joint Statement From Anthropic And OpenAI On Recent Advances In Cryptography",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N44H0HS:0-joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:27:27+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T03:10:33.163033+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT",
+          "NASDAQ:OPENAI"
         ]
       }
     },
