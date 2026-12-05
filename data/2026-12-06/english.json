@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T00:19:42.729974+08:00",
-  "count": 5,
+  "generated_at": "2026-12-06T00:28:48.689087+08:00",
+  "count": 7,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,65 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:acceswire:f29da95a3094b:0",
+      "title": "New to The Street Show #783 Premieres Tonight on Bloomberg Television with NeOnc Technologies, FreeCast, Sullivan & Cromwell's Frank Aquila and PureCipher",
+      "url": "https://www.accessnewswire.com/newsroom/en/publishing-and-media/new-to-the-street-show-%23783-premieres-tonight-on-bloomberg-television-with-n-1549659",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "ACCESS Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:16:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T00:28:45.005763+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NTHI",
+          "NASDAQ:CAST",
+          "OTC:SSGC",
+          "NASDAQ:BSIN",
+          "OTC:TRXA",
+          "NASDAQ:ACXP"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+      "title": "Dow Jones Futures: S&P 500 Breaks Support, Nvidia Delays 10-Q; Four Stocks In Buy Areas",
+      "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures%3A-s%26p-500.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The major indexes essentially erased weekly stock market gains as Nvidia and OpenAI slammed AI stocks on Friday.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:10:41+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T00:28:44.441108+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:cryptobriefing:4830c4dad094b:0",
       "title": "Brink co-founder says Bitcoin's quantum-resistant signatures will be opt-in",
