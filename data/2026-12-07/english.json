@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T02:19:43.166410+08:00",
-  "count": 43,
+  "generated_at": "2026-12-07T02:22:42.859369+08:00",
+  "count": 45,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,41 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 25,
+      "count": 26,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 14,
+      "count": 15,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:newsbtc:513c677e7094b:0",
+      "title": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk",
+      "url": "https://www.newsbtc.com/altcoin-news/will-xrp-recover-maple-loans/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T02:17:18+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T02:22:37.613982+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:XRPUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47H05K:0",
       "title": "Authentic Brands lines up banks for New York IPO, Sky News reports",
@@ -63,6 +87,25 @@
           "AMEX:PAAI"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/06/anthropic-at-usd121-or-nvidia-at-usd139-which-ai-stock-would-i-buy-first/?.tsrc=rss",
+      "title": "Anthropic at $121 or Nvidia at $139: Which AI Stock Would I Buy First?",
+      "url": "https://www.fool.com/investing/2026/12/06/anthropic-at-usd121-or-nvidia-at-usd139-which-ai-stock-would-i-buy-first/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Both companies are AI leaders, but their valuations point to very different returns from here.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T02:11:02+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T02:22:37.461925+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:3f1d4a80c094b:0",
