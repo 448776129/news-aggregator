@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T00:34:44.067405+08:00",
-  "count": 12,
+  "generated_at": "2026-12-07T00:46:45.673053+08:00",
+  "count": 13,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 8,
+      "count": 9,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:a23942e65094b:0",
+      "title": "Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives",
+      "url": "https://seekingalpha.com/news/4679792-nvidia-needs-to-file-10-q-fast-to-get-the-stock-out-of-the-penalty-box-dan-ives?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T00:38:30+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T00:46:39.001735+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:c0f61a985094b:0",
       "title": "DOJ says it doesn't have any evidence of Nvidia crimes as chip export scrutiny grows",
