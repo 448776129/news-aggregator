@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T00:52:42.245845+08:00",
-  "count": 15,
+  "generated_at": "2026-12-07T00:55:41.827154+08:00",
+  "count": 17,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 9,
+      "count": 11,
       "error": ""
     },
     {
@@ -38,6 +38,57 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:macenews:dec2599e5094b:0",
+      "title": "Japan Data Preview: Forecasters See Another Hot Producer Price Inflation Report despite Lower Oil",
+      "url": "https://www.tradingview.com/news/macenews:dec2599e5094b:0-japan-data-preview-forecasters-see-another-hot-producer-price-inflation-report-despite-lower-oil/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Mace News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T00:51:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T00:55:35.794594+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX:JPYBASKET",
+          "FX:USDJPY",
+          "TVC:NI225",
+          "FX:EURJPY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:7910545e0094b:0",
+      "title": "Nifty Outlook for December 7: What should investors watch as Nifty holds above 25,550?",
+      "url": "https://www.tradingview.com/news/cnbctv:7910545e0094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T00:46:30+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T00:55:35.794594+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:NIFTY"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:a23942e65094b:0",
       "title": "Nvidia needs to file 10-Q fast to get the stock out of the penalty box - Dan Ives",
