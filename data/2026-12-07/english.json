@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T03:19:51.126168+08:00",
-  "count": 59,
+  "generated_at": "2026-12-07T03:25:44.166655+08:00",
+  "count": 61,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,60 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 33,
+      "count": 34,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 22,
+      "count": 23,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:cryptobriefing:998b4d6bc094b:0",
+      "title": "Bitcoin supply in loss climbs to 55%, a level tied to past bear-market bottoms",
+      "url": "https://cryptobriefing.com/bitcoin-supply-in-loss-hits-55-percent-2/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T03:20:48+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T03:25:39.302572+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/super-micro-just-posted-a-19-9-billion-quarter-why-is-the-stock-down-48-in-six-months?ref=yahoofinance&tlnk=yf-261206-j45vrg72&.tsrc=rss",
+      "title": "Super Micro Just Posted a $19.9 Billion Quarter. Why Is the Stock Down 48% in Six Months?",
+      "url": "https://www.tikr.com/blog/super-micro-just-posted-a-19-9-billion-quarter-why-is-the-stock-down-48-in-six-months?ref=yahoofinance&tlnk=yf-261206-j45vrg72&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysSuper Micro shares are down 47. 7% over six months, even after fiscal first-quarter revenue nearly quadrupled to a record $19.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T03:17:36+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T03:25:39.175116+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/06/elon-musk-says-google-wants-more-spacex-compute-here-s-what-he-didn-t-say/?.tsrc=rss",
       "title": "Elon Musk Says Google Wants More SpaceX Compute. Here's What He Didn't Say.",
