@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T17:58:46.525806+08:00",
-  "count": 685,
+  "generated_at": "2026-12-06T18:01:47.327760+08:00",
+  "count": 694,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 6,
+      "count": 7,
       "error": ""
     },
     {
@@ -33,11 +33,100 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 36,
+      "count": 37,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:prnewswire:97e0d43e57e90:0",
+      "title": "NYSE Hosts Event in Hong Kong to Celebrate Launch of Extended Trading Hours",
+      "url": "https://www.tradingview.com/news/prnewswire:97e0d43e57e90:0-nyse-hosts-event-in-hong-kong-to-celebrate-launch-of-extended-trading-hours/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T18:00:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T18:01:40.917379+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ICE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:800e7aeffba55:0",
+      "title": "New York Stock Exchange Expands NYSE Arca Trading to 23 Hours a Day",
+      "url": "https://www.tradingview.com/news/tradingview:800e7aeffba55:0-new-york-stock-exchange-expands-nyse-arca-trading-to-23-hours-a-day/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T18:00:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T18:01:40.917379+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:2d85613ea094b:0",
+      "title": "Top Analysts Warn Investors To Brace For More Market Turbulence: ‘Instability Has Only Grown’",
+      "url": "https://stocktwits.com/news-articles/markets/equity/analysts-warn-investors-brace-for-more-market-turbulence-2027/cN5f3sJR9sC",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T17:56:19+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T18:01:40.917379+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SP:SPX"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/06/why-anthropic-is-a-must-own-stock/?.tsrc=rss",
+      "title": "Why Anthropic Is a Must-Own Stock",
+      "url": "https://www.fool.com/investing/2026/12/06/why-anthropic-is-a-must-own-stock/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "I recently purchased shares of Anthropic, even after its high-priced IPO.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T17:50:02+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T18:01:41.573182+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F1W8:0",
       "title": "Bahrain Bourse Says BENEFIT Launches Electronic Initial Public Offering (eIPO) Service On BenefitPay",
@@ -688,6 +777,28 @@
         "symbols": [
           "BINANCE:TUSDT.P"
         ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:0b6551bfe094b:0",
+      "title": "Elon Musk Revives USAID Attack, Calls Agency a 'Bill Gates Slush Fund'",
+      "url": "https://www.tradingview.com/news/benzinga:0b6551bfe094b:0-elon-musk-revives-usaid-attack-calls-agency-a-bill-gates-slush-fund/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T16:55:55+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T18:01:40.917379+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -2094,6 +2205,25 @@
           "TSE:8301"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/dan-ives-calls-apple-the-single-best-buy-here-heres-what-it-has-to-deliver?ref=yahoofinance&tlnk=yf-261206-cff38p89&.tsrc=rss",
+      "title": "Dan Ives Calls Apple “the Single Best Buy Here.” Here’s What It Has to Deliver",
+      "url": "https://www.tikr.com/blog/dan-ives-calls-apple-the-single-best-buy-here-heres-what-it-has-to-deliver?ref=yahoofinance&tlnk=yf-261206-cff38p89&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysDan Ives of Yorkville Ives called Apple “the single best buy here” and said it could be a $450 to $500 stock. Apple reaches AI users without a capex bill like Meta’s, and its free cash flow hit $136 billion in fiscal 2026.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T14:27:42+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T18:01:41.573182+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261206000007:0",
@@ -5975,6 +6105,25 @@
       "published_at": "2026-12-06T08:10:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T17:58:42.221556+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:b67a8d6f258d2b0f2542f6a45d5550cf03e83ce5",
+      "title": "Vicat (ENXTPA:VCT) Stock May Trade At A Discount To Its Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b153285b7324190bcd2caa8e5075778&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fvicat-enxtpa-vct-stock-may-081014196.html&c=864549834910289091&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Vicat has delivered a powerful long run for shareholders, so the live question is whether the current share price is still grounded in the earnings that support it. With the stock around €65.8 at the ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T08:10:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T18:01:43.270608+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
@@ -10802,6 +10951,25 @@
       "extra": {}
     },
     {
+      "id": "msn:2a5803918052eb74e16a72a15d39547a08e6d140",
+      "title": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1532854528414c858337cb0ed5686a&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fhistory-shows-since-1946-8-of-13-s-p-500-bear-markets-also-had-recessions-heres-why-the-recent-stock-market-correction-might-not-be-that-bad%2far-AA2iWk42&c=14116222862519732006&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The stock market is not the economy. Even if the market crashes, there’s no guarantee of a recession in 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:30:02+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T18:01:43.270608+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_P8N44H0HS:0",
       "title": "Joint Statement From Anthropic And OpenAI On Recent Advances In Cryptography",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N44H0HS:0-joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography/",
@@ -14599,6 +14767,25 @@
       "published_at": "2026-12-06T00:01:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T17:58:42.221556+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:8601b10854efff45ab1ab5de0f409bfed36e6e72",
+      "title": "Keikyu (TSE:9006) Stock May Trade At A Premium On Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b153285b7324190bcd2caa8e5075778&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fkeikyu-tse-9006-stock-may-031629190.html&c=16407160183205187545&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Keikyu has delivered a solid longer term return, which naturally raises the question of whether the current share price still lines up with what the business is earning. With the stock recently ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:01:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T18:01:43.270608+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
