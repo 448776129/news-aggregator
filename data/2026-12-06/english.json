@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T21:19:50.819617+08:00",
-  "count": 1010,
+  "generated_at": "2026-12-06T21:22:42.495507+08:00",
+  "count": 1015,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,57 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:stocktwits:f18d899d4094b:0",
+      "title": "Dan Ives Calls Nvidia Scrutiny A ‘Dark Day’ For Jensen Huang, Sees Leadership Changes Ahead — Tech Bull Says This Stock Is His ‘Single Best Buy’",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dan-ives-nvidia-scrutiny-dark-day-jensen-huang-aapl-stock-single-best-buy/cN5fO7BR9td",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T21:19:52+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T21:22:36.691163+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA",
+          "NASDAQ:AAPL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:40e82a9e7094b:0",
+      "title": "Bitcoin rebounds after testing $40K",
+      "url": "https://seekingalpha.com/news/4679782-bitcoin-rebounds-after-testing-40k?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T21:15:28+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T21:22:36.691163+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD",
+          "NASDAQ:ANT",
+          "NASDAQ:OPENAI"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47H02O:0",
       "title": "Saudi-Houthi hostilities weigh on most Gulf markets",
@@ -5621,6 +5672,25 @@
       "extra": {}
     },
     {
+      "id": "msn:863bb9889351808620221103dbb1ffed371883f5",
+      "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15619ddcf644d4b96dd737111f1bab&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fother%2fanalysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth%2far-AA2iY8Ia&c=11880459071980949014&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Earnings are due from Adobe and Broadcom this week.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T12:00:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T21:22:38.497362+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:cnbctv:8c0f64aa7094b:0",
       "title": "FirstCry parent Brainbees Solutions cuts Swara Baby IPO size to ₹632 crore; files prospectus",
       "url": "https://www.tradingview.com/news/cnbctv:8c0f64aa7094b:0/",
@@ -7364,6 +7434,25 @@
       "published_at": "2026-12-06T10:07:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T21:19:43.980098+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:111fbca0c67747d16243325f9a66a81772a6f819",
+      "title": "The Stock Market Dropped Into Correction Territory. Investors Should Do This Right Now.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15619ca92042b79662afbde5c4067c&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f06%2fstock-market-dropped-into-correction-investors-do-this-now%2f&c=9475299525335783043&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Fortunately, history is crystal clear about what happens next: The stock market has never failed to recoup its losses during previous downturns, and there is no reason to expect a different outcome ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T10:07:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T21:22:38.497362+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
@@ -21163,6 +21252,25 @@
       "published_at": "2026-12-06T00:01:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T21:16:40.796295+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:46e3931c1d83d82ea7ff97884ad53133e36b5358",
+      "title": "Keikyu (TSE:9006) Stock May Trade At A Premium On Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15619ddcf644d4b96dd737111f1bab&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fkeikyu-tse-9006-stock-may-031629190.html&c=16407160183205187545&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Keikyu has delivered a solid longer term return, which naturally raises the question of whether the current share price still lines up with what the business is earning. With the stock recently ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:01:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T21:22:38.497362+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
