@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T04:19:53.325097+08:00",
-  "count": 92,
+  "generated_at": "2026-12-07T04:22:46.086953+08:00",
+  "count": 94,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,47 @@
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/06/nvidia-is-expected-to-miss-its-10-q-deadline-here-s-what-happened-the-last-time-in-2006/?.tsrc=rss",
+      "title": "Nvidia Is Expected to Miss Its 10-Q Deadline. Here's What Happened the Last Time, in 2006.",
+      "url": "https://www.fool.com/investing/2026/12/06/nvidia-is-expected-to-miss-its-10-q-deadline-here-s-what-happened-the-last-time-in-2006/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Twenty years ago, a late Nvidia filing took 11 weeks to resolve and ended with a restatement.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T04:15:47+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T04:22:39.510235+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_S0N46L04C:0",
+      "title": "US strikes vessel in Caribbean, killing two",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_S0N46L04C:0-us-strikes-vessel-in-caribbean-killing-two/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T04:15:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T04:22:39.666483+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:the_block:ee2d2bc76094b:0",
       "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
