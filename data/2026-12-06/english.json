@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T22:04:47.134680+08:00",
-  "count": 1128,
+  "generated_at": "2026-12-06T22:07:44.490678+08:00",
+  "count": 1132,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,35 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 41,
+      "count": 42,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "alpaca:138066000",
+      "title": "ONGold Announces Upsize of LIFE Financing to $9.3 Million",
+      "url": "https://www.streetinsider.com/Press+Releases?before_id=27148334",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "ONGold Resources Ltd. has increased the size of its previously announced LIFE financing to a total of $9.3 million.",
+      "content": "ONGold Resources Ltd. announced an upsize to its LIFE financing, bringing the total amount to $9.3 million. This financing initiative is part of the company's capital allocation strategy to support its ongoing mineral exploration activities. The announcement was reported on December 5, 2026.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T22:03:50+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T22:07:39.586602+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "ONAU"
+        ]
+      }
+    },
     {
       "id": "alpaca:138065854",
       "title": "California Judge Issues Tentative Ruling in Tesla Race Discrimination Case",
@@ -325,6 +349,25 @@
           "NTHI"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.thestreet.com/investing/jim-cramer-berkshire-hathaway-stock?.tsrc=rss",
+      "title": "Jim Cramer singles out one stock from Buffett's investing empire",
+      "url": "https://www.thestreet.com/investing/jim-cramer-berkshire-hathaway-stock?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The CNBC host bypassed Berkshire’s five largest holdings for a different pick.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T22:03:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T22:07:39.180275+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "alpaca:138065709",
@@ -7608,6 +7651,25 @@
       "extra": {}
     },
     {
+      "id": "msn:ab846c6a9e6709b16a80b0cb480f076be5b81638",
+      "title": "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b156c2b369741a4beadd612aa23be4b&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwere-witnessing-stock-market-something-115602589.html&c=13129425601691503017&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "When investors evaluate individual companies or the broader market, they typically turn to the price-to-earnings (P/E) ratio. This go-to valuation tool, derived from trailing 12-month earnings per ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T11:56:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T22:07:41.198315+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:binance_news:8432601b7094b:0",
       "title": "Galaxy Research's Alex Thorn Rejects Tether BTC-Sale Rumors, Citing Unchanged Holdings",
       "url": "https://www.binance.com/en/square/post/395829877281374?utm_source=BinanceNewsRSS",
@@ -9519,6 +9581,25 @@
       "published_at": "2026-12-06T10:07:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T22:04:43.069157+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:8a8a7dc91dcae916e20f14f135778dc29523b79a",
+      "title": "The Stock Market Dropped Into Correction Territory. Investors Should Do This Right Now.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b156c2b369741a4beadd612aa23be4b&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f06%2fstock-market-dropped-into-correction-investors-do-this-now%2f&c=9475299525335783043&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Fortunately, history is crystal clear about what happens next: The stock market has never failed to recoup its losses during previous downturns, and there is no reason to expect a different outcome ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T10:07:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T22:07:41.198315+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
