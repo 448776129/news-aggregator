@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T14:28:49.086855+08:00",
-  "count": 256,
+  "generated_at": "2026-12-06T14:31:42.038200+08:00",
+  "count": 258,
   "sources": [
     {
       "name": "cls",
@@ -21,11 +21,49 @@
     {
       "name": "sina",
       "status": "ok",
-      "count": 21,
+      "count": 23,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcerxp3950049.shtml",
+      "title": "马斯克回应英伟达GPU租赁价格下跌：大型算力集群供不应求，租赁价格正显著上涨",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcerxp3950049.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "当地时间12月5日，马斯克在社交平台上表示，尽管小型GPU集群的租赁价格正在下降，但配备高性能网络互联设施的大型GPU集群租赁价格仍在显著上涨。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T14:31:17+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T14:31:38.590829+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcerxu4030456.shtml",
+      "title": "英国军情六处负责人警告：AI能力可能迅速超出人类控制，全球需为大规模网络安全冲击做好准备",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcerxu4030456.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "当地时间12月5日，英国秘密情报局（MI6，俗称军情六处）负责人布莱斯·梅特雷韦利（Blaise Metreweli）在多哈论坛上警告称，人工智能技术的快速发展可能带来“潜在的灾难性风...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T14:29:40+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T14:31:38.590829+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcemsp7695077.shtml",
       "title": "CoreWeave敲定43亿美元GPU抵押贷款，为AI基础设施扩张提供资金",
