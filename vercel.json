@@ -3,10 +3,12 @@
   "framework": null,
   "git": {
     "deploymentEnabled": {
-      "main": true
+      "main": false
     }
   },
-  "regions": ["hkg1"],
+  "regions": [
+    "hkg1"
+  ],
   "functions": {
     "api/index.py": {
       "maxDuration": 30
