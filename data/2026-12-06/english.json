@@ -3,31 +3,31 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T23:58:52.249013+08:00",
-  "count": 1375,
+  "generated_at": "2026-12-07T00:01:42.761017+08:00",
+  "count": 1382,
   "sources": [
     {
       "name": "alpaca",
       "status": "ok",
-      "count": 50,
+      "count": 0,
       "error": ""
     },
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 50,
+      "count": 47,
       "error": ""
     },
     {
@@ -292,6 +292,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8860464",
+      "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Israeli military kills chief of Hamas' armed wing in Gaza strike Reuters",
+      "content": "Israeli military kills chief of Hamas' armed wing in Gaza strike Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T23:07:29+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-07T00:01:37.333481+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "tradingview:u_today:a339b8305094b:0",
@@ -7760,6 +7784,25 @@
       "extra": {}
     },
     {
+      "id": "msn:42159d547689552e549f5fa6822cd9414a0a4c8a",
+      "title": "Goldman Sachs sees S&P 500 earnings growth slowing to 11% in 2028 as AI risks mount",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1586e16ab14cfba6da463040cdd5b2&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fgoldman-sachs-sees-s-p-500-earnings-growth-slowing-to-11-in-2028-as-ai-risks-mount%2far-AA2iYvG8&c=18000339750804846699&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Goldman Sachs expects earnings growth for the Standard & Poor's 500 stock index (SP500) to slow to 11% in 2028 as the boost from artificial intelligence investment fades and semiconductor profit ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T14:04:13+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-07T00:01:38.695562+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:prnewswire:bb15893948708:0",
       "title": "Dr Pepper Turns College Dreams Into Reality, Awarding Tuition to Deserving Students at 2026 Conference Championship Games",
       "url": "https://www.tradingview.com/news/prnewswire:bb15893948708:0-dr-pepper-turns-college-dreams-into-reality-awarding-tuition-to-deserving-students-at-2026-conference-championship-games/",
@@ -9671,6 +9714,25 @@
       "extra": {}
     },
     {
+      "id": "msn:f1ffdb593a6fe0fa45681f9b7469eedb834591a6",
+      "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1586e16ab14cfba6da463040cdd5b2&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fother%2fanalysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth%2far-AA2iY8Ia&c=11880459071980949014&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Earnings are due from Adobe and Broadcom this week.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T12:00:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-07T00:01:38.695562+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:cnbctv:8c0f64aa7094b:0",
       "title": "FirstCry parent Brainbees Solutions cuts Swara Baby IPO size to ₹632 crore; files prospectus",
       "url": "https://www.tradingview.com/news/cnbctv:8c0f64aa7094b:0/",
@@ -10733,6 +10795,25 @@
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T23:58:48.956241+08:00",
       "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:860b5952a68e16111c4b47135e8cee87d12c94f7",
+      "title": "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1586e043b64cfd8bb2f39d71b651d2&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwere-witnessing-stock-market-something-115602589.html&c=13129425601691503017&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "When investors evaluate individual companies or the broader market, they typically turn to the price-to-earnings (P/E) ratio. This go-to valuation tool, derived from trailing 12-month earnings per ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T11:56:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-07T00:01:38.695562+08:00",
+      "crawl_date": "2026-12-07",
       "lang": "en",
       "category": "english",
       "extra": {}
@@ -13306,6 +13387,25 @@
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T23:55:40.179714+08:00",
       "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:372e3fd32008451b517877cf6c004737898339db",
+      "title": "The Stock Market Dropped Into Correction Territory. Investors Should Do This Right Now.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1586e043b64cfd8bb2f39d71b651d2&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f06%2fstock-market-dropped-into-correction-investors-do-this-now%2f&c=9475299525335783043&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Fortunately, history is crystal clear about what happens next: The stock market has never failed to recoup its losses during previous downturns, and there is no reason to expect a different outcome ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T10:07:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-07T00:01:38.695562+08:00",
+      "crawl_date": "2026-12-07",
       "lang": "en",
       "category": "english",
       "extra": {}
@@ -22680,6 +22780,25 @@
       "extra": {}
     },
     {
+      "id": "msn:f9f9450935667af5d707c709578529bdf3951d46",
+      "title": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1586e043b64cfd8bb2f39d71b651d2&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fhistory-shows-since-1946-8-of-13-s-p-500-bear-markets-also-had-recessions-heres-why-the-recent-stock-market-correction-might-not-be-that-bad%2far-AA2iWk42&c=14116222862519732006&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The stock market is not the economy. Even if the market crashes, there’s no guarantee of a recession in 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:30:02+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-07T00:01:38.695562+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_P8N44H0HS:0",
       "title": "Joint Statement From Anthropic And OpenAI On Recent Advances In Cryptography",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N44H0HS:0-joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography/",
@@ -28668,6 +28787,25 @@
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T23:58:48.956241+08:00",
       "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d440a699aeeab3499f31f28a1f584c1d2e548e69",
+      "title": "Keikyu (TSE:9006) Stock May Trade At A Premium On Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1586e16ab14cfba6da463040cdd5b2&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fkeikyu-tse-9006-stock-may-031629190.html&c=16407160183205187545&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Keikyu has delivered a solid longer term return, which naturally raises the question of whether the current share price still lines up with what the business is earning. With the stock recently ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:01:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-07T00:01:38.695562+08:00",
+      "crawl_date": "2026-12-07",
       "lang": "en",
       "category": "english",
       "extra": {}
