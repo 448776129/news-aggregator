@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T02:43:44.306615+08:00",
-  "count": 52,
+  "generated_at": "2026-12-07T02:52:52.474864+08:00",
+  "count": 53,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 18,
+      "count": 19,
       "error": ""
     }
   ],
@@ -560,6 +560,25 @@
       "published_at": "2026-12-07T01:20:02+08:00",
       "published_date": "2026-12-07",
       "fetched_at": "2026-12-07T01:25:37.373020+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/38068687-b131-306b-b686-596276e08279/what-spacex%E2%80%99s-plans-to-rent.html?.tsrc=rss",
+      "title": "What SpaceX’s Plans to Rent AI Computing Capacity Means for Anthropic",
+      "url": "https://finance.yahoo.com/m/38068687-b131-306b-b686-596276e08279/what-spacex%E2%80%99s-plans-to-rent.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Elon Musk’s rocket and AI company wants to rent AI computing capacity, even though it rents its AI computing capacity to others.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T01:18:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T02:52:46.700767+08:00",
       "crawl_date": "2026-12-07",
       "lang": "en",
       "category": "english",
