@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T03:43:45.881400+08:00",
-  "count": 77,
+  "generated_at": "2026-12-07T03:46:49.863124+08:00",
+  "count": 80,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 46,
+      "count": 49,
       "error": ""
     },
     {
@@ -38,6 +38,81 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:cryptobriefing:e1773a0c8094b:0",
+      "title": "Michael Saylor outlines Bitcoin's quantum security strategy as price slides below $42,000",
+      "url": "https://cryptobriefing.com/saylor-bitcoin-quantum-security-strategy/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T03:43:39+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T03:46:44.474334+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261206000487:0",
+      "title": "Fletcher Building Says Full Sale of Residential & Development Division Unlikely",
+      "url": "https://www.tradingview.com/news/DJN_DN20261206000487:0-fletcher-building-says-full-sale-of-residential-development-division-unlikely/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T03:42:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T03:46:44.474334+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NZX:FBU"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:5a250f56e094b:0",
+      "title": "ByteDance’s $40B Brazil project highlights Latin America’s data-center boom",
+      "url": "https://seekingalpha.com/news/4679797-bytedance-s-40b-brazil-project-highlights-latin-america-s-data-center-boom?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T03:37:29+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T03:46:44.474334+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOG",
+          "NASDAQ:GOOGL",
+          "NASDAQ:AMZN",
+          "PRIVATE:BYTEDANCE"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261206000487_20261206000497:0",
       "title": "Fletcher Building Says CFO Will Wright to Be Responsible for Division",
