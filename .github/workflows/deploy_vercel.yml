@@ -5,7 +5,14 @@ on:
     branches: [main]
     paths-ignore:
       - 'data/**'
+  # 额度用尽时当天部署会被跳过，这里定时补偿：线上版本落后才真正部署
+  schedule:
+    - cron: '10 0,8,16 * * *'
   workflow_dispatch:
+
+concurrency:
+  group: vercel-deploy
+  cancel-in-progress: false
 
 jobs:
   deploy:
@@ -14,14 +21,32 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      - name: 检查线上是否已是本次提交
+        id: check
+        run: |
+          LIVE=$(curl -fsS --max-time 10 https://news.365200.xyz/version 2>/dev/null \
+            | python3 -c "import sys,json;print(json.load(sys.stdin).get('build',''))" 2>/dev/null || true)
+          echo "线上版本: ${LIVE:-<unknown>} / 目标版本: $GITHUB_SHA"
+          if [ -n "$LIVE" ] && [ "$LIVE" = "$GITHUB_SHA" ]; then
+            echo "skip=1" >> "$GITHUB_OUTPUT"
+            echo "线上已是最新版本，跳过部署"
+          fi
+
       - uses: actions/setup-node@v4
+        if: steps.check.outputs.skip != '1'
         with:
           node-version: "20"
 
       - name: Install Vercel CLI
+        if: steps.check.outputs.skip != '1'
         run: npm install -g vercel@latest
 
+      - name: 写入构建版本号
+        if: steps.check.outputs.skip != '1'
+        run: echo "$GITHUB_SHA" > build_sha.txt
+
       - name: Deploy to production
+        if: steps.check.outputs.skip != '1'
         env:
           VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
         run: |
@@ -37,7 +62,7 @@ jobs:
           exit $code
 
       - name: Smoke test
-        if: env.SKIP_DEPLOY != '1'
+        if: env.SKIP_DEPLOY != '1' && steps.check.outputs.skip != '1'
         run: |
           URL=$(grep -oE 'https://news-aggregator-[a-z0-9-]+\.vercel\.app' deploy.log | tail -1)
           if [ -z "$URL" ]; then
@@ -52,3 +77,8 @@ jobs:
           echo
           echo "=== homepage ==="
           curl -fsS "$URL/" | grep -o '<title>.*</title>' | head -1
+
+          echo "=== cache headers (应看到 s-maxage=60) ==="
+          curl -fsS -D - -o /dev/null "$URL/" | grep -iE 'cache-control|x-cache-ttl|x-vercel-cache'
+          echo "=== 第二次请求应命中 CDN ==="
+          curl -fsS -D - -o /dev/null "$URL/" | grep -iE 'x-vercel-cache'
