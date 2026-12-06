@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T02:10:43.282066+08:00",
-  "count": 42,
+  "generated_at": "2026-12-07T02:19:43.166410+08:00",
+  "count": 43,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 24,
+      "count": 25,
       "error": ""
     },
     {
@@ -38,6 +38,32 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47H05K:0",
+      "title": "Authentic Brands lines up banks for New York IPO, Sky News reports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47H05K:0-authentic-brands-lines-up-banks-for-new-york-ipo-sky-news-reports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T02:14:30+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T02:19:37.936290+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:GS",
+          "NYSE:JPM",
+          "AMEX:PAAI"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:3f1d4a80c094b:0",
       "title": "Consumer discretionary outperforms market during holiday season",
