@@ -1,6 +1,11 @@
 {
   "version": 2,
   "framework": null,
+  "git": {
+    "deploymentEnabled": {
+      "main": false
+    }
+  },
   "functions": {
     "api/index.py": {
       "maxDuration": 30
