@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T00:13:44.617002+08:00",
-  "count": 5,
+  "generated_at": "2026-12-07T00:16:50.566590+08:00",
+  "count": 7,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 4,
+      "count": 6,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:141fe061a1d03:0",
+      "title": "Corporates likely to favour bank loans over bonds despite rate hikes",
+      "url": "https://www.tradingview.com/news/moodys:141fe061a1d03:0-corporates-likely-to-favour-bank-loans-over-bonds-despite-rate-hikes/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T00:11:23+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T00:16:45.912502+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:BANKBARODA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:30cf303a7094b:0",
+      "title": "Espresso Systems unveils method to shield Bitcoin from quantum attacks",
+      "url": "https://cryptobriefing.com/espresso-systems-pqsb-quantum-safe-bitcoin/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T00:06:12+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T00:16:45.912502+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:795991d2a094b:0",
       "title": "The Clorox Company is the top gainer among consumer staples in November; Philip Morris is biggest drag",
