@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T23:28:44.070506+08:00",
-  "count": 1313,
+  "generated_at": "2026-12-06T23:31:40.394644+08:00",
+  "count": 1319,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 17,
+      "count": 20,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 6,
+      "count": 2,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 44,
+      "count": 45,
       "error": ""
     }
   ],
@@ -116,6 +116,25 @@
           "NSE:ITC"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/apple-aapl-faces-iphone-duo-150928763.html?.tsrc=rss",
+      "title": "Apple (AAPL) Faces IPhone Duo Repair Part Shortages Six Weeks After Launch",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-aapl-faces-iphone-duo-150928763.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Apple (NasdaqGS:AAPL) is dealing with repair part shortages and early display cracking on the new iPhone Duo foldable, about six weeks after launch. Authorised service providers report constrained supplies of replacement foldable displays and hinges, extending repair wait times for affected iPhone Duo owners. Customer complaints highlight hairline cracks along the iPhone Duo fold line appearing under normal use, prompting additional diagnostic checks at service centers. These iPhone Duo...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T23:09:28+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:31:35.546543+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:a90c0ac27094b:0",
@@ -1924,6 +1943,30 @@
       }
     },
     {
+      "id": "finnhub:8860364",
+      "title": "Iran launches long-delayed motorcycle licensing scheme for women - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdsNkwzOC16WkpSM3RJWXpIajBsNDltWXVleEJvY0ZhY0xFLUZBdGVZQ05oNDdxS2ZudG4xRXBKSm5Lc3dBc0l5dUFoR1lyanYxT2JCbWpiTUxrOGpRRlUzV1J3cTRjMmV5ZWtQd3VxNlY1SktTbDlSNHRsYWFTX2V0M0lOWlBKUXZZYWJBbVY2NFRmQy02OEFfamFpZ2gtVjFTbS1jX3FJU202amViTng3WmY?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Iran launches long-delayed motorcycle licensing scheme for women Reuters",
+      "content": "Iran launches long-delayed motorcycle licensing scheme for women Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T21:57:43+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:31:35.921983+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "finnhub:8860158",
       "title": "I've studied over 200 kids: 6 ways parents accidentally make school way more stressful—what to do instead",
       "url": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
@@ -2882,6 +2925,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8860365",
+      "title": "South Africa's Transnet declares force majeure after cybersecurity incident - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZjdMNE52bHVmVFB3cUV2N3UxUmVtQmtRZkZhbDhLN3JSbnkzeThqdkhrQkNKcFdqdGk3a3ZSSU5ZLXhRZVhidXR1Q216YnFmek5jX0JscmpVYndQVExaYkw5anJ2STRvSlIwNUFRTHp2M1h3VDZuZ1NrSUxrT3BLNk5jWHUzcHNCUUQ4dk5OR2EzSS1MVGJ2b3FWZHpsTW4zd2xLZGUtODg1QnlNUEZUd2Z0R05LdVBsSFRUeHdMS28?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "South Africa's Transnet declares force majeure after cybersecurity incident Reuters",
+      "content": "South Africa's Transnet declares force majeure after cybersecurity incident Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T20:09:03+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:31:35.921983+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47H023:0",
@@ -4895,6 +4962,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8860366",
+      "title": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLWk0b2Z4WXdaWTBUanhFbXlFZ1JFNk95bnpqN3M1QlRldnhhVDExbjZhc1FnUC1xYzZZNzB3eWFpdWZ3OUpNYktKN1pHTGVTNHhjYTlpNU5ZbVY4OUIyNDZYMzFYSW54MXFFbi1DenhKdkE4T0xORVFONEJ6bDVhM3A2LUgzWFRFZEozZjVpRl9QUVQ4V0N4eXdvbEFGVmEzMlY4N25HVXVsYjA2eGdJSVFOci14TkJ3NmlrNjNzVQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua Reuters",
+      "content": "China coast guard expels Japanese fishing boat from disputed waters, says Xinhua Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T17:07:09+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:31:35.921983+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -9948,6 +10039,25 @@
       "extra": {}
     },
     {
+      "id": "msn:c9cd672f8db4a65a2ea4a32e121ecccd3697bd4c",
+      "title": "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b157fd79a89445f983fe22e0f0c23b8&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwere-witnessing-stock-market-something-115602589.html&c=13129425601691503017&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "When investors evaluate individual companies or the broader market, they typically turn to the price-to-earnings (P/E) ratio. This go-to valuation tool, derived from trailing 12-month earnings per ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T11:56:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:31:37.190014+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:binance_news:8432601b7094b:0",
       "title": "Galaxy Research's Alex Thorn Rejects Tether BTC-Sale Rumors, Citing Unchanged Holdings",
       "url": "https://www.binance.com/en/square/post/395829877281374?utm_source=BinanceNewsRSS",
@@ -12382,6 +12492,25 @@
       "published_at": "2026-12-06T10:07:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T23:28:39.994683+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:b9bf038f99841ba12477acfe1d00d74ca40b0baa",
+      "title": "The Stock Market Dropped Into Correction Territory. Investors Should Do This Right Now.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b157fd79a89445f983fe22e0f0c23b8&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f06%2fstock-market-dropped-into-correction-investors-do-this-now%2f&c=9475299525335783043&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Fortunately, history is crystal clear about what happens next: The stock market has never failed to recoup its losses during previous downturns, and there is no reason to expect a different outcome ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T10:07:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:31:37.190014+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
