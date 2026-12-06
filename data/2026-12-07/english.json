@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T02:31:56.410202+08:00",
-  "count": 48,
+  "generated_at": "2026-12-07T02:43:44.306615+08:00",
+  "count": 52,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,84 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 28,
+      "count": 30,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 16,
+      "count": 18,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F18C:0",
+      "title": "Hawaiian Electric Shuts Off Power To 740 Customers In West Maui Due To Wildfire Risk",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F18C:0-hawaiian-electric-shuts-off-power-to-740-customers-in-west-maui-due-to-wildfire-risk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T02:41:15+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T02:43:38.203657+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:HE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:aadc06278094b:0",
+      "title": "Meta removes 1.5M Australian teen accounts as ban faces scrutiny",
+      "url": "https://seekingalpha.com/news/4679795-meta-removes-1_5m-australian-teen-accounts-as-ban-faces-scrutiny?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T02:39:23+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T02:43:38.203657+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:META"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/06/spacex-spent-usd19-6-billion-in-a-single-quarter-here-s-what-it-s-buying/?.tsrc=rss",
+      "title": "SpaceX Spent $19.6 Billion in a Single Quarter. Here's What It's Buying.",
+      "url": "https://www.fool.com/investing/2026/12/06/spacex-spent-usd19-6-billion-in-a-single-quarter-here-s-what-it-s-buying/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Most of SpaceX's record spending went into AI data centers, not rockets. Here's how to tell whether that bet is paying off.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T02:35:02+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T02:43:38.453995+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47H031:0",
       "title": "IMF reaches staff-level agreement with Ukraine",
@@ -59,6 +126,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:179212e5af4b5f9ff51b6916eeeb12a7d9dc1f23",
+      "title": "Nvidia’s Suits Could Bring “One of the Largest Settlements in Securities-Fraud History.” Here’s What That Would Cost",
+      "url": "https://www.tikr.com/blog/nvidias-suits-could-bring-one-of-the-largest-settlements-in-securities-fraud-history-heres-what-that-would-cost?ref=yahoofinance&tlnk=yf-261206-v798vp4c&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysAt least four securities-fraud suits are pending against NVIDIA, and Jensen Huang has now acknowledged under oath that its chips were smuggled into China. Even Enron’s record $7.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T02:21:23+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T02:43:38.453995+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:newsbtc:513c677e7094b:0",
