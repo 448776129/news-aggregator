@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T03:13:53.032475+08:00",
-  "count": 58,
+  "generated_at": "2026-12-07T03:16:46.709336+08:00",
+  "count": 59,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,36 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 33,
+      "count": 32,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 21,
+      "count": 22,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/06/elon-musk-says-google-wants-more-spacex-compute-here-s-what-he-didn-t-say/?.tsrc=rss",
+      "title": "Elon Musk Says Google Wants More SpaceX Compute. Here's What He Didn't Say.",
+      "url": "https://www.fool.com/investing/2026/12/06/elon-musk-says-google-wants-more-spacex-compute-here-s-what-he-didn-t-say/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Elon Musk says Google wants to rent more computing power from SpaceX. Nothing is signed, and the share price already relies on a lot of growth.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T03:06:34+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T03:16:39.841461+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "yahoo:https://finance.yahoo.com/markets/article/the-bubble-is-not-bursting-its-deflating-making-sense-of-a-volatile-ai-trade-190139914.html?.tsrc=rss",
       "title": "'The bubble is not bursting, it's deflating': Wall Street strategists weigh in on a volatile AI trade",
