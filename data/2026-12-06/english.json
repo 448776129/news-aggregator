@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T23:10:43.926250+08:00",
-  "count": 1273,
+  "generated_at": "2026-12-06T23:13:48.357818+08:00",
+  "count": 1283,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,37 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 43,
+      "count": 44,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:89f6108c8e3e5:0",
+      "title": "Rate shocker amidst the Great Indian hotel room crunch",
+      "url": "https://www.tradingview.com/news/moodys:89f6108c8e3e5:0-rate-shocker-amidst-the-great-indian-hotel-room-crunch/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T23:11:24+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:13:43.414860+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:INDHOTEL",
+          "NSE:LEMONTREE",
+          "NSE:ITC"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:a90c0ac27094b:0",
       "title": "Tech sector extends losses in November as chip stocks tumble",
@@ -281,6 +307,30 @@
       }
     },
     {
+      "id": "tradingview:u_today:f4378e6d9094b:0",
+      "title": "Satoshi's Bitcoin (BTC) Back Near $50 Billion After 2009 Wallet Panic",
+      "url": "https://u.today/satoshis-bitcoin-btc-back-near-50-billion-after-2009-wallet-panic",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T22:27:45+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:13:43.414860+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:stocktwits:08ebd8e31094b:0",
       "title": "What To Expect In Markets This Week: AVGO, GME, ADBE, LULU, COST Earnings, Fed Meeting, CPI And More",
       "url": "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-6-2026/cN5fQw7R9tE",
@@ -381,6 +431,55 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:benzinga:550789e53094b:0",
+      "title": "Ford’s Tesla Rivalry, 800,000-Vehicle Recall and Tesla’s European Sales Split: This Week in Mobility",
+      "url": "https://www.tradingview.com/news/benzinga:550789e53094b:0-ford-s-tesla-rivalry-800-000-vehicle-recall-and-tesla-s-european-sales-split-this-week-in-mobility/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T22:11:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:13:43.414860+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:F",
+          "NASDAQ:TSLA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:9db1a6694094b:0",
+      "title": "This Week in TSLA: Elon Musk's Cybercab Bets, Chip Trouble and a European Sales Rebound",
+      "url": "https://www.tradingview.com/news/benzinga:9db1a6694094b:0-this-week-in-tsla-elon-musk-s-cybercab-bets-chip-trouble-and-a-european-sales-rebound/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T22:10:55+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:13:43.414860+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA"
+        ]
       }
     },
     {
@@ -2711,6 +2810,25 @@
           "MSX:BKMB"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/06/democrats-just-swept-congress-here-s-what-it-means-for-marijuana-stocks-in-2027/?.tsrc=rss",
+      "title": "Democrats Just Swept Congress — Here's What It Means for Marijuana Stocks in 2027",
+      "url": "https://www.fool.com/investing/2026/12/06/democrats-just-swept-congress-here-s-what-it-means-for-marijuana-stocks-in-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Marijuana investors have reasons for cautious optimism.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T20:10:01+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:13:43.411480+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47H023:0",
@@ -7027,6 +7145,25 @@
       "extra": {}
     },
     {
+      "id": "msn:0f5b926ee44ca9f60c87a47dc39500cb041f4b38",
+      "title": "Goldman Sachs sees S&P 500 earnings growth slowing to 11% in 2028 as AI risks mount",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b157ba76e364a5b9e3b593de6ba6325&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fgoldman-sachs-sees-s-p-500-earnings-growth-slowing-to-11-in-2028-as-ai-risks-mount%2far-AA2iYvG8&c=18000339750804846699&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Goldman Sachs expects earnings growth for the Standard & Poor's 500 stock index (SP500) to slow to 11% in 2028 as the boost from artificial intelligence investment fades and semiconductor profit ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T14:04:13+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:13:45.178503+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:prnewswire:bb15893948708:0",
       "title": "Dr Pepper Turns College Dreams Into Reality, Awarding Tuition to Deserving Students at 2026 Conference Championship Games",
       "url": "https://www.tradingview.com/news/prnewswire:bb15893948708:0-dr-pepper-turns-college-dreams-into-reality-awarding-tuition-to-deserving-students-at-2026-conference-championship-games/",
@@ -8672,6 +8809,25 @@
       "extra": {}
     },
     {
+      "id": "msn:9928c56aab9d6a709bbe81296b2a27dadad14601",
+      "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b157ba76e364a5b9e3b593de6ba6325&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fother%2fanalysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth%2far-AA2iY8Ia&c=11880459071980949014&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Earnings are due from Adobe and Broadcom this week.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T12:00:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:13:45.178503+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:cnbctv:8c0f64aa7094b:0",
       "title": "FirstCry parent Brainbees Solutions cuts Swara Baby IPO size to ₹632 crore; files prospectus",
       "url": "https://www.tradingview.com/news/cnbctv:8c0f64aa7094b:0/",
@@ -9429,6 +9585,25 @@
       "published_at": "2026-12-06T11:56:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T23:10:39.802695+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:44e2f202726b2b17fdd925a4f97dab72e008ddd2",
+      "title": "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b157ba7e0e74cafae923b37f029451c&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwere-witnessing-stock-market-something-115602589.html&c=13129425601691503017&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "When investors evaluate individual companies or the broader market, they typically turn to the price-to-earnings (P/E) ratio. This go-to valuation tool, derived from trailing 12-month earnings per ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T11:56:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:13:45.178503+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
@@ -11793,6 +11968,25 @@
       "published_at": "2026-12-06T10:07:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T23:07:36.278064+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:af37fa3dcd56f8944e10c69a7aca80ad695e14d7",
+      "title": "The Stock Market Dropped Into Correction Territory. Investors Should Do This Right Now.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b157ba7e0e74cafae923b37f029451c&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f06%2fstock-market-dropped-into-correction-investors-do-this-now%2f&c=9475299525335783043&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Fortunately, history is crystal clear about what happens next: The stock market has never failed to recoup its losses during previous downturns, and there is no reason to expect a different outcome ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T10:07:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:13:45.178503+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
@@ -26642,6 +26836,25 @@
       "published_at": "2026-12-06T00:01:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T23:10:39.802695+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:b9836ceb5f3ea1ce966a161cbdb191f7bd9e90f9",
+      "title": "Keikyu (TSE:9006) Stock May Trade At A Premium On Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b157ba76e364a5b9e3b593de6ba6325&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fkeikyu-tse-9006-stock-may-031629190.html&c=16407160183205187545&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Keikyu has delivered a solid longer term return, which naturally raises the question of whether the current share price still lines up with what the business is earning. With the stock recently ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:01:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:13:45.178503+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
