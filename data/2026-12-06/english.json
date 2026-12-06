@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T11:28:41.153134+08:00",
-  "count": 275,
+  "generated_at": "2026-12-06T11:31:45.453211+08:00",
+  "count": 278,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 32,
+      "count": 33,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/05/i-wouldn-t-sell-vanguard-s-tech-etf-now-here-s-what-would-change-my-mind/?.tsrc=rss",
+      "title": "I Wouldn't Sell Vanguard's Tech ETF Now. Here's What Would Change My Mind.",
+      "url": "https://www.fool.com/investing/2026/12/05/i-wouldn-t-sell-vanguard-s-tech-etf-now-here-s-what-would-change-my-mind/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The first warning sign wouldn't show in the fund's price.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T11:27:02+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T11:31:38.817680+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "yahoo:81a02870a18e857e44f3078d6ad7eb8636358a10",
       "title": "‘It Would Be Precisely the Wrong Person Today,’ Jensen Huang Just Sent Nvidia Shareholders a Message About Who Runs the Company After Him. The Stock Lost More Than $1 Trillion While He Was Gone",
@@ -1622,6 +1641,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8854716",
+      "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
+      "content": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable' Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T09:22:17+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T11:31:38.974901+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "tradingview:beincrypto:a4b4dd76f094b:0",
@@ -4803,6 +4846,25 @@
       "published_at": "2026-12-06T01:30:02+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T11:28:37.776710+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:6d36ec5875b730da447aca5b8e40366fa5a3c7e8",
+      "title": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14d71a8be848b3b0a9a5d73ca0de3e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fhistory-shows-since-1946-8-of-13-s-p-500-bear-markets-also-had-recessions-heres-why-the-recent-stock-market-correction-might-not-be-that-bad%2far-AA2iWk42&c=14116222862519732006&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The stock market is not the economy. Even if the market crashes, there’s no guarantee of a recession in 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:30:02+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T11:31:40.606497+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
