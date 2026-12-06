@@ -26,12 +26,12 @@ def _load_latest() -> tuple[str, dict[str, list[dict[str, Any]]], dict[str, Any]
         return "", {}, {}
     date = dates[0]
     categories = query.list_categories(date)
-    buckets: dict[str, list[dict[str, Any]]] = {}
+    # 分类数据并行拉取，串行 5 次网络往返压成 1 轮
+    payloads = query.load_payloads(date, categories)
+    buckets: dict[str, list[dict[str, Any]]] = {
+        category: (payload.get("items") or []) for category, payload in payloads.items()
+    }
     index = query._remote_index() or {}
-    for category in categories:
-        payload = query.load_payload(date, category)
-        if payload:
-            buckets[category] = payload.get("items", []) or []
     return date, buckets, index
 
 
@@ -116,7 +116,8 @@ def home_html() -> str:
 <div class="wrap">
   <h1>新闻聚合 API 🦞</h1>
   <p class="sub">
-    <span class="badge">每 5 分钟采集</span>
+    <span class="badge">每 3 分钟采集</span>
+    <span class="badge">CDN 缓存 60 秒</span>
     <span class="badge">按发布时间归档</span>
     <span class="badge">多源聚合</span>
     最新归档日期 <strong>{_esc(date) or '暂无'}</strong>，当前共 <strong>{total}</strong> 条新闻。
