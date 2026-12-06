@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T20:43:55.180347+08:00",
-  "count": 948,
+  "generated_at": "2026-12-06T20:46:42.444857+08:00",
+  "count": 952,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,35 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 37,
+      "count": 38,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:cryptobriefing:5223f1c9c094b:0",
+      "title": "Bitcoin attempts recovery toward $45,000 after quantum scare selloff",
+      "url": "https://cryptobriefing.com/bitcoin-reclaims-46000-quantum-scare/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T20:39:29+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T20:46:36.429658+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:dpa_afx:e509ad4fcda92:0",
       "title": "Standard Chartered Service Outage Hits Digital Banking Across Multiple Markets",
@@ -2263,6 +2287,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/openais-cfo-annualized-its-ad-revenue-off-one-day-thats-a-problem-for-microsofts-biggest-ai-stake?ref=yahoofinance&tlnk=yf-261206-h54f5vcx&.tsrc=rss",
+      "title": "OpenAI’s CFO Annualized Its Ad Revenue Off “One Day.” That’s a Problem for Microsoft’s Biggest AI Stake",
+      "url": "https://www.tikr.com/blog/openais-cfo-annualized-its-ad-revenue-off-one-day-thats-a-problem-for-microsofts-biggest-ai-stake?ref=yahoofinance&tlnk=yf-261206-h54f5vcx&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysOpenAI CFO Sarah Friar said ChatGPT ads reached a $3 billion annualized run rate, built from a single day of ad sales on Cyber Monday. OpenAI is reportedly steering staff toward revenue ahead of its IPO, so the figures it leads with deserve less benefit of the doubt.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T16:54:50+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T20:46:36.332926+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:moodys:7ef01193b96a5:0",
@@ -6274,6 +6317,25 @@
       "published_at": "2026-12-06T10:07:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T20:43:52.189674+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:9e27a8a603e6fc812b496f800a16c05a75e7ce6a",
+      "title": "The Stock Market Dropped Into Correction Territory. Investors Should Do This Right Now.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15592c49e745f996dde39d83d4ee19&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f06%2fstock-market-dropped-into-correction-investors-do-this-now%2f&c=9475299525335783043&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Fortunately, history is crystal clear about what happens next: The stock market has never failed to recoup its losses during previous downturns, and there is no reason to expect a different outcome ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T10:07:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T20:46:38.440133+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
@@ -19845,6 +19907,25 @@
       "published_at": "2026-12-06T00:01:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T20:43:52.189674+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:5c1209691eda07a4fe2bbd6ce52bf0b0ae9e32a0",
+      "title": "Keikyu (TSE:9006) Stock May Trade At A Premium On Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15592c49694beeaa944f5c377d0b5d&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fkeikyu-tse-9006-stock-may-031629190.html&c=16407160183205187545&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Keikyu has delivered a solid longer term return, which naturally raises the question of whether the current share price still lines up with what the business is earning. With the stock recently ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:01:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T20:46:38.440133+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
