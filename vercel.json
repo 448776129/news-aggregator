@@ -6,6 +6,7 @@
       "main": false
     }
   },
+  "regions": ["hkg1"],
   "functions": {
     "api/index.py": {
       "maxDuration": 30
@@ -19,6 +20,8 @@
   ],
   "env": {
     "NEWS_TIMEZONE": "Asia/Shanghai",
+    "NEWS_CDN_CACHE_SECONDS": "60",
+    "NEWS_REMOTE_CACHE_TTL": "60",
     "GITHUB_RAW_BASE_URL": "https://raw.githubusercontent.com/448776129/news-aggregator/main"
   }
 }
