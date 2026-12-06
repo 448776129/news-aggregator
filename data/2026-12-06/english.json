@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T23:31:40.394644+08:00",
-  "count": 1319,
+  "generated_at": "2026-12-06T23:34:44.510337+08:00",
+  "count": 1326,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 5,
       "error": ""
     },
     {
@@ -38,6 +38,52 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:138078703",
+      "title": "Adani Ports to Acquire Karanja Terminal for ₹682 Crore",
+      "url": "https://www.businesstoday.in/latest/corporate/story/adani-ports-adds-17th-domestic-port-to-acquire-karanja-terminal-for-rs-682-crore-571484-2026-12-06",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Adani Ports and Special Economic Zone Limited (APSEZ) has received NCLT approval to acquire Karanja Terminal & Logistics Private Limited for ₹682.01 crore.",
+      "content": "Adani Ports and Special Economic Zone Limited (APSEZ) announced that the National Company Law Tribunal (NCLT), Mumbai Bench, has approved its resolution plan to acquire Karanja Terminal & Logistics Private Limited (KTLPL) under the Corporate Insolvency Resolution Process. The acquisition, valued at ₹682.01 crore, includes equity infusion and payments to financial and operational creditors. This addition marks the 17th port in APSEZ's domestic portfolio. The company plans to invest over ₹2,000 crore over the next decade to modernize the facility and double its cargo handling capacity to 10 million metric tonnes per annum. Management stated that the acquisition strengthens the company's west coast network and provides a strategic presence in the Mumbai harbour region.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T23:31:28+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:34:38.567739+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "ADANIPORTS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:058d1a352c2b5:0",
+      "title": "Remembering Kaku Nakhate: A Leader, Mentor and Friend",
+      "url": "https://www.tradingview.com/news/moodys:058d1a352c2b5:0-remembering-kaku-nakhate-a-leader-mentor-and-friend/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T23:30:52+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:34:38.608008+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:seekingalpha:ee83a4160094b:0",
       "title": "U.K. spy chief warns AI threats could disrupt cybersecurity, global economy",
@@ -7403,6 +7449,25 @@
       "extra": {}
     },
     {
+      "id": "msn:d8b332be2d070502e76ff6e0d36e0a15f2cf82e3",
+      "title": "Goldman Sachs sees S&P 500 earnings growth slowing to 11% in 2028 as AI risks mount",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15808e5b2b4050ab23258f43cd060b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fgoldman-sachs-sees-s-p-500-earnings-growth-slowing-to-11-in-2028-as-ai-risks-mount%2far-AA2iYvG8&c=18000339750804846699&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Goldman Sachs expects earnings growth for the Standard & Poor's 500 stock index (SP500) to slow to 11% in 2028 as the boost from artificial intelligence investment fades and semiconductor profit ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T14:04:13+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:34:40.316101+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:prnewswire:bb15893948708:0",
       "title": "Dr Pepper Turns College Dreams Into Reality, Awarding Tuition to Deserving Students at 2026 Conference Championship Games",
       "url": "https://www.tradingview.com/news/prnewswire:bb15893948708:0-dr-pepper-turns-college-dreams-into-reality-awarding-tuition-to-deserving-students-at-2026-conference-championship-games/",
@@ -9162,6 +9227,25 @@
       "extra": {}
     },
     {
+      "id": "msn:e936b6230d2ba489272f75a0e0b9b20c43995bc7",
+      "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15808e5b2b4050ab23258f43cd060b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fother%2fanalysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth%2far-AA2iY8Ia&c=11880459071980949014&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Earnings are due from Adobe and Broadcom this week.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T12:00:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:34:40.316101+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:cnbctv:8c0f64aa7094b:0",
       "title": "FirstCry parent Brainbees Solutions cuts Swara Baby IPO size to ₹632 crore; files prospectus",
       "url": "https://www.tradingview.com/news/cnbctv:8c0f64aa7094b:0/",
@@ -10052,6 +10136,25 @@
       "published_at": "2026-12-06T11:56:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T23:31:37.190014+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:032c757e2eab0b1c6356e913dbdcb6795351321c",
+      "title": "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15808ed84641c6a2fb4c04c12a040b&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwere-witnessing-stock-market-something-115602589.html&c=13129425601691503017&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "When investors evaluate individual companies or the broader market, they typically turn to the price-to-earnings (P/E) ratio. This go-to valuation tool, derived from trailing 12-month earnings per ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T11:56:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:34:40.316101+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
@@ -12682,6 +12785,25 @@
       "published_at": "2026-12-06T10:05:02+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T23:22:43.829747+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:30bcc6762a8da9f1a7272cf61886246c54849742",
+      "title": "The Stock Market Is Underestimating This Growth Stock. Down 71%, Here's Why It's a Buy Near a Once-in-a-Decade Valuation.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15808ed84641c6a2fb4c04c12a040b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthe-stock-market-is-underestimating-this-growth-stock-down-71-heres-why-its-a-buy-near-a-once-in-a-decade-valuation%2far-AA2iXXYW&c=10711712500170200755&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Sprouts Farmers Market's stock has crashed 71%, but its growth engine is still running. At about 10 times earnings, this specialty grocer looks like a bargain for patient investors.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T10:05:02+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:34:40.316101+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
@@ -27569,6 +27691,25 @@
       "published_at": "2026-12-06T00:01:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T23:28:39.994683+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4b8e66635cfcaaf03bdbce3a70aa66a05b2d07b5",
+      "title": "Keikyu (TSE:9006) Stock May Trade At A Premium On Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15808e5b2b4050ab23258f43cd060b&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fkeikyu-tse-9006-stock-may-031629190.html&c=16407160183205187545&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Keikyu has delivered a solid longer term return, which naturally raises the question of whether the current share price still lines up with what the business is earning. With the stock recently ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:01:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T23:34:40.316101+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
