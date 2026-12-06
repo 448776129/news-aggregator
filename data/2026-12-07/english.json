@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T02:07:52.996190+08:00",
-  "count": 40,
+  "generated_at": "2026-12-07T02:10:43.282066+08:00",
+  "count": 42,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,51 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 18,
+      "count": 24,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 13,
+      "count": 14,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:3f1d4a80c094b:0",
+      "title": "Consumer discretionary outperforms market during holiday season",
+      "url": "https://seekingalpha.com/news/4679769-consumer-discretionary-outperforms-market-during-holiday-season?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T02:05:28+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T02:10:37.992859+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:XLY",
+          "NYSE:MGM",
+          "NYSE:WSM",
+          "NYSE:CMG",
+          "NASDAQ:WYNN",
+          "NASDAQ:TSCO",
+          "NYSE:LOW",
+          "NYSE:APTV",
+          "NASDAQ:EXPE",
+          "NASDAQ:EBAY",
+          "NASDAQ:LULU"
+        ]
+      }
+    },
     {
       "id": "tradingview:coinmarketcal:1eb444b34094b:0",
       "title": "Cap: Vesting Release Unlocks Up to 90.16 Million CAP - Jul 2027",
@@ -133,6 +167,25 @@
           "PRIVATE:BYTEDANCE"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/coverage/better-buy/2026/12/06/intel-vs-nvidia-with-the-ai-trade-under-pressure-which-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+      "title": "Intel vs. Nvidia: With the AI Trade Under Pressure, Which Stock Is the Better Buy for 2027?",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/06/intel-vs-nvidia-with-the-ai-trade-under-pressure-which-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Intel's turnaround faces off against Nvidia's AI dominance, but their contrasting financial performance and valuations could determine which stock offers more upside in 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T01:55:01+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T02:10:37.832837+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_S0N46F07Z:0",
