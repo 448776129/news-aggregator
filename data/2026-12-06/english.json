@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T17:19:43.622460+08:00",
-  "count": 630,
+  "generated_at": "2026-12-06T17:22:42.581889+08:00",
+  "count": 638,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,79 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 36,
+      "count": 35,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://stocktwits.com/news-articles/markets/equity/mu-sndk-valuations-sink-analysts-bet-memory-bust-beth-kindig-wall-street-wrong/cN5fdraR9sU?.tsrc=rss",
+      "title": "MU, SNDK Valuations Sink As Analysts Bet On Memory Bust — Beth Kindig Explains Why Wall Street Could Be Wrong",
+      "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-valuations-sink-analysts-bet-memory-bust-beth-kindig-wall-street-wrong/cN5fdraR9sU?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Kindig believes investors could be underestimating the next phase of the artificial intelligence-driven memory boom.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T17:17:16+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T17:22:36.165127+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:stocktwits:e5b6903d5094b:0",
+      "title": "MU, SNDK Valuations Sink As Analysts Bet On Memory Bust — Beth Kindig Explains Why Wall Street Could Be Wrong",
+      "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-valuations-sink-analysts-bet-memory-bust-beth-kindig-wall-street-wrong/cN5fdraR9sU",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T17:17:16+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T17:22:36.487512+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MU",
+          "NASDAQ:SNDK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:fbac6d054a513:0",
+      "title": "SpiceJet posts ₹1,843-crore FY26 loss; auditors flag revival uncertainties",
+      "url": "https://www.tradingview.com/news/moodys:fbac6d054a513:0-spicejet-posts-1-843-crore-fy26-loss-auditors-flag-revival-uncertainties/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T17:11:34+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T17:22:36.487512+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BSE:SPICEJET"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F1YW:0",
       "title": "Spicejet Says Co Is Using December To Revamp Our Operations, So That It Returns With A Schedule To Operate Reliably",
@@ -695,6 +763,31 @@
         "urgency": 2,
         "symbols": [
           "NYSE:PAY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:b1c9cecae094b:0",
+      "title": "Meta Says It Blocked 1.5 Million Teen Accounts Under Australia's Social Media Ban",
+      "url": "https://www.tradingview.com/news/benzinga:b1c9cecae094b:0-meta-says-it-blocked-1-5-million-teen-accounts-under-australia-s-social-media-ban/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T16:08:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T17:22:36.487512+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:META",
+          "NYSE:RDDT"
         ]
       }
     },
@@ -1681,6 +1774,30 @@
         "urgency": 2,
         "symbols": [
           "MIL:STLAM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:u_today:7b06e3c94094b:0",
+      "title": "Antonopoulos Rejects 'Bitcoin Going to Zero' Narrative",
+      "url": "https://u.today/antonopoulos-rejects-bitcoin-going-to-zero-narrative",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T14:36:18+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T17:22:36.487512+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
         ]
       }
     },
@@ -5346,6 +5463,25 @@
       "published_at": "2026-12-06T08:10:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T17:19:39.944654+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:f02ff8f5341be8f5fbe3eceb984ce2824392a8fc",
+      "title": "Vicat (ENXTPA:VCT) Stock May Trade At A Discount To Its Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15295c56e24efb9622e2828defd388&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fvicat-enxtpa-vct-stock-may-081014196.html&c=864549834910289091&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Vicat has delivered a powerful long run for shareholders, so the live question is whether the current share price is still grounded in the earnings that support it. With the stock around €65.8 at the ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T08:10:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T17:22:38.319417+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
@@ -9964,6 +10100,25 @@
       "extra": {}
     },
     {
+      "id": "msn:3a82d9c365827379625f79a80cf3fe229542b5eb",
+      "title": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15295ce3974905b18d350b08b86e2f&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fhistory-shows-since-1946-8-of-13-s-p-500-bear-markets-also-had-recessions-heres-why-the-recent-stock-market-correction-might-not-be-that-bad%2far-AA2iWk42&c=14116222862519732006&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The stock market is not the economy. Even if the market crashes, there’s no guarantee of a recession in 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:30:02+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T17:22:38.319417+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_P8N44H0HS:0",
       "title": "Joint Statement From Anthropic And OpenAI On Recent Advances In Cryptography",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N44H0HS:0-joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography/",
@@ -13476,6 +13631,25 @@
       "published_at": "2026-12-06T00:01:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T17:19:39.944654+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:09a5b3126b4edcc9c459738199841756ae215ca6",
+      "title": "Keikyu (TSE:9006) Stock May Trade At A Premium On Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b15295c56e24efb9622e2828defd388&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fkeikyu-tse-9006-stock-may-031629190.html&c=16407160183205187545&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Keikyu has delivered a solid longer term return, which naturally raises the question of whether the current share price still lines up with what the business is earning. With the stock recently ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:01:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T17:22:38.319417+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
