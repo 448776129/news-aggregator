@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T04:10:43.685896+08:00",
-  "count": 89,
+  "generated_at": "2026-12-07T04:13:57.416912+08:00",
+  "count": 91,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:cryptobriefing:557257606094b:0",
+      "title": "Bitcoin Core developers prioritize post-quantum signature proposals by January",
+      "url": "https://cryptobriefing.com/bitcoin-core-developers-post-quantum-signatures/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T04:11:30+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T04:13:52.010418+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:1cbe0a906094b:0",
       "title": "From CBOE's 14% rally to COIN's 35% rout: November's financial gainers and detractors",
@@ -76,6 +100,31 @@
           "AMEX:IYG",
           "AMEX:FXO",
           "SP:SPX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:07109c26e094b:0",
+      "title": "Massie warns AI could expose NSA encryption backdoors",
+      "url": "https://cryptobriefing.com/massie-ai-nsa-encryption-backdoors/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T04:05:49+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T04:13:52.010418+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:OPENAI",
+          "NASDAQ:ANT"
         ]
       }
     },
