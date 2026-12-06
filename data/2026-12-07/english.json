@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T01:28:43.500877+08:00",
-  "count": 26,
+  "generated_at": "2026-12-07T01:31:49.193939+08:00",
+  "count": 28,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 2,
+      "count": 4,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 15,
+      "count": 14,
       "error": ""
     },
     {
@@ -60,6 +60,30 @@
         "symbols": [
           "BITSTAMP:BTCUSD"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8860867",
+      "title": "Senate Democratic leader Chuck Schumer won't seek reelection in 2028, ending long run on his own terms",
+      "url": "https://www.cnbc.com/2026/12/06/schumer-2028-senate-ocasio-cortez-congress.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Schumer's retirement will set off a rare open primary to replace him in New York.",
+      "content": "Schumer's retirement will set off a rare open primary to replace him in New York.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T01:21:36+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T01:31:40.632770+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108214972-1761076170998-gettyimages-2242438987-_kr10890_zfi1yh5s.jpeg?v=1761076262&w=1920&h=1080"
       }
     },
     {
@@ -172,6 +196,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8860364",
+      "title": "Iran launches long-delayed motorcycle licensing scheme for women - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNUjdsNkwzOC16WkpSM3RJWXpIajBsNDltWXVleEJvY0ZhY0xFLUZBdGVZQ05oNDdxS2ZudG4xRXBKSm5Lc3dBc0l5dUFoR1lyanYxT2JCbWpiTUxrOGpRRlUzV1J3cTRjMmV5ZWtQd3VxNlY1SktTbDlSNHRsYWFTX2V0M0lOWlBKUXZZYWJBbVY2NFRmQy02OEFfamFpZ2gtVjFTbS1jX3FJU202amViTng3WmY?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Iran launches long-delayed motorcycle licensing scheme for women Reuters",
+      "content": "Iran launches long-delayed motorcycle licensing scheme for women Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T00:51:43+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T01:31:40.632770+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "yahoo:https://www.tikr.com/blog/hyperscalers-are-most-likely-to-be-surprised-on-the-upside-per-paul-kedrosky-openai-isnt?ref=yahoofinance&tlnk=yf-261206-q85rp9w2&.tsrc=rss",
