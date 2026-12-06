@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T07:28:45.332886+08:00",
-  "count": 246,
+  "generated_at": "2026-12-07T07:35:06.863876+08:00",
+  "count": 265,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,417 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 24,
+      "count": 25,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:dpa_afx:dc07b44131989:0",
+      "title": "Japan Stock Market May Take Further Damage On Monday",
+      "url": "https://www.tradingview.com/news/dpa_afx:dc07b44131989:0-japan-stock-market-may-take-further-damage-on-monday/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:34:15+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.500124+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:NI225"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261206000795_20261206000795:0",
+      "title": "PMET Target Price Cut 21% to A$0.55/Share by Macquarie>PMT.AU",
+      "url": "https://www.tradingview.com/news/DJN_DN20261206000795_20261206000795:0-pmet-target-price-cut-21-to-a-0-55-share-by-macquarie-pmt-au/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:34:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.500124+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47F0DE:0",
+      "title": "US stocks step toward era of endless trade",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47F0DE:0-us-stocks-step-toward-era-of-endless-trade/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:33:30+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.500124+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ICE",
+          "NASDAQ:NDAQ",
+          "CBOE:CBOE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261206000792_20261206000792:0",
+      "title": "IGO Target Price Cut 3% to A$6.80/Share by Macquarie>IGO.AU",
+      "url": "https://www.tradingview.com/news/DJN_DN20261206000792_20261206000792:0-igo-target-price-cut-3-to-a-6-80-share-by-macquarie-igo-au/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:33:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.500124+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:IGO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261206000793_20261206000793:0",
+      "title": "Liontown Resources Target Price Cut 13% to A$0.65/Share by Macquarie>LTR.AU",
+      "url": "https://www.tradingview.com/news/DJN_DN20261206000793_20261206000793:0-liontown-resources-target-price-cut-13-to-a-0-65-share-by-macquarie-ltr-au/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:33:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.500124+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:LTR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47H030:0",
+      "title": "The Chiba Bank, Ltd.- Filing Of Registration Statement On Form F-4 With U.S. Securities And Exchange Commission",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47H030:0-the-chiba-bank-ltd-filing-of-registration-statement-on-form-f-4-with-u-s-securities-and-exchange-commission/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:32:05+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.500124+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:8331"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261206000791_20261206000791:0",
+      "title": "Pilbara Minerals Target Price Cut 6% to A$4.25/Share by Macquarie>PLS.AU",
+      "url": "https://www.tradingview.com/news/DJN_DN20261206000791_20261206000791:0-pilbara-minerals-target-price-cut-6-to-a-4-25-share-by-macquarie-pls-au/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:32:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.500124+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:PLS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F1WI:0",
+      "title": "Otsuka Holdings Co., Ltd. - U.S. FDA Grants Priority Review To Otsuka’S Sbla For Traditional Approval Of Voyxact In Igan With An Autoinjector",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F1WI:0-otsuka-holdings-co-ltd-u-s-fda-grants-priority-review-to-otsuka-s-sbla-for-traditional-approval-of-voyxact-in-igan-with-an-autoinjector/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:31:33+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.500124+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:4578"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261206000790_20261206000790:0",
+      "title": "Amplitude Energy Target Price Raised 0.4% to A$2.56/Share by Macquarie>AEL.AU",
+      "url": "https://www.tradingview.com/news/DJN_DN20261206000790_20261206000790:0-amplitude-energy-target-price-raised-0-4-to-a-2-56-share-by-macquarie-ael-au/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:31:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.500124+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:AEL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261206000788_20261206000788:0",
+      "title": "Beach Energy Target Price Raised 3.2% to A$0.96/Share by Macquarie>BPT.AU",
+      "url": "https://www.tradingview.com/news/DJN_DN20261206000788_20261206000788:0-beach-energy-target-price-raised-3-2-to-a-0-96-share-by-macquarie-bpt-au/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:31:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.500124+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:BPT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:8bdaed347094b:0",
+      "title": "Rising NFL costs test fans’ loyalty and spending limits",
+      "url": "https://seekingalpha.com/news/4679809-rising-nfl-costs-test-fans-loyalty-and-spending-limits?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:30:24+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.500124+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_slides:quartr.com:5065945:0",
+      "title": "PPC: Ingenia’s scheme drew strong proxy support, with implementation still conditional on approvals",
+      "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:5065945:0-ppc-ingenia-s-scheme-drew-strong-proxy-support-with-implementation-still-conditional-on-approvals/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:30:13+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.500124+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:PPC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:smallcaps:e085ecc1a094b:0",
+      "title": "Resolution Minerals Confirms Extension of Known Mineralisation at Golden Gate North",
+      "url": "https://smallcaps.com.au/article/resolution-minerals-confirms-extension-of-known-mineralisation-at-golden-gate-north",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Small Caps",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:30:11+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.500124+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:RML"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261206000786_20261206000786:0",
+      "title": "Karoon Energy Target Price Cut 8.6% to A$1.60/Share by Macquarie>KAR.AU",
+      "url": "https://www.tradingview.com/news/DJN_DN20261206000786_20261206000786:0-karoon-energy-target-price-cut-8-6-to-a-1-60-share-by-macquarie-kar-au/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:30:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.500124+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:KAR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261206000784_20261206000784:0",
+      "title": "Woodside Energy Target Price Raised 0.3% to A$32.10/Share by Macquarie>WDS.AU",
+      "url": "https://www.tradingview.com/news/DJN_DN20261206000784_20261206000784:0-woodside-energy-target-price-raised-0-3-to-a-32-10-share-by-macquarie-wds-au/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:29:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.500124+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:WDS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261206000782_20261206000782:0",
+      "title": "Premier Investments Cut to Neutral From Outperform by Macquarie >PMV.AU",
+      "url": "https://www.tradingview.com/news/DJN_DN20261206000782_20261206000782:0-premier-investments-cut-to-neutral-from-outperform-by-macquarie-pmv-au/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:28:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.500124+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:PMV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261206000782_20261206000783:0",
+      "title": "Premier Investments Target Price Cut 24% to A$12.00/Share by Macquarie>PMV.AU",
+      "url": "https://www.tradingview.com/news/DJN_DN20261206000782_20261206000783:0-premier-investments-target-price-cut-24-to-a-12-00-share-by-macquarie-pmv-au/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:28:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.500124+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:PMV"
+        ]
+      }
+    },
     {
       "id": "tradingview:urn:live_audio:quartr.com:688704:0",
       "title": "Metcash H1 2027 Earnings Call Is Live",
@@ -158,6 +564,44 @@
           "ASX:SMI"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/microsoft-2-top-undervalued-stocks-231517141.html?.tsrc=rss",
+      "title": "Microsoft And 2 Top Undervalued Stocks To Watch",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-2-top-undervalued-stocks-231517141.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "With the Federal Reserve expected to lift interest rates again to tackle stubborn inflation, investors are being paid to care about cash flows. Expensive borrowing and higher discount rates can put pressure on richly priced stories, while companies that generate solid cash today yet trade below intrinsic value start to look more interesting. This article walks through three such stocks and how this cash focused lens can help. The three stocks highlighted below are just a sample set. The full...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:15:17+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.280338+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/why-broadcom-avgo-shares-falling-231315731.html?.tsrc=rss",
+      "title": "Why Are Broadcom (AVGO) Shares Falling On AI Demand And Regulatory Worries?",
+      "url": "https://finance.yahoo.com/technology/ai/articles/why-broadcom-avgo-shares-falling-231315731.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Broadcom (NasdaqGS: AVGO) dropped sharply after news that OpenAI missed internal revenue targets, triggering a sector-wide semiconductor sell-off. The sell-off followed concern that OpenAI's slower than expected sales could signal more cautious AI infrastructure spending by major customers. Traders also reacted to renewed regulatory scrutiny of the AI supply chain, including Nvidia and key chip suppliers such as Broadcom. The OpenAI revenue miss and associated semiconductor slump sit...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:13:15+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:34:59.280338+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-rise-with.html?.tsrc=rss",
