@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T16:22:40.597294+08:00",
-  "count": 324,
+  "generated_at": "2026-12-06T16:34:38.738239+08:00",
+  "count": 326,
   "sources": [
     {
       "name": "cls",
@@ -21,11 +21,51 @@
     {
       "name": "sina",
       "status": "ok",
-      "count": 32,
+      "count": 33,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcerxu4097390.shtml",
+      "title": "欧洲天然气库存告急，供暖季以来净提取量创历史新高",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-06/doc-inkcerxu4097390.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "据欧洲天然气基础设施协会（GIE）的数据测算，12月初欧洲地下天然气储存设施的天然气提取速度创有记录以来同期最高水平。由于今年供暖季开始时天然气库存已处于历史低位...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T16:34:06+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T16:34:33.808300+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
+    {
+      "id": "jin10:20261206161754342800",
+      "title": "金十快讯",
+      "url": "https://www.jin10.com/#/flash/20261206161754342800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T16:17:54+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T16:34:32.683942+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
     {
       "id": "jin10:20261206161639496800",
       "title": "HKEX: Securities market capitalization stood at HK$41.5 trillion at end-November",
