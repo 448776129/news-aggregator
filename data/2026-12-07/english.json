@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T01:49:47.832745+08:00",
-  "count": 34,
+  "generated_at": "2026-12-07T01:58:42.161974+08:00",
+  "count": 35,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 12,
+      "count": 13,
       "error": ""
     }
   ],
@@ -715,6 +715,25 @@
           "NASDAQ:KDP"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://app.moby.co/home/news/news-germanys-auto-industry-is-running-out-of-road?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "title": "Germany’s Auto Industry Is Running Out of Road",
+      "url": "https://app.moby.co/home/news/news-germanys-auto-industry-is-running-out-of-road?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Ford will close its historic Cologne factory by 2028 after nearly a century of production. The bigger problem is that Germany’s auto giants are struggling to compete with China on cost, speed and electric vehicles.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T00:02:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T01:58:36.193567+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-due-with.html?.tsrc=rss",
