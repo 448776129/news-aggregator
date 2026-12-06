@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T00:58:45.167282+08:00",
-  "count": 17,
+  "generated_at": "2026-12-07T01:01:44.718309+08:00",
+  "count": 19,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 9,
+      "count": 13,
       "error": ""
     },
     {
@@ -38,6 +38,55 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261206000425:0",
+      "title": "Social Security's Tax Cap Is Juicy Target for Democrats — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261206000425:0-social-security-s-tax-cap-is-juicy-target-for-democrats-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T01:00:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T01:01:39.801082+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:7ffe5edf5094b:0",
+      "title": "Howard Marks: Buffett’s lasting lesson for investors is the discipline to wait",
+      "url": "https://seekingalpha.com/news/4679793-howard-marks-buffett-s-lasting-lesson-for-investors-is-the-discipline-to-wait?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T00:54:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T01:01:39.801082+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:AXP",
+          "NYSE:C",
+          "NYSE:GS",
+          "NYSE:BRK.A"
+        ]
+      }
+    },
     {
       "id": "tradingview:macenews:dec2599e5094b:0",
       "title": "Japan Data Preview: Forecasters See Another Hot Producer Price Inflation Report despite Lower Oil",
