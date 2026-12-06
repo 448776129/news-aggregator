@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T15:13:36.464093+08:00",
-  "count": 487,
+  "generated_at": "2026-12-06T15:16:42.193832+08:00",
+  "count": 488,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,32 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:stocktwits:a72d43d0e094b:0",
+      "title": "Anthropic, OpenAI Just Found Weaknesses In The Mathematics That Keeps The Internet Secure",
+      "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-openai-internet-cryptography-mathematics-weakness/cN5fT1JR9sv",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T15:14:39+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T15:16:37.167458+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT",
+          "NASDAQ:OPENAI",
+          "NYSE:NET"
+        ]
+      }
+    },
     {
       "id": "tradingview:binance_news:0848c85e4094b:0",
       "title": "Trader Aoying: Quantum Crisis Poses No Clear Near-Term Risk; Weekend Shorts Face Rebound Risk",
