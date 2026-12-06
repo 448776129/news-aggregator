@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T21:01:40.930982+08:00",
-  "count": 986,
+  "generated_at": "2026-12-06T21:04:41.068009+08:00",
+  "count": 992,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 8,
+      "count": 9,
       "error": ""
     },
     {
@@ -38,6 +38,55 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:138059676",
+      "title": "Baidu Releases PaddleOCR-VL-1.8 Model",
+      "url": "https://www.actuia.com/veille/2026-12-06/",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Baidu's PaddlePaddle team has released PaddleOCR-VL-1.8, a 0.9 billion parameter model designed for document analysis.",
+      "content": "Baidu has introduced PaddleOCR-VL-1.8, a new model featuring 0.9 billion parameters that achieved a score of 97.44 on the OmniDocBench v1.6 benchmark. The model has been integrated as the default for the PaddleOCR 3.8.0 framework. It utilizes the PP-DocLayoutV4 layout model, which performs category prediction, contour detection, and reading order determination in a single pass, combined with an advanced recognition model.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T21:01:53+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T21:04:35.450659+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "BIDU"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:23b14c993094b:0",
+      "title": "Bitcoin’s Loss Could Be Gold’s Gain: Peter Schiff Predicts Crypto Collapse Will Send Gold Higher",
+      "url": "https://stocktwits.com/news-articles/markets/equity/bitcoin-loss-gold-gain-peter-schiff-crypto-collapse-send-gold-prices-higher/cN5fapvR9t5",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T21:00:05+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T21:04:35.394452+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD",
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://finance.yahoo.com/technology/article/jensen-huangs-washington-disaster-could-become-nvidia-investors-nightmare-130000605.html?.tsrc=rss",
       "title": "Jensen Huang's Washington disaster could become Nvidia investors' nightmare",
@@ -597,6 +646,32 @@
         "urgency": 2,
         "symbols": [
           "CRYPTO:XPLUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:f5926da93094b:0",
+      "title": "Apple Explores Hardware Sale Through Chatbots, AI Shopping Boom and More: This Week in Appleverse",
+      "url": "https://www.tradingview.com/news/benzinga:f5926da93094b:0-apple-explores-hardware-sale-through-chatbots-ai-shopping-boom-and-more-this-week-in-appleverse/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T20:00:08+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T21:04:35.394452+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AAPL",
+          "NASDAQ:META",
+          "NASDAQ:COST"
         ]
       }
     },
@@ -5329,6 +5404,25 @@
       "extra": {}
     },
     {
+      "id": "msn:6429949853d815632d9eb99043c4476e0b05630d",
+      "title": "Analysts see record S&P 500 earnings next year. But history shows they tend to overestimate ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b155d631c534d60afb7615c52544acb&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fother%2fanalysts-see-record-s-p-500-earnings-next-year-but-history-shows-they-tend-to-overestimate-growth%2far-AA2iY8Ia&c=11880459071980949014&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Earnings are due from Adobe and Broadcom this week.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T12:00:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T21:04:37.240786+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:cnbctv:8c0f64aa7094b:0",
       "title": "FirstCry parent Brainbees Solutions cuts Swara Baby IPO size to ₹632 crore; files prospectus",
       "url": "https://www.tradingview.com/news/cnbctv:8c0f64aa7094b:0/",
@@ -6939,6 +7033,25 @@
       "published_at": "2026-12-06T10:07:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T21:01:37.761141+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:96d202d05ca810fc8cb016c68cbb3d96683a904e",
+      "title": "The Stock Market Dropped Into Correction Territory. Investors Should Do This Right Now.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b155d63f34d4d3fb92e963984169a21&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f06%2fstock-market-dropped-into-correction-investors-do-this-now%2f&c=9475299525335783043&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Fortunately, history is crystal clear about what happens next: The stock market has never failed to recoup its losses during previous downturns, and there is no reason to expect a different outcome ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T10:07:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T21:04:37.240786+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
@@ -20643,6 +20756,25 @@
       "published_at": "2026-12-06T00:01:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T21:01:37.761141+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:b7556e899d3e1ed176825591c07cd5ec7190310a",
+      "title": "Keikyu (TSE:9006) Stock May Trade At A Premium On Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b155d631c534d60afb7615c52544acb&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fkeikyu-tse-9006-stock-may-031629190.html&c=16407160183205187545&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Keikyu has delivered a solid longer term return, which naturally raises the question of whether the current share price still lines up with what the business is earning. With the stock recently ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:01:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T21:04:37.240786+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
