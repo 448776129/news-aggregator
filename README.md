@@ -96,6 +96,7 @@ python run.py serve --port 8000
 | `GET /api/categories?date=2026-11-22` | 某天可用分类 |
 | `GET /api/sources?date=2026-11-22` | 各源采集状态 |
 | `GET /health` | 健康检查 |
+| `GET /version` | 线上部署版本（CI 写入的提交号），部署工作流据此判断是否需要重发 |
 
 Python 直接调用：
 
@@ -187,6 +188,25 @@ python scripts/check_duplicates.py 2026-11-25 # 指定日期
 
 采集 workflow 每轮都会跑一次当日体检（`continue-on-error`，只报告不阻断）。
 
+## 缓存策略（响应速度）
+
+页面与接口数据来自 GitHub Raw，每次回源都是几十到几百毫秒，串行拉 5 个分类会让首屏拖到 6~9 秒。现在做了三层收敛：
+
+| 层级 | 做法 | 效果 |
+| --- | --- | --- |
+| 浏览器 | `/` 用 `max-age=0`，每次校验；`/api/*` 用 `max-age=60` | 一分钟内重复打开不产生请求 |
+| **CDN（Vercel Edge）** | 响应头 `Cache-Control: public, s-maxage=60, stale-while-revalidate=300` | 命中时边缘节点直接返回，**不进函数**，耗时几十毫秒 |
+| 函数内 | 远端文件 60 秒 TTL 内存缓存 + 分类数据并行拉取 | 冷启动从 8 次串行回源降到 1 轮并行 |
+
+`/health`、`/version` 固定 `no-store`，避免探活与部署校验读到旧值。函数区域固定为 `hkg1`（香港），避免边缘在亚太、函数却在美东的跨洋往返。
+
+验证方式：
+
+```bash
+curl -sS -D - -o /dev/null https://news.365200.xyz/ | grep -iE 'cache-control|x-vercel-cache'
+# 第一次 MISS，60 秒内再请求为 HIT
+```
+
 ## 可调参数
 
 | 环境变量 | 默认值 | 说明 |
@@ -199,6 +219,8 @@ python scripts/check_duplicates.py 2026-11-25 # 指定日期
 | `NEWS_REDDIT_SUBS` | `stocks,wallstreetbets,investing` | Reddit 板块 |
 | `NEWS_TRADINGVIEW_SYMBOLS` | `NASDAQ:AAPL,NASDAQ:NVDA,NASDAQ:TSLA` | TradingView 订阅代码 |
 | `NEWS_BING_QUERIES` | `stock market,economy,earnings` | MSN/Bing 查询词 |
+| `NEWS_CDN_CACHE_SECONDS` | `60` | 响应头 `s-maxage`，CDN 边缘缓存秒数；设为 0 可关闭 |
+| `NEWS_REMOTE_CACHE_TTL` | `60` | 函数内远端文件缓存秒数 |
 
 ## 注意事项
 
