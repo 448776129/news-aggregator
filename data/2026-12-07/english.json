@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T02:25:45.457942+08:00",
-  "count": 45,
+  "generated_at": "2026-12-07T02:28:43.791317+08:00",
+  "count": 47,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 25,
+      "count": 28,
       "error": ""
     },
     {
@@ -38,6 +38,28 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47H031:0",
+      "title": "IMF reaches staff-level agreement with Ukraine",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47H031:0-imf-reaches-staff-level-agreement-with-ukraine/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T02:22:34+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T02:28:37.323255+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:newsbtc:513c677e7094b:0",
       "title": "Will XRP Recover? $20.5 Million Debt Cut Eases Liquidation Risk",
@@ -255,6 +277,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:beincrypto:9fe8ff994094b:0",
+      "title": "Why the Ethereum Foundation Wants $490 Million Out of Tornado Cash",
+      "url": "https://beincrypto.com/why-ethereum-foundation-tornado-cash-withdraw/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Beincrypto",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T01:53:10+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T02:28:37.323255+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:TORNUSD"
+        ]
+      }
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_S0N46F07Z:0",
