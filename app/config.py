@@ -97,6 +97,11 @@ GITHUB_RAW_BASE_URL = os.getenv("GITHUB_RAW_BASE_URL", "").strip().rstrip("/")
 GITHUB_REPO = os.getenv("GITHUB_REPO", "").strip()
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN", "").strip()
 
+# 进程内缓存 TTL（秒）：同一 Serverless 实例在 TTL 内不再回源 GitHub Raw
+REMOTE_CACHE_TTL = max(0.0, float(os.getenv("NEWS_REMOTE_CACHE_TTL", "60") or 60))
+# CDN 边缘缓存秒数：响应头 s-maxage，命中时由 Vercel Edge 直接返回，不再进函数
+CDN_CACHE_SECONDS = max(0, int(os.getenv("NEWS_CDN_CACHE_SECONDS", "60") or 60))
+
 # 标题/摘要翻译（OpenAI 兼容 Chat Completions 接口）
 TRANSLATE_ENABLED = os.getenv("TRANSLATE_ENABLED", "0").strip().lower() not in ("0", "false", "no", "off")
 # 只翻译该日期及之后的归档数据（含当天）
