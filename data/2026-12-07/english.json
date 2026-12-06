@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T03:46:49.863124+08:00",
-  "count": 80,
+  "generated_at": "2026-12-07T03:49:46.778566+08:00",
+  "count": 81,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 49,
+      "count": 50,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47H02W:0",
+      "title": "New Zealand's Fletcher Building scales back housing unit after sale review disappoints",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47H02W:0-new-zealand-s-fletcher-building-scales-back-housing-unit-after-sale-review-disappoints/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T03:49:07+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T03:49:40.207577+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NZX:FBU"
+        ]
+      }
+    },
     {
       "id": "tradingview:cryptobriefing:e1773a0c8094b:0",
       "title": "Michael Saylor outlines Bitcoin's quantum security strategy as price slides below $42,000",
