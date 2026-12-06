@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T01:34:53.091502+08:00",
-  "count": 29,
+  "generated_at": "2026-12-07T01:37:49.960519+08:00",
+  "count": 30,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 10,
+      "count": 11,
       "error": ""
     }
   ],
@@ -128,6 +128,25 @@
           "CRYPTO:TORNUSD"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/corning-glw-reasonably-priced-310-171121431.html?.tsrc=rss",
+      "title": "Is Corning (GLW) Reasonably Priced After A 310% Run?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-reasonably-priced-310-171121431.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Corning has ridden a powerful story around advanced computing and connectivity, and the stock price has moved a long way. The real question now is whether the current market value lines up with the cash the business can generate over time. Over roughly 3 years the stock has delivered a gain of about 310%, which puts a lot of weight on whether that share price now matches the underlying cash flow profile. Corning's expanded U.S. manufacturing plans with NVIDIA and its ambition to grow sales...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T01:11:21+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T01:37:44.718855+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261206000425:0",
