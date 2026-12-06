@@ -1,6 +1,10 @@
 name: Deploy API to Vercel
 
 on:
+  push:
+    branches: [main]
+    paths-ignore:
+      - 'data/**'
   workflow_dispatch:
 
 jobs:
