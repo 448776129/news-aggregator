@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T22:31:39.189461+08:00",
-  "count": 1187,
+  "generated_at": "2026-12-06T22:34:47.951714+08:00",
+  "count": 1192,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 6,
+      "count": 3,
       "error": ""
     },
     {
@@ -117,6 +117,28 @@
           "BITSTAMP:BTCUSD",
           "OANDA:XAUUSD"
         ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F18A:0",
+      "title": "IMF reaches staff-level agreement with Ukraine",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F18A:0-imf-reaches-staff-level-agreement-with-ukraine/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T22:14:31+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T22:34:44.123070+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -1615,6 +1637,42 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:benzinga:60b5da963094b:0",
+      "title": "Earnings Volatility Watch: Broadcom Tests The AI Trade, But 5 Stocks Are Priced Fo Bigger Swings This Week",
+      "url": "https://www.tradingview.com/news/benzinga:60b5da963094b:0-earnings-volatility-watch-broadcom-tests-the-ai-trade-but-5-stocks-are-priced-fo-bigger-swings-this-week/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T21:30:06+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T22:34:44.123070+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA",
+          "CRYPTO:BTCUSD",
+          "NASDAQ:AVGO",
+          "NASDAQ:COST",
+          "NYSE:AZO",
+          "NYSE:TOL",
+          "NASDAQ:SNPS",
+          "NYSE:SUNB",
+          "NASDAQ:LULU",
+          "NASDAQ:MRVL",
+          "NASDAQ:LITE",
+          "NYSE:CIEN",
+          "NASDAQ:SAIL"
+        ]
       }
     },
     {
@@ -8359,6 +8417,25 @@
       "extra": {}
     },
     {
+      "id": "msn:3a93a3da8df4d6edf5f49198a039dca5cbd5c4a5",
+      "title": "We're Witnessing the Stock Market Do Something for Only the 4th Time Since the Great ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b157282db69468abb494b52911fdc7d&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwere-witnessing-stock-market-something-115602589.html&c=13129425601691503017&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "When investors evaluate individual companies or the broader market, they typically turn to the price-to-earnings (P/E) ratio. This go-to valuation tool, derived from trailing 12-month earnings per ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T11:56:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T22:34:44.305263+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:binance_news:8432601b7094b:0",
       "title": "Galaxy Research's Alex Thorn Rejects Tether BTC-Sale Rumors, Citing Unchanged Holdings",
       "url": "https://www.binance.com/en/square/post/395829877281374?utm_source=BinanceNewsRSS",
@@ -10441,6 +10518,25 @@
       "published_at": "2026-12-06T10:07:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T22:31:36.589195+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4925520256f23e78bc7b10d2aac906c581b02d24",
+      "title": "The Stock Market Dropped Into Correction Territory. Investors Should Do This Right Now.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b157282db69468abb494b52911fdc7d&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f06%2fstock-market-dropped-into-correction-investors-do-this-now%2f&c=9475299525335783043&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Fortunately, history is crystal clear about what happens next: The stock market has never failed to recoup its losses during previous downturns, and there is no reason to expect a different outcome ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T10:07:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T22:34:44.305263+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
@@ -24905,6 +25001,25 @@
       "published_at": "2026-12-06T00:01:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T22:31:36.589195+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:1c0f912f1042ac9e4f0c29beb9667b1635e9bdbf",
+      "title": "Keikyu (TSE:9006) Stock May Trade At A Premium On Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b157282b1c6427cbdf1a738a86575f8&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fkeikyu-tse-9006-stock-may-031629190.html&c=16407160183205187545&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Keikyu has delivered a solid longer term return, which naturally raises the question of whether the current share price still lines up with what the business is earning. With the stock recently ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:01:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T22:34:44.305263+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
