@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T01:37:49.960519+08:00",
-  "count": 30,
+  "generated_at": "2026-12-07T01:46:44.693866+08:00",
+  "count": 33,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 15,
+      "count": 18,
       "error": ""
     },
     {
@@ -38,6 +38,56 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:cryptobriefing:1cab5b7ed094b:0",
+      "title": "Glassnode reports $2.1B in Bitcoin losses for long-term holders",
+      "url": "https://cryptobriefing.com/glassnode-bitcoin-long-term-holder-losses/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T01:40:36+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T01:46:38.769389+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:cf39480bf094b:0",
+      "title": "Saylor says bitcoin's 'existing cryptography remains secure'",
+      "url": "https://seekingalpha.com/news/4679794-saylor-says-bitcoins-existing-cryptography-remains-secure?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T01:40:31+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T01:46:38.769389+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MSTR",
+          "BITSTAMP:BTCUSD",
+          "NYSE:BIP"
+        ]
+      }
+    },
     {
       "id": "tradingview:cryptobriefing:88908e7f6094b:0",
       "title": "Bitcoin ETFs shed $712 million in one session as 12-day outflow streak nears $5 billion",
@@ -194,6 +244,30 @@
           "NYSE:C",
           "NYSE:GS",
           "NYSE:BRK.A"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:beincrypto:3a8b0e7d4094b:0",
+      "title": "Quantum-Resistant Narrative Gains Ground as Bitcoin Price Nears a 3-Year Low",
+      "url": "https://beincrypto.com/quantum-resistant-crypto-next-investment-narrative/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Beincrypto",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T00:53:59+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T01:46:38.769389+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
         ]
       }
     },
