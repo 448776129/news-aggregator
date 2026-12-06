@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T04:46:49.431516+08:00",
-  "count": 105,
+  "generated_at": "2026-12-07T04:49:43.946204+08:00",
+  "count": 106,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "finnhub:8861470",
+      "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
+      "url": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
+      "content": "In his Sunday column, Jim Cramer writes about the fallout of Jensen Huang's congressional testimony and the path forward for investors.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T04:36:32+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T04:49:38.414657+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108563717-17963156722026-12-03t162626z_1281525487_rc2g0pahu9f6_rtrmadp_0_nvidia-ceo-congress.jpeg?v=1796315728&w=1920&h=1080"
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/06/is-sandisk-stock-a-buy-right-now/?.tsrc=rss",
       "title": "Is Sandisk Stock a Buy Right Now?",
