@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T07:04:48.613613+08:00",
-  "count": 223,
+  "generated_at": "2026-12-07T07:07:46.935281+08:00",
+  "count": 226,
   "sources": [
     {
       "name": "alpaca",
@@ -39,6 +39,49 @@
   ],
   "items": [
     {
+      "id": "yahoo:https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-with.html?.tsrc=rss",
+      "title": "Dow Jones Futures Fall With Nvidia In Focus. 23-Hour Trading Begins.",
+      "url": "https://finance.yahoo.com/m/2a4af5f2-5e3e-3b8f-a403-909c0670157a/dow-jones-futures-fall-with.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Futures opened with Nvidia accounting adding to stock market concerns. 23-hour trading starting Sunday night.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:04:40+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:07:40.052131+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:DJN_DN20261206000734:0",
+      "title": "Warburg Pincus Withdraws $1.5 Billion Offer for Australia's Ingenia — Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261206000734:0-warburg-pincus-withdraws-1-5-billion-offer-for-australia-s-ingenia-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:01:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:07:39.534658+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:INA"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47F07A:0",
       "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F07A:0-new-us-chip-curbs-prompt-tighter-bank-scrutiny-of-asia-ai-data-centre-financing/",
@@ -64,6 +107,28 @@
           "SGX:U11",
           "OMXHEX:NOKIA"
         ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_S0N46F080:0",
+      "title": "Venezuela projects around 80% inflation by 2027, deputy minister says",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_S0N46F080:0-venezuela-projects-around-80-inflation-by-2027-deputy-minister-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T06:59:15+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T07:07:39.534658+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
