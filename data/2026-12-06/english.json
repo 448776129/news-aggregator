@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T10:10:45.541218+08:00",
-  "count": 233,
+  "generated_at": "2026-12-06T10:13:43.833070+08:00",
+  "count": 235,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 30,
+      "count": 31,
       "error": ""
     }
   ],
@@ -277,6 +277,25 @@
           "ASTL"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
+      "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+      "url": "https://www.thestreet.com/technology/apple-google-and-microsoft-issue-a-rare-warning-on-encryption?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Eight tech giants, rivals on almost everything, just backed an urgent U.S. push to replace the encryption that guards your bank logins.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T10:03:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T10:13:35.812798+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "alpaca:138002888",
@@ -4042,6 +4061,25 @@
       "published_at": "2026-12-06T01:30:02+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T10:07:35.371726+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4c5908510355d9e7ebe6d9ee1f082397ef1a1357",
+      "title": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b14c4d0e4ec4e6cac33fbd2a74b2f3b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fhistory-shows-since-1946-8-of-13-s-p-500-bear-markets-also-had-recessions-heres-why-the-recent-stock-market-correction-might-not-be-that-bad%2far-AA2iWk42&c=14116222862519732006&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The stock market is not the economy. Even if the market crashes, there’s no guarantee of a recession in 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:30:02+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T10:13:38.185609+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
