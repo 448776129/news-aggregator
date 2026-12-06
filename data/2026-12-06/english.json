@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-06T19:49:54.547704+08:00",
-  "count": 850,
+  "generated_at": "2026-12-06T19:52:44.866053+08:00",
+  "count": 859,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 5,
       "error": ""
     },
     {
@@ -38,6 +38,49 @@
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/06/4-ai-stocks-i-d-be-buying-headed-into-2027/?.tsrc=rss",
+      "title": "4 AI Stocks I'd Be Buying Headed Into 2027",
+      "url": "https://www.fool.com/investing/2026/12/06/4-ai-stocks-i-d-be-buying-headed-into-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia, SK Hynix, SpaceX, and Alphabet look like solid buys heading into 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T19:43:02+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T19:52:37.005500+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:newsbtc:007f205fe094b:0",
+      "title": "Robert Kiyosaki Says He Sold All His Crypto Over AI Hacking Fears",
+      "url": "https://www.newsbtc.com/bitcoin-news/robert-kiyosaki-sells-crypto-ai-fears/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T19:42:28+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T19:52:37.491658+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47H01V:0",
       "title": "Authentic Brands lines up banks for New York IPO, Sky News reports",
@@ -63,6 +106,25 @@
           "AMEX:PAAI"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/06/nvidia-surged-to-usd165-when-jensen-huang-returned-is-it-a-buy-at-usd140-here-s-what-i-m-doing/?.tsrc=rss",
+      "title": "Nvidia Surged to $165 When Jensen Huang Returned. Is It a Buy at $140? Here's What I'm Doing.",
+      "url": "https://www.fool.com/investing/2026/12/06/nvidia-surged-to-usd165-when-jensen-huang-returned-is-it-a-buy-at-usd140-here-s-what-i-m-doing/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia has given back most of the gains from the surge following Huang's return.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T19:35:02+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T19:52:37.005500+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:cnbctv:4c30c251a094b:0",
@@ -255,6 +317,30 @@
         "urgency": 2,
         "symbols": [
           "QSE:AHCS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:beincrypto:016d95546094b:0",
+      "title": "OpenAI and Anthropic Confirm Secret Encryption Flaws. Bitcoin at Risk?",
+      "url": "https://beincrypto.com/openai-anthropic-encryption-flaws-bitcoin-exposed/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Beincrypto",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T18:52:44+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T19:52:37.491658+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
         ]
       }
     },
@@ -4651,6 +4737,25 @@
       "extra": {}
     },
     {
+      "id": "msn:bb50c9f28e7a9565fbe0d1eb474da2ec7cd6d7b7",
+      "title": "People who rode the stock rally to early retirement say soaring volatility has clouded plans for the future",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b154c856d10449fafbd43acfa2f510b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fpeople-who-rode-the-stock-rally-to-early-retirement-say-soaring-volatility-has-clouded-plans-for-the-future%2far-AA2iXySO&c=12841342017423215631&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Early retirees need to fund decades of life without a salary. People who have done it share how they're handling the wild ups and downs of 2026.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T10:10:01+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T19:52:39.550209+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "msn:75041afae8dc6a669a4a6331ff7e20452041ef42",
       "title": "The Stock Market Dropped Into Correction Territory. Investors Should Do This Right Now.",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1536067da24a2a99725fb61800e6dc&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f06%2fstock-market-dropped-into-correction-investors-do-this-now%2f&c=9475299525335783043&mkt=en-us",
@@ -5101,6 +5206,25 @@
       "published_at": "2026-12-06T10:07:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T19:49:51.001001+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:9a1c5679c13ac4a62879f1ad9345e7a0ca8a7100",
+      "title": "The Stock Market Dropped Into Correction Territory. Investors Should Do This Right Now.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b154c856d10449fafbd43acfa2f510b&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f06%2fstock-market-dropped-into-correction-investors-do-this-now%2f&c=9475299525335783043&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Fortunately, history is crystal clear about what happens next: The stock market has never failed to recoup its losses during previous downturns, and there is no reason to expect a different outcome ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T10:07:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T19:52:39.550209+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
@@ -8243,6 +8367,25 @@
       "published_at": "2026-12-06T08:10:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T19:49:51.001001+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:5f1fbc26fcc142ec3e949de68a24ad9e6b9173fc",
+      "title": "Vicat (ENXTPA:VCT) Stock May Trade At A Discount To Its Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b154c8653fc472db6328d04eed83078&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fvicat-enxtpa-vct-stock-may-081014196.html&c=864549834910289091&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Vicat has delivered a powerful long run for shareholders, so the live question is whether the current share price is still grounded in the earnings that support it. With the stock around €65.8 at the ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T08:10:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T19:52:39.550209+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
@@ -13374,6 +13517,25 @@
       "extra": {}
     },
     {
+      "id": "msn:008e4308f91e8c67d37f6446bdd26cd06a98f504",
+      "title": "History Shows: Since 1946, 8 of 13 S&P 500 Bear Markets Also Had Recessions. Here's Why the Recent Stock Market Correction Might Not Be That Bad.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b154c856d10449fafbd43acfa2f510b&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fhistory-shows-since-1946-8-of-13-s-p-500-bear-markets-also-had-recessions-heres-why-the-recent-stock-market-correction-might-not-be-that-bad%2far-AA2iWk42&c=14116222862519732006&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The stock market is not the economy. Even if the market crashes, there’s no guarantee of a recession in 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T01:30:02+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T19:52:39.550209+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_P8N44H0HS:0",
       "title": "Joint Statement From Anthropic And OpenAI On Recent Advances In Cryptography",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N44H0HS:0-joint-statement-from-anthropic-and-openai-on-recent-advances-in-cryptography/",
@@ -17874,6 +18036,25 @@
       "published_at": "2026-12-06T00:01:00+08:00",
       "published_date": "2026-12-06",
       "fetched_at": "2026-12-06T19:49:51.001001+08:00",
+      "crawl_date": "2026-12-06",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:f555a6f42bc6ed27538288878794509410588558",
+      "title": "Keikyu (TSE:9006) Stock May Trade At A Premium On Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b154c8653fc472db6328d04eed83078&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fkeikyu-tse-9006-stock-may-031629190.html&c=16407160183205187545&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Keikyu has delivered a solid longer term return, which naturally raises the question of whether the current share price still lines up with what the business is earning. With the stock recently ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-06T00:01:00+08:00",
+      "published_date": "2026-12-06",
+      "fetched_at": "2026-12-06T19:52:39.550209+08:00",
       "crawl_date": "2026-12-06",
       "lang": "en",
       "category": "english",
