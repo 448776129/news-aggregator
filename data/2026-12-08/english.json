@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T00:49:59.778084+08:00",
-  "count": 204,
+  "generated_at": "2026-12-08T00:53:11.713360+08:00",
+  "count": 256,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,1188 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 15,
+      "count": 17,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47I19X:0",
+      "title": "Nvidia, Microsoft, OpenAI Form Consortium Focused On Ensuring Users Can Exchange Data Between Various AI Agents - Bloomberg News",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47I19X:0-nvidia-microsoft-openai-form-consortium-focused-on-ensuring-users-can-exchange-data-between-various-ai-agents-bloomberg-news/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:52:36+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA",
+          "NASDAQ:MSFT",
+          "NASDAQ:OPENAI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207005025:0",
+      "title": "NYMEX Overview: Diesel Futures Seeing Third Day of Solid Declines — OPIS",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207005025:0-nymex-overview-diesel-futures-seeing-third-day-of-solid-declines-opis/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:52:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:HO1!",
+          "ICEEUR:ULS1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47I0OH:0",
+      "title": "Portugal targets 49% renewables share of energy consumption by 2030",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47I0OH:0-portugal-targets-49-renewables-share-of-energy-consumption-by-2030/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:51:34+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-07:newsml_RSG2454Ga:0",
+      "title": "REG - Auction Technology - GENERAL MEETING INDEFINITELY ADJOURNED",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-07:newsml_RSG2454Ga:0-reg-auction-technology-general-meeting-indefinitely-adjourned/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:51:32+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:ATG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:9f66fd9098f6e:0",
+      "title": "Oyo parent to be lowest priced mainboard IPO in a decade by issue price",
+      "url": "https://www.tradingview.com/news/moodys:9f66fd9098f6e:0-oyo-parent-to-be-lowest-priced-mainboard-ipo-in-a-decade-by-issue-price/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:51:27+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:business_wire:3fc43d2c4467b:0",
+      "title": "Lunda Construction Awarded $48.5 Million Bridge and Highway Construction Package for the I-494: Airport to Highway 169 Project 2",
+      "url": "https://www.tradingview.com/news/business_wire:3fc43d2c4467b:0-lunda-construction-awarded-48-5-million-bridge-and-highway-construction-package-for-the-i-494-airport-to-highway-169-project-2/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BusinessWire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:51:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:TPC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:abb6e5d3f7d27:0",
+      "title": "Tutor Perini Corporation (TPC) Wins Approximately $48.5M Highway Contract",
+      "url": "https://www.tradingview.com/news/tradingview:abb6e5d3f7d27:0-tutor-perini-corporation-tpc-wins-approximately-48-5m-highway-contract/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:51:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:TPC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207004980_20261207005008:0",
+      "title": "Vinci Didn't Disclose Further Financial Details",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207004980_20261207005008:0-vinci-didn-t-disclose-further-financial-details/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:50:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:DG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tmx_newsfile:619690192094b:0",
+      "title": "Market One Article Feature on Barchart: Atlas Salt Advances Great Atlantic Salt Project Amid U.S. Road Salt Shortages",
+      "url": "https://www.newsfilecorp.com/release/327516/Market-One-Article-Feature-on-Barchart-Atlas-Salt-Advances-Great-Atlantic-Salt-Project-Amid-U.S.-Road-Salt-Shortages",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:49:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:SALT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207004980_20261207004996:0",
+      "title": "Vinci: Infratech Employs More Than 300 People",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207004980_20261207004996:0-vinci-infratech-employs-more-than-300-people/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:49:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:DG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207004980_20261207005000:0",
+      "title": "Vinci: Infratech Expected to Generate Rev of Over $100M in 2026",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207004980_20261207005000:0-vinci-infratech-expected-to-generate-rev-of-over-100m-in-2026/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:49:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:DG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:79edc362c094b:0",
+      "title": "Verizon CEO sees costly road for SpaceX to compete, expects growth to accelerate",
+      "url": "https://seekingalpha.com/news/4680054-verizon-ceo-sees-costly-road-for-spacex-to-compete-expects-growth-to-accelerate?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:48:04+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:VZ",
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207004980_20261207004994:0",
+      "title": "Vinci: Atlanta-based Infratech Specializes in Electric Utility Distribution Construction, Maintenance",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207004980_20261207004994:0-vinci-atlanta-based-infratech-specializes-in-electric-utility-distribution-construction-maintenance/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:48:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:DG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47I0W0:0",
+      "title": "Why would the US government shut down?",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47I0W0:0-why-would-the-us-government-shut-down/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:47:25+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:8eb317d0e094b:0",
+      "title": "ChrysCapital exits Corona Remedies by selling 3% stake to SBI Life; SBI Mutual Fund sells 3.3% shares in TTK Prestige",
+      "url": "https://www.tradingview.com/news/moneycontrol:8eb317d0e094b:0-chryscapital-exits-corona-remedies-by-selling-3-stake-to-sbi-life-sbi-mutual-fund-sells-3-3-shares-in-ttk-prestige/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:47:17+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:CORONA",
+          "NSE:TTKPRESTIG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207004980_20261207004980:0",
+      "title": "Vinci Energies Finalized Infratech Corp Acquisition",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207004980_20261207004980:0-vinci-energies-finalized-infratech-corp-acquisition/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:47:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:DG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207004980_20261207004988:0",
+      "title": "Vinci: Infratech Corp Is Electric Utility Infrastructure Contractor in Southeastern U.S.",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207004980_20261207004988:0-vinci-infratech-corp-is-electric-utility-infrastructure-contractor-in-southeastern-u-s/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:47:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:DG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:db92b55104aec:0",
+      "title": "JP Morgan maintains Tesla at Neutral, lowers price target to $380 from $430",
+      "url": "https://www.tradingview.com/news/tradingview:db92b55104aec:0-jp-morgan-maintains-tesla-at-neutral-lowers-price-target-to-380-from-430/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:46:47+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:the_block:36f91f675094b:0",
+      "title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
+      "url": "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:46:42+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:1f219909a094b:0",
+      "title": "Meta Launches Muse AI Agent In EU, Bringing Task Automation To WhatsApp And Connected Apps",
+      "url": "https://stocktwits.com/news-articles/markets/equity/meta-launches-muse-ai-agent-in-eu-bringing-task-automation-to-whats-app-and-connected-apps/cN5Wnw0R9MA",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:46:36+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:META"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coindar:d9b00fb8f094b:0",
+      "title": "Synapse to Release Quickbuy in December",
+      "url": "https://www.tradingview.com/news/coindar:d9b00fb8f094b:0-synapse-to-release-quickbuy-in-december/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Coindar",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:45:51+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:SYNUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:739fce1ea094b:0",
+      "title": "Universal's The Odyssey earns 9 Golden Globe nominations; Netflix leads in streaming",
+      "url": "https://seekingalpha.com/news/4680030-universals-the-odyssey-earns-9-golden-globe-nominations-netflix-leads-in-streaming?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:45:28+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CMCSA",
+          "NASDAQ:NFLX",
+          "NASDAQ:AMZN",
+          "NYSE:LION",
+          "NYSE:DIS",
+          "NYSE:SKYD",
+          "NASDAQ:AAPL",
+          "NYSE:UVV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47I0N5:0",
+      "title": "Airbus deliveries increase 22% to 88 in November",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47I0N5:0-airbus-deliveries-increase-22-to-88-in-november/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:45:22+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:AIR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-07:newsml_RSG2449Ga:0",
+      "title": "REG - HendersonFarE IncLtd - Issue of Equity",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-07:newsml_RSG2449Ga:0-reg-hendersonfare-incltd-issue-of-equity/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:45:21+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:HFEL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:dfb146aadc5e4:0",
+      "title": "ASM International N.V. (ASM) Has Repurchased 11.5% of Its €300M Buyback Program",
+      "url": "https://www.tradingview.com/news/tradingview:dfb146aadc5e4:0-asm-international-n-v-asm-has-repurchased-11-5-of-its-300m-buyback-program/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:45:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ASM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:d55a0b3f7094b:0",
+      "title": "ASM share buyback update November 30 – December 4, 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416701/0/en/asm-share-buyback-update-november-30-december-4-2026.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:45:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ASM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207004950_20261207004950:0",
+      "title": "Eurofins: Weekly Report On Share Repurchases From 30th November To 04th December 2026 >ERF.FR",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207004950_20261207004950:0-eurofins-weekly-report-on-share-repurchases-from-30th-november-to-04th-december-2026-erf-fr/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:45:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ERF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:29dfd0a36094b:0",
+      "title": "Euronext announces volumes for November 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416702/0/en/euronext-announces-volumes-for-november-2026.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:45:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ENX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:34b7ab0a71313:0",
+      "title": "Melexis (MELE) Holds 1,277,928 Treasury Shares After Buy-Backs",
+      "url": "https://www.tradingview.com/news/tradingview:34b7ab0a71313:0-melexis-mele-holds-1-277-928-treasury-shares-after-buy-backs/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:45:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:MELE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:d01403cc2094b:0",
+      "title": "Melexis: update on the share buy-back program",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416700/0/en/melexis-update-on-the-share-buy-back-program.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:45:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:MELE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:392d8f05629b0:0",
+      "title": "UAB “Kvartalas” Bondholders to Consider Extending Maturity to April 2027",
+      "url": "https://www.tradingview.com/news/tradingview:392d8f05629b0:0-uab-kvartalas-bondholders-to-consider-extending-maturity-to-april-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:45:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:1e23381b60a61:0",
+      "title": "VINCI (DG) Finalizes Acquisition of U.S. Contractor Infratech",
+      "url": "https://www.tradingview.com/news/tradingview:1e23381b60a61:0-vinci-dg-finalizes-acquisition-of-u-s-contractor-infratech/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:45:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:DG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:82070ff5b094b:0",
+      "title": "VINCI Energies acquires American company Infratech",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416703/0/en/vinci-energies-acquires-american-company-infratech.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:45:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:DG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:e44382411094b:0",
+      "title": "“MICROSOFT TEAMS” ACCESS LINK TO THE REMOTE MEETING OF BONDHOLDERS OF UAB “KVARTALAS” (ISIN CODE LT0000411167) ON 8 DECEMBER 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416698/0/en/microsoft-teams-access-link-to-the-remote-meeting-of-bondholders-of-uab-kvartalas-isin-code-lt0000411167-on-8-december-2026.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:45:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-07:newsml_RSG2446Ga:0",
+      "title": "REG - ACG Metals Ltd. - TR-1: Notification of major holdings",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-07:newsml_RSG2446Ga:0-reg-acg-metals-ltd-tr-1-notification-of-major-holdings/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:44:38+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:ACG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-07:newsml_RSG2414Ga:0",
+      "title": "REG - Caledonia Investmnts - Director/PDMR Shareholding",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-07:newsml_RSG2414Ga:0-reg-caledonia-investmnts-director-pdmr-shareholding/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:44:26+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:CLDN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47I0VB:0",
+      "title": "23/5 trading could make Fed policy hit faster",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47I0VB:0-23-5-trading-could-make-fed-policy-hit-faster/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:42:35+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA",
+          "AMEX:SPY",
+          "SP:SPX",
+          "SP:SVX",
+          "NASDAQ:IXIC",
+          "STOXX:SXXP",
+          "CBOE:VIX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207004942:0",
+      "title": "Bitcoin Option Traders Bet on Dip Below $40K — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207004942:0-bitcoin-option-traders-bet-on-dip-below-40k-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:42:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tmx_newsfile:4fbb65e95094b:0",
+      "title": "Leading Independent Proxy Advisory Firm ISS Recommends Phunware Stockholders Vote FOR Goldenwise Nominee Mona (Xuan) Zhang on the GOLD Universal Proxy Card",
+      "url": "https://www.newsfilecorp.com/release/327518/Leading-Independent-Proxy-Advisory-Firm-ISS-Recommends-Phunware-Stockholders-Vote-FOR-Goldenwise-Nominee-Mona-Xuan-Zhang-on-the-GOLD-Universal-Proxy-Card",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:42:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PHUN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:807713ebf7c3b:0",
+      "title": "JP Morgan maintains Westlake at Neutral, lowers price target to $61 from $65",
+      "url": "https://www.tradingview.com/news/tradingview:807713ebf7c3b:0-jp-morgan-maintains-westlake-at-neutral-lowers-price-target-to-61-from-65/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:41:43+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:WLK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47903U:0",
+      "title": "Bond investors brace for Fed hike, but some wonder if it's warranted",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47903U:0-bond-investors-brace-for-fed-hike-but-some-wonder-if-it-s-warranted/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:41:35+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:df8a6ea2159b9:0",
+      "title": "Mizuho maintains Zscaler at Outperform, raises price target to $310 from $265",
+      "url": "https://www.tradingview.com/news/tradingview:df8a6ea2159b9:0-mizuho-maintains-zscaler-at-outperform-raises-price-target-to-310-from-265/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:41:31+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ZS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:738227f9fa821:0",
+      "title": "LG Electronics India enters vehicle Solutions Business",
+      "url": "https://www.tradingview.com/news/moodys:738227f9fa821:0-lg-electronics-india-enters-vehicle-solutions-business/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:41:30+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:066570"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:1628422bed102:0",
+      "title": "SC sets aside HC order allowing Dayanidhi Maran to summon BSNL, CBI officials as witnesses in telephone exchange case",
+      "url": "https://www.tradingview.com/news/moodys:1628422bed102:0-sc-sets-aside-hc-order-allowing-dayanidhi-maran-to-summon-bsnl-cbi-officials-as-witnesses-in-telephone-exchange-case/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:41:29+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47I1NW:0",
+      "title": "W.Africa Crude-Market calm ahead of tender",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47I1NW:0-w-africa-crude-market-calm-ahead-of-tender/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:41:24+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tmx_newsfile:27c9ea4f3094b:0",
+      "title": "Krait Critical Minerals Commences U.S. OTC Trading Under Symbol KRITF",
+      "url": "https://www.newsfilecorp.com/release/327515/Krait-Critical-Minerals-Commences-U.S.-OTC-Trading-Under-Symbol-KRITF",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:41:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:KRIT",
+          "OTC:KRITF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:83a0579c1d5c7:0",
+      "title": "Krait Critical Minerals Corp. (KRIT) Begins U.S. OTC Trading Under KRITF",
+      "url": "https://www.tradingview.com/news/tradingview:83a0579c1d5c7:0-krait-critical-minerals-corp-krit-begins-u-s-otc-trading-under-kritf/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:41:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:KRIT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:763202fab094b:0",
+      "title": "L3Harris Wins Up To $500M US Army Counter-Drone Contract — Here’s What Investors Need To Know",
+      "url": "https://stocktwits.com/news-articles/markets/equity/l3-harris-wins-up-to-500-m-us-army-counter-drone-contract-here-s-what-investors-need-to-know/cN5WnqMR9Mq",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:41:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LHX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-07:newsml_RSG2445Ga:0",
+      "title": "REG - Jigsaw Funding PLC - Jigsaw ESG activities during 2025/26",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-07:newsml_RSG2445Ga:0-reg-jigsaw-funding-plc-jigsaw-esg-activities-during-2025-26/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:40:51+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-07:newsml_RSG2347Ga:0",
       "title": "REG - Metlen Energy&Metals - Director/PDMR Shareholding",
@@ -87,6 +1264,30 @@
       }
     },
     {
+      "id": "tradingview:tradingview:8d6dd1e126bfb:0",
+      "title": "Church & Dwight Director Sold Shares Worth Over $1.3M",
+      "url": "https://www.tradingview.com/news/tradingview:8d6dd1e126bfb:0-church-dwight-director-sold-shares-worth-over-1-3m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:40:01+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.414885+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CHD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-07:newsml_RSG2442Ga:0",
       "title": "REG - Bluebird Mining Vnt. - Results of Annual General Meeting",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-07:newsml_RSG2442Ga:0-reg-bluebird-mining-vnt-results-of-annual-general-meeting/",
@@ -109,6 +1310,25 @@
           "LSE:BMV"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/07/why-anthropic-stock-was-down-today/?.tsrc=rss",
+      "title": "Why Anthropic Stock Was Falling Today",
+      "url": "https://www.fool.com/investing/2026/12/07/why-anthropic-stock-was-down-today/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Anthropic pulled back after calls for another AI pause.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:39:16+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.179826+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:115c6f82f3982:0",
@@ -502,6 +1722,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/07/billionaire-david-tepper-has-nearly-50-of-his-portfolio-in-4-ai-stocks-but-he-s-only-been-adding-to-2/?.tsrc=rss",
+      "title": "Billionaire David Tepper Has Nearly 50% of His Portfolio in 4 AI Stocks, but He’s Only Been Adding to 2",
+      "url": "https://www.fool.com/investing/2026/12/07/billionaire-david-tepper-has-nearly-50-of-his-portfolio-in-4-ai-stocks-but-he-s-only-been-adding-to-2/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Tepper was adding to his holdings in Micron and Space Exploration Technologies in Q3.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:35:02+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:53:07.179826+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261207004910:0",
