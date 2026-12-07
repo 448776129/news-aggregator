@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T03:52:51.473323+08:00",
-  "count": 776,
+  "generated_at": "2026-12-08T03:55:57.187639+08:00",
+  "count": 780,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 9,
       "error": ""
     },
     {
@@ -38,6 +38,107 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47I11H:0",
+      "title": "Arkansas to suspend law licenses of dozens caught up in bar exam scoring scandal",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47I11H:0-arkansas-to-suspend-law-licenses-of-dozens-caught-up-in-bar-exam-scoring-scandal/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:53:15+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:55:52.576962+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:4d07929016f12:0",
+      "title": "Crude Oil Slumps As Excess Supply Concerns Continue To Overshadow Supply Disruption Worries",
+      "url": "https://www.tradingview.com/news/dpa_afx:4d07929016f12:0-crude-oil-slumps-as-excess-supply-concerns-continue-to-overshadow-supply-disruption-worries/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:52:08+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:55:52.576962+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47I0UB:0",
+      "title": "London cocoa hits fresh six-week high; robusta coffee, sugar slide",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47I0UB:0-london-cocoa-hits-fresh-six-week-high-robusta-coffee-sugar-slide/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:51:32+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:55:52.576962+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEEUR:C2!",
+          "ICEUS:CC1!",
+          "ICEUS:SB1!",
+          "ICEUS:SF1!",
+          "ICEEUR:RC2!",
+          "ICEUS:KC1!",
+          "ICEEUR:RC1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207006217:0",
+      "title": "Mullen Group's 2027 Guidance Disappointed Given The High Bar — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207006217:0-mullen-group-s-2027-guidance-disappointed-given-the-high-bar-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:51:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:55:52.576962+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:MTL"
+        ]
+      }
+    },
     {
       "id": "tradingview:tradingview:a5ac8c336cf56:0",
       "title": "Eutelsat (ETL) Deploys 32 Satellites in First Renewal Mission",
