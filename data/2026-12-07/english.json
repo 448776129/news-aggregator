@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T22:43:48.746984+08:00",
-  "count": 4685,
+  "generated_at": "2026-12-07T22:46:51.984861+08:00",
+  "count": 4694,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 9,
+      "count": 6,
       "error": ""
     },
     {
@@ -38,6 +38,78 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-07:newsml_RSG2349Ga:0",
+      "title": "REG - Secure Trust BankPLC - Director/PDMR Shareholding",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-07:newsml_RSG2349Ga:0-reg-secure-trust-bankplc-director-pdmr-shareholding/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T22:45:30+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T22:46:46.407455+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:STB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:f41d8922791af:0",
+      "title": "Dodge Now Offers Industry's Most Affordable Full-size SUV, Return of GT V-6 Rolls Back Pricing Close to 2021 Levels",
+      "url": "https://www.tradingview.com/news/prnewswire:f41d8922791af:0-dodge-now-offers-industry-s-most-affordable-full-size-suv-return-of-gt-v-6-rolls-back-pricing-close-to-2021-levels/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T22:45:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T22:46:46.407455+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MIL:STLAM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-07:newsml_RSG2348Ga:0",
+      "title": "REG - Nomura Holdings, Inc Intertek Group Plc - Form 8.3 - Intertek Group plc",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-07:newsml_RSG2348Ga:0-reg-nomura-holdings-inc-intertek-group-plc-form-8-3-intertek-group-plc/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T22:43:55+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T22:46:46.407455+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:ITRK"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47I0RJ:0",
       "title": "GPLC Announces Appointment Of Faisal Albedah As Group Chief Executive Officer Of GPLC",
@@ -71159,6 +71231,25 @@
       "extra": {}
     },
     {
+      "id": "msn:faf7d9de585d83861447da351449b08fd832835c",
+      "title": "Stock market today: Nasdaq, S&P 500 futures slide, Dow wavers as chip stocks fall, bitcoin ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c6d692fe4680a7aa650141550093&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2flive%2fstock-market-today-monday-december-7-dow-sp-500-nasdaq-bitcoin-135138286.html&c=10232872973500055275&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Stock futures slipped as the major stock exchanges moved to 23-hour stock trading and investors geared up for a busy week, featuring chip earnings, a Fed decision, and more Nvidia (NVDA) intrigue.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T13:51:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T22:46:48.252963+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "msn:a2afda7d48a4a7cff7144e5762c7ecda7a3fc9b8",
       "title": "Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia ...",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16bcffba8d4acebd2feabb824d80ab&url=https%3a%2f%2fwww.investors.com%2fmarket-trend%2fstock-market-today%2fdow-jones-sp500-nasdaq-tesla-spacex-end-merger-talks-nvidia%2f&c=16111574759720609728&mkt=en-us",
@@ -71988,6 +72079,25 @@
       "published_at": "2026-12-07T13:36:44+08:00",
       "published_date": "2026-12-07",
       "fetched_at": "2026-12-07T22:10:52.847728+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:ce70ffe4e1c027f02069e1adb8e1f24f51e782cc",
+      "title": "Stock market today: Nasdaq, S&P 500 futures slide as Nvidia leads chip stock sell-off ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c6d692fe4680a7aa650141550093&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fstock-market-today-nasdaq-s-p-500-futures-slide-as-nvidia-leads-chip-stock-sell-off-tesla-plunges%2far-AA2j2l0c&c=7161012152994695290&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The U.S. stock market is under pressure Monday morning as shares of tech giants Nvidia and Tesla tumble ahead of the opening bell. Futures tied to the benchmark S&P 500 and the tech-heavy Nasdaq were ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T13:36:44+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T22:46:48.252963+08:00",
       "crawl_date": "2026-12-07",
       "lang": "en",
       "category": "english",
@@ -76669,6 +76779,25 @@
       "extra": {}
     },
     {
+      "id": "msn:58574a7c754f7bbfcdede27524794a25928471e6",
+      "title": "Stock Market Today: Tesla Shares Slide After SpaceX Merger Talks End",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c6d692fe4680a7aa650141550093&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-07-2026&c=9309517699216312172&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T12:05:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T22:46:48.252963+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:moneycontrol:bdc850cc9094b:0",
       "title": "Wockhardt to launch superbug-fighting antibiotic Zaynich in India this week",
       "url": "https://www.tradingview.com/news/moneycontrol:bdc850cc9094b:0-wockhardt-to-launch-superbug-fighting-antibiotic-zaynich-in-india-this-week/",
@@ -79039,6 +79168,25 @@
       "published_at": "2026-12-07T11:43:00+08:00",
       "published_date": "2026-12-07",
       "fetched_at": "2026-12-07T22:43:46.351483+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:ccfe5f9d17da953b717a82304aa0c2b4f4990403",
+      "title": "The stock market is moving to 23-hour trading. What does it mean for investors?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c6d692fe4680a7aa650141550093&url=https%3a%2f%2fwww.consumeraffairs.com%2fnews%2fthe-stock-market-is-moving-to-23-hour-trading-what-does-it-mean-for-investors-120726.html&c=11080468744415893108&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Beginning Sunday, Dec. 6, at 9 p.m. Eastern time, Nasdaq and several other U.S. stock exchanges began offering trading 23 hours a day, five days a week.The ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T11:43:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T22:46:48.252963+08:00",
       "crawl_date": "2026-12-07",
       "lang": "en",
       "category": "english",
@@ -90486,6 +90634,25 @@
       "extra": {}
     },
     {
+      "id": "msn:4bfa0f95d6f9a966906d162dc36532c756421052",
+      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set to fall as tech stocks dip on AI concerns ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c6d692fe4680a7aa650141550093&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision&c=14785526210232773502&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow all the latest U.S. market action for Monday here as traders prepare for the Federal Reserve's next interest-rate decision.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T08:57:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T22:46:48.252963+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html?.tsrc=rss",
       "title": "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html?.tsrc=rss",
@@ -98354,6 +98521,25 @@
       "published_at": "2026-12-07T06:24:00+08:00",
       "published_date": "2026-12-07",
       "fetched_at": "2026-12-07T22:43:46.351483+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d7eb454e67099da6b7396f2cbe25b11ebf4064dc",
+      "title": "What is a Stock Market Correction?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16c6d692fe4680a7aa650141550093&url=https%3a%2f%2fwww.benzinga.com%2flearn%2fequities%2fwhat-is-a-stock-market-correction&c=17750459470679679595&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "A stock market correction is a decline of at least 10% in a stock index, or in an individual stock, from its most recent peak.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T06:24:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T22:46:48.252963+08:00",
       "crawl_date": "2026-12-07",
       "lang": "en",
       "category": "english",
