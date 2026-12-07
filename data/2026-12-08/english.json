@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T01:01:57.399889+08:00",
-  "count": 280,
+  "generated_at": "2026-12-08T01:05:03.233430+08:00",
+  "count": 283,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,49 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 19,
+      "count": 20,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/article/blue-origin-raises-10b-at-valuation-north-of-140b-in-first-outside-funding-round-170146341.html?.tsrc=rss",
+      "title": "Blue Origin raises $10B at valuation north of $140B in first outside funding round",
+      "url": "https://finance.yahoo.com/technology/article/blue-origin-raises-10b-at-valuation-north-of-140b-in-first-outside-funding-round-170146341.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Blue Origin raised $10 billion and is now valued at more than $140 billion following its first outside funding round.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:01:46+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:04:55.417037+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/linux-foundation-announces-intent-launch-170000814.html?.tsrc=rss",
+      "title": "Linux Foundation Announces Intent to Launch Velox Foundation",
+      "url": "https://finance.yahoo.com/technology/ai/articles/linux-foundation-announces-intent-launch-170000814.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The Linux Foundation, the nonprofit organization enabling mass innovation through open source, today announced its intent to launch the Velox Foundation. Velox, contributed to the Linux Foundation by Meta, provides reusable, composable, and high-performance data processing components for building data systems, creating a shared execution layer that reduces the duplication of work in evolving such systems.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:00:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:04:55.417037+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tradingview:8dadc4b0594bc:0",
       "title": "Morgan Stanley maintains CDW at Overweight, raises price target to $205 from $193",
@@ -280,6 +318,25 @@
           "GPW:CMP"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/adf17fee-fe54-386a-b88f-55554fb82bd2/the-fed-is-about-to-make-a.html?.tsrc=rss",
+      "title": "The Fed Is About To Make A 'Big Mistake.' Trump Isn't The Only Critic.",
+      "url": "https://finance.yahoo.com/m/adf17fee-fe54-386a-b88f-55554fb82bd2/the-fed-is-about-to-make-a.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The Fed has a \"hall of mirrors\" and rearview mirror problem.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:53:38+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:04:55.417037+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261207005039:0",
