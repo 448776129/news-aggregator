@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T00:22:53.205734+08:00",
-  "count": 116,
+  "generated_at": "2026-12-08T00:26:02.561365+08:00",
+  "count": 125,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,131 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 7,
+      "count": 8,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:modular_finance:84d1c41c3c74e:0",
+      "title": "ContextVision AB: Transactions made under the buy-back programme",
+      "url": "https://www.tradingview.com/news/modular_finance:84d1c41c3c74e:0-contextvision-ab-transactions-made-under-the-buy-back-programme/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:25:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:57.700020+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OSL:CONTX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:3f05ff17ccb08:0",
+      "title": "Tech Sector Weakness Continues To Weigh On Wall Street",
+      "url": "https://www.tradingview.com/news/dpa_afx:3f05ff17ccb08:0-tech-sector-weakness-continues-to-weigh-on-wall-street/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:23:59+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:57.700020+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:IXIC",
+          "SP:SPX",
+          "TVC:DJI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47I0OT:0",
+      "title": "French competition watchdog: to examine planned takeover of Triballat by Lactalis",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47I0OT:0-french-competition-watchdog-to-examine-planned-takeover-of-triballat-by-lactalis/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:23:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:57.700020+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207004830:0",
+      "title": "Quantum Computing Gets Order to Provide Technology for U.S. Army Defense Program",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207004830:0-quantum-computing-gets-order-to-provide-technology-for-u-s-army-defense-program/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:23:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:57.700020+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:QUBT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5077114:0",
+      "title": "CMCSA: Mid-2027 separation and customer-focused cable transformation anchor the growth agenda",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5077114:0-cmcsa-mid-2027-separation-and-customer-focused-cable-transformation-anchor-the-growth-agenda/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:22:15+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:57.700020+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CMCSA"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-07:newsml_RSG2425Ga:0",
       "title": "REG - IG Group Hldgs plc - Holding(s) in Company",
@@ -59,6 +179,30 @@
         "urgency": 2,
         "symbols": [
           "LSE:IGG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207004824:0",
+      "title": "Bitcoin Rebound Extends as 'Opportunistic Buying' Drives Prices — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207004824:0-bitcoin-rebound-extends-as-opportunistic-buying-drives-prices-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:22:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:57.700020+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
         ]
       }
     },
@@ -155,6 +299,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/video/ex-intel-ceo-learned-after-resignation-that-leaders-need-time-to-reflect-162029522.html?.tsrc=rss",
+      "title": "Ex-Intel CEO learned after resignation that leaders need 'time to reflect'",
+      "url": "https://finance.yahoo.com/video/ex-intel-ceo-learned-after-resignation-that-leaders-need-time-to-reflect-162029522.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Brian Krzanich, the former CEO of Intel (INTC), joins Yahoo Finance Executive Editor Brian Sozzi to discuss how he grew as a leader after resigning from the top post over a relationship with a subordinate and the situation with Nvidia (NVDA) CEO Jensen Huang.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:20:29+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:57.270395+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:652d52697d6bb:0",
@@ -273,6 +436,54 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:VERA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:c930f595f094b:0",
+      "title": "Espey Announces Regular Quarterly Dividend of $0.25 Per Share; Honors Service of Director Paul Corr and Welcomes Jennifer Pickering to Board",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416653/0/en/espey-announces-regular-quarterly-dividend-of-0-25-per-share-honors-service-of-director-paul-corr-and-welcomes-jennifer-pickering-to-board.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:20:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:57.700020+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:ESP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:ab85968591ff9:0",
+      "title": "Espey Mfg. & Electronics Corp. (ESP) Declares $0.25 Quarterly Dividend",
+      "url": "https://www.tradingview.com/news/tradingview:ab85968591ff9:0-espey-mfg-electronics-corp-esp-declares-0-25-quarterly-dividend/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:20:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:57.700020+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:ESP"
         ]
       }
     },

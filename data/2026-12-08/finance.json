@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T00:22:53.209096+08:00",
-  "count": 33,
+  "generated_at": "2026-12-08T00:26:02.565088+08:00",
+  "count": 53,
   "sources": [
     {
       "name": "cls",
@@ -15,17 +15,414 @@
     {
       "name": "jin10",
       "status": "ok",
-      "count": 26,
+      "count": 48,
       "error": ""
     },
     {
       "name": "sina",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcisaz6993588.shtml",
+      "title": "汇丰策略师看好美股年末行情 称近期跌势并非全面疲软",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcisaz6993588.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "汇丰的Max Kettner表示，美股有望在年底迎来反弹，因为近期的抛售“主要由个股自身因素驱动”，并不意味着股市整体疲软。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:24:52+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:57.976164+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
+    {
+      "id": "jin10:20261208002052077800",
+      "title": "The Russell 2000 fell 1.3%.",
+      "url": "https://www.jin10.com/#/flash/20261208002052077800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "The Russell 2000 fell 1.3%.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:20:52+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208002050392800",
+      "title": "罗素2000指数下跌1.3%。",
+      "url": "https://www.jin10.com/#/flash/20261208002050392800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "罗素2000指数下跌1.3%。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:20:50+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208002006145800",
+      "title": "French Minister for European Affairs Boone: The euro can play a bigger role in a",
+      "url": "https://www.jin10.com/#/flash/20261208002006145800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "French Minister for European Affairs Boone: The euro can play a bigger role in a fragmented world.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:20:06+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208002004385800",
+      "title": "法国欧盟事务部长布恩：在一个碎片化的世界中，欧元可以发挥更大的作用。",
+      "url": "https://www.jin10.com/#/flash/20261208002004385800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "法国欧盟事务部长布恩：在一个碎片化的世界中，欧元可以发挥更大的作用。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:20:04+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208002002753800",
+      "title": "French Minister for European Affairs Boone: ECB action cannot substitute for fis",
+      "url": "https://www.jin10.com/#/flash/20261208002002753800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "French Minister for European Affairs Boone: ECB action cannot substitute for fiscal consolidation.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:20:02+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208001959885800",
+      "title": "法国欧盟事务部长布恩：欧洲央行的行动无法替代财政整顿。",
+      "url": "https://www.jin10.com/#/flash/20261208001959885800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "法国欧盟事务部长布恩：欧洲央行的行动无法替代财政整顿。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:19:59+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208001944738800",
+      "title": "French Minister for European Affairs Boone: The ECB must stand ready to adjust a",
+      "url": "https://www.jin10.com/#/flash/20261208001944738800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "French Minister for European Affairs Boone: The ECB must stand ready to adjust all its instruments at any time.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:19:44+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208001942412800",
+      "title": "法国欧盟事务部长布恩：欧洲央行必须随时准备调整所有工具。",
+      "url": "https://www.jin10.com/#/flash/20261208001942412800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "法国欧盟事务部长布恩：欧洲央行必须随时准备调整所有工具。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:19:42+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208001852226800",
+      "title": "French Minister for European Affairs Boone: The ECB must closely monitor financi",
+      "url": "https://www.jin10.com/#/flash/20261208001852226800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "French Minister for European Affairs Boone: The ECB must closely monitor financial stability risks.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:18:52+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208001850491800",
+      "title": "法国欧盟事务部长布恩：欧洲央行必须密切关注金融稳定风险。",
+      "url": "https://www.jin10.com/#/flash/20261208001850491800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "法国欧盟事务部长布恩：欧洲央行必须密切关注金融稳定风险。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:18:50+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208001847819800",
+      "title": "French Minister for European Affairs Boone: There is a risk of a sudden repricin",
+      "url": "https://www.jin10.com/#/flash/20261208001847819800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "French Minister for European Affairs Boone: There is a risk of a sudden repricing.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:18:47+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208001845118800",
+      "title": "法国欧盟事务部长布恩：存在价格突然重估的风险。",
+      "url": "https://www.jin10.com/#/flash/20261208001845118800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "法国欧盟事务部长布恩：存在价格突然重估的风险。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:18:45+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208001832344800",
+      "title": "Markets have remained orderly so far, France's European affairs minister Boone s",
+      "url": "https://www.jin10.com/#/flash/20261208001832344800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "Markets have remained orderly so far, France's European affairs minister Boone said.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:18:32+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208001829869800",
+      "title": "法国欧盟事务部长布恩：到目前为止，市场一直保持有序。",
+      "url": "https://www.jin10.com/#/flash/20261208001829869800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "法国欧盟事务部长布恩：到目前为止，市场一直保持有序。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:18:29+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208001822694800",
+      "title": "French Minister for European Affairs Boone said central banks must act swiftly w",
+      "url": "https://www.jin10.com/#/flash/20261208001822694800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "French Minister for European Affairs Boone said central banks must act swiftly when expectations deviate.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:18:22+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208001820172800",
+      "title": "法国欧盟事务部长布恩：当预期出现偏离时，央行必须迅速采取行动。",
+      "url": "https://www.jin10.com/#/flash/20261208001820172800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "法国欧盟事务部长布恩：当预期出现偏离时，央行必须迅速采取行动。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:18:20+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208001700711800",
+      "title": "U.S. Consumers’ Inf Expectations Ease, Personal Job-Loss Fears Rise",
+      "url": "https://www.jin10.com/#/flash/20261208001700711800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "The New York Fed’s November consumer expectations survey showed one-year inf expectations fell 0.4 percentage point to 3.5%, while three-year expectations edged down to 3.2% and five-year expectations held at 3%. Consumers were less likely to expect unemployment to rise but more worried about losing their own jobs, with the perceived probability of job loss over the next year reaching its highest since March 2025. Expectations of quitting fell for a second straight month, while the perceived chance of finding a job within three months of losing one rose to 46.6%, its third consecutive monthly increase. Household financial expectations improved, and the perceived probability of missing a minimum debt payment in the next three months fell to 12.4%, below its 12-month average. More households said credit was harder to obtain than a year earlier, and the share expecting U.S. stocks to rise over the next year fell to its lowest since May.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:17:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208001656885800",
+      "title": "【美国消费者通胀预期降温 个人失业风险预期上升】金十数据12月8日讯，纽约联储周一公布的月度消费者预期调查显示，美国消费者11月未来一年通胀预期下降0.4个百分",
+      "url": "https://www.jin10.com/#/flash/20261208001656885800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "【美国消费者通胀预期降温 个人失业风险预期上升】金十数据12月8日讯，纽约联储周一公布的月度消费者预期调查显示，美国消费者11月未来一年通胀预期下降0.4个百分点至3.5%，未来三年通胀预期小幅降至3.2%，五年期通胀预期维持在3%。就业方面，消费者对未来一年失业率上升的预期有所下降，但对自身失业的担忧加剧，未来一年失去工作的主观概率升至2025年3月以来最高水平，主动离职的预期则连续第二个月下降。此外，消费者预计失业后三个月内找到新工作的概率升至46.6%，连续第三个月上升。家庭财务状况预期有所改善，消费者预计未来一年财务状况将改善或保持稳定，未来三个月无法偿还最低债务还款额的概率降至12.4%，低于过去12个月平均水平。不过，认为信贷获取难度较一年前有所增加的家庭比例上升，预计未来一年美国股市走高的消费者比例也降至5月以来最低水平。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:16:56+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkcisaz6990339.shtml",
       "title": "渣打网银服务中断逾24小时 疑似网络攻击引发高管对防火墙安全的担忧",
@@ -44,6 +441,27 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261208001353638800",
+      "title": "Putin says more than 1.5 million questions have been submitted to the Direct Lin",
+      "url": "https://www.jin10.com/#/flash/20261208001353638800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "Putin says more than 1.5 million questions have been submitted to the Direct Line, with the main public concerns now clear.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:13:53+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:25:56.740919+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
     },
     {
       "id": "jin10:20261208001350892800",
