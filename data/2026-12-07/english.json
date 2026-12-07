@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T15:55:52.604834+08:00",
-  "count": 1495,
+  "generated_at": "2026-12-07T15:58:55.161905+08:00",
+  "count": 1503,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,96 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:dpa_afx:751341b7186e8:0",
+      "title": "German Factory Orders Decline Unexpectedly",
+      "url": "https://www.tradingview.com/news/dpa_afx:751341b7186e8:0-german-factory-orders-decline-unexpectedly/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T15:57:08+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T15:58:50.541505+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:a84d2179306b6:0",
+      "title": "Jyske Realkredit Publishes Preliminary Bond Prepayment Data",
+      "url": "https://www.tradingview.com/news/tradingview:a84d2179306b6:0-jyske-realkredit-publishes-preliminary-bond-prepayment-data/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T15:56:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T15:58:50.541505+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:ba6d8246c094b:0",
+      "title": "Preliminary data on early redemptions (prepayments)",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416047/0/en/preliminary-data-on-early-redemptions-prepayments.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T15:56:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T15:58:50.541505+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47I0NP:0",
+      "title": "PFC accepts bids on 5-year, 15-year bonds, bankers say",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47I0NP:0-pfc-accepts-bids-on-5-year-15-year-bonds-bankers-say/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T15:55:34+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T15:58:50.541505+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:PFC"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-07:newsml_RSG1581Ga:0",
       "title": "REG - Hellenic Telecomms - Purchase of own shares",
@@ -59,6 +149,30 @@
         "urgency": 2,
         "symbols": [
           "ATHEX:HTO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207000754:0",
+      "title": "Dollar Trades Flat as Investors Await Fed Rate Meeting This Week — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207000754:0-dollar-trades-flat-as-investors-await-fed-rate-meeting-this-week-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T15:55:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T15:58:50.541505+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:DXY"
         ]
       }
     },
@@ -300,6 +414,28 @@
         "symbols": [
           "TSE:5105"
         ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207000739:0",
+      "title": "U.S. Dollar Stable Near Multimonth High in Fragile Risk Sentiment — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207000739:0-u-s-dollar-stable-near-multimonth-high-in-fragile-risk-sentiment-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T15:51:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T15:58:50.541505+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -26009,6 +26145,25 @@
       }
     },
     {
+      "id": "msn:ff5b0e69d5888d5f73131bb3923bdc8559ee4886",
+      "title": "Can Anthropic Reach a $2 Trillion Market Cap?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16673addb641cb8b7fc0a8d8ad397d&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f07%2fcan-anthropic-reach-a-usd2-trillion-market-cap%2f&c=12818998657438169991&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Anthropic's top-line growth rates suggest it can reach a $2 trillion market cap. Its revenue surged by 1,206% year-over-year in the first nine months of 2026. The total number came to $33.2 billion ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:41:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T15:58:52.319575+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261206000805_20261206000805:0",
       "title": "Sandfire Resources Target Price Cut 3.3% to A$20.30/Share by Macquarie>SFR.AU",
       "url": "https://www.tradingview.com/news/DJN_DN20261206000805_20261206000805:0-sandfire-resources-target-price-cut-3-3-to-a-20-30-share-by-macquarie-sfr-au/",
@@ -31937,6 +32092,25 @@
       "published_at": "2026-12-07T03:57:00+08:00",
       "published_date": "2026-12-07",
       "fetched_at": "2026-12-07T15:49:49.899661+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:df4fb3f1390c2708811b8b36a947843194dabe69",
+      "title": "Stock Market Live: सेंसेक्स 84000 के पार, निफ्टी ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b16673addb641cb8b7fc0a8d8ad397d&url=https%3a%2f%2fwww.livehindustan.com%2fbusiness%2fshare-market%2fstock-market-live-updates-7-december-2026-sensex-and-nifty-surged-in-early-trades-check-201796615516916.html&c=10675209184373908714&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Stock Market Live Updates 7 December 2026: घरेलू शेयर बाजारों में आज फिर सोमवार को तेजी देखने को मिल रही है। सेंसेक्स और निफ्टी बढ़त के साथ आज कारोबार कर रहे हैं। शुक्रवार को भी मार्केट में उछाल देखने ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T03:57:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T15:58:52.319575+08:00",
       "crawl_date": "2026-12-07",
       "lang": "en",
       "category": "english",
