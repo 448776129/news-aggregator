@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T00:53:11.713360+08:00",
-  "count": 256,
+  "generated_at": "2026-12-08T00:55:49.763534+08:00",
+  "count": 260,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,83 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 17,
+      "count": 18,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47I14B:0",
+      "title": "Vinci Energies Completes Acquisition Of US Company Infratech",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47I14B:0-vinci-energies-completes-acquisition-of-us-company-infratech/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:54:57+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:55:44.173976+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:DG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47I14C:0",
+      "title": "Comp Invites Offers To Sell Up To 291,667 Shares At 120.00 Zlotys Each",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47I14C:0-comp-invites-offers-to-sell-up-to-291-667-shares-at-120-00-zlotys-each/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:54:05+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:55:44.173976+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "GPW:CMP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207005039:0",
+      "title": "Centrus Energy Accelerates Uranium Enrichment Capacity Timeline, Raises 2026 Revenue View",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207005039:0-centrus-energy-accelerates-uranium-enrichment-capacity-timeline-raises-2026-revenue-view/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:53:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:55:44.173976+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LEU"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47I19X:0",
       "title": "Nvidia, Microsoft, OpenAI Form Consortium Focused On Ensuring Users Can Exchange Data Between Various AI Agents - Bloomberg News",
@@ -228,6 +300,25 @@
           "EURONEXT:DG"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/good-idea-no-consensus-price-165000673.html?.tsrc=rss",
+      "title": "‘Good idea, no consensus on price’: Why Elon Musk’s plan to merge Tesla with SpaceX just fell apart, hitting both stocks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/good-idea-no-consensus-price-165000673.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The deal would have joined Tesla’s robots, energy and factories with SpaceX’s rockets, Starlink and xAI.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:50:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:55:44.023346+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tmx_newsfile:619690192094b:0",
