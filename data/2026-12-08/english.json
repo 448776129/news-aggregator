@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T04:43:52.282823+08:00",
-  "count": 883,
+  "generated_at": "2026-12-08T04:46:58.260394+08:00",
+  "count": 886,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,86 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47I13V:0",
+      "title": "Brazil's real firms, stocks ease as investors weigh fiscal plans",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47I13V:0-brazil-s-real-firms-stocks-ease-as-investors-weigh-fiscal-plans/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T04:45:15+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:46:53.733017+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BMFBOVESPA:IBOV",
+          "FX_IDC:USDBRL",
+          "FX_IDC:USDCLP",
+          "FX_IDC:USDPEN",
+          "FX_IDC:USDMXN",
+          "BMV:ME",
+          "BVC:ICAP",
+          "FX_IDC:USDCOP",
+          "FX_IDC:USDARS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47I14O:0",
+      "title": "Banca Ifis Says Illimity Bank Merger Will Enable Annual Synergies Of €75 Million From 2027 Including €50 Million Cost, €25 Million Revenue",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47I14O:0-banca-ifis-says-illimity-bank-merger-will-enable-annual-synergies-of-75-million-from-2027-including-50-million-cost-25-million-revenue/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T04:44:03+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:46:53.733017+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MIL:IF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207006502:0",
+      "title": "New York Late Money Rates from The Wall Street Journal",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207006502:0-new-york-late-money-rates-from-the-wall-street-journal/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T04:44:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:46:53.733017+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ECONOMICS:USINTR"
+        ]
+      }
+    },
     {
       "id": "tradingview:stocktwits:fe51bb180094b:0",
       "title": "AI Data Center Builders Tap Junk Bond Market For Nearly $7B",
