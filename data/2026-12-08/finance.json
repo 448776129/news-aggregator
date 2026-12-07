@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T07:19:53.451451+08:00",
-  "count": 403,
+  "generated_at": "2026-12-08T07:22:54.977773+08:00",
+  "count": 408,
   "sources": [
     {
       "name": "cls",
@@ -21,11 +21,49 @@
     {
       "name": "sina",
       "status": "ok",
-      "count": 46,
+      "count": 48,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhya3042716.shtml",
+      "title": "亚马逊预计将在英国建设数据中心",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhya3042716.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "据报道，亚马逊预计将在英格兰东北部蒂赛德（Teesside）的一处旧钢厂旧址上建设一座数据中心，此前该公司在与谷歌和OpenAI的竞标中脱颖而出，成为最有力的竞争者。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T07:20:09+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T07:22:49.075497+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhxv3174535.shtml",
+      "title": "德银：SpaceX与特斯拉未来仍有可能重新考虑合并",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhxv3174535.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "尽管马斯克旗下SpaceX与特斯拉的合并谈判已终止，但德意志银行认为，如果两家公司的相对股价发生变化，双方仍有可能重新考虑合并。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T07:19:57+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T07:22:49.075497+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhxv3174098.shtml",
       "title": "消息称美国国务院支付工具“SHIFTS”遭黑客攻击后被迫关闭",
@@ -44,6 +82,48 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261208071811392800",
+      "title": "【OpenAI披露加拿大校园枪击案新细节：涉案人员曾使用Grok规避安全限制】金十数据12月8日讯，OpenAI在周日提交的法庭文件中表示，加拿大校园枪击案涉案",
+      "url": "https://www.jin10.com/#/flash/20261208071811392800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "【OpenAI披露加拿大校园枪击案新细节：涉案人员曾使用Grok规避安全限制】金十数据12月8日讯，OpenAI在周日提交的法庭文件中表示，加拿大校园枪击案涉案人员杰西·范·鲁特塞拉尔在袭击发生前，除使用ChatGPT外，还使用了包括Grok在内的其他人工智能聊天机器人。OpenAI表示，聊天记录显示，她曾要求ChatGPT整理其全部个人记忆，以便转交给其他AI模型。枪击案发生前数月，她使用ChatGPT的频率已明显下降。至少在一次对话中，她透露自己正在使用马斯克旗下SpaceXAI公司的Grok，以“避开OpenAI的安全功能”。这是OpenAI首次公开披露相关聊天记录。遇难者家属此前起诉OpenAI，指控其早已发现涉案人员可能策划袭击，却未向执法部门报警。OpenAI则辩称，公司没有义务为第三方潜在的犯罪行为承担警告责任，并要求法院驳回诉讼。该案造成5名学生和1名教师死亡，相关诉讼仍在进行中。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T07:18:11+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T07:22:47.968511+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261208071723956800",
+      "title": "【金十数据整理：俄乌冲突最新24小时局势跟踪（12月8日）】 冲突情况： 1. 俄罗斯称击中乌克兰一艘载有武器的船只和一家军用船只修理厂。 2. 乌克兰能源部：",
+      "url": "https://www.jin10.com/#/flash/20261208071723956800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "【金十数据整理：俄乌冲突最新24小时局势跟踪（12月8日）】 冲突情况： 1. 俄罗斯称击中乌克兰一艘载有武器的船只和一家军用船只修理厂。 2. 乌克兰能源部：自9月以来，俄罗斯对乌克兰能源基础设施发动了1500多次袭击。 和平谈判： 1. 克里姆林宫：年底前未商定任何乌克兰问题谈判。 2. 泽连斯基愿赴迈阿密与普京会面：接受任何形式的谈判。 1. 俄总统新闻秘书说俄美乌三方会谈进程已陷入停滞。 2. 据泰晤士报：美国官员证实，尽管乌克兰方面进行了最后的游说争取参与，但没有任何计划让乌克兰代表出席G20峰会。 其他情况： 1. 泽连斯基预警：普京仇恨英国，将试图摧毁其金融体系。 2. 泽连斯基称英国将再向乌提供“风暴阴影”巡航导弹。 3. 特朗普：若民主党导致政府停摆 届时美国将无法继续提供包括对乌克兰的援助。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T07:17:23+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T07:22:47.968511+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
     },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-08/doc-inkckhyt6790979.shtml",
@@ -82,6 +162,27 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261208071025313800",
+      "title": "Australia’s S&P/ASX 200 opened up 12.60 points, or 0.14%, at 9,154.70 on Tuesday",
+      "url": "https://www.jin10.com/#/flash/20261208071025313800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "Australia’s S&P/ASX 200 opened up 12.60 points, or 0.14%, at 9,154.70 on Tuesday, Dec. 8.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T07:10:25+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T07:22:47.968511+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
     },
     {
       "id": "jin10:20261208071022987800",
