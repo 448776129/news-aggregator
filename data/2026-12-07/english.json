@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T08:34:48.065616+08:00",
-  "count": 355,
+  "generated_at": "2026-12-07T08:37:55.527609+08:00",
+  "count": 357,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 8,
+      "count": 9,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261206000895:0",
+      "title": "Dollar's Further Gains Face a Higher Bar — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261206000895:0-dollar-s-further-gains-face-a-higher-bar-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T08:37:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T08:37:50.327832+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:DXY"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261206000894_20261206000894:0",
       "title": "NC Corp. Target Price Cut to KRW215,000 From KRW230,000 by Daiwa Capital >036570.SE",
@@ -2654,6 +2678,30 @@
         "symbols": [
           "ASX:PWR"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8860464",
+      "title": "Israeli military kills chief of Hamas' armed wing in Gaza strike - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQ2g1LVZBTkxrY1ItYlVhXzhDSEZmMVpoRnZXVFpGekk1WWNXekhhandGWG9YbVR3UVpEek5ESE9uNldjUHFfNVZHV3JYa2FGQXVZcF9OWTJQWi0yMjZUZjRZYTJWNVdmWmRWRkozczBSMkJIRDFjSlI1ckVpWE1GU0p3WWNtRmx0YkZoZHVjX01VMWoyOEs5TzlqMGdwYi03VkpiNUZxTV8wbnplaTExTDB6eDFuaDA0?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Israeli military kills chief of Hamas' armed wing in Gaza strike Reuters",
+      "content": "Israeli military kills chief of Hamas' armed wing in Gaza strike Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T07:17:07+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T08:37:50.638374+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
