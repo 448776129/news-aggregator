@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T04:55:57.577884+08:00",
-  "count": 895,
+  "generated_at": "2026-12-08T04:58:52.430411+08:00",
+  "count": 897,
   "sources": [
     {
       "name": "alpaca",
@@ -83,6 +83,55 @@
           "CBOT:ZS1!",
           "CBOT:ZC1!",
           "CBOT:ZW1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207006549:0",
+      "title": "ICE Closing Review: Canola Falls Back",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207006549:0-ice-closing-review-canola-falls-back/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T04:55:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:58:46.818592+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEUS:RS1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:455f1f33e094b:0",
+      "title": "TD Cowen says crypto slump unlikely to pressure Congress on Clarity Act",
+      "url": "https://cryptobriefing.com/td-cowen-crypto-slump-clarity-act/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T04:52:01+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:58:46.818592+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BINANCE:BTCUSDC",
+          "COINBASE:BTCGBP"
         ]
       }
     },
