@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T00:46:55.935911+08:00",
-  "count": 202,
+  "generated_at": "2026-12-08T00:49:59.778084+08:00",
+  "count": 204,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -1624,6 +1624,25 @@
       }
     },
     {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/07/dow-jones-today-what-investors-should-watch-in-noontime-trading/?.tsrc=rss",
+      "title": "Dow Jones Today: What Investors Should Watch in Noontime Trading",
+      "url": "https://247wallst.com/investing/2026/12/07/dow-jones-today-what-investors-should-watch-in-noontime-trading/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "An AI selloff is rattling Wall Street, yet the Dow is bending far less than the Nasdaq. A surprise jobs miss, a looming Fed decision, and one overlooked portfolio blind spot could change how safe your blue chips really are.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:26:29+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:49:53.103245+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47I0IW:0",
       "title": "Verizon to acquire fiber-optic ‌broadband operator Fidium in $6.5 billion deal",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47I0IW:0-verizon-to-acquire-fiber-optic-broadband-operator-fidium-in-6-5-billion-deal/",
@@ -3222,6 +3241,30 @@
         "symbols": [
           "TSE:7203"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8865492",
+      "title": "We're booking big profits in our other cybersecurity stock",
+      "url": "https://www.cnbc.com/investingclub/2026/12/07/were-booking-big-profits-in-our-other-cybersecurity-stock.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The stocks are simply too hot, and our discipline dictates we take some profits when shares run up this quickly.",
+      "content": "The stocks are simply too hot, and our discipline dictates we take some profits when shares run up this quickly.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:07:53+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:49:53.519023+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108316342-1780518921738-gettyimages-2242485293-KURTZ_ECNY.jpeg?v=1780519019&w=1920&h=1080"
       }
     },
     {
