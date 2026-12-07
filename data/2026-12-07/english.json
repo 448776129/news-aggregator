@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T10:16:45.363987+08:00",
-  "count": 572,
+  "generated_at": "2026-12-07T10:19:58.210915+08:00",
+  "count": 574,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,38 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47I01Y:0",
+      "title": "South Korean won outperforms Asian currencies",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47I01Y:0-south-korean-won-outperforms-asian-currencies/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T10:18:21+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T10:19:54.456819+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX_IDC:USDKRW",
+          "FX_IDC:USDMYR",
+          "FX_IDC:USDPHP",
+          "FTMO_OANDA:USDSGD",
+          "OANDA:USDTHB",
+          "IDX:COMPOSITE",
+          "MYX:BURSA",
+          "PSE:PSEI",
+          "TVC:STI"
+        ]
+      }
+    },
     {
       "id": "tradingview:smallcaps:2b75862a0094b:0",
       "title": "Algorae Pharmaceuticals Launches GapWatch to Help Forecast Medicine Shortages",
@@ -115,6 +147,30 @@
           "NYMEX:PL1!",
           "NYMEX:PA1!",
           "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:1fd6e3469094b:0",
+      "title": "Binance moves $15B in Bitcoin to new SegWit addresses",
+      "url": "https://cryptobriefing.com/binance-moves-15b-bitcoin-segwit-addresses/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T10:15:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T10:19:54.456819+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BNBUSD"
         ]
       }
     },
