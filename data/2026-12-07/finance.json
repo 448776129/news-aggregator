@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T11:28:43.053709+08:00",
-  "count": 566,
+  "generated_at": "2026-12-07T11:31:43.556759+08:00",
+  "count": 570,
   "sources": [
     {
       "name": "cls",
@@ -26,6 +26,69 @@
     }
   ],
   "items": [
+    {
+      "id": "jin10:20261207112917237800",
+      "title": "【软通动力与靶猎智药达成战略合作】金十数据12月7日讯，软通动力消息，12月5日，软通动力与靶猎智药（江西）科技有限公司（简称“靶猎智药”）在2026江西省医药",
+      "url": "https://www.jin10.com/#/flash/20261207112917237800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "【软通动力与靶猎智药达成战略合作】金十数据12月7日讯，软通动力消息，12月5日，软通动力与靶猎智药（江西）科技有限公司（简称“靶猎智药”）在2026江西省医药产业创新发展大会上签署战略合作框架协议，双方将围绕AI智能体、算力一体机与场景落地开展深度协同。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T11:29:17+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T11:31:37.090719+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261207112827305800",
+      "title": "Musk says net worth is mainly tied to stakes in Tesla and SpaceX",
+      "url": "https://www.jin10.com/#/flash/20261207112827305800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "Elon Musk said his net worth consists mainly of equity in companies he founded, not cash. He said he has not sold large amounts of his stakes in Tesla and SpaceX, and that his wealth rises as the companies create value through products and services including cars and Starlink.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T11:28:27+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T11:31:37.090719+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261207112824746800",
+      "title": "【马斯克：我的净资产主要来自特斯拉和SpaceX股权】金十数据12月7日讯，马斯克在最近的采访中表示，他的净资产由他所创立公司的股份构成，而非现金。他说：“我并",
+      "url": "https://www.jin10.com/#/flash/20261207112824746800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "【马斯克：我的净资产主要来自特斯拉和SpaceX股权】金十数据12月7日讯，马斯克在最近的采访中表示，他的净资产由他所创立公司的股份构成，而非现金。他说：“我并非真的坐拥万亿现金。我的财富源于我在SpaceX和特斯拉所持有的股份比例。这些公司创造了大量产品，提供了许多非常有用的服务，包括汽车和星链互联网，服务了众多用户，因此这两家公司的价值很高。我创办了这些公司，且并未出售过大量股份。随着这些公司创造出更多有价值的成果，我的财富也会随着SpaceX和特斯拉所创造的价值而增长。”",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T11:28:24+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T11:31:37.090719+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
     {
       "id": "sina:https://finance.sina.com.cn/money/future/fmnews/2026-12-07/doc-inkchqrp7076029.shtml",
       "title": "华泰期货焦煤焦炭年度报告：供需缺口缓慢修复，双焦价格中枢回调",
@@ -63,6 +126,27 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261207112224818800",
+      "title": "谷歌Gemini Neon24小时零干预从零训出53.8亿参数模型",
+      "url": "https://www.jin10.com/#/flash/20261207112224818800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "AI智能体已能独立跑通从零预训练大模型的全流程。据针对马普所PreTrainBench测试的公开梳理，谷歌模型Neon通过Antigravity CLI在禁用任何现有权重的条件下，使用16张H100显卡、耗时24小时，在零人工干预下从零训出一款大语言模型并拿下榜首。此次24小时任务总开销1761美元，其中Neon自身的API消耗为130美元。流程显示，Neon自主完成公网语料拉取与65536词表分词器训练，在前6小时运行25组小实验测试参数后，手写出一套24层混合专家（MoE）架构代码并命名为ApexLM。该模型总参数量53.8亿、单次激活11.9亿，共完成370亿Token训练及两阶段权重融合，随后由模型自动撰写包含成败方案复盘的实验论文。在另一轮测试中，Neon以人类团队Delphi基线五分之一的算力，跑分反超人类配方7.8分。目前ApexLM权重、手写架构代码及24小时终端日志已在Hugging Face公开。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T11:22:24+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T11:31:37.090719+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
     },
     {
       "id": "jin10:20261207112122164800",
