@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T01:40:47.567783+08:00",
-  "count": 400,
+  "generated_at": "2026-12-08T01:43:52.606181+08:00",
+  "count": 435,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,589 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 25,
+      "count": 27,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47I0Q0:0",
+      "title": "Pilot who dropped leaflets on Havana apparently in Florida Everglades after crash landing",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47I0Q0:0-pilot-who-dropped-leaflets-on-havana-apparently-in-florida-everglades-after-crash-landing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:43:21+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47I1H4:0",
+      "title": "Wall Street extends the day, faces test of overnight liquidity",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47I1H4:0-wall-street-extends-the-day-faces-test-of-overnight-liquidity/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:42:50+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:IXIC",
+          "NYSE:ICE",
+          "NASDAQ:NDAQ",
+          "CBOE:CBOE",
+          "SP:SPX",
+          "TVC:DJI",
+          "NASDAQ:IXIC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47I1XJ:0",
+      "title": "Estée Lauder Reports ELC Beauty Enters Aircraft Time Sharing Agreement With William P. Lauder On Nov 16",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47I1XJ:0-est-e-lauder-reports-elc-beauty-enters-aircraft-time-sharing-agreement-with-william-p-lauder-on-nov-16/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:42:44+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:EL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-07:newsml_RSG2605Ga:0",
+      "title": "REG - Workspace Grp PLC Bank of America Corp - Holding(s) in Company",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-07:newsml_RSG2605Ga:0-reg-workspace-grp-plc-bank-of-america-corp-holding-s-in-company/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:41:34+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:WKP",
+          "NYSE:BAC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207005502:0",
+      "title": "Price Change Expectations Decline for Gasoline, NY Fed — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207005502:0-price-change-expectations-decline-for-gasoline-ny-fed-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:41:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!",
+          "TVC:USOIL",
+          "MCX:CRUDEOIL1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-07:newsml_RSG2604Ga:0",
+      "title": "REG - Warren Street Cap CAB Payments Hldgs - Form 8.3 - CAB Payments Holdings plc",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-07:newsml_RSG2604Ga:0-reg-warren-street-cap-cab-payments-hldgs-form-8-3-cab-payments-holdings-plc/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:40:21+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:CABA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47I1XI:0",
+      "title": "Epic Pass & Telluride Ski Resort Extend Long-Term Partnership",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47I1XI:0-epic-pass-telluride-ski-resort-extend-long-term-partnership/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:40:06+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MTN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:1ed7bf82661e9:0",
+      "title": "BlackRock Smaller Companies Trust (BRSCL) Buys 75,000 Shares for Treasury",
+      "url": "https://www.tradingview.com/news/tradingview:1ed7bf82661e9:0-blackrock-smaller-companies-trust-brscl-buys-75-000-shares-for-treasury/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:40:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207005484:0",
+      "title": "MDA Space's BCT Deal, CHORUS Launch Add 2027 Catalysts — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207005484:0-mda-space-s-bct-deal-chorus-launch-add-2027-catalysts-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:40:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:MDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47I0OU:0",
+      "title": "Pal Airlines & The Air Line Pilots Association Reach Tentative Collective Agreement",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47I0OU:0-pal-airlines-the-air-line-pilots-association-reach-tentative-collective-agreement/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:39:04+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:0bdbce5a6094b:0",
+      "title": "Rambus receives upgrade on stronger server forecast: Susquehanna",
+      "url": "https://seekingalpha.com/news/4680070-rambus-receives-upgrade-on-stronger-server-forecast-susquehanna?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:38:47+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:RMBS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUABLDPLS:0",
+      "title": "Lunda Construction Awarded $48.5 Mln Bridge, Highway Construction Package For The I-494 Airport To Highway 169 Project 2",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUABLDPLS:0-lunda-construction-awarded-48-5-mln-bridge-highway-construction-package-for-the-i-494-airport-to-highway-169-project-2/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:38:32+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:TPC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:4169c0ec2ecb9:0",
+      "title": "Morgan Stanley maintains Lineage at Overweight, lowers price target to $38 from $47",
+      "url": "https://www.tradingview.com/news/tradingview:4169c0ec2ecb9:0-morgan-stanley-maintains-lineage-at-overweight-lowers-price-target-to-38-from-47/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:38:24+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:LINE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUC8DRM4L:0",
+      "title": "Helios Investment Partners Says Final Offer For Cab Payments Will Not Be Increased",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC8DRM4L:0-helios-investment-partners-says-final-offer-for-cab-payments-will-not-be-increased/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:37:51+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:CABA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47I0WR:0",
+      "title": "SpaceX shrewdly aborts Tesla mission",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47I0WR:0-spacex-shrewdly-aborts-tesla-mission/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:36:54+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SPCX",
+          "NASDAQ:TSLA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:5e8f5b6c7c728:0",
+      "title": "Morgan Stanley maintains Janus Living at Overweight, raises price target to $38 from $33",
+      "url": "https://www.tradingview.com/news/tradingview:5e8f5b6c7c728:0-morgan-stanley-maintains-janus-living-at-overweight-raises-price-target-to-38-from-33/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:36:19+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:JAN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:9dae8d3ae47ae:0",
+      "title": "Charles L. Frischer Discloses Investment in Runway Growth Finance with 5.06% Stake",
+      "url": "https://www.tradingview.com/news/tradingview:9dae8d3ae47ae:0-charles-l-frischer-discloses-investment-in-runway-growth-finance-with-5-06-stake/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:36:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:RWAY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47I1XG:0",
+      "title": "Foresight Technology VCT Appoints Carol Thompson As Chair Effective Jan 1, 2027",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47I1XG:0-foresight-technology-vct-appoints-carol-thompson-as-chair-effective-jan-1-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:35:52+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:FWT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47I0QZ:0",
+      "title": "Gasoline refining margins firm",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47I0QZ:0-gasoline-refining-margins-firm/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:35:49+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEEUR:BRN1!",
+          "TOCOM:THU1!",
+          "NYMEX:RB1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:71c251aa21c47:0",
+      "title": "Morgan Stanley maintains Extra Space Storage at Equal-Weight, raises price target to $184 from $155",
+      "url": "https://www.tradingview.com/news/tradingview:71c251aa21c47:0-morgan-stanley-maintains-extra-space-storage-at-equal-weight-raises-price-target-to-184-from-155/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:35:06+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:EXR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tmx_newsfile:ade6f244c094b:0",
+      "title": "SEC Charges Co-Founders, Former CFO, and Tennessee-Based Whiskey Company Uncle Nearest for Fraudulently Inflating Millions of Dollars of Revenue to Attract Private Investors",
+      "url": "https://www.newsfilecorp.com/release/327525/SEC-Charges-CoFounders-Former-CFO-and-TennesseeBased-Whiskey-Company-Uncle-Nearest-for-Fraudulently-Inflating-Millions-of-Dollars-of-Revenue-to-Attract-Private-Investors",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:35:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:6fb4453a55c9f:0",
+      "title": "Uncle Nearest Faces SEC Fraud Charges Over $136M Raised",
+      "url": "https://www.tradingview.com/news/tradingview:6fb4453a55c9f:0-uncle-nearest-faces-sec-fraud-charges-over-136m-raised/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:35:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_SN20261207007198:0",
+      "title": "How Apple's stock earned the title of 'super' staple within your portfolio, according to an analyst",
+      "url": "https://www.tradingview.com/news/DJN_SN20261207007198:0-how-apple-s-stock-earned-the-title-of-super-staple-within-your-portfolio-according-to-an-analyst/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketWatch",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:34:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AAPL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:d4910ea4f5208:0",
+      "title": "Morgan Stanley maintains American Healthcare REIT at Overweight, raises price target to $66 from $55",
+      "url": "https://www.tradingview.com/news/tradingview:d4910ea4f5208:0-morgan-stanley-maintains-american-healthcare-reit-at-overweight-raises-price-target-to-66-from-55/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:33:38+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:AHR"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/citi-just-sent-brutal-warning-173311726.html?.tsrc=rss",
       "title": "Citi Just Sent a Brutal Warning to Nvidia Stock Investors",
@@ -56,6 +634,102 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:tradingview:0b4c92cc967d0:0",
+      "title": "Applied Digital Plans $1.49 Billion Notes Offering for 150 MW Louisiana Data Center",
+      "url": "https://www.tradingview.com/news/tradingview:0b4c92cc967d0:0-applied-digital-plans-1-49-billion-notes-offering-for-150-mw-louisiana-data-center/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:33:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:APLD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c14acdecf8676:0",
+      "title": "Morgan Stanley maintains Kimco Realty at Equal-Weight, raises price target to $31 from $25",
+      "url": "https://www.tradingview.com/news/tradingview:c14acdecf8676:0-morgan-stanley-maintains-kimco-realty-at-equal-weight-raises-price-target-to-31-from-25/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:32:43+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:KIM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-07:newsml_RSG2522Ga:0",
+      "title": "REG - Tatton Asset Mgt PLC - Director/PDMR Shareholding",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-07:newsml_RSG2522Ga:0-reg-tatton-asset-mgt-plc-director-pdmr-shareholding/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:32:40+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:TAM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5078516:0",
+      "title": "SMCI: Integrated AI infrastructure targets durable demand; self-funding remains a long-term goal",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5078516:0-smci-integrated-ai-infrastructure-targets-durable-demand-self-funding-remains-a-long-term-goal/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:32:32+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SMCI"
+        ]
+      }
     },
     {
       "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/coreweave-addresses-wall-streets-biggest-173152826.html?.tsrc=rss",
@@ -94,6 +768,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:tradingview:12e1622231015:0",
+      "title": "Morgan Stanley maintains Simon Property Group at Equal-Weight, raises price target to $257 from $207",
+      "url": "https://www.tradingview.com/news/tradingview:12e1622231015:0-morgan-stanley-maintains-simon-property-group-at-equal-weight-raises-price-target-to-257-from-207/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:31:30+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SPG"
+        ]
+      }
     },
     {
       "id": "tradingview:business_wire:d10ac7847a571:0",
@@ -187,6 +885,54 @@
       "extra": {}
     },
     {
+      "id": "tradingview:tradingview:2041dd671fd05:0",
+      "title": "Umicore (UMI) DWS Holding Fell to 2.87% After Crossing 3% Threshold",
+      "url": "https://www.tradingview.com/news/tradingview:2041dd671fd05:0-umicore-umi-dws-holding-fell-to-2-87-after-crossing-3-threshold/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:30:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:UMI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:8449e2992094b:0",
+      "title": "Umicore - Transparency notifications by DWS Investment GmbH",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416758/0/en/umicore-transparency-notifications-by-dws-investment-gmbh.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:30:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:UMI"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47I0ZM:0",
       "title": "Nvidia, OpenAI, Microsoft to form consortium to make AI agents interoperable, Bloomberg News reports",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47I0ZM:0-nvidia-openai-microsoft-to-form-consortium-to-make-ai-agents-interoperable-bloomberg-news-reports/",
@@ -233,6 +979,79 @@
         "urgency": 2,
         "symbols": [
           "NYSE:KO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:3a3b3139c110b:0",
+      "title": "Grizzly Discoveries Inc. (GZD) to Receive $2.0M and 1.75M Phoenix Shares for Claims",
+      "url": "https://www.tradingview.com/news/tradingview:3a3b3139c110b:0-grizzly-discoveries-inc-gzd-to-receive-2-0m-and-1-75m-phoenix-shares-for-claims/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:29:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:GZD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tmx_newsfile:33573d51d094b:0",
+      "title": "Grizzly Discoveries Signs Definitive Agreement to Sell Non-Core Greenwood Claims to Phoenix Metals for $2.0 Million Cash and 1,750,000 Common Shares of Phoenix Metals",
+      "url": "https://www.newsfilecorp.com/release/327431/Grizzly-Discoveries-Signs-Definitive-Agreement-to-Sell-NonCore-Greenwood-Claims-to-Phoenix-Metals-for-2.0-Million-Cash-and-1750000-Common-Shares-of-Phoenix-Metals",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:29:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:GZD",
+          "TSX:PCA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:3fa7e8157094b:0",
+      "title": "NRG Energy slips after revealing customer data theft",
+      "url": "https://seekingalpha.com/news/4680071-nrg-energy-slips-after-revealing-customer-data-theft?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:28:51+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.526484+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NRG"
         ]
       }
     },
@@ -2060,6 +2879,25 @@
           "NYSE:PII"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/4e640881-f3be-3d4d-9dc0-d63d3b5db786/why-morgan-stanley-prefers-a.html?.tsrc=rss",
+      "title": "Why Morgan Stanley Prefers a Little-Known AI Supplier Over ‘Wildcard’ Apple Stock",
+      "url": "https://finance.yahoo.com/m/4e640881-f3be-3d4d-9dc0-d63d3b5db786/why-morgan-stanley-prefers-a.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "TD Synnex stock has 55% upside, according to Morgan Stanley. Apple is next year’s “wild-card.”",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T01:03:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T01:43:48.765461+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:15513506c21ecce309fdc68a0cbfe31a85f78a16",
