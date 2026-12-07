@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T19:08:04.385635+08:00",
-  "count": 2594,
+  "generated_at": "2026-12-07T19:10:55.219834+08:00",
+  "count": 2599,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 6,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,71 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:dpa_afx:1ba61a1807483:0",
+      "title": "Norway Industrial Output Falls 0.8%",
+      "url": "https://www.tradingview.com/news/dpa_afx:1ba61a1807483:0-norway-industrial-output-falls-0-8/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T19:10:07+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:10:48.262028+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207001936:0",
+      "title": "Glencore Raises Marketing Guidance After Traders Capitalize on Volatility",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207001936:0-glencore-raises-marketing-guidance-after-traders-capitalize-on-volatility/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T19:10:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:10:48.262028+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:GLEN"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/federal-nvidia-pressure-wall-street-110756298.html?.tsrc=rss",
+      "title": "Federal Reserve, Nvidia Pressure Wall Street Pre-Bell; Asia Off, Europe Flat",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/federal-nvidia-pressure-wall-street-110756298.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Wall Street futures pointed moderately lower pre-bell Monday after chip giant Nvidia (NVDA) delayed",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T19:07:56+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:10:48.301476+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47I0MQ:0",
       "title": "Goldman tips UK domestic stocks over FTSE 100",
@@ -1849,6 +1914,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/tensor-robocar-reaches-start-production-110000053.html?.tsrc=rss",
+      "title": "Tensor Robocar Reaches Start of Production (SOP) at VinFast Factory",
+      "url": "https://finance.yahoo.com/technology/ai/articles/tensor-robocar-reaches-start-production-110000053.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Tensor, the Silicon Valley physical AI company, reached Start of Production (SOP) on November 28 for the Tensor Robocar, its first physical AI product and the first Level 4 autonomous vehicle designed from the ground up for both personal ownership and robotaxi fleet operations. The first series-production quality Robocars drove off the line at VinFast's Automotive Manufacturing Plant located in Hai Phong, Vietnam. Tensor and VinFast executives joined the SOP ceremony, celebrating the start of se",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T19:00:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:10:48.301476+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:urn:live_audio:quartr.com:742946:0",
@@ -46978,6 +47062,25 @@
       "published_at": "2026-12-07T08:57:00+08:00",
       "published_date": "2026-12-07",
       "fetched_at": "2026-12-07T19:08:00.219516+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:ac620e3a097bf2490669b862aee5fd638634ffb3",
+      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set to fall as tech stocks dip on AI concerns ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1694383ea1451c90a0f62d7b1a2697&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision&c=14785526210232773502&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow all the latest U.S. market action for Monday here as traders prepare for the Federal Reserve's next interest-rate decision.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T08:57:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:10:50.013209+08:00",
       "crawl_date": "2026-12-07",
       "lang": "en",
       "category": "english",
