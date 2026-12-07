@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T04:52:53.914782+08:00",
-  "count": 889,
+  "generated_at": "2026-12-08T04:55:57.577884+08:00",
+  "count": 895,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,131 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 39,
+      "count": 40,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47I0SB:0",
+      "title": "EEOC finalizes rule limiting federal workers' options in discrimination cases",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47I0SB:0-eeoc-finalizes-rule-limiting-federal-workers-options-in-discrimination-cases/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T04:55:18+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:55:51.098899+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47I15P:0",
+      "title": "Corn, soybeans ease on generally good South American crop weather",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47I15P:0-corn-soybeans-ease-on-generally-good-south-american-crop-weather/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T04:55:03+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:55:51.098899+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZS1!",
+          "CBOT:ZC1!",
+          "CBOT:ZW1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:2ceea569333e5:0",
+      "title": "Bluerock Private Real Estate Fund Director Purchased Shares Worth Over $1.9M",
+      "url": "https://www.tradingview.com/news/tradingview:2ceea569333e5:0-bluerock-private-real-estate-fund-director-purchased-shares-worth-over-1-9m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T04:50:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:55:51.098899+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BPRE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:2487d0ac1ed90:0",
+      "title": "Veea Inc. (VEEA) Agrees to $1.08B NovaGen Combination; Sellers Could Own Up to 95%",
+      "url": "https://www.tradingview.com/news/tradingview:2487d0ac1ed90:0-veea-inc-veea-agrees-to-1-08b-novagen-combination-sellers-could-own-up-to-95/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T04:50:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:55:51.098899+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:VEEA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:f6355dba4094b:0",
+      "title": "Veea and NovaGen Longevity Sign Definitive Share Exchange Agreement",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416824/0/en/veea-and-novagen-longevity-sign-definitive-share-exchange-agreement.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T04:50:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:55:51.098899+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:VEEA"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/sector-tech-stocks-fall-afternoon-204745635.html?.tsrc=rss",
       "title": "Sector Update: Tech Stocks Fall Late Afternoon",
@@ -2689,6 +2809,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/invest-warren-buffett-5-timeless-194300164.html?.tsrc=rss",
+      "title": "How to Invest Like Warren Buffett: 5 Timeless Lessons",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/invest-warren-buffett-5-timeless-194300164.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The Oracle of Omaha's investing wisdom offers valuable lessons for every investor.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:43:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:55:51.000008+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:50407c502094b:0",
