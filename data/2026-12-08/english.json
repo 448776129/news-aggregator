@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T03:10:58.405669+08:00",
-  "count": 678,
+  "generated_at": "2026-12-08T03:34:38.526719+08:00",
+  "count": 742,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 6,
+      "count": 0,
       "error": ""
     },
     {
@@ -33,11 +33,1390 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 34,
+      "count": 38,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47I1N1:0",
+      "title": "Pennsylvania reports 1,820 measles cases as outbreak spreads",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47I1N1:0-pennsylvania-reports-1-820-measles-cases-as-outbreak-spreads/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:33:12+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:61b5e052d6bda:0",
+      "title": "UBS maintains Harley-Davidson at Neutral, raises price target to $35 from $28",
+      "url": "https://www.tradingview.com/news/tradingview:61b5e052d6bda:0-ubs-maintains-harley-davidson-at-neutral-raises-price-target-to-35-from-28/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:31:55+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:HOG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:67855329b6b1b:0",
+      "title": "Virco 4Q 2026: Revenue $46.74M, EPS ($0.2) — 10-Q Summary",
+      "url": "https://www.tradingview.com/news/tradingview:67855329b6b1b:0-virco-4q-2026-revenue-46-74m-eps-0-2-10-q-summary/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:31:06+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:VIRC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_report:quartr.com:4123376:0",
+      "title": "VIRC: Demand showed signs of stabilizing as Q3 losses widened and backlog fell 3% YoY",
+      "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4123376:0-virc-demand-showed-signs-of-stabilizing-as-q3-losses-widened-and-backlog-fell-3-yoy/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:29:41+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:VIRC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:0df6cfe72f5fb:0",
+      "title": "UBS maintains McGraw Hill at Neutral, raises price target to $15 from $14",
+      "url": "https://www.tradingview.com/news/tradingview:0df6cfe72f5fb:0-ubs-maintains-mcgraw-hill-at-neutral-raises-price-target-to-15-from-14/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:29:23+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_report:quartr.com:4123375:0",
+      "title": "VIRC: Lower sales and costs pressured Q3; higher backlog and liquidity support the near-term outlook",
+      "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4123375:0-virc-lower-sales-and-costs-pressured-q3-higher-backlog-and-liquidity-support-the-near-term-outlook/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:29:06+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:VIRC"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/article/one-of-americas-biggest-billboard-buyers-has-plans-to-spend-700-million-on-ads-next-year-192757286.html?.tsrc=rss",
+      "title": "One of America's biggest billboard buyers has plans to spend $700 million on ads next year",
+      "url": "https://finance.yahoo.com/markets/article/one-of-americas-biggest-billboard-buyers-has-plans-to-spend-700-million-on-ads-next-year-192757286.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Morgan & Morgan commercials and billboards are everywhere, and the law firm behind them is preparing to spend an almost incomprehensible amount of money to keep it that way.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:27:57+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:24.893897+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5080693:0",
+      "title": "TMUS: 2027 strategy: widen differentiation and invest for growth across network, value, and experience",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5080693:0-tmus-2027-strategy-widen-differentiation-and-invest-for-growth-across-network-value-and-experience/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:27:46+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TMUS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c11c9cc9b77c7:0",
+      "title": "UBS maintains NetApp at Neutral, raises price target to $180 from $171",
+      "url": "https://www.tradingview.com/news/tradingview:c11c9cc9b77c7:0-ubs-maintains-netapp-at-neutral-raises-price-target-to-180-from-171/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:27:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NTAP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:71d21f61b0796:0",
+      "title": "CMS Energy Launches Tender Offer To Buy 3.45% Senior Notes",
+      "url": "https://www.tradingview.com/news/dpa_afx:71d21f61b0796:0-cms-energy-launches-tender-offer-to-buy-3-45-senior-notes/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:25:34+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CMS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207006100_20261207006107:0",
+      "title": "Avenrock: Combined Company Will Have About 500,000 Net Acres Across East Shale Duvernay",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207006100_20261207006107:0-avenrock-combined-company-will-have-about-500-000-net-acres-across-east-shale-duvernay/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:25:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207006100_20261207006100:0",
+      "title": "Carlyle-Backed Avenrock Energy to Buy Artis Exploration",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207006100_20261207006100:0-carlyle-backed-avenrock-energy-to-buy-artis-exploration/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:25:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207006104:0",
+      "title": "Tesla, Nvidia, Other Tech Stocks Drag on Major U.S. Indexes — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207006104:0-tesla-nvidia-other-tech-stocks-drag-on-major-u-s-indexes-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:25:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA",
+          "NASDAQ:NVDA",
+          "NASDAQ:IXIC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_SN20261207007758:0",
+      "title": "Two reasons CoreWeave and other neocloud stocks are falling on Monday",
+      "url": "https://www.tradingview.com/news/DJN_SN20261207007758:0-two-reasons-coreweave-and-other-neocloud-stocks-are-falling-on-monday/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketWatch",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:25:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CRWV"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delay-likely-192231485.html?.tsrc=rss",
+      "title": "Nvidia 10-Q Delay Likely Signals New Issues, UBS Says as Wedbush Finds Comfort in AG Remarks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-delay-likely-192231485.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia's (NVDA) decision to delay its quarterly filing suggests potential new issues, UBS Securities",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:22:31+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:24.893897+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47I12E:0",
+      "title": "US yields subdued as Fed, inflation data awaited",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47I12E:0-us-yields-subdued-as-fed-inflation-data-awaited/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:21:07+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:IXIC",
+          "TVC:US10Y",
+          "SP:SPX",
+          "CBOT:ZB1!",
+          "NASDAQ:IXIC"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.thestreet.com/investing/stocks/suze-orman-nvidia-stock-tax-trap?.tsrc=rss",
+      "title": "Suze Orman's $62 Nvidia math reveals a costly December tax trap",
+      "url": "https://www.thestreet.com/investing/stocks/suze-orman-nvidia-stock-tax-trap?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Cashing out of Nvidia now could backfire badly.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:20:54+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:24.893897+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tradingview:a02924a8a4bb0:0",
+      "title": "UBS maintains Franco-Nevada at Buy, raises price target to $300 from $280",
+      "url": "https://www.tradingview.com/news/tradingview:a02924a8a4bb0:0-ubs-maintains-franco-nevada-at-buy-raises-price-target-to-300-from-280/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:20:38+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:FNV"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-nvidia-192021448.html?.tsrc=rss",
+      "title": "Update: US Equity Indexes Drop as Nvidia Mires Technology in Negative Sentiment, Tesla Plunges",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-nvidia-192021448.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:20:21+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:24.893897+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:gurufocus:148d9ead9094b:0",
+      "title": "Wall Street Analyst Makes Stunning U-Turn on Micron Stock",
+      "url": "https://www.gurufocus.com/news/9241675/wall-street-analyst-makes-stunning-uturn-on-micron-stock",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:20:15+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MU",
+          "NYSE:HBM",
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:ca84fce2fcc2c:0",
+      "title": "Broadridge Financial Solutions, Inc. Stock 12‑Month Price Target Raised to $213.33, Implies 18% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:ca84fce2fcc2c:0-broadridge-financial-solutions-inc-stock-12-month-price-target-raised-to-213-33-implies-18-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:20:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:042eee2970069:0",
+      "title": "Gold Fields Limited Stock 12‑Month Price Target Cut to ZAC 81,550.24, Implies 28% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:042eee2970069:0-gold-fields-limited-stock-12-month-price-target-cut-to-zac-81-550-24-implies-28-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:20:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "JSE:GFI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:079de9654094b:0",
+      "title": "Alvotech falls after PTAB oral arguments in Regeneron case, Barclays downgrade",
+      "url": "https://seekingalpha.com/news/4680078-alvotech-falls-after-ptab-oral-arguments-in-regeneron-case-barclays-downgrade?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:19:19+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ALVO",
+          "NASDAQ:REGN",
+          "NYSE:TEVA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:cd162e564cb9b:0",
+      "title": "UBS maintains Wheaton Precious Metals at Buy, raises price target to $157 from $155",
+      "url": "https://www.tradingview.com/news/tradingview:cd162e564cb9b:0-ubs-maintains-wheaton-precious-metals-at-buy-raises-price-target-to-157-from-155/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:18:43+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:WPM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207006075:0",
+      "title": "How Making a Simple Painkiller Became a Test of Europe's Industrial Might — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207006075:0-how-making-a-simple-painkiller-became-a-test-of-europe-s-industrial-might-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:18:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207006072:0",
+      "title": "It's Another Ugly Day for Chip and Cloud Computing Stocks — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207006072:0-it-s-another-ugly-day-for-chip-and-cloud-computing-stocks-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:18:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:INTC",
+          "NASDAQ:NVDA",
+          "NYSE:ORCL",
+          "NASDAQ:SNDK",
+          "NASDAQ:SMCI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207006074:0",
+      "title": "Trump Threatens to Pull Troops and Cut Foreign Aid If Government Shuts Down — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207006074:0-trump-threatens-to-pull-troops-and-cut-foreign-aid-if-government-shuts-down-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:18:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207006073:0",
+      "title": "U.S. Treasury Yields Steady — 3rd Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207006073:0-u-s-treasury-yields-steady-3rd-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:18:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:3ff68f940d43e:0",
+      "title": "UBS maintains WillScot Holdings at Neutral, raises price target to $21 from $20",
+      "url": "https://www.tradingview.com/news/tradingview:3ff68f940d43e:0-ubs-maintains-willscot-holdings-at-neutral-raises-price-target-to-21-from-20/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:17:31+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:WSC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:5f47e644c75d1:0",
+      "title": "Tesla Ends Merger Talks With SpaceX Over Valuation Differences",
+      "url": "https://www.tradingview.com/news/dpa_afx:5f47e644c75d1:0-tesla-ends-merger-talks-with-spacex-over-valuation-differences/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:17:25+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA",
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:invezz:c7c8f418e094b:0",
+      "title": "Why is Circle stock gaining today?",
+      "url": "https://invezz.com/news/2026/12/07/why-is-circle-stock-gaining-today/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Invezz",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:17:22+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CRCL",
+          "NASDAQ:COIN",
+          "CRYPTO:USDCUSD",
+          "NYSE:ICE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5080685:0",
+      "title": "OLED: IT growth, foldables and new technologies extend the OLED opportunity",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5080685:0-oled-it-growth-foldables-and-new-technologies-extend-the-oled-opportunity/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:17:15+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:OLED"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207006071:0",
+      "title": "G20 May Signal China's Next Steps in Buying U.S. Ag — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207006071:0-g20-may-signal-china-s-next-steps-in-buying-u-s-ag-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:17:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZS1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:e9781fc26a181:0",
+      "title": "UBS maintains NVIDIA at Buy, lowers price target to $170 from $220",
+      "url": "https://www.tradingview.com/news/tradingview:e9781fc26a181:0-ubs-maintains-nvidia-at-buy-lowers-price-target-to-170-from-220/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:16:10+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:5ab945b89094b:0",
+      "title": "Bank of America Spots Major Advantage for Costco Stock",
+      "url": "https://www.gurufocus.com/news/9241780/bank-of-america-spots-major-advantage-for-costco-stock",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:16:03+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:COST",
+          "NYSE:BAC",
+          "NASDAQ:DASH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:ad86fe78d094b:0",
+      "title": "SK hynix Stocks Fall 1.52% After Scrapping $45 Billion New York Plant",
+      "url": "https://www.gurufocus.com/news/9242606/sk-hynix-stocks-fall-152-after-scrapping-45-billion-new-york-plant",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:15:37+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SKHY",
+          "KRX:000660"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:502e900c5094b:0",
+      "title": "Anthropic CEO Drops Stark Warning AI Investors Need to Hear",
+      "url": "https://www.gurufocus.com/news/9241787/anthropic-ceo-drops-stark-warning-ai-investors-need-to-hear",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:14:57+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT",
+          "NASDAQ:NVDA",
+          "NASDAQ:MSFT",
+          "NASDAQ:AMZN",
+          "NASDAQ:GOOGL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47I0WS:0",
+      "title": "CoreWeave's lifeline comes at a cost",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47I0WS:0-coreweave-s-lifeline-comes-at-a-cost/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:14:35+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CRWV",
+          "NASDAQ:META",
+          "NASDAQ:IREN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:27ae0e6bb094b:0",
+      "title": "Tesla Stocks Fall 11.48% as SpaceX Merger Talks Collapse Over Valuation",
+      "url": "https://www.gurufocus.com/news/9242608/tesla-stocks-fall-1148-as-spacex-merger-talks-collapse-over-valuation",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:14:34+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:dab6dd27e094b:0",
+      "title": "Google Sets Crucial March Deadline After NSA Warning",
+      "url": "https://www.gurufocus.com/news/9241795/google-sets-crucial-march-deadline-after-nsa-warning",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:14:01+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PANW",
+          "NASDAQ:CRWD",
+          "NYSE:NET",
+          "NASDAQ:GOOG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207006061:0",
+      "title": "Consumer Price Index Seen Down 0.1% Over Month — Data Week Ahead Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207006061:0-consumer-price-index-seen-down-0-1-over-month-data-week-ahead-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:14:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ECONOMICS:USIRYY",
+          "ECONOMICS:USCCI",
+          "ECONOMICS:USCCR",
+          "ECONOMICS:USBOT",
+          "ECONOMICS:USEHS",
+          "ECONOMICS:USEHSMM",
+          "ECONOMICS:USWI",
+          "ECONOMICS:USCPI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:e856211fb094b:0",
+      "title": "Amazon Makes Bold Move in Satellite Internet Race",
+      "url": "https://www.gurufocus.com/news/9241800/amazon-makes-bold-move-in-satellite-internet-race",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:13:27+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMZN"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-sinks-troubling-development-191316917.html?.tsrc=rss",
+      "title": "Nvidia stock sinks as a troubling new development rattles Wall Street",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-sinks-troubling-development-191316917.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Delayed financial disclosure adds to investor uncertainty surrounding the semiconductor giant.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:13:16+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:24.893897+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:gurufocus:40ef9635e094b:0",
+      "title": "Nvidia stock sinks as a troubling new development rattles Wall Street",
+      "url": "https://www.gurufocus.com/news/9241801/nvidia-stock-sinks-as-a-troubling-new-development-rattles-wall-street",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:13:16+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:2bd909e8e152a:0",
+      "title": "Next Technology Holding Raises $63.25 Million in Registered Direct Offering",
+      "url": "https://www.tradingview.com/news/tradingview:2bd909e8e152a:0-next-technology-holding-raises-63-25-million-in-registered-direct-offering/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:13:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NXTT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:4fa858275094b:0",
+      "title": "Eli Lilly Stocks Move Lower Despite Retatrutide Beating Zepbound Head-to-Head",
+      "url": "https://www.gurufocus.com/news/9242611/eli-lilly-stocks-move-lower-despite-retatrutide-beating-zepbound-headtohead",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:12:27+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LLY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47I0U1:0",
+      "title": "Gold retreats from over two-week high, Fed rate decision in focus",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47I0U1:0-gold-retreats-from-over-two-week-high-fed-rate-decision-in-focus/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:11:58+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COMEX:GC1!",
+          "COMEX:SI1!",
+          "NYMEX:PL1!",
+          "NYMEX:PA1!",
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:d45d1e84f094b:0",
+      "title": "Shopify gains as Meta’s Muse expansion puts AI shopping in focus",
+      "url": "https://seekingalpha.com/news/4680084-shopify-gains-as-metas-muse-expansion-puts-ai-shopping-in-focus?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:11:50+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SHOP",
+          "NASDAQ:META"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5080682:0",
+      "title": "CRCL: USDC expansion, Arc monetization and agentic infrastructure are central growth bets",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5080682:0-crcl-usdc-expansion-arc-monetization-and-agentic-infrastructure-are-central-growth-bets/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:11:36+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CRCL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47I0S2:0",
+      "title": "US authorities accuse Uncle Nearest whiskey firm of fraud",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47I0S2:0-us-authorities-accuse-uncle-nearest-whiskey-firm-of-fraud/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:11:36+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/apple-stocks-rise-1-25-191049825.html?.tsrc=rss",
+      "title": "Apple Stocks Rise 1.25% as Evercore ISI Brands It a Super Staple",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-rise-1-25-191049825.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Evercore ISI keeps Outperform and a $380 target, arguing Apple's steady growth and cash returns rival consumer staples.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:10:49+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:24.893897+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:gurufocus:874d019bf094b:0",
+      "title": "Apple Stocks Rise 1.25% as Evercore ISI Brands It a Super Staple",
+      "url": "https://www.gurufocus.com/news/9242616/apple-stocks-rise-125-as-evercore-isi-brands-it-a-super-staple",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:10:49+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AAPL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5080679:0",
+      "title": "BTOC: Shareholders approved all four proposals, including the director slate and incentive plan",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5080679:0-btoc-shareholders-approved-all-four-proposals-including-the-director-slate-and-incentive-plan/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:10:37+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:BTOC"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/articles/attorney-general-delivers-major-relief-191014948.html?.tsrc=rss",
+      "title": "Attorney General Delivers Major Relief for Nvidia: No Evidence of Criminal Wrongdoing",
+      "url": "https://finance.yahoo.com/technology/articles/attorney-general-delivers-major-relief-191014948.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia's Export Troubles Return as Attorney General Reveals Multiple Federal Probes",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:10:14+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:24.893897+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:gurufocus:d57470029094b:0",
+      "title": "Attorney General Delivers Major Relief for Nvidia: No Evidence of Criminal Wrongdoing",
+      "url": "https://www.gurufocus.com/news/9242526/attorney-general-delivers-major-relief-for-nvidia-no-evidence-of-criminal-wrongdoing",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:10:14+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:0bc947933a9c7:0",
+      "title": "Carolina Rush (RUSH) Appoints Former South Carolina Governor to Board",
+      "url": "https://www.tradingview.com/news/tradingview:0bc947933a9c7:0-carolina-rush-rush-appoints-former-south-carolina-governor-to-board/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:10:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:25.049250+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:RUSH"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/07/why-advanced-micro-devices-stock-was-falling-today/?.tsrc=rss",
+      "title": "Why Advanced Micro Devices Stock Was Falling Today",
+      "url": "https://www.fool.com/investing/2026/12/07/why-advanced-micro-devices-stock-was-falling-today/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia's late 10-Q filing led to a wipeout in the AI sector.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:09:04+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:24.893897+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/07/prediction-broadcom-will-skyrocket-after-dec-9-here-s-why/?.tsrc=rss",
+      "title": "Prediction: Broadcom Will Skyrocket After Dec. 9. Here's Why",
+      "url": "https://www.fool.com/investing/2026/12/07/prediction-broadcom-will-skyrocket-after-dec-9-here-s-why/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Broadcom is one of the top players in AI computing, and the stock is on sale.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:09:02+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:24.893897+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:DJN_DN20261207006028:0",
       "title": "U.S. Treasury Auctions 3-Year Notes Amid Robust Demand",
@@ -59,6 +1438,44 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/samsung-stocks-fall-1-75-190837826.html?.tsrc=rss",
+      "title": "Samsung Stocks Fall 1.75% as Nvidia Filing Jitters Drag Seoul Chipmakers",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/samsung-stocks-fall-1-75-190837826.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Samsung closed at 185,500 won as foreign investors sold roughly 586 billion won of Korean shares on AI uncertainty.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:08:37+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:24.893897+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/07/ai-infrastructure-stock-modexus-exploded-45-6-today-should-you-buy/?.tsrc=rss",
+      "title": "AI Infrastructure Stock Modexus Exploded 45.6% Today. Should You Buy?",
+      "url": "https://www.fool.com/investing/2026/12/07/ai-infrastructure-stock-modexus-exploded-45-6-today-should-you-buy/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Modexus is suddenly one of the hottest AI stocks. Is the excitement justified?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:08:34+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:24.893897+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:cryptobriefing:72952c77b094b:0",
@@ -127,6 +1544,44 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/af5d7449-e674-321c-8278-4587337ac9ae/nvidia-stock-falls-as-jensen.html?.tsrc=rss",
+      "title": "Nvidia Stock Falls as Jensen Huang’s Return Is Proving Costly",
+      "url": "https://finance.yahoo.com/m/af5d7449-e674-321c-8278-4587337ac9ae/nvidia-stock-falls-as-jensen.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia stock is giving up a large part of its rally on the back of CEO Jensen Huang's reinstatement.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:07:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:24.893897+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/apple-stock-rises-evercore-calls-190556119.html?.tsrc=rss",
+      "title": "Apple Stock Rises as Evercore Calls It a Rare Safe Haven in Big Tech",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-rises-evercore-calls-190556119.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Apple Stock Gets a $380 Vote of Confidence, but One Big Risk Remains",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:05:56+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:24.893897+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47I0WU:0",
@@ -237,6 +1692,25 @@
           "BITSTAMP:BTCUSD"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.cbsnews.com/news/edwin-dorsey-jensen-huang-nvidia-kalshi-bet/?.tsrc=rss",
+      "title": "How one Kalshi user won $927,000 betting on Jensen Huang's return",
+      "url": "https://www.cbsnews.com/news/edwin-dorsey-jensen-huang-nvidia-kalshi-bet/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Edwin Dorsey, 28, won big wagering that Nvidia would rehire Jensen Huang. Now the prediction market user is placing another bet on whether the CEO will survive the scandal.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:01:25+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:24.893897+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:feba6c0a83902:0",
@@ -3670,6 +5144,25 @@
           "NYSE:BNED"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/9478fcd9-601b-3ab7-9862-04afa42d4f3b/ge-vernova-stock-downgraded.html?.tsrc=rss",
+      "title": "GE Vernova Stock Downgraded Again. Wall Street Is Worried About the AI Boom.",
+      "url": "https://finance.yahoo.com/m/9478fcd9-601b-3ab7-9862-04afa42d4f3b/ge-vernova-stock-downgraded.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Analysts question where the power equipment maker is in its business cycle.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T02:02:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T03:34:24.893897+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:9ad5c3c07094b:0",
