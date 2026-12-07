@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T00:55:49.763534+08:00",
-  "count": 260,
+  "generated_at": "2026-12-08T00:58:47.427903+08:00",
+  "count": 276,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,206 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 18,
+      "count": 19,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tradingview:8dadc4b0594bc:0",
+      "title": "Morgan Stanley maintains CDW at Overweight, raises price target to $205 from $193",
+      "url": "https://www.tradingview.com/news/tradingview:8dadc4b0594bc:0-morgan-stanley-maintains-cdw-at-overweight-raises-price-target-to-205-from-193/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:57:37+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:58:43.288006+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CDW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-07:newsml_RSG2460Ga:0",
+      "title": "REG - HSBC Global Funds - Correction to Half-year Financial Report",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-07:newsml_RSG2460Ga:0-reg-hsbc-global-funds-correction-to-half-year-financial-report/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:57:34+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:58:43.288006+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47I0RO:0",
+      "title": "Fidelity Private Credit Fund Increases Maximum Facility Amount To $1.23 Bln",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47I0RO:0-fidelity-private-credit-fund-increases-maximum-facility-amount-to-1-23-bln/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:57:20+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:58:43.288006+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47I0YM:0",
+      "title": "Airbus delivers 88 aircraft in November, facing record year-end sprint",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47I0YM:0-airbus-delivers-88-aircraft-in-november-facing-record-year-end-sprint/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:56:15+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:58:43.288006+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:AIR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47I0PB:0",
+      "title": "Gold retreats from over two-week high; Fed rate decision in focus",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47I0PB:0-gold-retreats-from-over-two-week-high-fed-rate-decision-in-focus/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:56:03+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:58:43.288006+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COMEX:GC1!",
+          "COMEX:SI1!",
+          "NYMEX:PL1!",
+          "NYMEX:PA1!",
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:5472b87d8094b:0",
+      "title": "Equinor to sell 30% stake in $10B Bay du Nord oil project to Petronas",
+      "url": "https://seekingalpha.com/news/4680060-equinor-to-sell-30-percent-stake-in-10b-bay-du-nord-oil-project-to-petronas?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:55:30+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:58:43.288006+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:EQNR",
+          "NYSE:SHEL",
+          "OSL:EQNR",
+          "MYX:PETGAS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:460637754648f:0",
+      "title": "adidas AG (ADS) Receives BlackRock Voting Rights Notification",
+      "url": "https://www.tradingview.com/news/tradingview:460637754648f:0-adidas-ag-ads-receives-blackrock-voting-rights-notification/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:55:01+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:58:43.288006+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:ADS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:2aac23bd8094b:0",
+      "title": "adidas AG: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution",
+      "url": "https://www.eqs-news.com/news/voting-rights/blackrock-inc-wilmington-delaware-united-states-of-america-usa/c63dfd2e-5746-4360-a736-a3e38f2a7ada_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:55:01+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:58:43.288006+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:ADS"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47I14B:0",
       "title": "Vinci Energies Completes Acquisition Of US Company Infratech",
@@ -162,6 +357,30 @@
       }
     },
     {
+      "id": "tradingview:cryptobriefing:7656a86e0094b:0",
+      "title": "Bitcoin climbs back above $47,000 after quantum scare drags it to 2024 lows",
+      "url": "https://cryptobriefing.com/bitcoin-recovers-47000-quantum-cryptography-scare/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:51:42+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:58:43.288006+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47I0OH:0",
       "title": "Portugal targets 49% renewables share of energy consumption by 2030",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47I0OH:0-portugal-targets-49-renewables-share-of-energy-consumption-by-2030/",
@@ -278,6 +497,30 @@
       }
     },
     {
+      "id": "tradingview:tradingview:00907af465865:0",
+      "title": "adidas AG (ADS) Receives BlackRock Voting Rights Notification",
+      "url": "https://www.tradingview.com/news/tradingview:00907af465865:0-adidas-ag-ads-receives-blackrock-voting-rights-notification/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:50:01+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:58:43.288006+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:ADS"
+        ]
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261207004980_20261207005008:0",
       "title": "Vinci Didn't Disclose Further Financial Details",
       "url": "https://www.tradingview.com/news/DJN_DN20261207004980_20261207005008:0-vinci-didn-t-disclose-further-financial-details/",
@@ -319,6 +562,28 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:eqs:b54d15183094b:0",
+      "title": "NAKIKI SE announces revised subscription period for convertible bonds",
+      "url": "https://www.eqs-news.com/news/corporate-news/nakiki-se-announces-revised-subscription-period-for-convertible-bonds/4f0ab539-e879-4744-8ac2-04cc10d5ccd0_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:49:03+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:58:43.288006+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
     },
     {
       "id": "tradingview:tmx_newsfile:619690192094b:0",
@@ -609,6 +874,32 @@
       }
     },
     {
+      "id": "tradingview:cnbctv:e23f7d70c094b:0",
+      "title": "US stock market today: Nasdaq, S&P 500 and Dow decline as Tesla, Nvidia lead tech sell-off",
+      "url": "https://www.tradingview.com/news/cnbctv:e23f7d70c094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:46:32+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:58:43.288006+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:IXIC",
+          "SP:SPX",
+          "TVC:DJI"
+        ]
+      }
+    },
+    {
       "id": "tradingview:coindar:d9b00fb8f094b:0",
       "title": "Synapse to Release Quickbuy in December",
       "url": "https://www.tradingview.com/news/coindar:d9b00fb8f094b:0-synapse-to-release-quickbuy-in-december/",
@@ -708,6 +999,78 @@
         "urgency": 2,
         "symbols": [
           "LSE:HFEL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:774180f24a79f:0",
+      "title": "adidas AG (ADS) Reports BlackRock Voting Rights Threshold Notification",
+      "url": "https://www.tradingview.com/news/tradingview:774180f24a79f:0-adidas-ag-ads-reports-blackrock-voting-rights-threshold-notification/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:45:01+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:58:43.288006+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:ADS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:9b65b2f5b5c8b:0",
+      "title": "flatexDEGIRO SE (FTK) Reports Morgan Stanley Voting-Rights Notification",
+      "url": "https://www.tradingview.com/news/tradingview:9b65b2f5b5c8b:0-flatexdegiro-se-ftk-reports-morgan-stanley-voting-rights-notification/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:45:01+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:58:43.288006+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:FTK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:b780832bc094b:0",
+      "title": "flatexDEGIRO SE: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution",
+      "url": "https://www.eqs-news.com/news/voting-rights/morgan-stanley-wilmington-delaware-united-states-of-america-usa/81daddd1-00e6-4977-86dc-4946da58766e_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:45:01+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:58:43.288006+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:FTK"
         ]
       }
     },
@@ -1377,6 +1740,25 @@
           "NYSE:CHD"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/snowflake-grew-45-last-quarter-its-ceo-admits-ai-margins-are-lower?ref=yahoofinance&tlnk=yf-261207-9rf4h6p6&.tsrc=rss",
+      "title": "Snowflake Grew 45% Last Quarter. Its CEO Admits “AI Margins Are Lower”",
+      "url": "https://www.tikr.com/blog/snowflake-grew-45-last-quarter-its-ceo-admits-ai-margins-are-lower?ref=yahoofinance&tlnk=yf-261207-9rf4h6p6&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysSnowflake’s product revenue grew 45% to $1. 68 billion in the third quarter, its fourth straight quarter of faster growth, and shares rose 8% after hours.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:39:37+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T00:58:43.117174+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026-12-07:newsml_RSG2442Ga:0",
