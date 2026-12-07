@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T05:01:57.061487+08:00",
-  "count": 901,
+  "generated_at": "2026-12-08T05:05:00.880765+08:00",
+  "count": 904,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,49 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 40,
+      "count": 41,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.ibtimes.com/stocks-fall-tesla-spacex-merger-nvidia-controversy-3810616?.tsrc=rss",
+      "title": "Stocks Drop Again on Monday, Dragged by Tesla's Failure to Merge With SpaceX and Nvidia's Continued Woes",
+      "url": "https://www.ibtimes.com/stocks-fall-tesla-spacex-merger-nvidia-controversy-3810616?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Tesla and SpaceX have abandoned negotiations over what could have become the largest corporate merger in history. Nvidia is looking for a chief compliance officer.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T05:02:27+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T05:04:57.091682+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/3ea2421f-bf51-35ea-b61f-bdde9faecca3/nvidia-ignites-broad-market.html?.tsrc=rss",
+      "title": "Nvidia Ignites Broad Market Selloff. The Big Tests Are Ahead.",
+      "url": "https://finance.yahoo.com/m/3ea2421f-bf51-35ea-b61f-bdde9faecca3/nvidia-ignites-broad-market.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia’s turmoil bled into the rest of the market, kicking off a big week for Wall Street with a stumble.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T05:01:39+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T05:04:57.091682+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47I0SB:0",
       "title": "EEOC finalizes rule limiting federal workers' options in discrimination cases",
@@ -3303,6 +3341,25 @@
           "NYSE:HOG"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/f26ecaad-4ac2-3a60-b0be-c1485be1a49c/nvidia-and-tesla-pain-is-the.html?.tsrc=rss",
+      "title": "Nvidia and Tesla Pain Is the Rest of Mag 7’s Gain",
+      "url": "https://finance.yahoo.com/m/f26ecaad-4ac2-3a60-b0be-c1485be1a49c/nvidia-and-tesla-pain-is-the.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia's latest turmoil and Tesla’s shelved merger with SpaceX had Wall Street turning to their Mag 7 peers.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:31:20+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T05:04:57.091682+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:67855329b6b1b:0",
