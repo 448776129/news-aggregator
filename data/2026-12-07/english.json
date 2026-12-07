@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T18:01:49.681694+08:00",
-  "count": 2123,
+  "generated_at": "2026-12-07T18:04:49.696958+08:00",
+  "count": 2156,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 28,
+      "count": 32,
       "error": ""
     },
     {
@@ -38,6 +38,583 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261207001519:0",
+      "title": "Bitcoin's Record Investor Losses Could Signal End of Panic Selling — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207001519:0-bitcoin-s-record-investor-losses-could-signal-end-of-panic-selling-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:04:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.730523+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUC51FXKR:0",
+      "title": "Sweco Appoints Fredrik Wallner President And CEO",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC51FXKR:0-sweco-appoints-fredrik-wallner-president-and-ceo/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:03:33+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.730523+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:SWEC_A"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47I0RJ:0",
+      "title": "Rupee rises on softer dollar, Indian stocks shrug off AI jitters",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47I0RJ:0-rupee-rises-on-softer-dollar-indian-stocks-shrug-off-ai-jitters/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:03:03+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.730523+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX_IDC:USDINR",
+          "TVC:DXY",
+          "NASDAQ:NVDA",
+          "NSE:NIFTY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207001512:0",
+      "title": "Cryptography Rumors Unfounded, Binance CEO Says — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207001512:0-cryptography-rumors-unfounded-binance-ceo-says-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:03:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.730523+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207001511:0",
+      "title": "Standard Chartered Restores Digital Banking Services — Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207001511:0-standard-chartered-restores-digital-banking-services-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:03:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.730523+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:STAN"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:138202416",
+      "title": "Deutsche Börse's Clearstream and Euroclear Plan Digital Assets Network",
+      "url": "https://www.marketscreener.com/news/deutsche-borse-s-clearstream-euroclear-plan-digital-assets-network-in-europe-ce7851d3d88df725",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Deutsche Börse's post-trading division, Clearstream, is collaborating with Euroclear to develop a digital assets network in Europe.",
+      "content": "Deutsche Börse's Clearstream and Euroclear have announced plans to establish a digital assets network in Europe. This initiative aims to enhance automation and efficiency at scale for their global client franchises. The project leverages the infrastructure capabilities of both organizations to support the evolving digital asset landscape. Further details regarding the network's implementation and specific service offerings are expected as the collaboration progresses.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:02:52+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.798163+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "DB1"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:138202415",
+      "title": "Deutsche Bank Research Adjusts Volvo Price Target",
+      "url": "https://www.finanzen.ch/analyse/volvo-ab-b-hold-1124817",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Deutsche Bank Research has increased its price target for Volvo Group shares from 336 SEK to 380 SEK while maintaining a 'Hold' rating.",
+      "content": "Deutsche Bank Research updated its outlook on Volvo Group, raising the price target for the company's shares to 380 SEK from the previous 336 SEK. The firm maintained its 'Hold' rating on the stock. The analysis noted that while future U.S. emission standards remain a point of discussion, the company's record order intake for heavy-duty trucks is a significant factor.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:02:21+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.798163+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "VOLV.B"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:138202414",
+      "title": "Formosa Petrochemical Plans Return to Full Refinery Capacity in Early 2027",
+      "url": "https://www.marketscreener.com/news/taiwan-s-formosa-to-increase-refinery-output-in-early-2027-after-maintenance-ce7851d3d88ef52c",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Formosa Petrochemical Corp expects to resume nearly full crude processing at its Mailiao refinery in Taiwan by early 2027 following the completion of a scheduled turnaround.",
+      "content": "Formosa Petrochemical Corp has announced plans to return to near-full crude processing capacity at its refinery located in Mailiao, Taiwan. This operational milestone is expected to be reached in early 2027. The increase in processing follows the completion of a scheduled turnaround at the facility. The company's president provided the update regarding the refinery's return to normal operations.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:02:19+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.798163+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "6505"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47I0N2:0",
+      "title": "Daimler Truck Delivers Mercedes-Benz Zetros For Heavy Transport To The Polish Armed Forces",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47I0N2:0-daimler-truck-delivers-mercedes-benz-zetros-for-heavy-transport-to-the-polish-armed-forces/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:02:10+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.730523+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:DTG"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:138202413",
+      "title": "Nestlé Adds First Resources to No-Buy List",
+      "url": "https://ch.marketscreener.com/boerse-nachrichten/nestle-setzt-indonesischen-palmoelproduzenten-first-resources-auf-die-no-buy-liste-ce7851d3d88df62c",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Nestlé has placed the Indonesian palm oil producer First Resources on its no-buy list, impacting its supply chain sourcing.",
+      "content": "Nestlé has officially added the Indonesian palm oil producer First Resources to its no-buy list. This decision reflects the company's ongoing efforts to enforce its sustainability and supply chain standards. The move restricts the company from sourcing palm oil from this specific producer, marking a significant step in its procurement policy.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:02:07+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.798163+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "NESN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-07:newsml_APNBWHSNB:0",
+      "title": "European Union auctions 2.792 mln spot carbon permits at 84.19 eur/t",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-07:newsml_APNBWHSNB:0-european-union-auctions-2-792-mln-spot-carbon-permits-at-84-19-eur-t/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:02:05+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.730523+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "alpaca:138202412",
+      "title": "Li Auto Insider Sells Shares Worth Approximately $29.4 Million",
+      "url": "https://www.marketscreener.com/news/li-auto-insider-sold-shares-worth-29-429-273-according-to-a-recent-sec-filing-ce7851d3d88cf322",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "A director and 10% owner of Li Auto, Xing Wang, sold 4,936,400 shares of the company's stock for a total value of $29,429,273.",
+      "content": "According to a recent SEC filing, Xing Wang, a director and 10% owner of Li Auto, executed the sale of 4,936,400 shares of the company's Class A ordinary shares. The transaction, which took place on December 1, 2026, resulted in total proceeds of $29,429,273. Following this filing, Wang maintains control over a total of 363,038,477 Class A ordinary shares, all of which are held indirectly.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:02:05+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.798163+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "LI"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:138202241",
+      "title": "Intesa Sanpaolo Receives Final Regulatory Approvals for Monte dei Paschi Takeover",
+      "url": "https://www.morningstar.com/news/dow-jones/202612071401/intesa-sanpaolo-gets-final-approval-for-monte-dei-paschi-offer",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Intesa Sanpaolo has secured all necessary regulatory authorizations for its $36 billion takeover bid of Banca Monte dei Paschi di Siena after the Italian government declined to exercise special powers.",
+      "content": "Intesa Sanpaolo announced it has obtained all required regulatory clearances for its $36 billion acquisition of Banca Monte dei Paschi di Siena. The final hurdle was cleared after the Italian government decided not to exercise its special powers, following earlier conditional approval from the country's competition watchdog. The bank launched the takeover bid in June and has extended the offer period for shareholders until January 22, 2027.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:01:56+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.798163+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "ISP"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:138202240",
+      "title": "RBC Downgrades TotalEnergies to Sector Perform",
+      "url": "https://www.marketscreener.com/news/rbc-downgrades-totalenergies-to-sector-perform-on-valuation-potential-french-macro-risks-ce7851d3d88cff24",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "RBC has downgraded TotalEnergies SE to 'Sector Perform' from its previous rating, citing valuation concerns and potential macroeconomic risks in France.",
+      "content": "RBC has downgraded TotalEnergies SE to 'Sector Perform' due to valuation considerations and potential French macroeconomic risks. The analyst action reflects a shift in the firm's outlook for the energy company. This update provides a change in the investment stance toward the stock as reported by market news services.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:01:55+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.798163+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "TTE"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:138202239",
+      "title": "Deutsche Bank Analysts Discuss Bitcoin Security and Market Outlook",
+      "url": "https://www.moomoo.com/news/post/1006836677/bitcoin-faces-existential-security-threat-from-ai-quantum-computing-db",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Deutsche Bank analysts Marion Laboure and Camilla Siazon provided commentary on Bitcoin's security risks related to AI and quantum computing, as well as the cryptocurrency's recent market downturn.",
+      "content": "Deutsche Bank analysts Marion Laboure and Camilla Siazon have highlighted concerns regarding Bitcoin's underlying security in the face of advancements in artificial intelligence and quantum computing. While no practical attacks have been demonstrated, the analysts noted that AI is accelerating the timeline for potential threats to cryptographic systems. Additionally, the analysts discussed Bitcoin's recent price decline, attributing it to factors such as rising interest rates, institutional withdrawals, and significant outflows from U.S. spot Bitcoin ETFs. They emphasized that Bitcoin's ability to upgrade its security infrastructure will be a critical factor for future investor confidence.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:01:50+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.798163+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "DB"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:138202238",
+      "title": "AXA Hong Kong and Macau Announces Enhanced Healthcare Service Partnerships",
+      "url": "https://www.prnewswire.com/apac/news-releases/axa-expands-access-to-primary-and-preventive-healthcare-for-a-more-connected-healthcare-journey-302958964.html",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "AXA Hong Kong and Macau has entered into enhanced healthcare service agreements with five private hospitals to improve customer access to primary and preventive care.",
+      "content": "AXA Hong Kong and Macau announced new strategic partnerships with five leading private hospitals, including Adventist Health Hong Kong, Canossa Hospital, CUHK Medical Centre, and Gleneagles Hong Kong. These arrangements, effective 1 January 2027, are designed to strengthen the company's healthcare ecosystem by providing customers with more convenient access to primary and preventive healthcare services. The initiative aims to offer a more connected healthcare journey for policyholders within the community.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:01:49+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.798163+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "CS"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:138202237",
+      "title": "Maybank Integrates Experian Credit Report into MAE App",
+      "url": "https://www.malaymail.com/news/money/mediaoutreach/2026/12/07/experian-credit-report-now-easily-accessible-to-maybank-customers-in-malaysia-via-mae-app/506753",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Maybank has launched a new feature within its MAE mobile app that allows customers to access their Experian credit reports directly.",
+      "content": "Maybank has introduced an Experian Credit Report icon within its MAE mobile application, providing customers with convenient access to their credit health information. This integration aims to simplify the process for banking customers to monitor and understand their credit standing through a seamless digital experience. The initiative places credit health resources directly within the bank's primary mobile platform, enhancing the utility of the MAE app for its user base.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:01:47+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.798163+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "1155"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:138202236",
+      "title": "NTT Partners with Undivided Places to Enhance Real Estate Intelligence",
+      "url": "https://www.prnewswire.com/apac/news-releases/ntt-and-undivided-places-partner-to-help-future-proof-real-estate-assets-with-intelligence-302959005.html",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "NTT and Undivided Places have announced a partnership aimed at integrating intelligent technology to future-proof real estate assets.",
+      "content": "NTT and Undivided Places have entered into a partnership to apply intelligent solutions to real estate assets. The collaboration focuses on future-proofing properties by leveraging advanced technology. This initiative aims to enhance the operational intelligence and long-term viability of real estate developments.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:01:44+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.798163+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "9432"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:138202235",
+      "title": "Deutsche Bank Research Downgrades Hermès International to Hold",
+      "url": "https://www.finanzen.ch/analyse/herm%C3%A8s-hermes-international-hold-1124816",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Deutsche Bank Research has downgraded Hermès International from \"Buy\" to \"Hold\" and reduced its price target for the company's shares.",
+      "content": "Deutsche Bank Research has updated its outlook on Hermès International, downgrading the stock from \"Buy\" to \"Hold.\" Concurrently, the firm lowered its price target for the luxury goods manufacturer from 1,920 euros to 1,355 euros. The adjustment reflects the firm's analysis of the current market environment for high-end luxury goods, including the performance of the company's watch and jewelry segments.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:01:38+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.798163+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "RMS"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:138202234",
+      "title": "Goldman Sachs Downgrades Deutsche Telekom to Neutral",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/etwas-leichter-ruestung-schwaecher-als-cipsektor-ce7851d3d88df32d",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Goldman Sachs has downgraded Deutsche Telekom shares to a 'Neutral' rating, contributing to a 1.4 percent decline in the company's stock price.",
+      "content": "Goldman Sachs has adjusted its rating for Deutsche Telekom to 'Neutral'. Following this analyst action, the company's shares experienced a 1.4 percent decline in trading. This development reflects a shift in the investment bank's outlook on the stock.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:01:36+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.798163+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "DTE"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:138202233",
+      "title": "Schneider Electric Publishes Global Study on CPG Manufacturing Compliance",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416050/0/en/cpg-manufacturers-can-turn-compliance-obligation-into-competitive-strength-schneider-electric-global-study-finds.html",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Schneider Electric released a new study titled 'Beyond Compliance: Leveraging Sustainability and Digitalization for Competitive Advantage in CPG Manufacturing,' highlighting the impact of regulatory costs on the sector.",
+      "content": "Schneider Electric published a global study examining the intersection of regulatory compliance, sustainability, and digitalization within the Consumer Packaged Goods (CPG) manufacturing industry. The report reveals that regulatory and compliance costs now account for 11.5% of manufactured product prices, a figure comparable to manufacturing margins. The study notes that 89% of manufacturers possess the agility to adjust recipes or ingredients in response to changes, providing a foundation for further digital transformation. Additionally, 55.8% of surveyed decision-makers identified autonomous operations as a high-priority focus for 2027. Schneider Electric emphasizes that software-defined automation and industrial AI are essential tools for manufacturers to scale this flexibility and improve operational efficiency.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:01:31+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.798163+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "SU"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:138202232",
+      "title": "Infineon PSoC Control C1 Microcontrollers Now Available at Mouser",
+      "url": "https://timestech.in/infineon-psoc-control-c1-microcontrollers-now-at-mouser-deliver-cost-effective-motor-control/",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Infineon Technologies has expanded the availability of its PSoC Control C1 microcontrollers through global distributor Mouser Electronics.",
+      "content": "Infineon Technologies has announced that its PSoC Control C1 microcontrollers are now available for purchase through Mouser Electronics. These microcontrollers are designed to provide cost-effective motor control solutions for various industrial and electronic applications. The availability through Mouser aims to improve access for engineers and developers looking to integrate these components into their designs. This development marks a step in the company's distribution strategy for its microcontroller product line.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:01:31+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.798163+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "IFX"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:138202231",
+      "title": "Samsung Electronics to Adopt Organic Substrates for zNAND-O Memory",
+      "url": "https://www.moomoo.com/ja/news/post/1006832053/memory-costs-drop-to-one-sixth-samsung-s-next-generation",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Samsung Electronics plans to utilize organic substrates in its zNAND-O high-bandwidth flash memory to reduce costs associated with silicon interposers.",
+      "content": "Samsung Electronics has announced plans to incorporate organic substrates into its zNAND-O high-bandwidth flash memory, which is designed for edge AI applications. This shift is intended to replace the use of costly silicon interposers. Additionally, the product marks the company's first integration of through-silicon via (TSV) technology within its NAND product line. The initial deployment of this technology is targeted at personal AI workstations, specifically PCs.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:01:29+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.798163+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "005930"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:138202230",
+      "title": "Deutsche Bank Research Downgrades LVMH to 'Hold'",
+      "url": "https://www.finanzen.ch/analyse/lvmh-moet-hennessy-louis-vuitton-hold-1124818",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Deutsche Bank Research has downgraded LVMH stock from 'Buy' to 'Hold' and reduced its price target from 590 to 435 euros.",
+      "content": "Analyst Andre Juillard of Deutsche Bank Research downgraded LVMH shares to 'Hold' from 'Buy' and lowered the price target to 435 euros from 590 euros. The research note cites a lack of a clear growth path for the company, noting that the current market environment is largely offsetting the benefits of internal corporate initiatives. The analyst also reduced growth forecasts for the fourth quarter and for 2027, while observing that the luxury goods sector, particularly watches and jewelry, continues to provide some support for the industry.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:01:25+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.798163+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "MC"
+        ]
+      }
+    },
     {
       "id": "tradingview:dpa_afx:da4b6b384ef81:0",
       "title": "UK House Prices Rise For First Time In 5 Months",
@@ -273,6 +850,53 @@
           "NYSE:JPM",
           "NYSE:BAC"
         ]
+      }
+    },
+    {
+      "id": "tradingview:tmx_newsfile:d35d412b1094b:0",
+      "title": "Scorpio Gold Drills 6.83 g/t Gold over 13.26 Metres from 15.09 Metres, Including 98.21 g/t Gold over 1.22 Metres at the Zanzibar Trend",
+      "url": "https://www.newsfilecorp.com/release/327486/Scorpio-Gold-Drills-6.83-gt-Gold-over-13.26-Metres-from-15.09-Metres-Including-98.21-gt-Gold-over-1.22-Metres-at-the-Zanzibar-Trend",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T18:00:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.730523+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SGLD",
+          "TSXV:SGLD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_S8N45G025:0",
+      "title": "German court sentences defendant to 9.5 years in prison in 'White Tiger' online murder case, Bild reports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_S8N45G025:0-german-court-sentences-defendant-to-9-5-years-in-prison-in-white-tiger-online-murder-case-bild-reports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T17:59:23+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:43.730523+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -567,6 +1191,30 @@
           "HKEX:388",
           "OANDA:XAUUSD"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8864127",
+      "title": "Treasury yields hold steady ahead of Fed decision and $119 billion in auctions",
+      "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Treasury yields were little changed early Monday as investors looked ahead to the Federal Reserve's final rate decision of the year on Wednesday.",
+      "content": "Treasury yields were little changed early Monday as investors looked ahead to the Federal Reserve's final rate decision of the year on Wednesday.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T17:54:29+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:44.008891+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108563198-1796289038105-gettyimages-2307860014-anotherday46814724_f9uxdwad.jpeg?v=1796632226&w=1920&h=1080"
       }
     },
     {
@@ -22977,6 +23625,30 @@
       }
     },
     {
+      "id": "finnhub:8864027",
+      "title": "India's P&G Hygiene and Health CFO Srinivasan to step down; P&G veteran to succeed her - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWjM4LWl6VWhZSHEteXhyeVVWNmNxN1dKdGNPNnh6OGZvRjlXaXd6Z3VDSzBncndiWjdQNklpU0RjQy1qUHFYX1ZxY244enlOY2p0aHNsM1A2ajJsalBQSDYxQVk0LUpkR0Rza016WENCb3JJYkY5SzhtOTZ5SG51OHl4WFFHajFaUXgzZThOZlJWVnlKdHJlNzc5UQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "India's P&G Hygiene and Health CFO Srinivasan to step down; P&G veteran to succeed her Reuters",
+      "content": "India's P&G Hygiene and Health CFO Srinivasan to step down; P&G veteran to succeed her Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T14:19:27+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:44.008891+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47I0EM:0",
       "title": "Indian stocks set for modest 2027 gains as macro support fades, Nomura says",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47I0EM:0-indian-stocks-set-for-modest-2027-gains-as-macro-support-fades-nomura-says/",
@@ -27042,6 +27714,30 @@
       }
     },
     {
+      "id": "finnhub:8864029",
+      "title": "UAE trained Colombian mercenaries, RSF fighters in Sudan war, Human Rights Watch says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNXFkNHJGVnNOWlVIb3c3dFVwUHZxNTFNdV9KWHNLV0ZCZkhDRThEWFp6Z0tTTE1NVkJPeWM3WWx0OWlfSWJTcHplRmFkZFNiOXFOSTRhMDhQLWo1MUx1c212aHI3ZUpIckVVMFllY1kzdnZialNNYkZsR0I0RGZ3X24yVFJXME5ldm85dkk3bGhKNmRWUlRXdWJtd0VMcFR6NTU0X1EyT3c3M2RHU3pSWjNTVVNOemdhQ3FzT1E3VmhGczVxeENYNm83RQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "UAE trained Colombian mercenaries, RSF fighters in Sudan war, Human Rights Watch says Reuters",
+      "content": "UAE trained Colombian mercenaries, RSF fighters in Sudan war, Human Rights Watch says Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T13:16:33+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:44.008891+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L8N47I08C:0",
       "title": "Turk Telekom Says, It Purchases $5 Mln Eurobond At $100.85",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47I08C:0-turk-telekom-says-it-purchases-5-mln-eurobond-at-100-85/",
@@ -30262,6 +30958,30 @@
         "symbols": [
           "TSE:679A"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8864030",
+      "title": "Russian strikes kill one, injure over a dozen in Ukraine - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNb3JJU0NFUzBkaEN5NEdQOC1ILVZhZmIxZVhFaXFQbnJvdDBzVjAxRmtwRVIydjEyZVU4MzlfZVpTSEsxVGNyTWVsN1Z2MDZtbzJUV1E0VUUwQkxmUWt5WGV1NmR1bXFyN05HOVI3M2ZnNXZsanc0dkVVX2FhcnZYZTlMMTV2Y2MzVUYyNFN0ajB3dUdhSVRF?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Russian strikes kill one, injure over a dozen in Ukraine Reuters",
+      "content": "Russian strikes kill one, injure over a dozen in Ukraine Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T11:33:08+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:44.008891+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -37097,6 +37817,25 @@
       "extra": {}
     },
     {
+      "id": "msn:1f96c4460dc362cbe0ff33d9ce8a040a2581b462",
+      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set to fall as tech stocks dip on AI concerns ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1684bbd1024fd7994760064b241a82&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision&c=14785526210232773502&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow all the latest U.S. market action for Monday here as traders prepare for the Federal Reserve's next interest-rate decision.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T08:57:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:45.447671+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html?.tsrc=rss",
       "title": "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html?.tsrc=rss",
@@ -38098,6 +38837,25 @@
       "published_at": "2026-12-07T08:37:00+08:00",
       "published_date": "2026-12-07",
       "fetched_at": "2026-12-07T18:01:47.821052+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:ba01110db1ebd992df004f6c9ac9df81196f7888",
+      "title": "Charles Schwab: Higher Earnings, Lower Multiple, Still A Buy",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1684bc5a3046eaba1a14cd294a37f2&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4975322-charles-schwab-higher-earnings-lower-multiple-still-a-buy&c=1460992260783380209&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Charles Schwab's Q3 core net new assets rose 38%, while revenue grew 17% against 9% adjusted expense growth, driving record earnings.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T08:37:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:45.447671+08:00",
       "crawl_date": "2026-12-07",
       "lang": "en",
       "category": "english",
@@ -46533,6 +47291,25 @@
       "published_at": "2026-12-07T03:52:00+08:00",
       "published_date": "2026-12-07",
       "fetched_at": "2026-12-07T18:01:47.821052+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:f3ca078e1baf9b06587dc6fb063ee131cfbe762f",
+      "title": "Nvidia Is “Half of Next Year’s Earnings Growth” for the S&P 500, per Citi. The Stock ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1684bc5a3046eaba1a14cd294a37f2&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fnvidia-half-next-earnings-growth-035219105.html&c=5270242643898258439&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Key TakeawaysCiti sees S&P 500 earnings rising 11% in 2027, and Zerohedge’s summary of the note puts about half of that growth on NVIDIA. NVIDIA trades at 9.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T03:52:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T18:04:45.447671+08:00",
       "crawl_date": "2026-12-07",
       "lang": "en",
       "category": "english",
