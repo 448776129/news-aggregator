@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T04:46:58.260394+08:00",
-  "count": 886,
+  "generated_at": "2026-12-08T04:49:54.628734+08:00",
+  "count": 888,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 38,
+      "count": 39,
       "error": ""
     }
   ],
@@ -115,6 +115,31 @@
         "urgency": 2,
         "symbols": [
           "ECONOMICS:USINTR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:7a4bcc24b094b:0",
+      "title": "Monetary policy is too restrictive, says David Zervos",
+      "url": "https://seekingalpha.com/news/4680103-monetary-policy-is-too-restrictive-says-david-zervos?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T04:43:54+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:49:50.183108+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!",
+          "TVC:UKOIL"
         ]
       }
     },
@@ -6114,6 +6139,25 @@
           "NYSE:EW"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/video/23-hours-a-day-trading-musk-merger-off-the-table-nvidias-long-and-rocky-road-ahead-183745761.html?.tsrc=rss",
+      "title": "23 hours a day trading, Musk merger off the table, Nvidia's long and rocky road ahead",
+      "url": "https://finance.yahoo.com/video/23-hours-a-day-trading-musk-merger-off-the-table-nvidias-long-and-rocky-road-ahead-183745761.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The Market Hang Host and Founders ETFs Portfolio Manager Michael Monaghan and his panel of experts weigh in on stock trading extending to 23 hours a day and whether it's a precursor to AI agent trading. Plus, the panel discusses whether the deal is off the table for good or if the door remains open to a future merger between Elon Musk's two companies, Tesla (TSLA) and SpaceX (SPCX). Today's Market Hang features Yahoo Finance's Julie Hyman, CS McKee Senior Portfolio Manager Mario Tufano, Slatestone Wealth Chief Equity Strategist Erin Gibbs, and Tema ETFs Chief Investment Strategist Paisley Nardini.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T02:37:45+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:49:49.647382+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:fedb7b3bb094b:0",
