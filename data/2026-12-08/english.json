@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T04:02:08.721483+08:00",
-  "count": 789,
+  "generated_at": "2026-12-08T04:04:58.520715+08:00",
+  "count": 797,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 9,
+      "count": 16,
       "error": ""
     },
     {
@@ -143,6 +143,30 @@
           "NASDAQ:MSTR",
           "BITSTAMP:BTCUSD"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8866224",
+      "title": "Bitcoin volatility surpasses FTX collapse turmoil",
+      "url": "https://www.cnbc.com/2026/12/07/bitcoin-volatility-surpasses-ftx-collapse-turmoil.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
+      "content": "Bitcoin volatility surpasses FTX collapse; here's where the biggest traders see it going next",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:53:26+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:04:53.752208+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108565508-1796646130228-gettyimages-2307677997-Bitcoin.jpeg?v=1796646190&w=1920&h=1080"
       }
     },
     {
@@ -319,6 +343,30 @@
       }
     },
     {
+      "id": "finnhub:8866225",
+      "title": "Eli Lilly makes its case for growth beyond obesity as cyclical fears hit AI stocks",
+      "url": "https://www.cnbc.com/investingclub/2026/12/07/lilly-makes-case-for-growth-beyond-obesity-as-cyclical-fears-hit-ai-stocks.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "content": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:47:37+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:04:53.752208+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108222575-1762455192681-gettyimages-2244850883-AFP_83BB78P.jpeg?v=1775067290&w=1920&h=1080"
+      }
+    },
+    {
       "id": "tradingview:tradingview:23d53632eb233:0",
       "title": "UBS maintains SSR Mining at Buy, lowers price target to $36 from $37",
       "url": "https://www.tradingview.com/news/tradingview:23d53632eb233:0-ubs-maintains-ssr-mining-at-buy-lowers-price-target-to-36-from-37/",
@@ -418,6 +466,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8866223",
+      "title": "Bitcoin is bottoming. Here's how Mike Khouw is playing it",
+      "url": "https://www.cnbc.com/2026/12/07/bitcoin-is-bottoming-heres-how-mike-khouw-is-playing-it.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Bitcoin is showing signs of bottoming based on previous drawdowns",
+      "content": "Bitcoin is showing signs of bottoming based on previous drawdowns",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:44:55+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:04:53.752208+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108373743-1791342277720-gettyimages-2296543585-img_3420.jpeg?v=1793320464&w=1920&h=1080"
       }
     },
     {
@@ -1068,6 +1140,25 @@
       }
     },
     {
+      "id": "yahoo:https://beincrypto.com/nvidia-stock-down-trump-huang-back/?.tsrc=rss",
+      "title": "Why Nvidia Stock Is Down 21% Since Trump Helped Bring Jensen Huang Back",
+      "url": "https://beincrypto.com/nvidia-stock-down-trump-huang-back/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia stock has lost 21% since Trump helped return Jensen Huang as CEO. Here's what drove the slide until now.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:28:27+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:04:53.215433+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:c01a70de7458b19b8e53183e7e1e130350dec0e9",
       "title": "Ouster (OUST) Stock Just Fell With AI Stocks. Here’s What 1,000 Shares Would Be Worth at Five Wall Street Price Targets, and What Needs to Happen to Get There",
       "url": "https://247wallst.com/investing/2026/12/07/ouster-oust-stock-just-fell-with-ai-stocks-heres-what-1000-shares-would-be-worth-at-five-wall-street-price-targets-and-what-needs-to-happen-to-get-there/?.tsrc=rss",
@@ -1085,6 +1176,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8865083",
+      "title": "Israel's Eisenkot seeks to expand support after announcing new government - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMkk3c3YxR2tDb3pfcmc1T214MjRETzVXa3pSbVZnckRuSVBpM3FmLUdVYmdlUDJxT0RUYWNqejQxampORU1hRE5DTVQ2dnBzT1R2RTJUdFRQcTFOUGNpSmxVNGFmdExEcU83aEU5ZDVPeUhRUUlXbTd5cXFCb2R2Uy1YZmFmbk1TQXQ3UnBtZHBlZElRRkxkN05McjJNUmhzWmxRWV9XdUVLTWVJZTlmUUEwREZpWU9QXzZ1OUJkTmo?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Israel's Eisenkot seeks to expand support after announcing new government Reuters",
+      "content": "Israel's Eisenkot seeks to expand support after announcing new government Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:28:10+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:04:53.752208+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "yahoo:https://finance.yahoo.com/markets/article/one-of-americas-biggest-billboard-buyers-has-plans-to-spend-700-million-on-ads-next-year-192757286.html?.tsrc=rss",
@@ -1846,6 +1961,30 @@
         "symbols": [
           "NASDAQ:NVDA"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8862593",
+      "title": "Oil falls $1 on mixed supply outlook - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2xEOUVaLU81akVkdzBqc0NJRVUzOElhT3RPOUE3NHhEekhwTnZVaFliT0xmQ2l6N3JOSkJ0b2ZMRnRULXNweWo2V3haQ1hLTWkzTzhoUmhxUm82UUZmRG1wS2Zja0o1OFNLSWFLeXlaemE0UDhxXzlKS1dRVEt4MGoxUFl4WHBBdDJuNjdUX3RGM1pxT2R4UHBhUWxSVDFhd1g5dUVrXzc2UGVjMm9md1AyZHZlSllk?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Oil falls $1 on mixed supply outlook Reuters",
+      "content": "Oil falls $1 on mixed supply outlook Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:16:09+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:04:53.752208+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -3616,6 +3755,30 @@
       }
     },
     {
+      "id": "finnhub:8863828",
+      "title": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed Reuters",
+      "content": "Stocks drop with Tesla, Nvidia; yields and dollar ease ahead of Fed Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T02:40:49+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:04:53.752208+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:invezz:64830b6c5094b:0",
       "title": "CrowdStrike stock falls 7%: why is this analyst bullish on the stock?",
       "url": "https://invezz.com/news/2026/12/07/crowdstrike-stock-falls-7-why-is-this-analyst-bullish-on-the-stock/",
@@ -4194,6 +4357,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8866125",
+      "title": "Belgium police launch hunt for woman who escaped prison disguised as daughter - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTXRpRkxmRlZXbWx3b2xFSDJRZFJ3US1MQjFjd3BON2N0a2VQYlIzdzZQSXkyLWNaSTVnSmFmVmcxRzhNSW1DbFk1eUR5c2I1bHJMcVdjTGZWVlNCazQwamxaMTNVUUxfYUFGaUlUcWppYWxOVFhOSWJhVmRVMjNGWms3b0ZmbUNyWlg5Smc5cUNBaGN4RTNiX2VaeTVrZUdjTDhpdE91MVBHQ3YyUDBaSW45UHI3WVU?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Belgium police launch hunt for woman who escaped prison disguised as daughter Reuters",
+      "content": "Belgium police launch hunt for woman who escaped prison disguised as daughter Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T02:31:39+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T04:04:53.752208+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
