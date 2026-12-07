@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-07T19:34:56.549453+08:00",
-  "count": 2779,
+  "generated_at": "2026-12-07T19:37:46.076608+08:00",
+  "count": 2793,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 5,
       "error": ""
     },
     {
@@ -33,11 +33,83 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 42,
+      "count": 41,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47F22W:0",
+      "title": "Stellantis To Cut Output At Italy Plant On Slow Fiat 500 Demand - Bloomberg News",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F22W:0-stellantis-to-cut-output-at-italy-plant-on-slow-fiat-500-demand-bloomberg-news/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T19:36:14+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:37:40.467347+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MIL:STLAM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUC3MKCVZ:0",
+      "title": "Jadestone Energy Says Board Reiterates Recommendation To Vote Against Prima's Resolutions",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC3MKCVZ:0-jadestone-energy-says-board-reiterates-recommendation-to-vote-against-prima-s-resolutions/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T19:36:06+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:37:40.467347+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:JSE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_AQN2MWSQ2:0",
+      "title": "Chile's November copper exports up 12.7% at $5.38 billion",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AQN2MWSQ2:0-chile-s-november-copper-exports-up-12-7-at-5-38-billion/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T19:35:46+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:37:40.467347+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COMEX:HG1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUC7J2KGM:0",
       "title": "Sygnia's FY Diluted HEPS Up 14.5%",
@@ -59,6 +131,32 @@
         "urgency": 2,
         "symbols": [
           "JSE:SYG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261207002088:0",
+      "title": "Truckmakers to See Improving Momentum After Record U.S. Orders — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261207002088:0-truckmakers-to-see-improving-momentum-after-record-u-s-orders-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T19:34:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:37:40.467347+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:8TRA",
+          "XETR:DTG",
+          "OMXSTO:VOLV_A"
         ]
       }
     },
@@ -151,6 +249,31 @@
         "urgency": 2,
         "symbols": [
           "TSX:EPRX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:512b0e7da094b:0",
+      "title": "Koç Holding to acquire 75% of Güntner Group in €1.685B data center cooling deal",
+      "url": "https://seekingalpha.com/news/4679882-koc-holding-to-acquire-75-of-guntner-group-in-1685b-data-center-cooling-deal?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T19:33:13+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:37:40.467347+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:KHOLY",
+          "BIST:KCHOL"
         ]
       }
     },
@@ -1115,6 +1238,54 @@
       }
     },
     {
+      "id": "tradingview:tradingview:9ab9e280d8f54:0",
+      "title": "MT Højgaard Holding A/S (MTHH) Nordea Funds Reports 10.03% Voting Rights",
+      "url": "https://www.tradingview.com/news/tradingview:9ab9e280d8f54:0-mt-h-jgaard-holding-a-s-mthh-nordea-funds-reports-10-03-voting-rights/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T19:31:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:37:40.467347+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXCOP:MTHH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:ace0289eb094b:0",
+      "title": "MT Højgaard Holding A/S: Major shareholder announcement",
+      "url": "https://www.globenewswire.com/news-release/2026/12/07/3416144/0/en/mt-h%C3%B8jgaard-holding-a-s-major-shareholder-announcement.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T19:31:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:37:40.467347+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXCOP:MTHH"
+        ]
+      }
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/us-equity-investors-focus-nvidia-113002911.html?.tsrc=rss",
       "title": "US Equity Investors to Focus on Nvidia as Huang to Testify Before Intelligence Committee, Warsh's Views on Policy Path This Week",
       "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-investors-focus-nvidia-113002911.html?.tsrc=rss",
@@ -1905,6 +2076,50 @@
           "TSXV:WGO",
           "TSX:AEM",
           "NYSE:AEM"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/production-ai-scaling-real-time-113000667.html?.tsrc=rss",
+      "title": "Production AI Scaling, Real-Time Edge Analytics, and Cloud Migrations Drive Global Adoption of Akamai Cloud",
+      "url": "https://finance.yahoo.com/technology/ai/articles/production-ai-scaling-real-time-113000667.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Enterprises expand core-to-edge footprints across high-density CPU compute, NVIDIA GPU clusters, and cloud native observability as AI workloads move into full production CAMBRIDGE, Mass., Dec. 07, 2026 (GLOBE NEWSWIRE) -- Akamai (Nasdaq: AKAM) today announced a new wave of enterprise customer deployments and multiphase capacity expansions across its cloud computing platform. As organizations move artificial intelligence applications from pilot testing into full-scale production, companies are ex",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T19:30:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:37:40.338995+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:prnewswire:face73aedea64:0",
+      "title": "Ovintiv Announces Agreement to Acquire CSV Midstream Solutions Corp.",
+      "url": "https://www.tradingview.com/news/prnewswire:face73aedea64:0-ovintiv-announces-agreement-to-acquire-csv-midstream-solutions-corp/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T19:30:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:37:40.467347+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:OVV",
+          "TSX:OVV"
         ]
       }
     },
@@ -46399,6 +46614,25 @@
       "extra": {}
     },
     {
+      "id": "msn:bbec05cee040f8ee84772581d8cacc8561bb912b",
+      "title": "Mayville Engineering: Data Center Growth Drives Earnings, But Cash Flow Remains The Key ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b169a849ffc4cbe9aa0895d900c2b21&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4975348-mayville-engineering-stock-data-center-growth-drives-earnings-recovery-cash-flow-challenge&c=5642676778663521817&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The bull case for Mayville Engineering: data center growth could aid 2027 recovery; 2026 EBITDA guidance fell to $50 million, with free cash flow negative.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T10:02:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:37:42.298677+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:stocktwits:3818de85f094b:0",
       "title": "ANT, SPCX, NVDA, GME, DASH: Why Retail Traders Couldn’t Take Their Eyes Off These Stocks Last Week",
       "url": "https://stocktwits.com/news-articles/markets/equity/ant-spcx-nvda-gme-dash-why-retail-traders-couldn-t-take-their-eyes-off-these-stocks-last-week/cN5WRaER9t9",
@@ -50880,6 +51114,25 @@
       "extra": {}
     },
     {
+      "id": "msn:1e6ba99168fd95a5624675e142476ebd1b10a247",
+      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set to fall as tech stocks dip on AI concerns ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b169a846f8f4b869ebaf76b9507125d&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-s-p-500-nasdaq-tech-stocks-investors-await-fed-next-interest-rate-decision&c=14785526210232773502&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow all the latest U.S. market action for Monday here as traders prepare for the Federal Reserve's next interest-rate decision.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T08:57:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:37:42.298677+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html?.tsrc=rss",
       "title": "Bitcoin rises to $46.5k after encryption fears spark crypto crash",
       "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-rises-46-5k-encryption-005635596.html?.tsrc=rss",
@@ -52413,6 +52666,25 @@
       "published_at": "2026-12-07T08:37:00+08:00",
       "published_date": "2026-12-07",
       "fetched_at": "2026-12-07T19:31:58.364801+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:3b6be880f0ed1627f3c7cb9e550f23338d6e0813",
+      "title": "Charles Schwab: Higher Earnings, Lower Multiple, Still A Buy",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b169a849ffc4cbe9aa0895d900c2b21&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4975322-charles-schwab-higher-earnings-lower-multiple-still-a-buy&c=1460992260783380209&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Charles Schwab's Q3 core net new assets rose 38%, while revenue grew 17% against 9% adjusted expense growth, driving record earnings.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T08:37:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:37:42.298677+08:00",
       "crawl_date": "2026-12-07",
       "lang": "en",
       "category": "english",
@@ -56700,6 +56972,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "msn:46a6f4ed0ad4b8015d107190dc582ddc5d108d70",
+      "title": "What is a Stock Market Correction?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b169a846f8f4b869ebaf76b9507125d&url=https%3a%2f%2fwww.benzinga.com%2flearn%2fequities%2fwhat-is-a-stock-market-correction&c=17750459470679679595&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "A stock market correction is a decline of at least 10% in a stock index, or in an individual stock, from its most recent peak.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T06:24:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:37:42.298677+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261206000695_20261206000701:0",
@@ -61475,6 +61766,25 @@
       "published_at": "2026-12-07T03:52:00+08:00",
       "published_date": "2026-12-07",
       "fetched_at": "2026-12-07T19:31:58.364801+08:00",
+      "crawl_date": "2026-12-07",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:26e42ded1a2b401fd26b6bb4fe1056525085fd95",
+      "title": "Nvidia Is “Half of Next Year’s Earnings Growth” for the S&P 500, per Citi. The Stock ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b169a849ffc4cbe9aa0895d900c2b21&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fnvidia-half-next-earnings-growth-035219105.html&c=5270242643898258439&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Key TakeawaysCiti sees S&P 500 earnings rising 11% in 2027, and Zerohedge’s summary of the note puts about half of that growth on NVIDIA. NVIDIA trades at 9.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-07T03:52:00+08:00",
+      "published_date": "2026-12-07",
+      "fetched_at": "2026-12-07T19:37:42.298677+08:00",
       "crawl_date": "2026-12-07",
       "lang": "en",
       "category": "english",
