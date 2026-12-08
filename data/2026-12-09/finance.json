@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T00:10:58.787234+08:00",
-  "count": 11,
+  "generated_at": "2026-12-09T00:14:01.314069+08:00",
+  "count": 15,
   "sources": [
     {
       "name": "cls",
@@ -15,17 +15,36 @@
     {
       "name": "jin10",
       "status": "ok",
-      "count": 9,
+      "count": 12,
       "error": ""
     },
     {
       "name": "sina",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcmzix6590212.shtml",
+      "title": "高盛认为AI是标普500盈利的重要推手：如果AI行情持续降温，冷门标的或许是更好选择",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcmzix6590212.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "高盛预测标普 500 未来 12 个月涨幅将超 20%，但这一目标离不开 AI 承担主要拉动作用。 高盛股票分析师在周一研报中估算，AI 相关投入 “大约贡献了当前标普 500...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:13:11+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:13:58.006821+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcmzie5932348.shtml",
       "title": "法国总理拟绕过议会投票强推社保法案 政府恐面临垮台风险",
@@ -63,6 +82,69 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261209000546184800",
+      "title": "Meta Platforms(META.O)：Muse Ember 1.1在12月15日前免费。",
+      "url": "https://www.jin10.com/#/flash/20261209000546184800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "Meta Platforms(META.O)：Muse Ember 1.1在12月15日前免费。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:05:46+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:13:57.004436+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261209000526475800",
+      "title": "Meta Platforms(META.O)：经缓解措施后，Muse Ember 1.1在全部三个领域均低于框架的高风险阈值。",
+      "url": "https://www.jin10.com/#/flash/20261209000526475800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "Meta Platforms(META.O)：经缓解措施后，Muse Ember 1.1在全部三个领域均低于框架的高风险阈值。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:05:26+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:13:57.004436+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261209000452068800",
+      "title": "波音(BA.N)11月交付45架飞机，创最近一年最低。",
+      "url": "https://www.jin10.com/#/flash/20261209000452068800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "波音(BA.N)11月交付45架飞机，创最近一年最低。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:04:52+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:13:57.004436+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
     },
     {
       "id": "jin10:20261209000432311800",
