@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T07:28:55.954791+08:00",
-  "count": 276,
+  "generated_at": "2026-12-09T07:31:58.601457+08:00",
+  "count": 278,
   "sources": [
     {
       "name": "cls",
@@ -15,17 +15,36 @@
     {
       "name": "jin10",
       "status": "ok",
-      "count": 42,
+      "count": 44,
       "error": ""
     },
     {
       "name": "sina",
       "status": "ok",
-      "count": 41,
+      "count": 43,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnset2788351.shtml",
+      "title": "三星电子斥资145亿美元收购冷却系统制造商Modexus",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnset2788351.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "三星电子同意以约145亿美元的股权价值收购冷却系统制造商Modexus Solutions Inc．，达成韩国企业有史以来规模最大的海外收购交易。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T07:30:25+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T07:31:56.917935+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "jin10:20261209072349343800",
       "title": "德国选择党赢得州政府执政权",
@@ -1751,6 +1770,25 @@
       "extra": {
         "important": 0
       }
+    },
+    {
+      "id": "sina:https://finance.sina.com.cn/money/future/fmnews/2026-12-09/doc-inkcnmwy5777894.shtml",
+      "title": "全球库存重建与中东产能复苏，美国下调今明两年油价及汽油价格预期",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-09/doc-inkcnmwy5777894.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "市场资讯",
+      "summary": "来源：华尔街见闻 美国能源信息署（EIA）最新报告下调今明两年布伦特原油预期至96美元和85美元/桶，并将2027年美国零售汽油均价预期大幅调低至3.52美元/加仑。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T05:06:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T07:31:56.917935+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
     },
     {
       "id": "jin10:20261209050415588800",
