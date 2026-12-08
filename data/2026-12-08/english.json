@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T00:02:06.086802+08:00",
-  "count": 7206,
+  "generated_at": "2026-12-09T00:04:58.365144+08:00",
+  "count": 7217,
   "sources": [
     {
       "name": "alpaca",
@@ -21,13 +21,13 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 9,
+      "count": 8,
       "error": ""
     },
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 29,
+      "count": 50,
       "error": ""
     },
     {
@@ -249,6 +249,25 @@
           "CRYPTO:CAKEUSD"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/08/jensen-huang-has-nearly-90-of-nvidia-s-usd48-billion-stock-portfolio-invested-in-just-3-artificial-intelligence-ai-stocks/?.tsrc=rss",
+      "title": "Jensen Huang Has Nearly 90% of Nvidia's $48 Billion Stock Portfolio Invested in Just 3 Artificial Intelligence (AI) Stocks",
+      "url": "https://www.fool.com/investing/2026/12/08/jensen-huang-has-nearly-90-of-nvidia-s-usd48-billion-stock-portfolio-invested-in-just-3-artificial-intelligence-ai-stocks/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia invests firm capital into publicly traded stocks.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T23:55:02+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-09T00:04:53.999880+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_SN20261208006964:0",
@@ -736,6 +755,25 @@
           "EURONEXT:INGA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://app.moby.co/home/news/news-trafigura-pays-its-itself-8-billion-after-tripleing-profits-on-the-iran-war?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "title": "Trafigura Pays Its Itself $8 Billion After Tripleing Profits On The Iran War",
+      "url": "https://app.moby.co/home/news/news-trafigura-pays-its-itself-8-billion-after-tripleing-profits-on-the-iran-war?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "This is the kind of performance that makes Glencore look modest",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T23:50:25+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-09T00:04:53.999880+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5136895:0",
@@ -1235,6 +1273,30 @@
         "symbols": [
           "NASDAQ:DNLI"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8870084",
+      "title": "Amazon testing four-legged delivery robots in Austin",
+      "url": "https://www.cnbc.com/2026/12/08/amazon-delivery-robot-test-austin.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
+      "content": "Amazon says the robots are meant to operate alongside delivery drivers but could take on some work, like dropping off an item while a driver organizes packages.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T23:45:06+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-09T00:04:54.844591+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108566415-1796740725739-Amazon_RIVR_robot.jpg?v=1796740754&w=1920&h=1080"
       }
     },
     {
@@ -75563,6 +75625,25 @@
       "extra": {}
     },
     {
+      "id": "msn:6397b9f3aee4066093f9e560ef59fb39524aa848",
+      "title": "Stock Market Today: Stocks Stage Tentative Rebound",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b182aa655284e629538d0deb6f138b9&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-08-2026&c=8397972837202888671&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T15:27:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-09T00:04:55.925464+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47J06J:0",
       "title": "Russia displays weapons, upgraded helicopter at China air show as Ukraine war fuels arms growth",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J06J:0-russia-displays-weapons-upgraded-helicopter-at-china-air-show-as-ukraine-war-fuels-arms-growth/",
@@ -78040,6 +78121,25 @@
       "published_at": "2026-12-08T15:14:00+08:00",
       "published_date": "2026-12-08",
       "fetched_at": "2026-12-09T00:02:03.509374+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:3a4db63fbbf4d7b05649e000ff4c32f67968ee32",
+      "title": "Sinopec Kantons Holdings (SEHK:934) Stock Looks Stretched As Earnings Premium Persists",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b182aa64c904052a3b3bf00b348dbd9&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fsinopec-kantons-holdings-sehk-934-151458031.html&c=15705231743848615165&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Sinopec Kantons Holdings has delivered a strong share price run over the past few years, and that rise now puts the focus squarely on what investors are paying for its earnings. With the stock ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T15:14:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-09T00:04:55.925464+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
@@ -84799,6 +84899,25 @@
       "published_at": "2026-12-08T14:32:00+08:00",
       "published_date": "2026-12-08",
       "fetched_at": "2026-12-09T00:02:03.509374+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:161c9615b79656a34b4ad2b619111a37de41685f",
+      "title": "Toll Brothers: Earnings Visibility Is Increasingly Low (Rating Downgrade)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b182aa64c904052a3b3bf00b348dbd9&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4975799-toll-brothers-earnings-visibility-is-increasingly-low-rating-downgrade&c=18107430121191914255&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The bear case on Toll Brothers: fiscal Q4 revenue held up, but profitability fell more than expected, and weak FY2027 guidance limits earnings visibility.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T14:32:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-09T00:04:55.925464+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
@@ -93348,6 +93467,25 @@
       "extra": {}
     },
     {
+      "id": "msn:b0f9247e234c1bb07fdf49f9e611d2c0f441b6ec",
+      "title": "S&P 500 Outlook For 2027: Let's Separate Earnings Reality From AI Panic (Rating Upgrade)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b182aa64c904052a3b3bf00b348dbd9&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4975689-s-and-p-500-outlook-for-2027-lets-separate-earnings-reality-from-ai-panic-upgrade&c=16585628233681905698&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The bull case for the S&P 500 in 2027: solid GDP and tech concentration support earnings growth; projected hyperscaler capex cuts could lift free cash flow.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T13:00:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-09T00:04:55.925464+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:cnbctv:27882558c094b:0",
       "title": "Bharat Electronics shares lead Nifty 50 losses on Tuesday - Here is the key trigger why",
       "url": "https://www.tradingview.com/news/cnbctv:27882558c094b:0/",
@@ -94746,6 +94884,25 @@
       "extra": {}
     },
     {
+      "id": "msn:d5de3ccf9a7d9a702400287e8ab41a6275ee50c1",
+      "title": "Nvidia and the stock market are in dangerous limbo",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b182aa655284e629538d0deb6f138b9&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fgeneral%2fnvidia-and-the-stock-market-are-in-dangerous-limbo%2far-AA2j6Dlo&c=9204483620367823089&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron, Nvidia, and the Fed are all in a holding pattern waiting for tomorrow.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T12:43:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-09T00:04:55.925464+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47J033:0",
       "title": "Japan's 30-year bond yield extends fall after auction draws smooth demand",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J033:0-japan-s-30-year-bond-yield-extends-fall-after-auction-draws-smooth-demand/",
@@ -95359,6 +95516,25 @@
       "published_at": "2026-12-08T12:39:00+08:00",
       "published_date": "2026-12-08",
       "fetched_at": "2026-12-09T00:02:03.509374+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:a3ef5feaf08d187ffcc4c922b5ff3343f7fec6e5",
+      "title": "Core & Main (CNM) Q3 Earnings Beat Estimates",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b182aa64c904052a3b3bf00b348dbd9&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fcore-main-cnm-q3-earnings-124002051.html&c=4339945314410964278&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Core & Main (CNM) delivered earnings and revenue surprises of +3.41% and -0.03%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T12:39:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-09T00:04:55.925464+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
@@ -112340,6 +112516,25 @@
       "published_at": "2026-12-08T08:38:00+08:00",
       "published_date": "2026-12-08",
       "fetched_at": "2026-12-09T00:02:03.509374+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:45377f8d233f17d1584e2c379d468312e558c1c2",
+      "title": "Stock-market gains at the opening bell are looking very fragile",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b182aa655284e629538d0deb6f138b9&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-s-p-500-nasdaq-tech-selloff-nvidia-federal-reserve-interest-rates%2fcard%2fstock-market-gains-at-the-opening-bell-are-looking-very-fragile-bwAMDNMebs1rUx2tUsa6&c=12656894563809492788&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Hate to break it to you, but the modest gains in all three major indexes following the opening bell look fragile. For now, only a handful of megacap tech names, Microsoft, SpaceX and Meta Platforms ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T08:38:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-09T00:04:55.925464+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
@@ -165422,6 +165617,25 @@
       "published_at": "2026-12-08T00:00:00+08:00",
       "published_date": "2026-12-08",
       "fetched_at": "2026-12-09T00:02:03.509374+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:fdc551ab7a02587baf740438665fa3355c2daf55",
+      "title": "Twitchy Trading Strategies Are Fueling Market Volatility",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b182aa655284e629538d0deb6f138b9&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2ftwitchy-trading-strategies-are-fueling-market-volatility%2far-AA2j4g9j&c=10868402009886166821&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Automated strategies, sky-high leverage and a booming options market are magnifying market moves, leading to a stomach-churning stretch for stock investors.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:00:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-09T00:04:55.925464+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
