@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T04:11:01.424630+08:00",
-  "count": 163,
+  "generated_at": "2026-12-09T04:14:07.927726+08:00",
+  "count": 165,
   "sources": [
     {
       "name": "cls",
@@ -21,11 +21,30 @@
     {
       "name": "sina",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnmxt6425595.shtml",
+      "title": "Anthropic加强AI安全防护 禁止利用Claude破解加密技术",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnmxt6425595.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "Anthropic PBC宣布推出新的网络安全防护措施，禁止旗下AI模型被用于破解加密技术。 这家Claude聊天机器人开发商周二在一篇博客文章中表示：“从今天起...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T04:12:08+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T04:14:00.985806+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnmxt6424436.shtml",
       "title": "纽约汇市：美元指数微升 投资者等待美联储决策及美国通胀数据",
@@ -44,6 +63,27 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261209040541346800",
+      "title": "花旗集团(C.N)：本公司在全公司范围内加强风险管理、控制及数据能力方面取得了重大进展。",
+      "url": "https://www.jin10.com/#/flash/20261209040541346800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "花旗集团(C.N)：本公司在全公司范围内加强风险管理、控制及数据能力方面取得了重大进展。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T04:05:41+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T04:14:00.166472+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
     },
     {
       "id": "jin10:20261209040332883800",
