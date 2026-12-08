@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T02:11:08.557350+08:00",
-  "count": 115,
+  "generated_at": "2026-12-09T02:14:09.971727+08:00",
+  "count": 117,
   "sources": [
     {
       "name": "cls",
@@ -21,11 +21,30 @@
     {
       "name": "sina",
       "status": "ok",
-      "count": 13,
+      "count": 14,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5850193.shtml",
+      "title": "Anthropic将禁止利用Claude研究破解加密技术的新方法",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfra5850193.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "Anthropic发布声明称，公司已扩大网络安全防护措施，并正在更新使用政策，“以应对先进模型数学能力的加速提升”。 声明称：“这两项调整旨在防止有人进一步开发破解现实世界...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T02:13:38+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T02:14:06.239544+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnfrv6510934.shtml",
       "title": "花旗股价下跌 首席财务官重申股本回报率指引",
@@ -44,6 +63,27 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261209020441018800",
+      "title": "美国众议院拨款委员会资深民主党人支持共和党拨款法案。",
+      "url": "https://www.jin10.com/#/flash/20261209020441018800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "美国众议院拨款委员会资深民主党人支持共和党拨款法案。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T02:04:41+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T02:14:05.435876+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
     },
     {
       "id": "jin10:20261209020407604800",
