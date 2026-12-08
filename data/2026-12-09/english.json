@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T00:20:02.042164+08:00",
-  "count": 112,
+  "generated_at": "2026-12-09T00:22:57.454981+08:00",
+  "count": 154,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,957 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 6,
+      "count": 8,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47J0XA:0",
+      "title": "Chevron CEO says voter concerns likely to slow data centers - Bloomberg News",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47J0XA:0-chevron-ceo-says-voter-concerns-likely-to-slow-data-centers-bloomberg-news/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:22:05+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CVX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:7fe034fe82455:0",
+      "title": "Evercore ISI Group maintains Lycia Therapeutics at Outperform, raises price target to $52 from $43",
+      "url": "https://www.tradingview.com/news/tradingview:7fe034fe82455:0-evercore-isi-group-maintains-lycia-therapeutics-at-outperform-raises-price-target-to-52-from-43/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:21:23+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:LYCA"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/article/us-intelligence-is-investigating-whether-megaspeed-is-a-chinese-government-front-162122237.html?.tsrc=rss",
+      "title": "US intelligence is investigating whether Megaspeed is a Chinese government front",
+      "url": "https://finance.yahoo.com/markets/stocks/article/us-intelligence-is-investigating-whether-megaspeed-is-a-chinese-government-front-162122237.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "US intelligence is looking into whether Megaspeed was set up as a front by China's spy agency.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:21:11+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.498946+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tradingview:7841b10380778:0",
+      "title": "TD Cowen maintains Valvoline at Buy, raises price target to $46 from $43",
+      "url": "https://www.tradingview.com/news/tradingview:7841b10380778:0-td-cowen-maintains-valvoline-at-buy-raises-price-target-to-46-from-43/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:50+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:VVV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:ddb5c139214c8:0",
+      "title": "Affiliated Managers Group, Inc. Stock 12‑Month Price Target Raised to $482.29, Implies 21% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:ddb5c139214c8:0-affiliated-managers-group-inc-stock-12-month-price-target-raised-to-482-29-implies-21-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:AMG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:2876af80d4b0f:0",
+      "title": "Apple Hospitality REIT, Inc. Stock 12‑Month Price Target Raised to $19.61, Implies 3% Downside",
+      "url": "https://www.tradingview.com/news/tradingview:2876af80d4b0f:0-apple-hospitality-reit-inc-stock-12-month-price-target-raised-to-19-61-implies-3-downside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:APLE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:5d1764f16a546:0",
+      "title": "AptarGroup, Inc. Stock 12‑Month Price Target Raised to $165.43, Implies 16% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:5d1764f16a546:0-aptargroup-inc-stock-12-month-price-target-raised-to-165-43-implies-16-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ATR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:3e3774f69db50:0",
+      "title": "Avery Dennison Corporation Stock 12‑Month Price Target Raised to $204.5, Implies 11% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:3e3774f69db50:0-avery-dennison-corporation-stock-12-month-price-target-raised-to-204-5-implies-11-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:AVY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:55885d112476b:0",
+      "title": "Ball Corporation Stock 12‑Month Price Target Raised to $73.83, Implies 11% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:55885d112476b:0-ball-corporation-stock-12-month-price-target-raised-to-73-83-implies-11-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BALL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:369afd768a12c:0",
+      "title": "BlackRock, Inc. Stock 12‑Month Price Target Raised to $1,389.39, Implies 23% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:369afd768a12c:0-blackrock-inc-stock-12-month-price-target-raised-to-1-389-39-implies-23-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BLK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c48ad014c6080:0",
+      "title": "Blue Owl Capital Inc. Stock 12‑Month Price Target Cut to $12.89, Implies 41% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:c48ad014c6080:0-blue-owl-capital-inc-stock-12-month-price-target-cut-to-12-89-implies-41-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:OWL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:0ddf0f90ca34c:0",
+      "title": "Circle Internet Group, Inc. Stock 12‑Month Price Target Cut to $95.78, Implies 110% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:0ddf0f90ca34c:0-circle-internet-group-inc-stock-12-month-price-target-cut-to-95-78-implies-110-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CRCL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:1fe45173b1c9c:0",
+      "title": "Coinbase Global, Inc. Stock 12‑Month Price Target Cut to $175.83, Implies 78% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:1fe45173b1c9c:0-coinbase-global-inc-stock-12-month-price-target-cut-to-175-83-implies-78-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:COIN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:7720452fc02b5:0",
+      "title": "Crown Holdings, Inc. Stock 12‑Month Price Target Raised to $137, Implies 10% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:7720452fc02b5:0-crown-holdings-inc-stock-12-month-price-target-raised-to-137-implies-10-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CCK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:e9c52f92aec68:0",
+      "title": "Diamondrock Hospitality Company Stock 12‑Month Price Target Raised to $15.38, Implies 3% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:e9c52f92aec68:0-diamondrock-hospitality-company-stock-12-month-price-target-raised-to-15-38-implies-3-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:DRH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:48b5aeb6d9b92:0",
+      "title": "Figure Technology Solutions, Inc. Stock 12‑Month Price Target Cut to $43.14, Implies 58% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:48b5aeb6d9b92:0-figure-technology-solutions-inc-stock-12-month-price-target-cut-to-43-14-implies-58-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:FIGR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:6a3dadd98971c:0",
+      "title": "Franklin Templeton, Inc. Stock 12‑Month Price Target Raised to $37.21, Implies 11% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:6a3dadd98971c:0-franklin-templeton-inc-stock-12-month-price-target-raised-to-37-21-implies-11-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BEN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:0204f30817bec:0",
+      "title": "Freshworks Inc. Stock 12‑Month Price Target Cut to $16.57, Implies 31% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:0204f30817bec:0-freshworks-inc-stock-12-month-price-target-cut-to-16-57-implies-31-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:FRSH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:523468b733321:0",
+      "title": "Graphic Packaging Holding Company Stock 12‑Month Price Target Raised to $12.49, Implies 9% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:523468b733321:0-graphic-packaging-holding-company-stock-12-month-price-target-raised-to-12-49-implies-9-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:GPK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:eccee8645af77:0",
+      "title": "Inter & Co. Inc. Stock 12‑Month Price Target Cut to $7.58, Implies 86% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:eccee8645af77:0-inter-co-inc-stock-12-month-price-target-cut-to-7-58-implies-86-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:INTR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:4090bf28b7a66:0",
+      "title": "Interactive Brokers Group, Inc. Stock 12‑Month Price Target Cut to $104.77, Implies 38% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:4090bf28b7a66:0-interactive-brokers-group-inc-stock-12-month-price-target-cut-to-104-77-implies-38-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:IBKR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:a3c679fc20c96:0",
+      "title": "Intercontinental Exchange Inc. Stock 12‑Month Price Target Raised to $199, Implies 12% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:a3c679fc20c96:0-intercontinental-exchange-inc-stock-12-month-price-target-raised-to-199-implies-12-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ICE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:51c577c50ab56:0",
+      "title": "Invesco Ltd Stock 12‑Month Price Target Raised to $35.6, Implies 24% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:51c577c50ab56:0-invesco-ltd-stock-12-month-price-target-raised-to-35-6-implies-24-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:IVZ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c841cd7c87c45:0",
+      "title": "Itau Unibanco Banco Holding SA Stock 12‑Month Price Target Cut to $8.86, Implies 27% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:c841cd7c87c45:0-itau-unibanco-banco-holding-sa-stock-12-month-price-target-cut-to-8-86-implies-27-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BMFBOVESPA:ITUB3"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:0c656b3edc555:0",
+      "title": "LPL Financial Holdings Inc. Stock 12‑Month Price Target Cut to $382.31, Implies 43% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:0c656b3edc555:0-lpl-financial-holdings-inc-stock-12-month-price-target-cut-to-382-31-implies-43-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:LPLA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:f02a848492e34:0",
+      "title": "Nasdaq, Inc. Stock 12‑Month Price Target Raised to $119.65, Implies 6% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:f02a848492e34:0-nasdaq-inc-stock-12-month-price-target-raised-to-119-65-implies-6-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NDAQ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:16bd82e810bfc:0",
+      "title": "O-I Glass, Inc. Stock 12‑Month Price Target Cut to $6.38, Implies 33% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:16bd82e810bfc:0-o-i-glass-inc-stock-12-month-price-target-cut-to-6-38-implies-33-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:OI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:ecd3d02a350d1:0",
+      "title": "Pebblebrook Hotel Trust Stock 12‑Month Price Target Raised to $22.12",
+      "url": "https://www.tradingview.com/news/tradingview:ecd3d02a350d1:0-pebblebrook-hotel-trust-stock-12-month-price-target-raised-to-22-12/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:PEB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:bc46942890b9f:0",
+      "title": "PicS N.V. Stock 12‑Month Price Target Cut to $13.5, Implies 161% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:bc46942890b9f:0-pics-n-v-stock-12-month-price-target-cut-to-13-5-implies-161-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PICS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:8e3d807e557ce:0",
+      "title": "RLJ Lodging Trust Stock 12‑Month Price Target Raised to $13.05, Implies 1% Downside",
+      "url": "https://www.tradingview.com/news/tradingview:8e3d807e557ce:0-rlj-lodging-trust-stock-12-month-price-target-raised-to-13-05-implies-1-downside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:RLJ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:0ce5e97a80a87:0",
+      "title": "Raymond James Financial, Inc. Stock 12‑Month Price Target Cut to $179.14, Implies 12% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:0ce5e97a80a87:0-raymond-james-financial-inc-stock-12-month-price-target-cut-to-179-14-implies-12-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:RJF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:acceswire:85d87961a094b:0",
+      "title": "Sidoti Events, LLC's December Year-End Virtual Investor Conference",
+      "url": "https://www.accessnewswire.com/newsroom/en/banking-and-financial-services/sidoti-events-llcs-december-year-end-virtual-investor-conference-1550516",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "ACCESS Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SBC",
+          "AMEX:MPTI",
+          "NASDAQ:CRAI",
+          "OTC:NROM",
+          "NYSE:CIA",
+          "NYSE:KOP",
+          "NYSE:BRC",
+          "NASDAQ:BYRN",
+          "NYSE:ARR",
+          "NYSE:IIIN",
+          "NASDAQ:SGC",
+          "NYSE:NGS",
+          "NASDAQ:FSTR",
+          "NYSE:NC",
+          "CSE:PHOS",
+          "OTC:DBHL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:a381bd5330dbd:0",
+      "title": "Tradeweb Markets Inc. Stock 12‑Month Price Target Raised to $133.93, Implies 4% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:a381bd5330dbd:0-tradeweb-markets-inc-stock-12-month-price-target-raised-to-133-93-implies-4-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:21c26152656ff:0",
+      "title": "Vertex, Inc. Stock 12‑Month Price Target Cut to $20.85, Implies 11% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:21c26152656ff:0-vertex-inc-stock-12-month-price-target-cut-to-20-85-implies-11-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:VERX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:2594ae06edac5:0",
+      "title": "Victory Capital Holdings, Inc. Class A Common Stock Stock 12‑Month Price Target Cut to $132, Implies 8% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:2594ae06edac5:0-victory-capital-holdings-inc-class-a-common-stock-stock-12-month-price-target-cut-to-132-implies-8-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:VCTR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:1bb64f37b5c80:0",
+      "title": "Virtu Financial, Inc. Stock 12‑Month Price Target Raised to $72.29, Implies 22% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:1bb64f37b5c80:0-virtu-financial-inc-stock-12-month-price-target-raised-to-72-29-implies-22-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:VIRT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:a9ae4a3c8177c:0",
+      "title": "Volkswagen AG Stock 12‑Month Price Target Cut to €95.4, Implies 50% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:a9ae4a3c8177c:0-volkswagen-ag-stock-12-month-price-target-cut-to-95-4-implies-50-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:VOW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:efd2f531c1e40:0",
+      "title": "eToro Group Ltd. Stock 12‑Month Price Target Cut to $34.53, Implies 93% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:efd2f531c1e40:0-etoro-group-ltd-stock-12-month-price-target-cut-to-34-53-implies-93-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ETOR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:854d03461e84e:0",
+      "title": "Evercore ISI Group maintains Krystal Biotech at Outperform, raises price target to $389 from $380",
+      "url": "https://www.tradingview.com/news/tradingview:854d03461e84e:0-evercore-isi-group-maintains-krystal-biotech-at-outperform-raises-price-target-to-389-from-380/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:19:37+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:KRYS"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47D17J:0",
       "title": "Here are the Republicans emerging as potential 2028 presidential candidates",
@@ -111,6 +1057,28 @@
       }
     },
     {
+      "id": "tradingview:cointelegraph:7239db97d094b:0",
+      "title": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+      "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Cointelegraph",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:18:59+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
       "id": "tradingview:tradingview:08bbbdfbe3be2:0",
       "title": "Evercore ISI Group maintains Incyte at In-Line, lowers price target to $126 from $127",
       "url": "https://www.tradingview.com/news/tradingview:08bbbdfbe3be2:0-evercore-isi-group-maintains-incyte-at-in-line-lowers-price-target-to-126-from-127/",
@@ -181,6 +1149,28 @@
         "symbols": [
           "NASDAQ:MU"
         ]
+      }
+    },
+    {
+      "id": "tradingview:the_block:4e08ed610094b:0",
+      "title": "SEC proposes broker-dealer custody and capital rules for crypto, sets test for 20% haircut",
+      "url": "https://www.theblock.co/news/markets/2026-12-08-sec-proposes-broker-dealer-financial-responsibility-rules-crypto-assets-451551?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:18:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.653238+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -355,6 +1345,25 @@
           "NASDAQ:SIMO"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/video/ice-to-allow-usdc-stablecoin-as-margin-collateral-161704797.html?.tsrc=rss",
+      "title": "ICE to allow USDC stablecoin as margin collateral",
+      "url": "https://finance.yahoo.com/video/ice-to-allow-usdc-stablecoin-as-margin-collateral-161704797.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Scott Melker discusses how Intercontinental Exchange (ICE) — the company that runs and operates the New York Stock Exchange (NYSE) — has ruled to accept Circle's USDC stablecoin as margin collateral starting December 21. \"The Daily Wolf with Scott Melker\" airs every day at 12:00 p.m. Tune in for your daily dose of all things crypto. Make sure to also check out Yahoo Finance's new crypto hub to find the latest crypto-related news.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:17:04+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:22:52.498946+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47J28Y:0",
