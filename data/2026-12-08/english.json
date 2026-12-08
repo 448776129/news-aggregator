@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T08:28:52.350550+08:00",
-  "count": 1658,
+  "generated_at": "2026-12-08T08:31:57.518220+08:00",
+  "count": 1659,
   "sources": [
     {
       "name": "alpaca",
@@ -400,6 +400,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/audio-inspection-launch-could-sharpen-001338211.html?.tsrc=rss",
+      "title": "Audio Inspection Launch Could Sharpen The Case For Zscaler (ZS) Stock",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/audio-inspection-launch-could-sharpen-001338211.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Zscaler, Inc. reported that Zscaler AI Guard now uses NVIDIA Nemotron 3.5 ASR to transcribe and inspect uploaded and streamed audio in real time, keeping all audio and transcripts processed within Zscaler’s own infrastructure. The move extends Zscaler’s Zero Trust Exchange from text and files into audio inputs for enterprise AI, addressing audio as a fast-growing attack path for data leaks, prompt injection, and data poisoning. We will look at how Zscaler’s push into inline audio inspection...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T08:13:38+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T08:31:52.762225+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261207008301:0",
