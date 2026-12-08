@@ -3,17 +3,63 @@
   "category": "reddit",
   "category_name": "Reddit 社区",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T02:25:59.115340+08:00",
-  "count": 22,
+  "generated_at": "2026-12-09T02:29:01.777823+08:00",
+  "count": 24,
   "sources": [
     {
       "name": "reddit",
       "status": "ok",
-      "count": 2,
+      "count": 22,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "reddit:1yg4gq2",
+      "title": "Nvidia Shares Fall Again In Premarket As DOJ Reportedly Opens Probe Into Alice Huang",
+      "url": "https://www.reddit.com/r/stocks/comments/1yg4gq2/nvidia_shares_fall_again_in_premarket_as_doj/",
+      "source": "reddit",
+      "source_name": "Reddit",
+      "author": "Puzzleheaded-King584",
+      "summary": "Nvidia’s stock drop deepened in premarket trading on Monday amid mounting scrutiny of the chipmaker’s business dealings and its billionaire CEO Jensen Huang’s conduct, as CBS News reported that the FBI has opened a criminal investigation into Alice Huang, the former Megaspeed executive and suspected Chinese spy whose affair with the Nvidia chief is at the center of the controversy. Source: [https://www.forbes.com/sites/siladityaray/2026/12/07/nvidia-shares-fall-again-in-premarket-as-doj-reportedly-opens-probe-into-alice-huang](https://www.forbes.com/sites/siladityaray/2026/12/07/nvidia-shares-fall-again-in-premarket-as-doj-reportedly-opens-probe-into-alice-huang)",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T02:26:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T02:29:00.800335+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "reddit",
+      "extra": {
+        "subreddit": "stocks",
+        "score": 1,
+        "num_comments": 0
+      }
+    },
+    {
+      "id": "reddit:1yg4dw7",
+      "title": "I tested 6 non-plan SEC Form 4 common-stock cohorts (Dec 2024 to Sep 2026; 2,740 all-buy entries): none beat SPY or equal-weight RSP",
+      "url": "https://www.reddit.com/r/stocks/comments/1yg4dw7/i_tested_6_nonplan_sec_form_4_commonstock_cohorts/",
+      "source": "reddit",
+      "source_name": "Reddit",
+      "author": "vishr",
+      "summary": "Across six non-plan common-stock Form 4 cohorts entered between December 10, 2024 and September 4, 2026 (2,740 all-buy entries, with each cohort maintaining its own 21-session cooldown), none beat SPY or equal-weight S&P 500 (RSP) on median paired 3-month or 6-month price return. Officer filings totaling $500K or more in stocks down 25% or more from their trailing high had the lowest 6-month median return (+1.5%, mean +8.7%, -6.9 percentage points vs SPY, -5.2 percentage points vs RSP). Any officer filing in a 25%+ drawdown trailed RSP by 5.7 percentage points at 6 months (+2.8% median). Outside-director-only drawdown entries returned +5.7% at 6 months (-2.2 percentage points vs RSP). Clusters of 3 or more distinct principal owners in a 21-session window returned +4.8% at 6 months (-5.2 percentage points vs SPY, -2.8 percentage points vs RSP). ### How I set up the test - Universe and bars: active and inactive US common stocks with split-adjusted regular-session daily bars from Sep 11, 2024 through Dec 4, 2026. All returns are close-to-close price returns and exclude dividends. - Form 4 filter and point-in-time amendments: transaction code P lines on common stock, marked `plan = \"none\"` (no Rule 10b5-1 trading plan), and classified as open-market (`funded = \"market\"`), excluding marked duplicates. For every `filing_id` with any qualifying purchase, I loaded all non-duplicate Form 4 and 4/A accession revisions (17,795 revisions: 15,856 matched common-stock bar histories, including 146 superseding non-qualifying 4/As, and 1,939 had symbols without common-stock bar history). At each decision date, I resolved the latest public revision per `filing_id` first and applied the purchase filter second, so a later 4/A never erases an earlier public entry and a public 4/A that removes or reclassifies a buy supersedes the original inside subsequent windows. - Entry timing: first regular close strictly after the filing date (`T+1` close), avoiding lookahead on early-close sessions or missing acceptance timestamps. - Eligibility and drawdowns: pre-entry 20-session average dollar volume of at least $5M (ending on the filing date, the session before `T+1` entry), contemporaneous (unadjusted) prior close of at least $5 (so future splits cannot change historical admission), and at least 63 prior sessions to measure trailing drawdown (up to 252 sessions), putting the first eligible entry on Dec 10, 2024. - Cohorts and cooldowns: 21 inclusive trading sessions (offsets 0 through 20), counting only each filing's first-listed principal owner (`owner_ciks[0]`) so a joint filing counts once. The `$500K+ officer` cohort requires a filing that includes an officer on the entry date and at least $500K in purchase dollars reported on officer filings (including joint and indirect purchases reported alongside an officer). `Outside director only` requires every buyer in the 21-session window to be an outside director. Each cohort uses its own 21-session entry cooldown per ticker (77 of the 251 `$500K+ officer` entries occur on ticker-date pairs outside the all-buy cohort's cooldown dates; 63d and 126d holds can still overlap). - Delisted stocks and exits: 5 distinct inactive securities (7 entries) appear in the all-buy cohort, 4 in 25%+ drawdowns, 2 in any-officer drawdowns, 1 in outside-director-only drawdowns, and 0 in $500K+ officer or 3+ cluster cohorts. Across all cohorts, both 3M and 6M counters recorded 0 missing outcomes and 0 stale exits (prices stopping >10 calendar days before target). - Benchmarks: over the same rolling windows (Dec 10, 2024 to Sep 4, 2026 for 3M; through Jun 5, 2026 for 6M), SPY returned a median +4.2% (3M) and +9.9% (6M), and RSP returned +2.8% (3M) and +8.1% (6M). Excess spreads below are medians of paired returns (`stock - benchmark`) in percentage points (pp). ### Results across the six primary cohorts (ADV >= $5M, contemporaneous price >= $5) | Cohort | 3M N | 3M Median | 3M vs SPY | 3M vs RSP | 6M N | 6M Median | 6M Mean | 6M vs SPY | 6M vs RSP | Beat SPY (6M) | | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | | All non-plan common buys | 2,740 | +1.4% | -2.5 pp | -1.6 pp | 2,362 | +4.2% | +9.7% | -4.8 pp | -3.3 pp | 41.6% | | Down 25%+ from trailing high | 1,423 | +1.9% | -2.4 pp | -1.6 pp | 1,226 | +4.2% | +11.6% | -5.3 pp | -3.6 pp | 42.8% | | Down 25%+: Officer >= $500K (officer filings) | 251 | +0.7% | -3.7 pp | -2.7 pp | 215 | +1.5% | +8.7% | -6.9 pp | -5.2 pp | 40.5% | | Down 25%+: Any officer | 697 | +0.8% | -3.7 pp | -2.7 pp | 607 | +2.8% | +8.9% | -6.9 pp | -5.7 pp | 40.9% | | Down 25%+: Outside director only | 630 | +3.3% | -1.5 pp | -0.4 pp | 537 | +5.7% | +12.3% | -5.0 pp | -2.2 pp | 43.6% | | Down 25%+: 3+ principal owners (21d) | 281 | +1.9% | -2.7 pp | -2.8 pp | 244 | +4.8% | +11.7% | -5.2 pp | -2.8 pp | 42.6% | Sensitivity check (excluding filings whose reporting owners are all 10%-only holders from the 3+ cluster): 264 3M entries (+1.5% median, -3.6 pp vs SPY, -2.8 pp vs RSP) and 230 6M entries (+4.1% median, +10.6% mean, -5.5 pp vs SPY, -3.5 pp vs RSP, 42.6% beating SPY). ### Mean vs median inside the $500K+ officer cohort Across the 215 six-month entries in the `$500K+ officer` drawdown cohort, the mean return (+8.7%) sat well above the median (+1.5%), while 59.5% of entries trailed SPY. Three non-plan common-stock Form 4 entries from that cohort show the spread of outcomes under the uniform `T+1` close rule: - PANW: CEO Nikesh Arora bought 68,085 common shares for $10.00M around $146.87 on Mar 27, 2026 (EDGAR accepted 18:11:23 ET, down 34.3% from its trailing high). From the Mar 30 close ($154.35) to Sep 29 ($388.41), the 6-month return was +151.6%. - TTD: CEO Jeffrey Green bought 6,000,000 Class A common shares for $148.10M across Mar 2 to Mar 4, 2026 at line-weighted average prices of $23.49 to $25.08 (disclosed fills $22.93 to $25.25 in the footnotes; EDGAR accepted Mar 4 at 20:27:33 ET, down 72.5%). On Mar 5 it closed at $29.79 (up 18.4% from Mar 4's $25.17); six months later on Sep 3 it closed at $15.09 (-49.3%). - NFE: CEO Wesley Edens bought 200,000 Class A common shares at $8.77 ($1.75M) on Mar 11, 2025 (EDGAR accepted 13:21:01 ET, plus $907K on Mar 12) at a 44.4% drawdown. Under the `T+1` close rule, Mar 12 ($8.80 pre-split) to Sep 11 ($1.36 pre-split, before a 1-for-50 reverse split in Sep 2026) returned -84.5% (entering at same-day Mar 11 close $9.26 to $1.32 returned -85.7%). ### Limits Entry dates cover 21 months, and cap-weighted SPY outperformed equal-weight RSP over the same stretch. These are descriptive sample medians with no formal significance tests and no matched control group of drawdown stocks without insider buying. Returns exclude dividends, commissions, and slippage; open-market classification is residual after filtering recognized offering and private-deal footnotes; current symbol mappings do not reconstruct historical ticker changes or reused tickers. I pulled this from our SEC Form 4 and daily bar database while working on Monk.trade (a stock research connector for ChatGPT and Claude). Happy to test another dollar threshold or drawdown cutoff in the comments. Research only. Not investment advice.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T02:22:44+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T02:29:00.800335+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "reddit",
+      "extra": {
+        "subreddit": "stocks",
+        "score": 1,
+        "num_comments": 0
+      }
+    },
     {
       "id": "reddit:1yg4ddx",
       "title": "I was wondering if I can trade 0DTE SPY calls using my newborn’s Trump account",
