@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T02:35:03.367516+08:00",
-  "count": 769,
+  "generated_at": "2026-12-09T02:38:15.516053+08:00",
+  "count": 772,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,28 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47J294:0",
+      "title": "Audax Private Credit Fund Estimates NAV Per Share As Of Oct 31, 2026 At $25.028",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47J294:0-audax-private-credit-fund-estimates-nav-per-share-as-of-oct-31-2026-at-25-028/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T02:34:38+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T02:38:11.491582+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261208006525:0",
       "title": "U.S. 10-Year Treasury Auction Shows Strong Demand",
@@ -203,6 +225,37 @@
       }
     },
     {
+      "id": "tradingview:seekingalpha:7d944d058094b:0",
+      "title": "Broadridge Financial Solutions becomes first S&P 500 company to tokenize its shares",
+      "url": "https://seekingalpha.com/news/4680468-broadridge-financial-solutions-becomes-first-sp-500-company-to-tokenize-its-shares?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T02:32:06+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T02:38:11.491582+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BR",
+          "NYSE:ICE",
+          "NASDAQ:HOOD",
+          "NASDAQ:COIN",
+          "NASDAQ:MSTR",
+          "NYSE:CRCL",
+          "NYSE:BTGO",
+          "NYSE:SECZ"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUC7M23KJ:0",
       "title": "Saab Signs Contract For Training Support With US Marine Corps; Potential Contract Value Of Up To $291.60 Million",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC7M23KJ:0-saab-signs-contract-for-training-support-with-us-marine-corps-potential-contract-value-of-up-to-291-60-million/",
@@ -293,6 +346,30 @@
         "urgency": 2,
         "symbols": [
           "CBOEFTSE:RUI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:e498e9982094b:0",
+      "title": "BUREAU VERITAS - Number of shares and voting rights as of November 30, 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417695/0/en/bureau-veritas-number-of-shares-and-voting-rights-as-of-november-30-2026.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T02:30:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T02:38:11.491582+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:BVI"
         ]
       }
     },
