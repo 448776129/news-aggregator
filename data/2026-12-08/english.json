@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T23:05:02.879036+08:00",
-  "count": 6723,
+  "generated_at": "2026-12-08T23:08:12.186835+08:00",
+  "count": 6738,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 50,
       "error": ""
     },
     {
@@ -109,6 +109,25 @@
           "AZN"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/video/the-reason-data-center-projects-keep-government-ndas-secret-150054869.html?.tsrc=rss",
+      "title": "The reason data center projects keep government NDAs secret",
+      "url": "https://finance.yahoo.com/video/the-reason-data-center-projects-keep-government-ndas-secret-150054869.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The 8:30 hosts, Julie Hyman, Pras Subramanian, and Jake Conley, discuss Meta  (META) ending its practice of using NDAs for data center contracts. Amazon (AMZN) and Microsoft  (MSFT) are set to follow suit.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T23:00:54+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T23:07:59.924076+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47J0TQ:0",
@@ -2456,6 +2475,30 @@
         "symbols": [
           "HKEX:1251"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8869876",
+      "title": "Kalshi and Wall Street are building sports indexes, claiming that hedging helps manage risk",
+      "url": "https://www.cnbc.com/2026/12/08/sports-indexes-kalshi-cme-nba.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding sports futures offerings.",
+      "content": "Kalshi and S&P are building indexes tied to the 30 NBA teams, while the CME is also expanding sports futures offerings.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T22:40:10+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T23:08:00.583386+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108321583-1781431459437-gettyimages-2280864591-ag_knicks_54.jpeg?v=1781431534&w=1920&h=1080"
       }
     },
     {
@@ -19984,6 +20027,30 @@
       }
     },
     {
+      "id": "finnhub:8869776",
+      "title": "Lawyer urges Belgian fugitive to surrender after she escaped jail in daughter's clothes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZmdKWUNfNmVnV0E5R3N0Q0dhN0pubG84Zmp4c1Y4bWhEVUR2RlNUUEFiV1J6UWpsbFYxNk9Gem9BQlJ1dTJ3YW5fMzUxRzQ0bVQwSjhjeHk1dUFYSW1wZW1JM0J5b2hZNEo3dlNXZk1jZHFOMHk0MDJqUEtjYk1NUWRNaE5LbGhoelpFQ3VxTURHU09UN0RWRUpSaE9YME9Vb1NwTTJnaW5pLU0yRFNVay1WdlNFbThYX1phRjVMaw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Lawyer urges Belgian fugitive to surrender after she escaped jail in daughter's clothes Reuters",
+      "content": "Lawyer urges Belgian fugitive to surrender after she escaped jail in daughter's clothes Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T21:13:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T23:08:00.583386+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:dpa_afx:cdd6765a9be1a:0",
       "title": "European Commission Designates Amazon, Microsoft Cloud Services As Gatekeepers",
       "url": "https://www.tradingview.com/news/dpa_afx:cdd6765a9be1a:0-european-commission-designates-amazon-microsoft-cloud-services-as-gatekeepers/",
@@ -20853,6 +20920,30 @@
         "symbols": [
           "NASDAQ:DXPE"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8869778",
+      "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSndyRHM2VllvM1VBNGFHSHJELTNHTDBmSENlUENreUJSRHl5QTFzdXliUFFmNDFVeTJ5ZW5IY3V1WjVLNVgxZXRfU0ZUYU5yWEJFUzYyQkN0V0Z6eW01RUJGa2dUU3JlOXZxTU1ldjFYdFNyQ3pMQkxQT3RNcmUxcUFrRXc2ajZJa19vbkdBMUt4U1lyVlJaakxBMkY0MXpQd1lpRGZUM2UyWnVlUVZMUVFyOE90Z3FVb1ltRTlsVDRBdw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says Reuters",
+      "content": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T21:07:52+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T23:08:00.583386+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -46126,6 +46217,30 @@
       }
     },
     {
+      "id": "finnhub:8869777",
+      "title": "Conservative Lisnard seen beating Le Pen if he reaches runoff, poll shows - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPb0RoTHUydk1MWVR0YVl3eUt3Tjl3d3dOM010TjRUVjBpdmlXTkNuRkZiRHBLaXJrYkk3UGR3OEJVNjdpY3Mxc0pXMkM3S3RtNVpNejVWN0lKTGxaWDI1NC12R0hmb204aUYwMzR2akxZMDI2bGVMajdXdktTLTNQMG45OXI2N0xHb0g2VDRIVTk1WDFNMFllcVRGOHdienZtd21yY1J0RHFlMFZ3RU1Ec29PbUQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Conservative Lisnard seen beating Le Pen if he reaches runoff, poll shows Reuters",
+      "content": "Conservative Lisnard seen beating Le Pen if he reaches runoff, poll shows Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T18:52:59+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T23:08:00.583386+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5129359:0",
       "title": "BATS: 2026 guidance is on track; 2027 growth is expected comparable, weighted to H2",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5129359:0-bats-2026-guidance-is-on-track-2027-growth-is-expected-comparable-weighted-to-h2/",
@@ -48130,6 +48245,30 @@
         "symbols": [
           "TSE:8002"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8869779",
+      "title": "Indian shares pause ahead of Fed decision as IT, auto counter financials drop - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYS1VRzVhVTJOYlBhQTd2R0ZXdWg3OVJDcFA5UWlwNHBVS2FMQjFNRWt6WkJGSGk3MmQyZFA1TXVFbXJ0Z3ZiRjgtNUxhVW5uaHBQWTA4YXhBaUc5bHQ5WE1RZkt2MGFwM0JoemczZkRMZVNsazU5WGhWbmVleVNZUE96OWlYZkFGYzluMUxtb0dZUGxIclcxN3FR?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Indian shares pause ahead of Fed decision as IT, auto counter financials drop Reuters",
+      "content": "Indian shares pause ahead of Fed decision as IT, auto counter financials drop Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T18:27:28+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T23:08:00.583386+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -68264,6 +68403,30 @@
       }
     },
     {
+      "id": "finnhub:8869781",
+      "title": "Swedish PM faces budget setback as far right calls the shots - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOdGc5dmlQdmFzN2gyNmUwZVk5NlZ5V0NocEUxTDhTZ0M3NWJ3NzNPVzFURmNnWmduaXd1SDE2NjVkWkx6ZkEtVmtUSEpTb3JVZmJadXJJRmttRUdEc0laN1JiSlhVMllNVExvbnhTRFJwZGhzdGpscnlwc2xSdUZaNW8ybnFwN21RX1QtY3dzSEl5TzJQUG1nT3RYZlFCdFQ5SnlDdQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Swedish PM faces budget setback as far right calls the shots Reuters",
+      "content": "Swedish PM faces budget setback as far right calls the shots Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T15:23:13+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T23:08:00.583386+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:urn:summary_document_report:quartr.com:5125912:0",
       "title": "PHAR: Production met guidance; the Ratio acquisition still awaits key approvals",
       "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:5125912:0-phar-production-met-guidance-the-ratio-acquisition-still-awaits-key-approvals/",
@@ -70467,6 +70630,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8869780",
+      "title": "EU plans to curb reliance on China for critical supplies - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdHZ6aVUxWG1MejFKNzQ3NzFJUHM5MnViWHpqUk1xZ0t4djRRVDdsdmxmOGxhRUFhZFZRdEJhWDF6aUlLSW9iWnpzVHo1bzdhdkdXZ3RPM1k5U05TTnUwcXBJTTdqU3lPQXJDX2hhUm92VHFrYWtNNl9oUTBFMFdxdWxDX1JoSEE0NUN1S2o5N0FkRTJXY0RnSTd3?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "EU plans to curb reliance on China for critical supplies Reuters",
+      "content": "EU plans to curb reliance on China for critical supplies Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T15:10:26+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T23:08:00.583386+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -73856,6 +74043,25 @@
       "extra": {}
     },
     {
+      "id": "msn:543a12dd3fc2ff43f8192613fc9e9690bf1773fb",
+      "title": "Nvidia and the stock market are in dangerous limbo",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b181d50deaf4da88ce24b5ec7a95632&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fnvidia-and-the-stock-market-are-in-dangerous-limbo%2far-AA2j6Dlo&c=10439450843244077032&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron, Nvidia, and the Fed are all in a holding pattern waiting for tomorrow.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T14:56:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T23:08:01.806887+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/12/08/cathie-wood-goes-bargain-hunting-2-growth-stocks-ark-bought-last-quarter/?.tsrc=rss",
       "title": "Cathie Wood Goes Bargain Hunting: 2 Growth Stocks Ark Bought Last Quarter",
       "url": "https://www.fool.com/investing/2026/12/08/cathie-wood-goes-bargain-hunting-2-growth-stocks-ark-bought-last-quarter/?.tsrc=rss",
@@ -75783,6 +75989,25 @@
       "published_at": "2026-12-08T14:32:00+08:00",
       "published_date": "2026-12-08",
       "fetched_at": "2026-12-08T23:05:00.246144+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:415caffdec0ab109fb9c46336c715d2819047188",
+      "title": "Toll Brothers: Earnings Visibility Is Increasingly Low (Rating Downgrade)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b181d5033394568bdf19185bb54286c&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4975799-toll-brothers-earnings-visibility-is-increasingly-low-rating-downgrade&c=18107430121191914255&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The bear case on Toll Brothers: fiscal Q4 revenue held up, but profitability fell more than expected, and weak FY2027 guidance limits earnings visibility.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T14:32:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T23:08:01.806887+08:00",
       "crawl_date": "2026-12-08",
       "lang": "en",
       "category": "english",
@@ -80249,6 +80474,25 @@
       "extra": {}
     },
     {
+      "id": "msn:58a085b777ac575ce35cd43897591962e492e0a6",
+      "title": "Stock Market Today: Stock Futures Point to Tech Rebound",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b181d50deaf4da88ce24b5ec7a95632&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-08-2026&c=8397972837202888671&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T13:48:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T23:08:01.806887+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:dpa_afx:a700ffff9b2b0:0",
       "title": "China Exports & Imports Log Strong Growth",
       "url": "https://www.tradingview.com/news/dpa_afx:a700ffff9b2b0:0-china-exports-imports-log-strong-growth/",
@@ -82114,6 +82358,25 @@
       "extra": {}
     },
     {
+      "id": "msn:32f20ca388a61725b5debff1d51b23e66d9ad59a",
+      "title": "SanDisk Stock Is Down 69% From Its High and Trades at 6 Times Earnings. Bargain or Trap?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b181d5033394568bdf19185bb54286c&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fsandisk-stock-down-69-high-131318261.html&c=6699142121517696182&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "A single downgrade of a rival sent SanDisk shares tumbling, and the stock now looks absurdly cheap on earnings. Memory veterans know why that low multiple should make investors nervous, and what could ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T13:12:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T23:08:01.806887+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUC4WCQVM:0",
       "title": "Araxi Posts HY Adjusted HEPS 4.74 Cents",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC4WCQVM:0-araxi-posts-hy-adjusted-heps-4-74-cents/",
@@ -83819,6 +84082,25 @@
       "extra": {}
     },
     {
+      "id": "msn:fe737cff5e21fd99d4a2ec254aaab7063af5e788",
+      "title": "S&P 500 Outlook For 2027: Let's Separate Earnings Reality From AI Panic (Rating Upgrade)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b181d5033394568bdf19185bb54286c&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4975689-s-and-p-500-outlook-for-2027-lets-separate-earnings-reality-from-ai-panic-upgrade&c=16585628233681905698&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The bull case for the S&P 500 in 2027: solid GDP and tech concentration support earnings growth; projected hyperscaler capex cuts could lift free cash flow.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T13:00:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T23:08:01.806887+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:cnbctv:27882558c094b:0",
       "title": "Bharat Electronics shares lead Nifty 50 losses on Tuesday - Here is the key trigger why",
       "url": "https://www.tradingview.com/news/cnbctv:27882558c094b:0/",
@@ -85298,6 +85580,25 @@
       "published_at": "2026-12-08T12:39:00+08:00",
       "published_date": "2026-12-08",
       "fetched_at": "2026-12-08T23:05:00.246144+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:c140f13f26adfe575adbb109b9427e464ce71e80",
+      "title": "Core & Main (CNM) Q3 Earnings Beat Estimates",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b181d5033394568bdf19185bb54286c&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fcore-main-cnm-q3-earnings-124002051.html&c=4339945314410964278&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Core & Main (CNM) delivered earnings and revenue surprises of +3.41% and -0.03%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T12:39:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T23:08:01.806887+08:00",
       "crawl_date": "2026-12-08",
       "lang": "en",
       "category": "english",
@@ -154753,6 +155054,25 @@
       "published_at": "2026-12-08T00:00:00+08:00",
       "published_date": "2026-12-08",
       "fetched_at": "2026-12-08T23:05:00.246144+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:6fa396391b5fa783f7859a15ea7c4e391c596486",
+      "title": "Twitchy Trading Strategies Are Fueling Market Volatility",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b181d50deaf4da88ce24b5ec7a95632&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2ftwitchy-trading-strategies-are-fueling-market-volatility%2far-AA2j4g9j&c=10868402009886166821&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Automated strategies, sky-high leverage and a booming options market are magnifying market moves, leading to a stomach-churning stretch for stock investors.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:00:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T23:08:01.806887+08:00",
       "crawl_date": "2026-12-08",
       "lang": "en",
       "category": "english",
