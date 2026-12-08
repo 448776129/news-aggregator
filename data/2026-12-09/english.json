@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T01:29:08.070977+08:00",
-  "count": 498,
+  "generated_at": "2026-12-09T01:32:08.474092+08:00",
+  "count": 513,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 2,
+      "count": 5,
       "error": ""
     },
     {
@@ -38,6 +38,320 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47J0Z5:0",
+      "title": "EU wheat slips further as global supply hangs over market",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47J0Z5:0-eu-wheat-slips-further-as-global-supply-hangs-over-market/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:31:03+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:32:04.114167+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:EBM1!",
+          "CBOT:ZW1!",
+          "TVC:DXY",
+          "EURONEXT:EMA1!",
+          "EURONEXT:ECO1!",
+          "CBOT:ZC1!",
+          "CBOT:ZS1!",
+          "NYMEX:CL1!",
+          "FX:EURUSD",
+          "CBOT:KE1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:5d852a87ffdc7:0",
+      "title": "Stifel maintains Lindsay at Hold, lowers price target to $111 from $119",
+      "url": "https://www.tradingview.com/news/tradingview:5d852a87ffdc7:0-stifel-maintains-lindsay-at-hold-lowers-price-target-to-111-from-119/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:30:51+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:32:04.114167+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LNN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47J0UI:0",
+      "title": "Stocks inch higher in choppy trading; US dollar up before Fed decision",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47J0UI:0-stocks-inch-higher-in-choppy-trading-us-dollar-up-before-fed-decision/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:30:45+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:32:04.114167+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA",
+          "DJ:DJI",
+          "TVC:IXIC",
+          "TVC:SXXP",
+          "TVC:US10Y",
+          "TVC:DXY",
+          "FX_IDC:USDJPY",
+          "NYMEX:CL1!",
+          "ICEEUR:BRN1!",
+          "TVC:DJI",
+          "SP:SPX",
+          "NASDAQ:IXIC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:5af75f8015a1b:0",
+      "title": "JP Morgan maintains Blackstone Mortgage Trust at Overweight, lowers price target to $12 from $13.50",
+      "url": "https://www.tradingview.com/news/tradingview:5af75f8015a1b:0-jp-morgan-maintains-blackstone-mortgage-trust-at-overweight-lowers-price-target-to-12-from-13-50/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:30:02+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:32:04.114167+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BXMT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-08:newsml_RSH4354Ga:0",
+      "title": "REG - Rolls-Royce Holdings - Director/PDMR Shareholding",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-08:newsml_RSH4354Ga:0-reg-rolls-royce-holdings-director-pdmr-shareholding/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:30:01+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:32:04.114167+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:RR."
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:f5a03cd38bae5:0",
+      "title": "Fifth Third Bancorp (FITB) Declares $0.42 Common Dividend",
+      "url": "https://www.tradingview.com/news/tradingview:f5a03cd38bae5:0-fifth-third-bancorp-fitb-declares-0-42-common-dividend/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:30:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:32:04.114167+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:FITB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:business_wire:55620a8f20780:0",
+      "title": "Fifth Third Bancorp Announces Cash Dividends",
+      "url": "https://www.tradingview.com/news/business_wire:55620a8f20780:0-fifth-third-bancorp-announces-cash-dividends/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BusinessWire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:30:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:32:04.114167+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:FITB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47J2BS:0",
+      "title": "Randstad To Join AEX Index As Of Dec 21 - Euronext Quarterly Review",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47J2BS:0-randstad-to-join-aex-index-as-of-dec-21-euronext-quarterly-review/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:29:47+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:32:04.114167+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ENX",
+          "EURONEXT:RAND",
+          "EURONEXT:WHA",
+          "EURONEXT:ENVI",
+          "EURONEXT:NXFIL",
+          "EURONEXT:INGA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:674393d879bb7:0",
+      "title": "Stifel maintains Lincoln Electric Holdings at Hold, lowers price target to $289 from $290",
+      "url": "https://www.tradingview.com/news/tradingview:674393d879bb7:0-stifel-maintains-lincoln-electric-holdings-at-hold-lowers-price-target-to-289-from-290/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:29:23+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:32:04.114167+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:LECO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261208006082:0",
+      "title": "Broadridge Financial Solutions Launches Pilot Program to Tokenize Its Stock",
+      "url": "https://www.tradingview.com/news/DJN_DN20261208006082:0-broadridge-financial-solutions-launches-pilot-program-to-tokenize-its-stock/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:29:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:32:04.114167+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUCDRT2Y:0",
+      "title": "Porsche SE Updates FY Forecast",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUCDRT2Y:0-porsche-se-updates-fy-forecast/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:28:53+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:32:04.114167+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:PAH3",
+          "XETR:VOW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:047666fd27155:0",
+      "title": "Stifel maintains Limbach Holdings at Buy, lowers price target to $77 from $81",
+      "url": "https://www.tradingview.com/news/tradingview:047666fd27155:0-stifel-maintains-limbach-holdings-at-buy-lowers-price-target-to-77-from-81/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:28:31+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:32:04.114167+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:LMB"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47J196:0",
       "title": "New York reports 365 measles cases as outbreak spreads",
@@ -4942,6 +5256,30 @@
       }
     },
     {
+      "id": "finnhub:8869877",
+      "title": "Bessent says Iran's economy is collapsing as more sanctions target oil transport - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Bessent says Iran's economy is collapsing as more sanctions target oil transport Reuters",
+      "content": "Bessent says Iran's economy is collapsing as more sanctions target oil transport Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:48:47+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:32:05.192348+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
       "title": "Stocks give up gains as AI angst persists",
       "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-mostly-rise-two-025642471.html?.tsrc=rss",
@@ -6288,6 +6626,30 @@
       }
     },
     {
+      "id": "finnhub:8868510",
+      "title": "AfD to lead Germany's first far-right state government since World War Two - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUFpbnozb2JZY1hHSDVrRHVzMTVDYWhMMDRVckp5Znp1bkZnRF9udklzQW1jZE9iM0YxVlpYZG8yMlRHcXpYQkpOY2x5SzRIZ0g4WVhxZHFVaFdoSDctVWt2RGV0TWVIX2JtbFkxd0NjQnpsd1plcTlyOXh4TERKTXFMUjd4YmtsUnVRRF9KamJkV1VMcjZwNzd4LTlnbk9w?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "AfD to lead Germany's first far-right state government since World War Two Reuters",
+      "content": "AfD to lead Germany's first far-right state government since World War Two Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:36:28+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:32:05.192348+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5138274:0",
       "title": "HLUN_A: Vyepti’s $1.8bn peak outlook anchors a potential $2.3bn migraine franchise",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5138274:0-hlun_a-vyepti-s-1-8bn-peak-outlook-anchors-a-potential-2-3bn-migraine-franchise/",
@@ -6864,6 +7226,30 @@
         "symbols": [
           "NYSE:T"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8870197",
+      "title": "Here are the Republicans emerging as potential 2028 presidential candidates - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxONVR2MFBCYVBta3ZHQnBwQTBadlVtZDVrMUJwY0VEcm5PZklCZ1lZeW0xbm9pN09qWXlYV0FYMWNoNGh3bWN5akdla013dU1Kb01DaXQ1YU5nZ3RGZDNVUXl1T1QtVEt6ZURqN0ZuRUIybUpzRS1jclJyREVtaW5NQkdXdU5OZ1Z1dk5rc1Y2eTZhOGl4a2hQNFo2M3ZUcWdXTEE?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Here are the Republicans emerging as potential 2028 presidential candidates Reuters",
+      "content": "Here are the Republicans emerging as potential 2028 presidential candidates Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:32:23+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:32:05.192348+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
