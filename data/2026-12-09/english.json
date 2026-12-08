@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T02:44:08.703547+08:00",
-  "count": 777,
+  "generated_at": "2026-12-09T02:47:06.298071+08:00",
+  "count": 780,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 39,
+      "count": 40,
       "error": ""
     }
   ],
@@ -52,6 +52,44 @@
       "published_at": "2026-12-09T02:39:51+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T02:44:01.136680+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.usatoday.com/story/money/2026/12/08/jensen-huang-nvidia-ai-chips-indispensable/93129127007/?.tsrc=rss",
+      "title": "Nvidia's Huang still 'indispensable' despite controversy, experts say",
+      "url": "https://www.usatoday.com/story/money/2026/12/08/jensen-huang-nvidia-ai-chips-indispensable/93129127007/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Jensen Huang founded Nvidia at the age of 30 in 1993. Here is why tech experts say he is \"indispensable.\"",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T02:38:31+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T02:47:00.458197+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/08/1-big-cloud-opportunity-that-could-transform-oracles-future/?.tsrc=rss",
+      "title": "1 Big Cloud Opportunity That Could Transform Oracle’s Future",
+      "url": "https://247wallst.com/investing/2026/12/08/1-big-cloud-opportunity-that-could-transform-oracles-future/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Oracle's stock keeps sliding on fears about its biggest AI customer, even as its cloud arm posts triple-digit growth. One growing backlog could decide whether the market has this right or badly wrong.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T02:37:39+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T02:47:00.458197+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
@@ -645,6 +683,25 @@
           "NYSE:HAWK"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/article/how-23-hour-stock-trading-works-and-what-wall-street-is-learning-from-the-rollout-182647809.html?.tsrc=rss",
+      "title": "How 23-hour stock trading works, and what Wall Street is learning from the rollout",
+      "url": "https://finance.yahoo.com/markets/article/how-23-hour-stock-trading-works-and-what-wall-street-is-learning-from-the-rollout-182647809.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Here's how 23-hour trading works, which brokers offer it, and what the rollout has shown so far.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T02:26:47+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T02:47:00.458197+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47J0Q1:0",
