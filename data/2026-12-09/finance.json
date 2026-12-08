@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T06:17:00.467782+08:00",
-  "count": 232,
+  "generated_at": "2026-12-09T06:20:05.599168+08:00",
+  "count": 235,
   "sources": [
     {
       "name": "cls",
@@ -21,11 +21,30 @@
     {
       "name": "sina",
       "status": "ok",
-      "count": 30,
+      "count": 31,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnsey2456096.shtml",
+      "title": "美国股市：标普500指数温和反弹 英伟达股价持续震荡",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnsey2456096.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "标普500指数周二上涨，交易员等待英伟达延迟提交的季度财务文件，以及周三的美联储政策会议。 科技股占比较高的纳斯达克100指数上涨0.9%，标普500指数上涨0.5%。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T06:18:56+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T06:19:57.101608+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-09/doc-inkcnsfr6353901.shtml",
       "title": "全球库存重建料压低油价，EIA最新报告下调今明两年布伦特预期至96美元和85美元/桶",
@@ -44,6 +63,48 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261209061025905800",
+      "title": "力拓集团：将投资29亿美元，以延长美国肯尼科特（Kennecott）铜矿的运营期限，至少延长至2041年，释放200万吨铜当量产能。",
+      "url": "https://www.jin10.com/#/flash/20261209061025905800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "力拓集团：将投资29亿美元，以延长美国肯尼科特（Kennecott）铜矿的运营期限，至少延长至2041年，释放200万吨铜当量产能。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T06:10:25+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T06:19:54.825471+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261209060851466800",
+      "title": "【美联储明日凌晨加息25个基点的概率为94.9%】金十数据12月9日讯，据CME“美联储观察”：美联储12月加息25个基点的概率为94.9%，加息50个基点的概",
+      "url": "https://www.jin10.com/#/flash/20261209060851466800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "【美联储明日凌晨加息25个基点的概率为94.9%】金十数据12月9日讯，据CME“美联储观察”：美联储12月加息25个基点的概率为94.9%，加息50个基点的概率为5.1%。美联储到明年1月累计加息25个基点的概29.5%，累计加息50个基点的概率为67%，累计加息75个基点的概率为3.5%。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T06:08:51+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T06:19:54.825471+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
     },
     {
       "id": "jin10:20261209060741067800",
