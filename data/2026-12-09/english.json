@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T01:55:59.015546+08:00",
-  "count": 632,
+  "generated_at": "2026-12-09T01:59:08.691594+08:00",
+  "count": 642,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,131 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 31,
+      "count": 32,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tradingview:032419daa8c01:0",
+      "title": "Stifel maintains Watts Water Technologies at Buy, raises price target to $450 from $430",
+      "url": "https://www.tradingview.com/news/tradingview:032419daa8c01:0-stifel-maintains-watts-water-technologies-at-buy-raises-price-target-to-450-from-430/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:58:08+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:59:04.046531+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:WTS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:ad96649b9231a:0",
+      "title": "Stifel maintains Waste Management at Buy, raises price target to $269 from $261",
+      "url": "https://www.tradingview.com/news/tradingview:ad96649b9231a:0-stifel-maintains-waste-management-at-buy-raises-price-target-to-269-from-261/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:57:37+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:59:04.046531+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:WM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-08:newsml_RSH4349Ga:0",
+      "title": "REG - Achilles Invest. Co. - Holding(s) in Company",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-08:newsml_RSH4349Ga:0-reg-achilles-invest-co-holding-s-in-company/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:57:29+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:59:04.046531+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:AIC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5140094:0",
+      "title": "BNPR.PF.I: Power scarcity, infrastructure demand and client-led exits define the growth agenda",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5140094:0-bnpr-pf-i-power-scarcity-infrastructure-demand-and-client-led-exits-define-the-growth-agenda/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:57:06+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:59:04.046531+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NEO:BNPR.PF.I"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_SN20261208007767:0",
+      "title": "A new batch of SpaceX shares will soon hit the market. Here's what to know about the next lockup expiration.",
+      "url": "https://www.tradingview.com/news/DJN_SN20261208007767:0-a-new-batch-of-spacex-shares-will-soon-hit-the-market-here-s-what-to-know-about-the-next-lockup-expiration/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketWatch",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:56:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:59:04.046531+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_AQN2MX0FW:0",
       "title": "US crude production to hit record high for fourth year in a row in 2026, EIA says",
@@ -408,6 +528,25 @@
           "NASDAQ:IXIC"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-fall-5-72-174738617.html?.tsrc=rss",
+      "title": "Nvidia Stocks Fall 5.72% as Delayed 10-Q Flags Material Weaknesses in Controls",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-fall-5-72-174738617.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A fourth straight losing session leaves Nvidia fourth by market value, with an extended filing deadline landing Wednesday.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:47:38+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:59:03.918627+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:29c6f853a094b:0",
@@ -1084,6 +1223,25 @@
           "NASDAQ:SMCI"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/f652d8d6-5db5-3b84-9035-11760f20f29d/megaspeed-ally-worked-to.html?.tsrc=rss",
+      "title": "Megaspeed Ally Worked to Divert Chips to China, DOJ Alleges. Nvidia Stock Falls.",
+      "url": "https://finance.yahoo.com/m/f652d8d6-5db5-3b84-9035-11760f20f29d/megaspeed-ally-worked-to.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The indictment is another blow for Nvidia, after CEO Jensen Huang admitted to having an affair with a former Megaspeed executive.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:42:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:59:03.918627+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/08/nvidia-is-supposed-to-submit-its-10-q-filing-by-dec-9-here-s-what-would-happen-if-it-misses-the-deadline/?.tsrc=rss",
@@ -3147,6 +3305,25 @@
       "extra": {}
     },
     {
+      "id": "yahoo:https://finance.yahoo.com/video/microsoft-seeks-limits-most-dangerous-172638728.html?.tsrc=rss",
+      "title": "Microsoft Seeks Limits on 'Most Dangerous' AI",
+      "url": "https://finance.yahoo.com/video/microsoft-seeks-limits-most-dangerous-172638728.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Microsoft Corp. called on governments to control the development of cutting-edge artificial intelligence models, including by banning the rollout of technology that could break encryption, adding to a growing chorus of voices calling for stronger regulation. Bloomberg's Anurag Rana joins to discuss.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:26:38+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:59:03.918627+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:04571cb67d0ea:0",
       "title": "Stifel maintains Landstar System at Hold, lowers price target to $174 from $179",
       "url": "https://www.tradingview.com/news/tradingview:04571cb67d0ea:0-stifel-maintains-landstar-system-at-hold-lowers-price-target-to-174-from-179/",
@@ -3556,6 +3733,25 @@
           "NASDAQ:NVDA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/aca765ce-1b92-30a2-b621-5ff2c51cc1a8/congress-smells-%E2%80%98blood-in-the.html?.tsrc=rss",
+      "title": "Congress Smells ‘Blood in the Water.’ Why Huang’s Job Is Still at Risk.",
+      "url": "https://finance.yahoo.com/m/aca765ce-1b92-30a2-b621-5ff2c51cc1a8/congress-smells-%E2%80%98blood-in-the.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia’s CEO faces a classified House hearing Thursday as senators seek the findings of the company’s internal investigation.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:22:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:59:03.918627+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47J0OJ:0",
@@ -5648,6 +5844,25 @@
           "XETR:VOW"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/01386484-82c7-3156-a161-00d9daed9250/nasdaq-is-holding-up-despite.html?.tsrc=rss",
+      "title": "Nasdaq Is Holding Up Despite Latest Nvidia Headline Shock",
+      "url": "https://finance.yahoo.com/m/01386484-82c7-3156-a161-00d9daed9250/nasdaq-is-holding-up-despite.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia shareholders can’t catch a break, but the rest of the tech sector is holding up.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:05:58+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T01:59:03.918627+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow-edges.html?.tsrc=rss",
