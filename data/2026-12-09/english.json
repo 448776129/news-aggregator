@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T04:44:15.925891+08:00",
-  "count": 1069,
+  "generated_at": "2026-12-09T04:47:03.860858+08:00",
+  "count": 1073,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 11,
+      "count": 12,
       "error": ""
     },
     {
@@ -38,6 +38,84 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47J0TP:0",
+      "title": "Robusta coffee slumps to three-year low, cocoa also falls",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J0TP:0-robusta-coffee-slumps-to-three-year-low-cocoa-also-falls/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T04:44:59+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T04:47:00.458767+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEEUR:RC2!",
+          "ICEUS:KC1!",
+          "ICEEUR:C2!",
+          "ICEUS:CC1!",
+          "ICEUS:SB1!",
+          "ICEUS:SF1!",
+          "ICEEUR:RC1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5143661:0",
+      "title": "BLK: Durable fee growth and margin expansion backed by ETFs, alternatives and technology investment",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5143661:0-blk-durable-fee-growth-and-margin-expansion-backed-by-etfs-alternatives-and-technology-investment/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T04:44:23+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T04:47:00.458767+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BLK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5143656:0",
+      "title": "COF: Discover integration is ahead of schedule as credit remains resilient and growth investment continues",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5143656:0-cof-discover-integration-is-ahead-of-schedule-as-credit-remains-resilient-and-growth-investment-continues/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T04:43:58+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T04:47:00.458767+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:COF"
+        ]
+      }
+    },
     {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5143653:0",
       "title": "AVTR: Revival targets faster organic growth and margin expansion from 2028 onward",
@@ -1971,6 +2049,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8870927",
+      "title": "Young people are ‘hobbymaxxing.’ Financial planners share how much to spend on a new hobby",
+      "url": "https://www.cnbc.com/make-it/2026/12/08/how-much-spend-on-hobbies-budget.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Staring a new hobby can be expensive. A financial planner says gives insights on how much and when to spend big on a new activity.",
+      "content": "Staring a new hobby can be expensive. A financial planner says gives insights on how much and when to spend big on a new activity.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T04:00:01+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T04:47:01.092190+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108564757-1796403717949-gettyimages-2219430955-06-06-2025-natsumistudiodsc_3473.jpeg?v=1796403756&w=1920&h=1080"
+      }
     },
     {
       "id": "yahoo:https://finance.yahoo.com/markets/article/the-next-big-trade-may-have-nothing-to-do-with-ai-200000807.html?.tsrc=rss",
