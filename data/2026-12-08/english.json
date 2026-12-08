@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-08T11:37:50.706462+08:00",
-  "count": 2090,
+  "generated_at": "2026-12-08T11:40:51.745268+08:00",
+  "count": 2097,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,56 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:dpa_afx:8a27120e65d92:0",
+      "title": "Asian Markets Trade Mostly Higher",
+      "url": "https://www.tradingview.com/news/dpa_afx:8a27120e65d92:0-asian-markets-trade-mostly-higher/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T11:40:26+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T11:40:47.686386+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SP:XJO",
+          "TVC:NI225"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47J02Q:0",
+      "title": "Spot gold may retest resistance at $3,810",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J02Q:0-spot-gold-may-retest-resistance-at-3-810/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T11:38:12+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T11:40:47.686386+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COMEX:GC1!",
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47J05U:0",
       "title": "China November iron ore imports post annual declines for a third month",
@@ -85,6 +135,32 @@
       }
     },
     {
+      "id": "tradingview:stocktwits:8f999f2eb094b:0",
+      "title": "‘Big Short’ Investor Steve Eisman Won’t Sell ‘Very Expensive’ Apple Stock — Weighs Musk’s ‘Telepocalypse’ And Meta’s Soaring Costs",
+      "url": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-wont-sell-apple-musk-telepocalypse-meta--costs/cN509DWR9ug",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T11:34:38+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T11:40:47.686386+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AAPL",
+          "NASDAQ:SPCX",
+          "NASDAQ:META"
+        ]
+      }
+    },
+    {
       "id": "tradingview:moneycontrol:1208c1418094b:0",
       "title": "Tech Mahindra stock rating: Brokerages eye AI-led growth, margin expansion after 20% rally this year",
       "url": "https://www.tradingview.com/news/moneycontrol:1208c1418094b:0-tech-mahindra-stock-rating-brokerages-eye-ai-led-growth-margin-expansion-after-20-rally-this-year/",
@@ -126,6 +202,28 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_P8N45709I:0",
+      "title": "Australia's central bank holds rates, policy to stay restrictive",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N45709I:0-australia-s-central-bank-holds-rates-policy-to-stay-restrictive/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T11:31:49+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T11:40:47.686386+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
     },
     {
       "id": "tradingview:moneycontrol:5ea3458c6094b:0",
@@ -497,6 +595,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/why-nvidia-fell-even-profit-031900215.html?.tsrc=rss",
+      "title": "Why NVIDIA Fell Even As Profit Rose",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/why-nvidia-fell-even-profit-031900215.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "If you had looked at NVIDIA on 1 January 2026 and decided to sit it out while analysts argued over whether booming AI demand or rising geopolitical risk would matter more, the missed decision may now feel very different. Holding NVIDIA from the start of the year would have meant a 30.4% loss, including dividends. With that outcome in hand, which early warning signal would you focus on: aggressive growth assumptions, or governance and export control risk? NVIDIA has already moved. Pinpoint...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T11:19:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T11:40:47.331430+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47J02J:0",
@@ -31231,6 +31348,25 @@
       "extra": {}
     },
     {
+      "id": "msn:0220e7f866ab7949397e57f0970650246b9e6c5f",
+      "title": "Sensex Today | Stock Market LIVE Updates: Nifty may open near 25,950; Tech Mahindra in focus",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b177c3f135c487da9d51d73aa1e399d&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-expiry-today-oil-bharat-forge-beml-ausfb-tips-fortis-lg-ril-banks-share-price-liveblog-20050103.htm&c=14739214019371568513&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The bulls will be entering the weekly options expiry session today on an optimistic note as crude oil prices are down yet again. Brent crude fell below the $90 a barrel mark overnight. The AI-led sell ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T03:06:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T11:40:49.543228+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/apple-stock-rises-evercore-calls-190556119.html?.tsrc=rss",
       "title": "Apple Stock Rises as Evercore Calls It a Rare Safe Haven in Big Tech",
       "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stock-rises-evercore-calls-190556119.html?.tsrc=rss",
@@ -44083,6 +44219,25 @@
       "published_at": "2026-12-08T00:40:00+08:00",
       "published_date": "2026-12-08",
       "fetched_at": "2026-12-08T11:37:48.845327+08:00",
+      "crawl_date": "2026-12-08",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:edf6482c1771df104e4244007e15495c228e6d7c",
+      "title": "Stock Market News Dec. 7, 2026: Tesla Shares Slide After SpaceX Merger Talks End",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b177c3f135c487da9d51d73aa1e399d&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-07-2026&c=9309517699216312172&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-08T00:40:00+08:00",
+      "published_date": "2026-12-08",
+      "fetched_at": "2026-12-08T11:40:49.543228+08:00",
       "crawl_date": "2026-12-08",
       "lang": "en",
       "category": "english",
