@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T00:02:06.286806+08:00",
-  "count": 21,
+  "generated_at": "2026-12-09T00:08:04.438206+08:00",
+  "count": 25,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,55 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 21,
+      "count": 0,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 0,
+      "count": 4,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow%2C-s%26p.html?.tsrc=rss",
+      "title": "Stock Market Today: Dow, S&P 500 Fall As Fed Meeting Starts; Anthropic Below Entry, A10 Jams (Live Coverage)",
+      "url": "https://finance.yahoo.com/m/4a1379b3-e7f8-35d3-adc5-36b9612f58da/stock-market-today%3A-dow%2C-s%26p.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The stock market rises Tuesday as the Fed's two-day policy meeting kicks off. Tesla stock continues to fall in morning trading.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:05:31+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:07:57.195169+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/options/articles/outage-major-401-k-provider-160155194.html?.tsrc=rss",
+      "title": "Web outage at major 401(k) provider nears a week, with no firm recovery date",
+      "url": "https://finance.yahoo.com/markets/options/articles/outage-major-401-k-provider-160155194.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Investing.com - Principal Financial Group's (NASDAQ:PFG) customers remained cut off from some services Tuesday, nearly a week after the retirement and insurance company shut down systems following suspicious activity, adding to a string of disruptions at major businesses and government agencies.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:01:55+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:07:57.195169+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-08:newsml_RSH4286Ga:0",
       "title": "REG - Polar Cap Glb Health - Issue of Equity",
@@ -532,6 +570,44 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/articles/patch-pc-takes-helm-intune-160000066.html?.tsrc=rss",
+      "title": "Patch My PC Takes the Helm of Intune.Training YouTube Channel",
+      "url": "https://finance.yahoo.com/technology/articles/patch-pc-takes-helm-intune-160000066.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "CASTLE ROCK, Colo., December 08, 2026--Patch My PC acquires Intune.Training YouTube Channel building on company's longstanding commitment to technical education in the Microsoft community.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:00:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:07:57.195169+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/leapxpert-brings-ai-agents-client-160000734.html?.tsrc=rss",
+      "title": "LeapXpert Brings AI Agents Into Client Conversations, Governed Like Employees",
+      "url": "https://finance.yahoo.com/technology/ai/articles/leapxpert-brings-ai-agents-client-160000734.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "LeapXpert, the leader in Governed Communication Intelligence, today announced LeapXpert Communications Platform 4.0, which allows firms to bring AI agents into live client conversations on consumer messaging channels. Each Communication Agent works alongside a named employee and is governed like one. New MCP connectors enable employees to work with governed client conversation data in AI assistants such as Claude and Microsoft Copilot, within their existing permissions.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:00:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T00:07:57.195169+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     }
   ]
 }
