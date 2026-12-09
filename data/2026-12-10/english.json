@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-10T01:44:04.571939+08:00",
-  "count": 457,
+  "generated_at": "2026-12-10T01:50:01.264326+08:00",
+  "count": 463,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -33,11 +33,68 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 21,
+      "count": 24,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/coverage/better-buy/2026/12/09/corning-vs-honeywell-technologies-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "title": "Corning vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/09/corning-vs-honeywell-technologies-which-stock-is-a-better-buy-for-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Corning's 19% revenue growth and Honeywell's $20 billion in sales frame a close call for 2027, but the valuation gap may be the deciding factor.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:44:01+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:49:56.827317+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/09/starbucks-stock-just-hit-a-20-month-high-is-wall-street-getting-ahead-of-itself/?.tsrc=rss",
+      "title": "Starbucks Stock Just Hit a 20-Month High. Is Wall Street Getting Ahead of Itself?",
+      "url": "https://www.fool.com/investing/2026/12/09/starbucks-stock-just-hit-a-20-month-high-is-wall-street-getting-ahead-of-itself/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The coffee giant’s turnaround is working, but the stock now prices in a lot of good news.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:44:01+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:49:56.827317+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/09/eli-lilly-is-near-a-record-high-novo-nordisk-is-down-70-here-s-my-honest-take-on-both/?.tsrc=rss",
+      "title": "Eli Lilly Is Near a Record High. Novo Nordisk Is Down 70%. Here's My Honest Take on Both",
+      "url": "https://www.fool.com/investing/2026/12/09/eli-lilly-is-near-a-record-high-novo-nordisk-is-down-70-here-s-my-honest-take-on-both/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Don't forget that Eli Lilly and Novo Nordisk have timers ticking in the background.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:44:01+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:49:56.827317+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47K0QV:0",
       "title": "Benefit of statins lasts decades for people at risk of heart disease, study finds",
@@ -323,6 +380,30 @@
         "symbols": [
           "LSE:CORD"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8875019",
+      "title": "PepsiCo shakes up U.S. leadership, halts supply chain changes amid turnaround",
+      "url": "https://www.cnbc.com/2026/12/09/pepsico-shakes-up-north-american-leadership-halts-supply-chain-integration.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
+      "content": "PepsiCo is shaking up its U.S. leadership team and reversing plans to integrate the North American supply chains of its food and beverage units.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:39:22+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:49:57.183012+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "business",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/106868319-16184226782021-04-14t174723z_2070014298_rc2tvm9x67kp_rtrmadp_0_pepsico-results-preview.jpeg?v=1691075601&w=1920&h=1080"
       }
     },
     {
@@ -810,6 +891,25 @@
           "NASDAQ:EMAT"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/09/prediction-this-stock-could-be-the-next-broadcom/?.tsrc=rss",
+      "title": "Prediction: This Stock Could Be the Next Broadcom",
+      "url": "https://247wallst.com/investing/2026/12/09/prediction-this-stock-could-be-the-next-broadcom/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Marvell is copying Broadcom's playbook, yet its shares have lost more than half their value from the peak. A big acquisition and a CEO remark rattled investors, so does the discount hide an opportunity or a trap?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:33:12+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:49:56.827317+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47K0UJ:0",
@@ -1358,6 +1458,25 @@
           "NASDAQ:AVAV"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/0b7df2dd-0a36-3e6b-87e0-d9c4bc60ee39/an-argument-for-why-inflation.html?.tsrc=rss",
+      "title": "An Argument for Why Inflation Shouldn't Be the Fed's Biggest Concern",
+      "url": "https://finance.yahoo.com/m/0b7df2dd-0a36-3e6b-87e0-d9c4bc60ee39/an-argument-for-why-inflation.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The Fed has two official mandates: price stability and maximum employment.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:28:54+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:49:56.827317+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5201090:0",
