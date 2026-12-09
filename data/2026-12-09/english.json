@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T21:23:04.492584+08:00",
-  "count": 6563,
+  "generated_at": "2026-12-09T21:26:05.031253+08:00",
+  "count": 6580,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 9,
+      "count": 8,
       "error": ""
     },
     {
@@ -38,6 +38,224 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47K0YH:0",
+      "title": "EU delays decision on Brazil poultry, honey imports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47K0YH:0-eu-delays-decision-on-brazil-poultry-honey-imports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T21:25:10+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T21:26:00.053897+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BMFBOVESPA:MBRF3",
+          "BMFBOVESPA:BEEF3",
+          "NYSE:JBS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209004065:0",
+      "title": "Apollo Global Management Appoints John Zito Asset Management CEO, Overhauls Executive Pay",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209004065:0-apollo-global-management-appoints-john-zito-asset-management-ceo-overhauls-executive-pay/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T21:25:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T21:26:00.053897+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:APO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:33fbe8c0a0799:0",
+      "title": "Neste Announces New Plan Period Within Long-term Incentive Scheme For Key Employees",
+      "url": "https://www.tradingview.com/news/dpa_afx:33fbe8c0a0799:0-neste-announces-new-plan-period-within-long-term-incentive-scheme-for-key-employees/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T21:24:41+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T21:26:00.053897+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXHEX:NESTE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:29c2e41d813f3:0",
+      "title": "Keybanc maintains Entergy at Overweight, raises price target to $121 from $118",
+      "url": "https://www.tradingview.com/news/tradingview:29c2e41d813f3:0-keybanc-maintains-entergy-at-overweight-raises-price-target-to-121-from-118/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T21:24:13+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T21:26:00.053897+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ETR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209004064:0",
+      "title": "GE Vernova Gets Order for Three 7F.04 Gas Turbines",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209004064:0-ge-vernova-gets-order-for-three-7f-04-gas-turbines/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T21:24:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T21:26:00.053897+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:GEV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:cd0160ef20b2f:0",
+      "title": "JP Morgan downgrades SM Energy to Neutral from Overweight, lowers price target to $37 from $47",
+      "url": "https://www.tradingview.com/news/tradingview:cd0160ef20b2f:0-jp-morgan-downgrades-sm-energy-to-neutral-from-overweight-lowers-price-target-to-37-from-47/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T21:23:23+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T21:26:00.053897+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:bf638647de73d:0",
+      "title": "Genuine Parts’ Motion Sets FY2029 Targets Ahead of Planned Separation",
+      "url": "https://www.tradingview.com/news/tradingview:bf638647de73d:0-genuine-parts-motion-sets-fy2029-targets-ahead-of-planned-separation/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T21:23:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T21:26:00.053897+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:GPC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:51199bd038544:0",
+      "title": "Immunovant Completes Graves’ Trial Enrollment, Plans D2T RA Phase 3 in 2027",
+      "url": "https://www.tradingview.com/news/tradingview:51199bd038544:0-immunovant-completes-graves-trial-enrollment-plans-d2t-ra-phase-3-in-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T21:23:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T21:26:00.053897+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:IMVT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:888b0d2e1e72f:0",
+      "title": "Keybanc maintains Consolidated Edison at Underweight, raises price target to $97 from $87",
+      "url": "https://www.tradingview.com/news/tradingview:888b0d2e1e72f:0-keybanc-maintains-consolidated-edison-at-underweight-raises-price-target-to-97-from-87/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T21:22:59+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T21:26:00.053897+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ED"
+        ]
+      }
+    },
     {
       "id": "tradingview:dpa_afx:b47a1b640b062:0",
       "title": "Apollo Global Management Confirms Marc Rowan To Continue As CEO, Chair",
@@ -63288,6 +63506,25 @@
       }
     },
     {
+      "id": "msn:29ff90c1df98b38d164095e0a47f0b61cbd06cae",
+      "title": "Stock Market Today: Dow Dips Ahead Of Fed Decision, Warsh Comments; Nvidia Report Due (Live ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1956e8050540feae76be602ee9a288&url=https%3a%2f%2fwww.investors.com%2fmarket-trend%2fstock-market-today%2fdow-jones-sp500-nasdaq-fed-meeting-nvidia-10-q-nvda-stock%2f&c=17580717961899496809&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The Dow Jones index falls Wednesday ahead of the Fed's rate decision and Warsh's comments. The Nvidia 10-Q is due today.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T13:10:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T21:26:01.797024+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47J22I:0",
       "title": "Alchera Wins 898 Million Won Order",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47J22I:0-alchera-wins-898-million-won-order/",
@@ -67566,6 +67803,25 @@
       "published_at": "2026-12-09T11:11:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T21:08:03.712560+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:028401579b0913f412e62f38a50418fc8df7691d",
+      "title": "China Economy",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1956e807654fc48fa0c0ae28b8fb7d&url=https%3a%2f%2fwww.scmp.com%2feconomy%2fchina-economy&c=6417598160252003387&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Musk’s Shanghai Gigafactory sold six times its deliveries to mainland Chinese buyers last month, but sales volume down 25.4% year on year.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T11:11:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T21:26:01.797024+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
@@ -79754,6 +80010,44 @@
       "extra": {}
     },
     {
+      "id": "msn:c7d341b769e87bf3408d9135832674cd672b1c9f",
+      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set to open lower ahead of Fed's interest-rate ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1956e8050540feae76be602ee9a288&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom&c=37479513418010572&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow all the latest U.S. market action for Wednesday here as investors prepare for the Federal Reserve's next interest-rate decision.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T08:31:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T21:26:01.797024+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:2600ffb24e2b51054fed89ee89155b62810cdb00",
+      "title": "AeroVironment surges after earnings, and other early market movers",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1956e8c54345f1b27774787fec0d73&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom%2fcard%2faerovironment-surges-after-earnings-and-other-early-market-movers-QeemXFsZ6usZtDPSWxox&c=8035894153695925459&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Here are some of the stocks making notable moves in Wednesday's premarket action: AeroVironment shares are surging 17% after the drone technology group's [earnings beat Wall Street expectations]( ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T08:31:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T21:26:01.797024+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/12/08/is-nvidia-a-buy-at-usd130-with-jensen-huang-back-here-s-my-honest-take/?.tsrc=rss",
       "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take",
       "url": "https://www.fool.com/investing/2026/12/08/is-nvidia-a-buy-at-usd130-with-jensen-huang-back-here-s-my-honest-take/?.tsrc=rss",
@@ -81793,6 +82087,25 @@
       "published_at": "2026-12-09T08:20:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T21:23:02.290417+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:9d5add908a096ba4f047fa708fc1b6f6827e866c",
+      "title": "The Stock Market Is Doing Something For Only the 2nd Time in Over 150 Years, and History Is ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1956e8050540feae76be602ee9a288&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fstock-market-doing-something-only-082002649.html&c=15855933031647031932&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The last month has been a volatile one for the stock market. After entering correction territory, the S&P 500 (SNPINDEX:^GSPC), Dow Jones Industrial Average (DJINDICES:^DJI), and Nasdaq Composite ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T08:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T21:26:01.797024+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
@@ -127827,6 +128140,25 @@
       "extra": {}
     },
     {
+      "id": "msn:1101de5426b510d8229caa4e0cc5876b4464b992",
+      "title": "Stock Market News, Dec. 8, 2026: Tesla Extends Slide After Failed SpaceX Talks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1956e8050540feae76be602ee9a288&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-08-2026&c=8397972837202888671&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:08:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T21:26:01.797024+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:9213e8236094b:0",
       "title": "Apple App Store saw 7% revenue growth in November, UBS says",
       "url": "https://seekingalpha.com/news/4680439-apple-app-store-saw-7-revenue-growth-in-november-ubs-says?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -134055,6 +134387,25 @@
       "published_at": "2026-12-09T00:57:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T21:23:02.290417+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:66a99067daaa7ebb7b269609c7718c73cfb2a2ac",
+      "title": "Stock Market News From Dec. 8, 2026: How a Tech Rally Drove the Stock Market Higher Without AI",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1956e8050540feae76be602ee9a288&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-120826&c=4865346700885979533&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq were all pointing higher Tuesday after falling to start the week. Tech stocks were rebounding after a Nvidia-led selloff.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:57:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T21:26:01.797024+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
@@ -149504,6 +149855,25 @@
       "published_at": "2026-12-09T00:00:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T21:23:02.290417+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:18e62d753332a7f97e0b460f02c531a914e28aaf",
+      "title": "The AI drag on the stock market is even worse than it looks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1956e8050540feae76be602ee9a288&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fgeneral%2fthe-ai-drag-on-the-stock-market-is-even-worse-than-it-looks%2far-AA2j9lvG&c=8306206358227814994&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Within months, many of the hottest AI-related stocks have lost nearly half their value.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:00:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T21:26:01.797024+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
