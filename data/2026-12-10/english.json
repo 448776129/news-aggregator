@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-10T02:58:59.490779+08:00",
-  "count": 721,
+  "generated_at": "2026-12-10T03:02:15.689205+08:00",
+  "count": 746,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 5,
+      "count": 0,
       "error": ""
     },
     {
@@ -33,11 +33,522 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 30,
+      "count": 31,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47K15D:0",
+      "title": "Sequoia-backed AI life-sciences startup Valkai raises $250 million",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K15D:0-sequoia-backed-ai-life-sciences-startup-valkai-raises-250-million/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:01:04+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ABBV",
+          "NYSE:BLCO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:ffaeb3cc5094b:0",
+      "title": "Federal Reserve hikes again, bringing rate to highest in over a year",
+      "url": "https://seekingalpha.com/news/4680908-federal-reserve-hikes-again-bringing-rate-to-highest-in-over-a-year?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:54+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:600f5565ae379:0",
+      "title": "Barclays maintains Four Corners Property Tr at Equal-Weight, lowers price target to $24 from $25",
+      "url": "https://www.tradingview.com/news/tradingview:600f5565ae379:0-barclays-maintains-four-corners-property-tr-at-equal-weight-lowers-price-target-to-24-from-25/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:25+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:FCPT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FOM9NEM3H:0",
+      "title": "Fed policymakers see two more rate hikes in 2027, forecasts show",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FOM9NEM3H:0-fed-policymakers-see-two-more-rate-hikes-in-2027-forecasts-show/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:10+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006653:0",
+      "title": "13 Elevated Gifts for the Ultimate Gourmand — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006653:0-13-elevated-gifts-for-the-ultimate-gourmand-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:macenews:090c7e577094b:0",
+      "title": "FOMC: DOES QTR POINT RATE HIKE AS EXPECTED; ECONOMY EXPANDING AT 'STRONG PACE;' NO DISSENTS",
+      "url": "https://www.tradingview.com/news/macenews:090c7e577094b:0-fomc-does-qtr-point-rate-hike-as-expected-economy-expanding-at-strong-pace-no-dissents/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Mace News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX:EURUSD",
+          "TVC:DJI",
+          "SP:SPX",
+          "NASDAQ:IXIC",
+          "CBOT:ZB1!",
+          "CBOT:ZQ1!",
+          "TVC:DXY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006654_20261209006656:0",
+      "title": "FOMC: Voted 12-0 For Fed Funds Rate Action",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006654_20261209006656:0-fomc-voted-12-0-for-fed-funds-rate-action/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 1,
+        "symbols": [
+          "ECONOMICS:USINTR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006657_20261209006663:0",
+      "title": "Fed Officials See Core PCE Inflation of 2.7% in 2027, 2.3% in 2028",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006657_20261209006663:0-fed-officials-see-core-pce-inflation-of-2-7-in-2027-2-3-in-2028/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 1,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006657_20261209006661:0",
+      "title": "Fed Officials See Fed Funds Rate at a Median of 3.4% in Longer Run",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006657_20261209006661:0-fed-officials-see-fed-funds-rate-at-a-median-of-3-4-in-longer-run/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 1,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006657_20261209006660:0",
+      "title": "Fed Officials See Fed Funds Rate at a Median of 3.6% at End of 2029",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006657_20261209006660:0-fed-officials-see-fed-funds-rate-at-a-median-of-3-6-at-end-of-2029/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 1,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006657_20261209006657:0",
+      "title": "Fed Officials See Fed Funds Rate at a Median of 4.1% at End of 2026",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006657_20261209006657:0-fed-officials-see-fed-funds-rate-at-a-median-of-4-1-at-end-of-2026/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 1,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006657_20261209006659:0",
+      "title": "Fed Officials See Fed Funds Rate at a Median of 4.1% at End of 2028",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006657_20261209006659:0-fed-officials-see-fed-funds-rate-at-a-median-of-4-1-at-end-of-2028/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 1,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006657_20261209006658:0",
+      "title": "Fed Officials See Fed Funds Rate at a Median of 4.6% at End of 2027",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006657_20261209006658:0-fed-officials-see-fed-funds-rate-at-a-median-of-4-6-at-end-of-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 1,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006657_20261209006662:0",
+      "title": "Fed Officials See Unemployment of 4.2% Through 2029",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006657_20261209006662:0-fed-officials-see-unemployment-of-4-2-through-2029/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 1,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006654_20261209006655:0",
+      "title": "Fed Raises Discount Rate 0.25-Pt to 4.25%",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006654_20261209006655:0-fed-raises-discount-rate-0-25-pt-to-4-25/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 1,
+        "symbols": [
+          "ECONOMICS:USINTR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006654_20261209006654:0",
+      "title": "Federal Reserve Changes Fed Funds Range to 4.00% to 4.25%",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006654_20261209006654:0-federal-reserve-changes-fed-funds-range-to-4-00-to-4-25/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 1,
+        "symbols": [
+          "ECONOMICS:USINTR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006652:0",
+      "title": "Shimmer, Warmth and a Stylish Holiday to All — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006652:0-shimmer-warmth-and-a-stylish-holiday-to-all-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006664:0",
+      "title": "Text of Fed's December Monetary Policy Statement",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006664:0-text-of-fed-s-december-monetary-policy-statement/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006677:0",
+      "title": "U.S. Grain, Soybean Weekly Export Sales Estimates — Dec. 3",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006677:0-u-s-grain-soybean-weekly-export-sales-estimates-dec-3/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:00:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZS1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:ffc164f64094b:0",
+      "title": "Thermo Fisher Stocks Move Lower 1.33% Even as Wells Fargo Starts at Overweight With $850 Target",
+      "url": "https://www.gurufocus.com/news/9248008/thermo-fisher-stocks-move-lower-133-even-as-wells-fargo-starts-at-overweight-with-850-target",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T02:59:04+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:TMO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006651:0",
+      "title": "Dollarama 3Q Profit, Sales Seen Higher Amid Value-Seeking Demand — Earnings Preview",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006651:0-dollarama-3q-profit-sales-seen-higher-amid-value-seeking-demand-earnings-preview/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T02:59:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:DOL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:3378b1445c66c:0",
+      "title": "Barclays maintains Excelerate Energy at Overweight, raises price target to $51 from $43",
+      "url": "https://www.tradingview.com/news/tradingview:3378b1445c66c:0-barclays-maintains-excelerate-energy-at-overweight-raises-price-target-to-51-from-43/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T02:58:22+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:EE"
+        ]
+      }
+    },
     {
       "id": "tradingview:tradingview:237529ac20974:0",
       "title": "Barclays maintains Essential Properties at Overweight, raises price target to $35 from $34",
@@ -160,6 +671,25 @@
       }
     },
     {
+      "id": "yahoo:https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-decline-investors-185336391.html?.tsrc=rss",
+      "title": "Update: US Equity Indexes Decline as Investors Await Fed's Policy Projections, Nvidia's Regulatory Filing on Quarterly Results",
+      "url": "https://finance.yahoo.com/economy/policy/articles/us-equity-indexes-decline-investors-185336391.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T02:53:36+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.935119+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tmx_newsfile:549477916094b:0",
       "title": "Boston Realty Advisors Becomes BR Advisors in 25th Anniversary Year",
       "url": "https://www.newsfilecorp.com/release/327993/Boston-Realty-Advisors-Becomes-BR-Advisors-in-25th-Anniversary-Year",
@@ -224,6 +754,30 @@
         "urgency": 2,
         "symbols": [
           "NYSE:FHN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47K0Y8:0",
+      "title": "US details proposed tariff relief for new Audi plant, Republican senator says",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K0Y8:0-us-details-proposed-tariff-relief-for-new-audi-plant-republican-senator-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T02:50:24+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:VOW"
         ]
       }
     },
@@ -536,6 +1090,30 @@
         "urgency": 2,
         "symbols": [
           "TSX:ENB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:eac81a6f4094b:0",
+      "title": "Chewy Stocks Surge 27.52% After Quarter Beats Guidance and Buyback Grows by $1.25 Billion",
+      "url": "https://www.gurufocus.com/news/9248012/chewy-stocks-surge-2752-after-quarter-beats-guidance-and-buyback-grows-by-125-billion",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T02:45:31+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:02:01.811588+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CHWY"
         ]
       }
     },
