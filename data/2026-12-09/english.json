@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T11:32:07.871584+08:00",
-  "count": 2519,
+  "generated_at": "2026-12-09T11:35:02.639655+08:00",
+  "count": 2526,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 21,
+      "count": 22,
       "error": ""
     },
     {
@@ -38,6 +38,79 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261208009884:0",
+      "title": "Table: RiTdisplay 3Q Net Loss NT$32.2M Vs Net Profit NT$23.2M",
+      "url": "https://www.tradingview.com/news/DJN_DN20261208009884:0-table-ritdisplay-3q-net-loss-nt-32-2m-vs-net-profit-nt-23-2m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T11:34:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:34:58.676266+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:8104"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47J0AG:0",
+      "title": "Walmart-backed Indian payments firm PhonePe turns profitable ahead of public debut, filing shows",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47J0AG:0-walmart-backed-indian-payments-firm-phonepe-turns-profitable-ahead-of-public-debut-filing-shows/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T11:32:14+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:34:58.676266+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MSFT",
+          "PRIVATE:PHONEPE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261208009883_20261208009883:0",
+      "title": "Ingenia Communities Target Price Cut 18% to A$4.52/Share by Citi>INA.AU",
+      "url": "https://www.tradingview.com/news/DJN_DN20261208009883_20261208009883:0-ingenia-communities-target-price-cut-18-to-a-4-52-share-by-citi-ina-au/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T11:32:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:34:58.676266+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:INA"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261208009860:0",
       "title": "Japan 6-Mo TD-Bill 99.2490 Lowest Price To Yld 1.5175%",
@@ -82,6 +155,28 @@
         "symbols": [
           "TWSE:2431"
         ]
+      }
+    },
+    {
+      "id": "tradingview:the_block:42da4acf6094b:0",
+      "title": "CFTC Chair Selig signals more crypto regulation ahead, pledges protections for software developers",
+      "url": "https://www.theblock.co/news/regulation/2026-12-08-cftc-selig-signals-more-crypto-regulation-452540?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T11:29:33+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:34:58.676266+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -1811,6 +1906,30 @@
           "ASX:MP1",
           "ASX:MPL"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8872078",
+      "title": "China's producer price inflation eases in November amid lower oil prices, soft demand - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcTVUeE81Qjk0eHAzbmI1YXppZjJMTzVIU3k3aktvT3ZaR19CQ3h2YUVvQ0JJdUpqV3RidjdWTTJuNE5Ybmk2R2ZsNko1ZEJvcWt0bW9kcVNMa1Y2NGRuaVVrc2wtUE1ZSzlxdC1ia1hqdGMwMzk3OV9OLXphRVVrdzJ5ZG1xU3ZaUXhPY01FcklUMEdrZkhQNkNmd3RNZw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "China's producer price inflation eases in November amid lower oil prices, soft demand Reuters",
+      "content": "China's producer price inflation eases in November amid lower oil prices, soft demand Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T10:34:52+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:34:58.844976+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -47462,6 +47581,25 @@
       "extra": {}
     },
     {
+      "id": "msn:f300960094480cb6222fcf559a0d13e80b4e50ad",
+      "title": "Stock Market News, Dec. 8, 2026: Tesla Extends Slide After Failed SpaceX Talks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cc6276b64e1bafa520fcef86fb46&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-08-2026&c=8397972837202888671&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:08:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:35:00.821917+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:9213e8236094b:0",
       "title": "Apple App Store saw 7% revenue growth in November, UBS says",
       "url": "https://seekingalpha.com/news/4680439-apple-app-store-saw-7-revenue-growth-in-november-ubs-says?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -50118,6 +50256,25 @@
       "published_at": "2026-12-09T00:57:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T11:32:06.245502+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:0c725d19325ef423b15e11410375c68d9a3ad9e3",
+      "title": "Stock Market News From Dec. 8, 2026: How a Tech Rally Drove the Stock Market Higher Without AI",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18cc6276b64e1bafa520fcef86fb46&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-120826&c=4865346700885979533&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq were all pointing higher Tuesday after falling to start the week. Tech stocks were rebounding after a Nvidia-led selloff.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:57:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:35:00.821917+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
