@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T19:02:15.951807+08:00",
-  "count": 5068,
+  "generated_at": "2026-12-09T19:05:22.403709+08:00",
+  "count": 5080,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 45,
+      "count": 44,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 11,
+      "count": 8,
       "error": ""
     },
     {
@@ -38,6 +38,102 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:140116126",
+      "title": "Westpac New Zealand Resolves Payments Disruption",
+      "url": "https://www.marketscreener.com/news/australian-online-banking-services-disrupted-westpac-nz-fixes-payments-issue-ce7850dad18af524",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Westpac's New Zealand unit experienced a temporary disruption to its payment services, which has since been resolved.",
+      "content": "On December 9, 2026, Westpac Banking Corporation's New Zealand division reported a disruption affecting its payment services. The issue impacted customers' ability to process transactions. The bank subsequently addressed the technical problem and restored normal payment functionality.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T19:03:11+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T19:05:20.071635+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "WBC"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:140116125",
+      "title": "Tata Consultancy Services to Modernize BIS's Manakonline Portal With AI",
+      "url": "https://www.marketscreener.com/news/tata-consultancy-services-to-modernize-bis-s-manakonline-portal-with-ai-ce7850dad08af62d",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Tata Consultancy Services has been selected to modernize the Manakonline portal of the Bureau of Indian Standards (BIS) by integrating artificial intelligence.",
+      "content": "Tata Consultancy Services (TCS) has announced a project to modernize the Manakonline portal for the Bureau of Indian Standards (BIS). The initiative involves leveraging artificial intelligence to enhance the portal's functionality and user experience. This project is part of the company's ongoing efforts to provide digital transformation solutions for government and public sector entities.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T19:03:10+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T19:05:20.071635+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "TCS"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:140116124",
+      "title": "Shell plc Continues Share Buy-Back Programme",
+      "url": "https://www.streetinsider.com/Globe+Newswire/Transaction+in+Own+Shares/27453453.html",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Shell plc provided a regulatory update regarding its ongoing share buy-back programme, detailing trades executed by its agents.",
+      "content": "Shell plc has issued a regulatory disclosure concerning its share buy-back programme, which is being conducted in accordance with UK and EU Market Abuse Regulations. The company confirmed that BNP Paribas and Natixis executed trades on its behalf as part of the initiative. This disclosure provides transparency into the ongoing capital allocation strategy, which remains subject to established regulatory frameworks.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T19:03:08+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T19:05:20.071635+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "SHEL"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:140115697",
+      "title": "Macquarie Group Limited Discloses 5.05% Substantial Holding in Downer EDI Limited",
+      "url": "https://kalkine.com.au/news/announcements/macquarie-group-lodges-substantial-holder-notice-for-downer-edi-at-505-stake",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Macquarie Group Limited has filed a substantial holding notice reporting a 5.05% voting interest in Downer EDI Limited.",
+      "content": "Macquarie Group Limited and its controlled entities have officially disclosed a 5.05% voting interest in Downer EDI Limited. The filing, dated December 9, 2026, indicates that the company holds 32,425,287 fully paid ordinary shares. This represents an initial substantial holding disclosure, with the change in interest triggering the reporting obligation on December 4, 2026. The relevant interests are held across various Macquarie entities, including Macquarie Investment Management Australia Limited, with securities managed through multiple custodians.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T19:02:38+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T19:05:20.071635+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "MQG"
+        ]
+      }
+    },
     {
       "id": "alpaca:140115271",
       "title": "Kotak Mahindra Prime to Issue 3-Year Zero Coupon Bonds",
@@ -51403,6 +51499,44 @@
       "extra": {}
     },
     {
+      "id": "msn:5e702284e2111c7b6f4f9505497260cca437fa7d",
+      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set to open lower ahead of Fed's interest-rate ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1935f0100945589ef0c9eda375aa20&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom&c=37479513418010572&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow all the latest U.S. market action for Wednesday here as investors prepare for the Federal Reserve's next interest-rate decision.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T08:31:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T19:05:21.597314+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:0f9d419b66e1e4503fe581701a87da3dd143eb2a",
+      "title": "AeroVironment surges after earnings, and other early market movers",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1935f0ef084ddf8d1efbbe92d2ccb0&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-s-p-500-nasdaq-federal-reserve-interest-rate-nvidia-deadline-broadcom%2fcard%2faerovironment-surges-after-earnings-and-other-early-market-movers-QeemXFsZ6usZtDPSWxox&c=8035894153695925459&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Here are some of the stocks making notable moves in Wednesday's premarket action: AeroVironment shares are surging 17% after the drone technology group's [earnings beat Wall Street expectations]( ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T08:31:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T19:05:21.597314+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/12/08/is-nvidia-a-buy-at-usd130-with-jensen-huang-back-here-s-my-honest-take/?.tsrc=rss",
       "title": "Is Nvidia a Buy at $130 With Jensen Huang Back? Here's My Honest Take",
       "url": "https://www.fool.com/investing/2026/12/08/is-nvidia-a-buy-at-usd130-with-jensen-huang-back-here-s-my-honest-take/?.tsrc=rss",
@@ -52549,6 +52683,25 @@
       "published_at": "2026-12-09T08:20:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T19:02:13.571855+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:f5192b42c12d531fa68ad76dde8ccfa911ee1e0e",
+      "title": "The Stock Market Is Doing Something For Only the 2nd Time in Over 150 Years, and History Is ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1935f0100945589ef0c9eda375aa20&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fstock-market-doing-something-only-082002649.html&c=15855933031647031932&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The last month has been a volatile one for the stock market. After entering correction territory, the S&P 500 (SNPINDEX:^GSPC), Dow Jones Industrial Average (DJINDICES:^DJI), and Nasdaq Composite ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T08:20:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T19:05:21.597314+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
@@ -75073,6 +75226,25 @@
       "extra": {}
     },
     {
+      "id": "msn:66773d6a38fe48cab4d0cd270b06a8520c835905",
+      "title": "The shrinking UK stock market is doing its job",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1935f0100945589ef0c9eda375aa20&url=https%3a%2f%2fwww.ft.com%2fcontent%2fd6b2311a-aafb-4e6d-a596-407183ffa393&c=13348714321444576674&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Do we really need further regulatory changes that might be more profitable for market participants than end-investors?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T05:00:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T19:05:21.597314+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L8N47J1VU:0",
       "title": "North Sea Crude - WTI Midland declines on a deal",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47J1VU:0-north-sea-crude-wti-midland-declines-on-a-deal/",
@@ -96849,6 +97021,25 @@
       "extra": {}
     },
     {
+      "id": "msn:4a24feb4bd167cbc2e2979a017e8ef63049e2784",
+      "title": "Stock Market News, Dec. 8, 2026: Tesla Extends Slide After Failed SpaceX Talks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1935f0100945589ef0c9eda375aa20&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-08-2026&c=8397972837202888671&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:08:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T19:05:21.597314+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:9213e8236094b:0",
       "title": "Apple App Store saw 7% revenue growth in November, UBS says",
       "url": "https://seekingalpha.com/news/4680439-apple-app-store-saw-7-revenue-growth-in-november-ubs-says?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -102241,6 +102432,25 @@
       "published_at": "2026-12-09T00:57:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T19:02:13.571855+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e897ff5982f2a9ccc4dc1f0bc15c3c5eddc9a564",
+      "title": "Stock Market News From Dec. 8, 2026: How a Tech Rally Drove the Stock Market Higher Without AI",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1935f0100945589ef0c9eda375aa20&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-120826&c=4865346700885979533&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq were all pointing higher Tuesday after falling to start the week. Tech stocks were rebounding after a Nvidia-led selloff.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:57:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T19:05:21.597314+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
@@ -114704,6 +114914,25 @@
       "extra": {}
     },
     {
+      "id": "msn:4dfc68d9fb6cf09691efd65d6e6f919794e98fdc",
+      "title": "How Investors Are Reacting To Synopsys (SNPS) Earnings And 2027 Guidance",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1935f0ef084ddf8d1efbbe92d2ccb0&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2finvestors-reacting-synopsys-snps-earnings-031215151.html&c=17253052658573056371&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Synopsys reported past fourth quarter revenue of US$2,612.35 million and net income of US$162.03 million, alongside full year sales of US$9,773.96 million and net income of US$789.9 million, and also ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:01:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T19:05:21.597314+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:dpa_afx:2eceafdb6b90c:0",
       "title": "U.S. Trade Deficit Widens To $120.3 Billion In October As Imports Spike",
       "url": "https://www.tradingview.com/news/dpa_afx:2eceafdb6b90c:0-u-s-trade-deficit-widens-to-120-3-billion-in-october-as-imports-spike/",
@@ -116056,6 +116285,25 @@
       "published_at": "2026-12-09T00:00:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T19:02:13.571855+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:5e15c3655651db2e552c9a0f5d1ed30b427d23c6",
+      "title": "The AI drag on the stock market is even worse than it looks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1935f0100945589ef0c9eda375aa20&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fgeneral%2fthe-ai-drag-on-the-stock-market-is-even-worse-than-it-looks%2far-AA2j9lvG&c=8306206358227814994&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Within months, many of the hottest AI-related stocks have lost nearly half their value.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:00:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T19:05:21.597314+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
