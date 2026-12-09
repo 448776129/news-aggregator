@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T11:56:01.559791+08:00",
-  "count": 2569,
+  "generated_at": "2026-12-09T11:58:57.127782+08:00",
+  "count": 2577,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 6,
       "error": ""
     },
     {
@@ -38,6 +38,34 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47K09B:0",
+      "title": "Indian shares inch higher ahead of Fed rate decision",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K09B:0-indian-shares-inch-higher-ahead-of-fed-rate-decision/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T11:56:44+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:58:54.369560+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:NIFTY",
+          "BSE:SENSEX",
+          "NSE:CNXSMALLCAP",
+          "NSE:CNXMIDCAP",
+          "ICEEUR:BRN1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261208009901:0",
       "title": "Power-Focused Private Infrastructure Funds Likely to Be Favored — Market Talk",
@@ -58,6 +86,32 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:bcd6534d2094b:0",
+      "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision — Trump Demands ‘Lowest Interest Rate Of Any Country’",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-slip-ahead-of-fed-rate-decision-trump-demands-lowest-interest-rate-of-any-country/cN5j1SYR9va",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T11:52:53+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:58:54.369560+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:DJI",
+          "SP:SPX",
+          "NASDAQ:NDX"
+        ]
       }
     },
     {
@@ -35700,6 +35754,25 @@
       "extra": {}
     },
     {
+      "id": "msn:5b302e489f9c73f2a15908abb1ce5a50a5eb5eb5",
+      "title": "Synopsys, Inc. (SNPS) Q4 2026 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d1feeff5457ba339921920e38080&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976057-synopsys-inc-snps-q4-2026-earnings-call-transcript&c=18372160110790522093&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Ladies and gentlemen, welcome to the Synopsys Earnings Conference Call for the Fourth Quarter and Fiscal Year 2026. [Operator Instructions] Today's call will last 1 hour. As a reminder, today's call ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T03:24:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:58:56.207516+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:3a31e045e094b:0",
       "title": "Skydance bets $30 billion on premium content as AI threatens to upend Hollywood economics",
       "url": "https://seekingalpha.com/news/4680474-skydance-bets-30-billion-on-premium-content-as-ai-threatens-to-upend-hollywood-economics?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -48264,6 +48337,25 @@
       "extra": {}
     },
     {
+      "id": "msn:af84a18cbbe675024c6de28fe04d4b14df2b4af7",
+      "title": "Stock Market News, Dec. 8, 2026: Tesla Extends Slide After Failed SpaceX Talks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d1fe50604a9aa11998be0573a007&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-08-2026&c=8397972837202888671&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:08:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:58:56.207516+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:9213e8236094b:0",
       "title": "Apple App Store saw 7% revenue growth in November, UBS says",
       "url": "https://seekingalpha.com/news/4680439-apple-app-store-saw-7-revenue-growth-in-november-ubs-says?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -51078,6 +51170,25 @@
       "extra": {}
     },
     {
+      "id": "msn:ca33505a14e5dda5e58bbb30996b94a5a8f50a1c",
+      "title": "Stock Market News From Dec. 8, 2026: How a Tech Rally Drove the Stock Market Higher Without AI",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d1fe50604a9aa11998be0573a007&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-120826&c=4865346700885979533&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq were all pointing higher Tuesday after falling to start the week. Tech stocks were rebounding after a Nvidia-led selloff.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:57:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:58:56.207516+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5138528:0",
       "title": "WDC: Strong cloud and AI demand underpins 25%+ storage growth and an accelerated HAMR roadmap",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5138528:0-wdc-strong-cloud-and-ai-demand-underpins-25-storage-growth-and-an-accelerated-hamr-roadmap/",
@@ -53320,6 +53431,25 @@
       "extra": {}
     },
     {
+      "id": "msn:c2c1e8aedb3d76751a8b28561a306db47ee8b8cc",
+      "title": "Sensex Today | Stock Market Live Updates: Nifty opens above 25,900; Paytm down 3% post ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d1fe50604a9aa11998be0573a007&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-fed-levels-ril-banks-it-realty-godrej-hudco-insurance-share-price-liveblog-20050999.htm&c=6690557712008966116&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Stock Market Live Updates: 26,150 continues to remain a barrier for the Nifty. The bulls would want to make another attempt at sustaining above those levels, but two of its biggest constituents are on ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:42:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:58:56.207516+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47I251:0",
       "title": "Dynasty Digital Enters 2026 Suzhou Operation Services Agreement",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47I251:0-dynasty-digital-enters-2026-suzhou-operation-services-agreement/",
@@ -54532,6 +54662,25 @@
       "published_at": "2026-12-09T00:35:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T11:04:57.033709+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:eeb724ee520e259d5eb92e1d53ccaf63e646e0f0",
+      "title": "Petco Health and Wellness Company, Inc. (WOOF) Q3 2026 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d1feeff5457ba339921920e38080&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976043-petco-health-and-wellness-company-inc-woof-q3-2026-earnings-call-transcript&c=4703859694596831429&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Petco Health and Wellness Company, Inc. ( WOOF) Q3 2026 Earnings Call December 8, 2026 4:15 PM EST ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:35:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:58:56.207516+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
@@ -59539,6 +59688,25 @@
       "published_at": "2026-12-09T00:01:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T11:56:00.244955+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:0734d41dee9e3ec7f6734f33f2f40f1b9f4c3495",
+      "title": "How Investors Are Reacting To Synopsys (SNPS) Earnings And 2027 Guidance",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18d1feeff5457ba339921920e38080&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2finvestors-reacting-synopsys-snps-earnings-031215151.html&c=17253052658573056371&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Synopsys reported past fourth quarter revenue of US$2,612.35 million and net income of US$162.03 million, alongside full year sales of US$9,773.96 million and net income of US$789.9 million, and also ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:01:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:58:56.207516+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
