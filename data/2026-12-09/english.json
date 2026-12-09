@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T10:28:57.613937+08:00",
-  "count": 2375,
+  "generated_at": "2026-12-09T10:31:57.883117+08:00",
+  "count": 2381,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tradingview:d97649828baab:0",
+      "title": "Accel Entertainment 10% Owner Sold Shares Worth Over $1.2M",
+      "url": "https://www.tradingview.com/news/tradingview:d97649828baab:0-accel-entertainment-10-owner-sold-shares-worth-over-1-2m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T10:30:06+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T10:31:53.523339+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ACEL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5184399:0",
+      "title": "YQ: Revenue surged, margins expanded, and AI services delivered a second consecutive profitable quarter",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5184399:0-yq-revenue-surged-margins-expanded-and-ai-services-delivered-a-second-consecutive-profitable-quarter/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T10:29:46+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T10:31:53.523339+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:YQ"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47K05F:0",
       "title": "Japan futures steady on supply concerns in China",
@@ -112,6 +160,30 @@
         "urgency": 2,
         "symbols": [
           "ASX:CNI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:d003c2af6094b:0",
+      "title": "Cloudflare Denies Major Disruption Even As Apple Flags Outage - NET Stock Dips",
+      "url": "https://stocktwits.com/news-articles/markets/equity/cloudflare-denies-major-disruption-even-as-apple-flags-outage-net-stock-dips/cN5ji3jR9v5",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T10:23:46+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T10:31:53.523339+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NET"
         ]
       }
     },
@@ -2288,6 +2360,30 @@
         "symbols": [
           "KRX:049950"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8871873",
+      "title": "Oil edges lower as US crude and fuel inventories rise - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZndrLXIzbmtIUEwzMjNsdzZmbUtfeFAxYjZZNDE5WUcyRHF0TU82QU9fVHpnZWctM0dORjhGemVWSW1jOFh0UkdHbHlxUWxuSVRjTWgtay04WWxFUFowVnZsa0NaN1pWUzcxbzhIZlY2ekw4X0xfZGdweFBZTmNsQ1dLbTFYVXdsQjZvNmFVYlNsNmpuVHdMRWlNZFoyWjA?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Oil edges lower as US crude and fuel inventories rise Reuters",
+      "content": "Oil edges lower as US crude and fuel inventories rise Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T09:35:31+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T10:31:54.096821+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -44937,6 +45033,25 @@
       "extra": {}
     },
     {
+      "id": "msn:bec510d493bd54bcd6eb5d7f6c45127a35ca3fbf",
+      "title": "Stock Market News, Dec. 8, 2026: Tesla Extends Slide After Failed SpaceX Talks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18bd99f1ff45c68b84de759bb1798b&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-08-2026&c=8397972837202888671&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:08:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T10:31:55.446948+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:9213e8236094b:0",
       "title": "Apple App Store saw 7% revenue growth in November, UBS says",
       "url": "https://seekingalpha.com/news/4680439-apple-app-store-saw-7-revenue-growth-in-november-ubs-says?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -47194,6 +47309,25 @@
       "published_at": "2026-12-09T00:57:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T10:28:54.402942+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:47f0ec487aed0a603d69e918f649d881465feee2",
+      "title": "Stock Market News From Dec. 8, 2026: How a Tech Rally Drove the Stock Market Higher Without AI",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18bd99f1ff45c68b84de759bb1798b&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-120826&c=4865346700885979533&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq were all pointing higher Tuesday after falling to start the week. Tech stocks were rebounding after a Nvidia-led selloff.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:57:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T10:31:55.446948+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
