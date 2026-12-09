@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-10T02:53:02.937111+08:00",
-  "count": 706,
+  "generated_at": "2026-12-10T02:56:03.680541+08:00",
+  "count": 707,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 31,
+      "count": 30,
       "error": ""
     }
   ],
@@ -129,6 +129,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.thestreet.com/investing/nvidia-13f-spacex-intel-coreweave-portfolio?.tsrc=rss",
+      "title": "Jensen Huang's Nvidia has $48 billion riding on just 3 stocks",
+      "url": "https://www.thestreet.com/investing/nvidia-13f-spacex-intel-coreweave-portfolio?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The chipmaker’s major investments show how closely connected the AI industry has become.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T02:47:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T02:55:57.405903+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47K1IQ:0",
