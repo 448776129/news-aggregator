@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T11:04:59.233608+08:00",
-  "count": 2462,
+  "generated_at": "2026-12-09T11:08:05.061951+08:00",
+  "count": 2476,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,33 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47K063:0",
+      "title": "Palm little changed as traders await key data, rival oils weigh",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47K063:0-palm-little-changed-as-traders-await-key-data-rival-oils-weigh/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T11:06:31+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:07:57.331866+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MYX:FCPO1!",
+          "CME:CPO1!",
+          "CBOT:ZL1!",
+          "FX_IDC:USDMYR"
+        ]
+      }
+    },
     {
       "id": "alpaca:140013870",
       "title": "Wells Fargo Maintains Buy Rating and Raises Price Target for Diamondback Energy",
@@ -711,6 +738,224 @@
       }
     },
     {
+      "id": "tradingview:smallcaps:48733bcd0094b:0",
+      "title": "Astral Resources Spotlights Mandilla as WA Gold Study Work Continues",
+      "url": "https://smallcaps.com.au/article/astral-resources-spotlights-mandilla-as-wa-gold-study-work-continues",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Small Caps",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T11:01:09+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:07:57.331866+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:AAR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261208009837:0",
+      "title": "Step One Faces Challenges Despite Strong Update — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261208009837:0-step-one-faces-challenges-despite-strong-update-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T11:01:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:07:57.331866+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:STP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:a92b92b96094b:0",
+      "title": "NEAR Protocol: Next update adds Universal Account IDs - Q4 2026",
+      "url": "https://coinmarketcal.com/event/universal-account-ids-19989355-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T11:00:27+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:07:57.331866+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COINBASE:NEARUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:df414fd96094b:0",
+      "title": "Space and Time: About 81.72 Million SXT Unlocks - Jan 2027",
+      "url": "https://coinmarketcal.com/event/3-supply-unlock-dad1feb8-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T11:00:21+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:07:57.331866+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BINANCE:TUSDT.P"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:4a86c0aec094b:0",
+      "title": "Chia: Hosts a Proof of Space 2.0 Design Discussion - 14 Dec 2026",
+      "url": "https://coinmarketcal.com/event/pos2-consensus-discussion-31667375-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T11:00:15+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:07:57.331866+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:XCHUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261208009831:0",
+      "title": "Accenture Didn't Flinch in Firing Its Americas CEO. He Forfeits Nearly $14 Million. — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261208009831:0-accenture-didn-t-flinch-in-firing-its-americas-ceo-he-forfeits-nearly-14-million-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T11:00:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:07:57.331866+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ACN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261208009832:0",
+      "title": "Palm Oil Falls as Sentiment Remains Cautious — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261208009832:0-palm-oil-falls-as-sentiment-remains-cautious-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T11:00:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:07:57.331866+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MYX:FCPO1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:85c780807094b:0",
+      "title": "IBM Stock Edges Lower Overnight After Nearly 7% Rally: RBC Capital Raises Price Target Ahead Of Quantum Day",
+      "url": "https://stocktwits.com/news-articles/markets/equity/ibm-stock-edges-lower-overnight-after-nearly-7-rally-rbc-capital-raises-price-target-ahead-of-quantum-day/cN5j0RGR9vI",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T10:57:24+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:07:57.331866+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:IBM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:9e1374e38094b:0",
+      "title": "HDFC Life, SBI Life, LIC shares in focus after subdued premium growth on higher base",
+      "url": "https://www.tradingview.com/news/cnbctv:9e1374e38094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T10:54:19+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:07:57.331866+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:HDFCLIFE",
+          "NSE:SBILIFE",
+          "NSE:LICI"
+        ]
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261208009822:0",
       "title": "Copper Rises, Supported by China Demand — Market Talk",
       "url": "https://www.tradingview.com/news/DJN_DN20261208009822:0-copper-rises-supported-by-china-demand-market-talk/",
@@ -838,6 +1083,28 @@
           "TSE:6702",
           "TSE:6701"
         ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47K02N:0",
+      "title": "Lawmakers propose $12.5 billion in new funding for FAA air traffic control",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K02N:0-lawmakers-propose-12-5-billion-in-new-funding-for-faa-air-traffic-control/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T10:48:31+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:07:57.331866+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -2301,6 +2568,25 @@
           "KRX:020180"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/economy/policy/articles/trumps-consumer-watchdog-imposed-just-020007530.html?.tsrc=rss",
+      "title": "Trump's Consumer Watchdog Has Imposed Just $1 in Penalties, House Democrats Say. What Has It Cost Americans?",
+      "url": "https://finance.yahoo.com/economy/policy/articles/trumps-consumer-watchdog-imposed-just-020007530.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Quick Read The Consumer Financial Protection Bureau has imposed just $1 in enforcement penalties during President Donald Trump’s second term. House Democrats estimate that weakened consumer protections have cost Americans $32.75 billion, with another $15 billion in losses projected annually....",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T10:00:07+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:07:56.900958+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:f1a889f3f3692:0",
@@ -46444,6 +46730,25 @@
       "extra": {}
     },
     {
+      "id": "msn:707066b218a077c98d3ee488d9a072ad5b54b0b5",
+      "title": "Stock Market News, Dec. 8, 2026: Tesla Extends Slide After Failed SpaceX Talks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18c60db3724c45b9757c4859905481&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-08-2026&c=8397972837202888671&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:08:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:07:59.166222+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:9213e8236094b:0",
       "title": "Apple App Store saw 7% revenue growth in November, UBS says",
       "url": "https://seekingalpha.com/news/4680439-apple-app-store-saw-7-revenue-growth-in-november-ubs-says?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -48929,6 +49234,25 @@
       "published_at": "2026-12-09T00:57:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T11:04:57.033709+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:c7012c3b8e3714b570dbd40e8295c386c3bce20d",
+      "title": "Stock Market News From Dec. 8, 2026: How a Tech Rally Drove the Stock Market Higher Without AI",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18c60db3724c45b9757c4859905481&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-120826&c=4865346700885979533&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq were all pointing higher Tuesday after falling to start the week. Tech stocks were rebounding after a Nvidia-led selloff.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:57:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T11:07:59.166222+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
