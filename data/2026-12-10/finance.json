@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-10T00:05:09.009911+08:00",
-  "count": 4,
+  "generated_at": "2026-12-10T00:08:12.338304+08:00",
+  "count": 10,
   "sources": [
     {
       "name": "cls",
@@ -15,17 +15,120 @@
     {
       "name": "jin10",
       "status": "ok",
-      "count": 0,
+      "count": 7,
       "error": ""
     },
     {
       "name": "sina",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqehx6290915.shtml",
+      "title": "StoneX与尼达姆证券认为GameStop财报表现强劲",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqehx6290915.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "尽管这家游戏零售商周二公布的第三季度营收不及分析师预期，StoneX 仍维持对 GameStop（GME）的买入评级，并将目标价上调至 35 美元。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T00:05:18+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T00:08:06.558572+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
+    {
+      "id": "jin10:20261210000330711800",
+      "title": "金十快讯",
+      "url": "https://www.jin10.com/#/flash/20261210000330711800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T00:03:30+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T00:08:05.601543+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261210000307743800",
+      "title": "加拿大央行行长麦克勒姆：成本压力可能加剧，而油价有所缓和。",
+      "url": "https://www.jin10.com/#/flash/20261210000307743800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "加拿大央行行长麦克勒姆：成本压力可能加剧，而油价有所缓和。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T00:03:07+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T00:08:05.601543+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261210000304749800",
+      "title": "加拿大央行行长麦克勒姆：经济改善可能为企业提供提价空间。",
+      "url": "https://www.jin10.com/#/flash/20261210000304749800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "加拿大央行行长麦克勒姆：经济改善可能为企业提供提价空间。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T00:03:04+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T00:08:05.601543+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261210000258775800",
+      "title": "谷歌：与南非总统府及斯泰伦博斯大学政策创新实验室合作，共同设计“政策指南针”。",
+      "url": "https://www.jin10.com/#/flash/20261210000258775800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "谷歌：与南非总统府及斯泰伦博斯大学政策创新实验室合作，共同设计“政策指南针”。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T00:02:58+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T00:08:05.601543+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqeic0032651.shtml",
       "title": "美国10月批发库存环比增长1% 超过所有经济学家预期值",
@@ -63,6 +166,27 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261210000112751800",
+      "title": "美国至12月4日当周EIA取暖油库存 -93.8万桶，前值21.2万桶。",
+      "url": "https://www.jin10.com/#/flash/20261210000112751800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "美国至12月4日当周EIA取暖油库存 -93.8万桶，前值21.2万桶。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T00:01:12+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T00:08:05.601543+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
     },
     {
       "id": "jin10:20261210000110744800",
