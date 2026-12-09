@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-10T01:08:06.252007+08:00",
-  "count": 307,
+  "generated_at": "2026-12-10T01:11:25.421433+08:00",
+  "count": 325,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,365 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 11,
+      "count": 12,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47K137:0",
+      "title": "An argument against the expected rate hike",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K137:0-an-argument-against-the-expected-rate-hike/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:10:11+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:21.202954+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SP:SPX",
+          "TVC:DJI",
+          "NASDAQ:IXIC",
+          "STOXX:SXXP",
+          "CBOE:VIX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:291482faa164f:0",
+      "title": "OMC Tankers Ltd. (Euronext Growth Oslo: “OMC”) - Share Capital Increase",
+      "url": "https://www.tradingview.com/news/modular_finance:291482faa164f:0-omc-tankers-ltd-euronext-growth-oslo-omc-share-capital-increase/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:10:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:21.202954+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OSL:OMC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:5bee0609218fb:0",
+      "title": "OMC Tankers Ltd. (OMC) Issues 18.8M Private Placement Shares",
+      "url": "https://www.tradingview.com/news/tradingview:5bee0609218fb:0-omc-tankers-ltd-omc-issues-18-8m-private-placement-shares/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:10:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:21.202954+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OSL:OMC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5201038:0",
+      "title": "AVPT: ARR nearly doubled in three years as AI governance expands the growth opportunity",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5201038:0-avpt-arr-nearly-doubled-in-three-years-as-ai-governance-expands-the-growth-opportunity/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:09:59+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:21.202954+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AVPT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47K0R6:0",
+      "title": "Portugal's TAP sees fare increases as inevitable after jet fuel price surge",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K0R6:0-portugal-s-tap-sees-fare-increases-as-inevitable-after-jet-fuel-price-surge/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:09:50+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:21.202954+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:LHA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5201035:0",
+      "title": "NC: Long-term contracts and new platforms aim to compound a recurring EBITDA base of ~ $50 million",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5201035:0-nc-long-term-contracts-and-new-platforms-aim-to-compound-a-recurring-ebitda-base-of-50-million/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:09:29+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:21.202954+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:774f89d26f161:0",
+      "title": "WORLDWIDE HEALTHCARE TRUST PLC Purchases 570,000 Shares for Treasury",
+      "url": "https://www.tradingview.com/news/tradingview:774f89d26f161:0-worldwide-healthcare-trust-plc-purchases-570-000-shares-for-treasury/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:09:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:21.202954+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47K1N8:0",
+      "title": "North Sea Crude - WTI Midland, Forties rise",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47K1N8:0-north-sea-crude-wti-midland-forties-rise/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:08:44+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:21.202954+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5201029:0",
+      "title": "SNOW: AI-driven adoption is accelerating, with data foundations and margin optimization central to the opportunity",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5201029:0-snow-ai-driven-adoption-is-accelerating-with-data-foundations-and-margin-optimization-central-to-the-opportunity/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:08:06+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:21.202954+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SNOW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006059_20261209006059:0",
+      "title": "Red Wisdom Creation Cuts Size of Planned IPO to 500,000 Shares, From 6.25M",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006059_20261209006059:0-red-wisdom-creation-cuts-size-of-planned-ipo-to-500-000-shares-from-6-25m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:08:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:21.202954+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006059_20261209006060:0",
+      "title": "Red Wisdom Creation IPO Will be on a Self-Underwritten, Best-Efforts Basis",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006059_20261209006060:0-red-wisdom-creation-ipo-will-be-on-a-self-underwritten-best-efforts-basis/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:08:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:21.202954+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:e0487542ca949:0",
+      "title": "Scandinavian Enviro Systems (SES) Awaits Court Decisions on Reorganisation",
+      "url": "https://www.tradingview.com/news/tradingview:e0487542ca949:0-scandinavian-enviro-systems-ses-awaits-court-decisions-on-reorganisation/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:08:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:21.202954+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:SES"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:cbfa323fa978c:0",
+      "title": "Scandinavian Enviro Systems announces update following plan hearing at Gothenburg District Court",
+      "url": "https://www.tradingview.com/news/modular_finance:cbfa323fa978c:0-scandinavian-enviro-systems-announces-update-following-plan-hearing-at-gothenburg-district-court/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:08:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:21.202954+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:SES"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:83796b9bd8eb9:0",
+      "title": "Truist Securities maintains Toll Brothers at Buy, lowers price target to $160 from $170",
+      "url": "https://www.tradingview.com/news/tradingview:83796b9bd8eb9:0-truist-securities-maintains-toll-brothers-at-buy-lowers-price-target-to-160-from-170/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:08:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:21.202954+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:TOL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c31d267429169:0",
+      "title": "Fidelity European Trust Repurchases 65,000 Shares Into Treasury",
+      "url": "https://www.tradingview.com/news/tradingview:c31d267429169:0-fidelity-european-trust-repurchases-65-000-shares-into-treasury/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:07:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:21.202954+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47K0PH:0",
       "title": "Stellantis in talks to bring back in-house some assets from parts maker Marelli",
@@ -60,6 +414,30 @@
         "symbols": [
           "MIL:STLAM",
           "NYSE:KKR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:f42791fb3c64e:0",
+      "title": "Truist Securities maintains SailPoint at Buy, raises price target to $32 from $27",
+      "url": "https://www.tradingview.com/news/tradingview:f42791fb3c64e:0-truist-securities-maintains-sailpoint-at-buy-raises-price-target-to-32-from-27/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:06:51+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:21.202954+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SAIL"
         ]
       }
     },
@@ -231,6 +609,31 @@
           "FX:USDCAD",
           "TVC:CA10Y",
           "TVC:CA30Y"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:f5ac59086094b:0",
+      "title": "Fed Should Favor ‘Hawkish Hold,’ Apollo Economist Says — Natixis Sees Greater Chance Of ‘One-And-Done’ Hike",
+      "url": "https://stocktwits.com/news-articles/markets/equity/fed-should-favor-hawkish-hold-apollo-economist-says-natixis-sees-greater-chance-of-one-and-done-hike/cN5kT8wR9wM",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:04:24+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:21.202954+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:QQQ",
+          "NASDAQ:TLT"
         ]
       }
     },
@@ -7198,6 +7601,25 @@
           "BIST:YKBNK"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/jensen-huang-thought-could-dodge-160006121.html?.tsrc=rss",
+      "title": "Jensen Huang Thought He Could Dodge Tough Questions on Nvidia’s China Chip Exports? Elizabeth Warren Says ‘That’s Not Going to Cut It’",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-thought-could-dodge-160006121.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Quick Read Sen. Elizabeth Warren renewed her criticism of Nvidia CEO Jensen Huang, questioning whether the company disclosed chip-diversion risks in applications to sell AI chips to China. Warren said Huang failed to answer key questions during Senate testimony and...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T00:00:06+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T01:11:20.847983+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_P8N3N403V:0",
