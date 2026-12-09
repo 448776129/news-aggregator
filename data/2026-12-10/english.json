@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-10T02:11:17.635756+08:00",
-  "count": 573,
+  "generated_at": "2026-12-10T02:13:59.460952+08:00",
+  "count": 580,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,110 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 26,
+      "count": 27,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47K15L:0",
+      "title": "Trump Media targets news outlets, retail brokerages, AI agents in growth push, CEO says",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K15L:0-trump-media-targets-news-outlets-retail-brokerages-ai-agents-in-growth-push-ceo-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T02:12:26+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T02:13:56.115141+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:DJT",
+          "BITSTAMP:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006457:0",
+      "title": "Bank of Canada Adopts a Just-Right Rate Policy — Analysis",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006457:0-bank-of-canada-adopts-a-just-right-rate-policy-analysis/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T02:12:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T02:13:56.115141+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:NA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47K154:0",
+      "title": "CBOT wheat hits contract lows on subdued demand, ample global supply",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K154:0-cbot-wheat-hits-contract-lows-on-subdued-demand-ample-global-supply/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T02:11:19+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T02:13:56.115141+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZW1!",
+          "CBOT:ZS1!",
+          "CBOT:ZC1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5202157:0",
+      "title": "MRVL: Scale-up and scale-in integration anchor a stronger 2027–2028 growth outlook",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5202157:0-mrvl-scale-up-and-scale-in-integration-anchor-a-stronger-2027-2028-growth-outlook/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T02:11:12+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T02:13:56.115141+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MRVL"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47K0ZN:0",
       "title": "Siemens Says Will Acquire Operations And Talent Behind Manitoba Hydro'S PSCAD For CAD 665 Million",
@@ -298,6 +397,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rises-megaspeed-distances-180445510.html?.tsrc=rss",
+      "title": "Nvidia Stock Rises. Megaspeed Distances Itself From China Chip Allegations",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stock-rises-megaspeed-distances-180445510.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia's China Chip Probe Takes a New Turn. Megaspeed Rejects Ties to Accused Executive.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T02:04:45+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T02:13:56.262616+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tmx_newsfile:09483efd4094b:0",
@@ -941,6 +1059,30 @@
       }
     },
     {
+      "id": "tradingview:prnewswire:0556b76bcf796:0",
+      "title": "Canada Nickel Welcomes Federal Recognition of Proposed Swiss Steel Group Partnership",
+      "url": "https://www.tradingview.com/news/prnewswire:0556b76bcf796:0-canada-nickel-welcomes-federal-recognition-of-proposed-swiss-steel-group-partnership/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T02:00:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T02:13:56.115141+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:CNC"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47K1V4:0",
       "title": "Deutsche Bank Appoints Michael Diederich As CEO Germany, Effective Feb 1, 2027",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47K1V4:0-deutsche-bank-appoints-michael-diederich-as-ceo-germany-effective-feb-1-2027/",
@@ -1078,6 +1220,28 @@
         "symbols": [
           "CSE:PWR"
         ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006390:0",
+      "title": "Investors Wonder If This Will Be Fed's Last Dot Plot — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006390:0-investors-wonder-if-this-will-be-fed-s-last-dot-plot-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T01:59:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T02:13:56.115141+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
