@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-10T03:17:22.948851+08:00",
-  "count": 832,
+  "generated_at": "2026-12-10T03:20:23.793645+08:00",
+  "count": 841,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 7,
+      "count": 8,
       "error": ""
     },
     {
@@ -33,11 +33,153 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 34,
+      "count": 35,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tradingview:a789bce56d5f2:0",
+      "title": "Barclays maintains South Bow at Underweight",
+      "url": "https://www.tradingview.com/news/tradingview:a789bce56d5f2:0-barclays-maintains-south-bow-at-underweight/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:19:09+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:20:19.742390+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:SOBO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5203149:0",
+      "title": "NET: Agentic workloads and product expansion drive growth, with Q4 GAAP profitability expected",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5203149:0-net-agentic-workloads-and-product-expansion-drive-growth-with-q4-gaap-profitability-expected/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:18:50+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:20:19.742390+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NET"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209006794:0",
+      "title": "Here's Why Investors Keep Bringing Up 2018 — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209006794:0-here-s-why-investors-keep-bringing-up-2018-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:18:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:20:19.742390+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:7645610ef0e5a:0",
+      "title": "Barclays maintains South Bow at Underweight, raises price target to $36 from $34",
+      "url": "https://www.tradingview.com/news/tradingview:7645610ef0e5a:0-barclays-maintains-south-bow-at-underweight-raises-price-target-to-36-from-34/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:17:08+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:20:19.742390+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:SOBO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5203146:0",
+      "title": "AMD: Strong AI demand meets tight supply as data center and server growth accelerate",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5203146:0-amd-strong-ai-demand-meets-tight-supply-as-data-center-and-server-growth-accelerate/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:17:01+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:20:19.742390+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5203143:0",
+      "title": "MTVA: Early DA-1726 liver signals anchor a pivot toward MetALD and liver-focused combination therapy",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5203143:0-mtva-early-da-1726-liver-signals-anchor-a-pivot-toward-metald-and-liver-focused-combination-therapy/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:16:49+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:20:19.742390+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MTVA"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUA2RF6LX:0",
       "title": "Howard G. Buffett To Rejoin Board Of Directors Of The Coca-Cola Company",
@@ -972,6 +1114,38 @@
       }
     },
     {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47K170:0",
+      "title": "US yields pare declines after Fed policy statement",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K170:0-us-yields-pare-declines-after-fed-policy-statement/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:08:13+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:20:19.742390+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:US10Y",
+          "TVC:US30Y",
+          "TVC:US02Y",
+          "CBOT:ZB1!",
+          "CBOT:ZN1!",
+          "TVC:US03Y",
+          "TVC:US05Y",
+          "TVC:US07Y",
+          "TVC:US20Y"
+        ]
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261209006735:0",
       "title": "Treasury Yields Rise After Fed Signals More Hikes — WSJ",
       "url": "https://www.tradingview.com/news/DJN_DN20261209006735:0-treasury-yields-rise-after-fed-signals-more-hikes-wsj/",
@@ -1236,6 +1410,25 @@
       }
     },
     {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/09/apple-rose-nearly-30-in-2026-can-it-repeat-in-2027/?.tsrc=rss",
+      "title": "Apple Rose Nearly 30% in 2026. Can It Repeat in 2027?",
+      "url": "https://www.fool.com/investing/2026/12/09/apple-rose-nearly-30-in-2026-can-it-repeat-in-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Apple's stock trades at an expensive valuation.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:05:01+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:20:19.588704+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:macenews:c62a482f2094b:0",
       "title": "MORE FOMC: ANOTHER ABREVIATED POLICY STATEMENT SAYS 'UNCERTAINTY REMAINS ELEVATED,' SPENDING 'RESILIENT,' PRODUCTIVITY 'STRONG,' INFLATION 'ELEVATED'",
       "url": "https://www.tradingview.com/news/macenews:c62a482f2094b:0-more-fomc-another-abreviated-policy-statement-says-uncertainty-remains-elevated-spending-resilient-productivity-strong-inflation-elevated/",
@@ -1376,6 +1569,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8875339",
+      "title": "Federal hemp ban puts THC drinks, brewers and farmers in limbo",
+      "url": "https://www.cnbc.com/2026/12/09/federal-hemp-ban-threatens-thc-drinks-gummies-and-farmers.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
+      "content": "If federal restrictions on hemp-based THC products take effect, it could have broad ripple effects for an industry that has grown rapidly.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:04:42+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:20:20.017485+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108567466-1796839528702-108567466-1796839369895-gettyimages-1391280691-mk2_0562_d04184ce-94be-4e54-b5e1-9cadab2dd629.jpg?v=1796839539&w=1920&h=1080"
+      }
     },
     {
       "id": "tradingview:tradingview:e09fb35ff707a:0",
