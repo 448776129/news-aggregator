@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T15:28:56.629002+08:00",
-  "count": 3518,
+  "generated_at": "2026-12-09T15:31:57.928708+08:00",
+  "count": 3569,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 35,
+      "count": 39,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 6,
+      "count": 5,
       "error": ""
     },
     {
@@ -38,6 +38,997 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47K0FL:0",
+      "title": "UK's Drax audit finds Latvia reporting error but no new compliance concerns, Ofgem says",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K0FL:0-uk-s-drax-audit-finds-latvia-reporting-error-but-no-new-compliance-concerns-ofgem-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:31:28+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:DRX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209001200:0",
+      "title": "Table: TBI Motion Technology Nov Rev NT$284.6M Vs NT$240.5M",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209001200:0-table-tbi-motion-technology-nov-rev-nt-284-6m-vs-nt-240-5m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:31:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:4540"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:fd422069f26d5:0",
+      "title": "Apollo Micro Systems Receives Five DRDO Technology Transfers, Two Linked To Pralay",
+      "url": "https://www.tradingview.com/news/moodys:fd422069f26d5:0-apollo-micro-systems-receives-five-drdo-technology-transfers-two-linked-to-pralay/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Businessworld",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:30:58+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:APOLLO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_S8N46C013:0",
+      "title": "EU should maintain funding to sustain growth in European defence sector, says trade body",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_S8N46C013:0-eu-should-maintain-funding-to-sustain-growth-in-european-defence-sector-says-trade-body/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:30:01+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:SAAB_B"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:e4fcd6237e36c:0",
+      "title": "Avarda Group (AVARDA) Loan Portfolio Rises 19% Year Over Year",
+      "url": "https://www.tradingview.com/news/tradingview:e4fcd6237e36c:0-avarda-group-avarda-loan-portfolio-rises-19-year-over-year/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:30:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:AVARDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:84e457533d534:0",
+      "title": "Board members, CEO and subsidiary CEO increase their shareholdings in SenzaGen",
+      "url": "https://www.tradingview.com/news/modular_finance:84e457533d534:0-board-members-ceo-and-subsidiary-ceo-increase-their-shareholdings-in-senzagen/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:30:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:SENZA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209001193:0",
+      "title": "China Resources Land Shares Plunge After Proposed Rights Issue",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209001193:0-china-resources-land-shares-plunge-after-proposed-rights-issue/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:30:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:1109"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:882c3a1895b17:0",
+      "title": "ExpreS2ion Biotech Holding AB (EXPRS2) Intends to Explore SEK 12–15M Financing",
+      "url": "https://www.tradingview.com/news/tradingview:882c3a1895b17:0-expres2ion-biotech-holding-ab-exprs2-intends-to-explore-sek-12-15m-financing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:30:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:EXPRS2"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:0db1fe919cf06:0",
+      "title": "ExpreS2ion outlines upcoming ES2B-C001 data milestones, a key step in its partnering strategy, and intended financing beyond the Phase I primary readout",
+      "url": "https://www.tradingview.com/news/modular_finance:0db1fe919cf06:0-expres2ion-outlines-upcoming-es2b-c001-data-milestones-a-key-step-in-its-partnering-strategy-and-intended-financing-beyond-the-phase-i-primary-readout/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:30:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:EXPRS2"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:568b857ea9b12:0",
+      "title": "Monthly Statistics November 2026",
+      "url": "https://www.tradingview.com/news/modular_finance:568b857ea9b12:0-monthly-statistics-november-2026/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:30:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:AVARDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:3463789bc189f:0",
+      "title": "SenzaGen AB (SENZA) Insiders Buy 224,000 Shares for Approximately SEK 1.0M",
+      "url": "https://www.tradingview.com/news/tradingview:3463789bc189f:0-senzagen-ab-senza-insiders-buy-224-000-shares-for-approximately-sek-1-0m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:30:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:SENZA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209001194:0",
+      "title": "Table: China Steel Structure Nov Rev NT$1.72B Vs NT$1.75B",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209001194:0-table-china-steel-structure-nov-rev-nt-1-72b-vs-nt-1-75b/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:30:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:2013"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209001180:0",
+      "title": "Table: Great Taipei Gas Nov Rev NT$274.2M Vs NT$279.7M",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209001180:0-table-great-taipei-gas-nov-rev-nt-274-2m-vs-nt-279-7m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:30:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:9908"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209001196:0",
+      "title": "Table: Kung Sing Engineering Nov Rev NT$644.6M Vs NT$612.6M",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209001196:0-table-kung-sing-engineering-nov-rev-nt-644-6m-vs-nt-612-6m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:30:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:5521"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209001177:0",
+      "title": "Table: Universal Textile Nov Rev NT$41.5M Vs NT$47.1M",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209001177:0-table-universal-textile-nov-rev-nt-41-5m-vs-nt-47-1m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:30:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:1445"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-09:newsml_RSI5353Ga:0",
+      "title": "REG - Amala Foods PLC - Half-year Financial Report Amala Foods Plc",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-09:newsml_RSI5353Ga:0-reg-amala-foods-plc-half-year-financial-report-amala-foods-plc/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:29:59+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:DISH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:2133ac6a4acfe:0",
+      "title": "From waste to resource: How large events can create local circular systems",
+      "url": "https://www.tradingview.com/news/prnewswire:2133ac6a4acfe:0-from-waste-to-resource-how-large-events-can-create-local-circular-systems/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:29:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:DUNI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209001165:0",
+      "title": "Table: Hung Chou Fiber Ind. Nov Rev NT$218.0M Vs NT$153.7M",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209001165:0-table-hung-chou-fiber-ind-nov-rev-nt-218-0m-vs-nt-153-7m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:29:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:1413"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUA9ZX7HT:0",
+      "title": "Pierre Et Vacances FY Adjusted EBITDA Of EUR 187 Million",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA9ZX7HT:0-pierre-et-vacances-fy-adjusted-ebitda-of-eur-187-million/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:28:20+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:VAC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47J2DP:0",
+      "title": "IP Group Commits $15 Million To Funding Round Across Three Tranches",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47J2DP:0-ip-group-commits-15-million-to-funding-round-across-three-tranches/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:27:48+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:IPO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47J2DU:0",
+      "title": "Peter Lindell Appointed Chairman Of Organoclick Nomination Committee",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47J2DU:0-peter-lindell-appointed-chairman-of-organoclick-nomination-committee/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:27:36+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:ORGC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUC1NZGQQ:0",
+      "title": "Ofgem Says Audit Finds Material Misstatement In Drax Biomass Reporting For Latvia",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC1NZGQQ:0-ofgem-says-audit-finds-material-misstatement-in-drax-biomass-reporting-for-latvia/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:27:32+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:DRX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47K07U:0",
+      "title": "BOJ's Ueda vows to keep raising rates, focus on inflation risks",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K07U:0-boj-s-ueda-vows-to-keep-raising-rates-focus-on-inflation-risks/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:27:25+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:8301"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47K086:0",
+      "title": "Yuan seen extending gains into 2027, though appreciation pace to slow, analysts say",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K086:0-yuan-seen-extending-gains-into-2027-though-appreciation-pace-to-slow-analysts-say/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:27:22+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX_IDC:USDCNY",
+          "FX:USDCNH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47K0GI:0",
+      "title": "Poised for 25 basis points",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K0GI:0-poised-for-25-basis-points/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:27:07+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CME_MINI:ES1!",
+          "EUREX:FESX1!",
+          "BMFBOVESPA:DAX1!",
+          "NASDAQ:NVDA",
+          "NASDAQ:AVGO",
+          "TVC:CAC40",
+          "FTSE:E3X",
+          "STOXX:SXXP",
+          "STOXX:SX5E",
+          "XETR:DAX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209001151_20261209001151:0",
+      "title": "Ambu Started at Hold by Deutsche Bank",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209001151_20261209001151:0-ambu-started-at-hold-by-deutsche-bank/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:27:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXCOP:AMBU_B"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209001151_20261209001152:0",
+      "title": "Ambu Target Started at DKK98.00 by Deutsche Bank",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209001151_20261209001152:0-ambu-target-started-at-dkk98-00-by-deutsche-bank/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:27:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXCOP:AMBU_B"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUC7GZY5V:0",
+      "title": "Berkeley Group Appoints Arjun Kumar, Jayne Cottam As Independent Non-Executive Directors",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC7GZY5V:0-berkeley-group-appoints-arjun-kumar-jayne-cottam-as-independent-non-executive-directors/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:26:44+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:BKG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUC7LP2JG:0",
+      "title": "Sthree Expects FY26 PBT Of About £14 Million, Above Prior Guidance",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC7LP2JG:0-sthree-expects-fy26-pbt-of-about-14-million-above-prior-guidance/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:26:05+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:STEM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47J2DN:0",
+      "title": "Princes Group Appoints Giuseppe Mastrolia As CEO",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47J2DN:0-princes-group-appoints-giuseppe-mastrolia-as-ceo/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:26:03+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:PRN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209001142:0",
+      "title": "A 25Bp Fed Rate Hike Would Reinforce Inflation Fight Amid Economic Resilience — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209001142:0-a-25bp-fed-rate-hike-would-reinforce-inflation-fight-amid-economic-resilience-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:26:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209001148:0",
+      "title": "Economic Divergences in Eurozone Might Justify Caution on Euro — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209001148:0-economic-divergences-in-eurozone-might-justify-caution-on-euro-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:26:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_report:quartr.com:5189037:0",
+      "title": "LSEG: Four digital-market initiatives target growth while building on established market infrastructure",
+      "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:5189037:0-lseg-four-digital-market-initiatives-target-growth-while-building-on-established-market-infrastructure/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:25:10+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:LSEG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209001132:0",
+      "title": "Table: Chyang Sheng Dyeing Nov Rev NT$14.2M Vs NT$15.8M",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209001132:0-table-chyang-sheng-dyeing-nov-rev-nt-14-2m-vs-nt-15-8m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:25:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:1463"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209001131:0",
+      "title": "Table: SinoPac Financial Nov Rev NT$5.80B Vs NT$6.24B",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209001131:0-table-sinopac-financial-nov-rev-nt-5-80b-vs-nt-6-24b/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:25:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:2890"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c94651c229290:0",
+      "title": "WeRide Says GENESIS 2.0 Cuts New-City Adaptation to 3–4 Months",
+      "url": "https://www.tradingview.com/news/tradingview:c94651c229290:0-weride-says-genesis-2-0-cuts-new-city-adaptation-to-3-4-months/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:25:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:800"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:987d72b41094b:0",
+      "title": "WeRide Unveils GENESIS 2.0, Advancing World Models from Reconstructing Reality to Generating New Experiences",
+      "url": "https://www.globenewswire.com/news-release/2026/12/09/3417972/0/en/weride-unveils-genesis-2-0-advancing-world-models-from-reconstructing-reality-to-generating-new-experiences.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:25:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:800"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261209000988:0",
+      "title": "German Exports Decline as Industrial Momentum Shows Signs of Slowing",
+      "url": "https://www.tradingview.com/news/DJN_DN20261209000988:0-german-exports-decline-as-industrial-momentum-shows-signs-of-slowing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:24:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ECONOMICS:DEBOT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUCTZ72L:0",
+      "title": "Valérie Chapoulaud-Floquet To Retire From Diageo Board Effective 31 December 2026",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUCTZ72L:0-val-rie-chapoulaud-floquet-to-retire-from-diageo-board-effective-31-december-2026/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:24:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:DGE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_S8N42D00J:0",
+      "title": "Hungary's Richter updates strategy, says revenues can rise toward €2bn by 2035",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_S8N42D00J:0-hungary-s-richter-updates-strategy-says-revenues-can-rise-toward-2bn-by-2035/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:22:01+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BET:RICHTER"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:d85edf5dd094b:0",
+      "title": "Marvell CEO Matt Murphy Makes The Case For Lumentum Deal: Sees Over $5 In Earnings Per Share From The Combined Business",
+      "url": "https://stocktwits.com/news-articles/markets/equity/marvell-ceo-matt-murphy-lumentum-deal-over-5-earnings-per-share-combined-business/cN5jFPtR9vo",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:21:49+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MRVL",
+          "NASDAQ:LITE"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261209001107:0",
       "title": "Dollar Rises Ahead of Fed Decision — Market Talk",
@@ -58,6 +1049,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:ee5025344094b:0",
+      "title": "PayPal CEO Signals Multi-Year Turnaround As Branded Checkout Growth Tracks Near 1%",
+      "url": "https://stocktwits.com/news-articles/markets/equity/pay-pal-ceo-signals-multi-year-turnaround-as-branded-checkout-growth-tracks-near-1/cN5jFc6R9v8",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T15:20:37+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.517771+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PYPL"
+        ]
       }
     },
     {
@@ -7953,6 +8968,30 @@
       }
     },
     {
+      "id": "finnhub:8872902",
+      "title": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFlMGc3YU9oYmpsYWp4ZHdvYUs0QndqMFhBTGpxM0IxM1ZjYU1lRnF4ZDZUdnA3VWNYRU1BemE0dkx5UDBxMU1WdS1BZFF3SURqeThNVmNHSW03T1JCZmwtMFI1Ul9NYWkxY0NlVEZkQVpjX2J3OWtIbDY0YUpUUlZzVlc1OTlYU21KMXBWN1FZX1dWaUluUWpFdGd1UnlMamJZT1Y5dmJhODFlUzdoZ0xTRmljbFJP?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now Reuters",
+      "content": "EXCLUSIVE: Iraqi leader Zaidi agrees to let Iran-backed militia sit tight for now Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T14:17:46+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.917763+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261209000402_20261209000432:0",
       "title": "Pepco: Group CFO Willem Eelman to Retire",
       "url": "https://www.tradingview.com/news/DJN_DN20261209000402_20261209000432:0-pepco-group-cfo-willem-eelman-to-retire/",
@@ -13100,6 +14139,30 @@
           "NYMEX:HO1!",
           "ICEEUR:ULS1!"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8872903",
+      "title": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSWt3Q01BamhHUXc3Q1d5TFFxRTJxSWljYUtLSDlPSEU0UkhqcVFRczA5cFRjalNPMlNRV3V1RnRhMC1CSFFrVjVKY0hWYmZyalhDY2JzT1JaODdSQlp6TmRNNTJrdURiNHdwcVJSSmotak1jZHRITHJEUVJXaFpRR3FNWTNENGJEQmNNaF9IckRBM2FvMmN5VXI5ako5Ykl1UmtzbmthVUNNM3JQcl91RzYtWUVlZk1lUk1NSVRoR3lwTVQzMlNvZ0ZpWQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says Reuters",
+      "content": "Iran war airspace curbs forced airlines to fly extra 73.3 million kilometers, IATA says Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T12:47:48+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.917763+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -24059,6 +25122,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8872906",
+      "title": "Trump AI task force to host cybersecurity roundtable with critical infrastructure executives, official says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQdUJiZGJkdmlNUFJPX3dMQ1RZWVM0TGh2YzRVYXNGLW5JYV8xVThMeUFleWVDd1c0QmdSaTFha3hHMEpSZ0lyYkFsY2R2YktnU1VXcmE0VE1wbmlVdEZIZGFHLVBpWjhZLVpCTnhmSk1SX25vUDh3aENxWGR2UHhydXoyYXlHcjQ5R0hxNWdna1V5MWdtclJETVNaUFZjVy15dW1MamY2NlhsYU9KR1ZMNjJDdzczdENyd2NYaUZJLU4?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Trump AI task force to host cybersecurity roundtable with critical infrastructure executives, official says Reuters",
+      "content": "Trump AI task force to host cybersecurity roundtable with critical infrastructure executives, official says Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T08:26:13+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.917763+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "tradingview:DJN_DN20261208009452_20261208009452:0",
@@ -42437,6 +43524,30 @@
       }
     },
     {
+      "id": "finnhub:8872905",
+      "title": "Trump's sharp-tongued defender Steven Cheung to leave White House - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWG9WRlhmOFpzb0RxWFFjQkt0VVd0YjJmakVkZHdSVDJVckZpbjBiMzdXWGtEbmd6VThPQ0RrVks5NTFyT0tFUTNuandKdFMxbW1EUnpVcDhWd2JIRFcxRXlwMDJ5dkpCUUhEckZlUWVQek1mTW9INTZsWjBlRmxJajVyQVR0ZG5KSllhUldkUW5ZczNmNmppR29HRFVBNk0?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Trump's sharp-tongued defender Steven Cheung to leave White House Reuters",
+      "content": "Trump's sharp-tongued defender Steven Cheung to leave White House Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T05:21:02+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:52.917763+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261208007952_20261208007952:0",
       "title": "Capstone Copper: Returns to Normal Operations at Pinto Valley Mine",
       "url": "https://www.tradingview.com/news/DJN_DN20261208007952_20261208007952:0-capstone-copper-returns-to-normal-operations-at-pinto-valley-mine/",
@@ -46125,6 +47236,25 @@
       "published_at": "2026-12-09T05:05:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T15:28:54.478795+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:fb835c7691bea9bcdf845103ffe10e7666869269",
+      "title": "Stock Market: This Smallcap Stock Bets Big On AI Infrastructure. Should You Buy?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1903e802434537b0d704d1029f12e8&url=https%3a%2f%2fwww.ndtv.com%2fbusiness-news%2fstock-market-this-smallcap-stock-bets-big-on-ai-infrastructure-should-you-buy-12437710&c=839470916004630314&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The company said enterprises will be able to deploy open-source Small Language Models (SLMs), Large Language Models (LLMs) and Vision-Language Models (VLMs) on dedicated GPU infrastructure located ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T05:05:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:54.268891+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
@@ -52210,6 +53340,25 @@
       "published_at": "2026-12-09T03:24:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T15:28:54.478795+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:89694ac171b4a62d8d661dfdd29bf0eff3bad4df",
+      "title": "Synopsys, Inc. (SNPS) Q4 2026 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1903e8a34c4169a55e688701d2366a&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976057-synopsys-inc-snps-q4-2026-earnings-call-transcript&c=18372160110790522093&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Ladies and gentlemen, welcome to the Synopsys Earnings Conference Call for the Fourth Quarter and Fiscal Year 2026. [Operator Instructions] Today's call will last 1 hour. As a reminder, today's call ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T03:24:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:54.268891+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
@@ -66034,6 +67183,25 @@
       "extra": {}
     },
     {
+      "id": "msn:8bc0bc764578b6983f9fe5685727e4586a706e66",
+      "title": "Stock Market News, Dec. 8, 2026: Tesla Extends Slide After Failed SpaceX Talks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1903e802434537b0d704d1029f12e8&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-08-2026&c=8397972837202888671&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:08:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:54.268891+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:9213e8236094b:0",
       "title": "Apple App Store saw 7% revenue growth in November, UBS says",
       "url": "https://seekingalpha.com/news/4680439-apple-app-store-saw-7-revenue-growth-in-november-ubs-says?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -70191,6 +71359,25 @@
       "published_at": "2026-12-09T00:57:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T15:28:54.478795+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:2f476dac6715564d957b80707ba6b684d10a85f2",
+      "title": "Stock Market News From Dec. 8, 2026: How a Tech Rally Drove the Stock Market Higher Without AI",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1903e802434537b0d704d1029f12e8&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-120826&c=4865346700885979533&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq were all pointing higher Tuesday after falling to start the week. Tech stocks were rebounding after a Nvidia-led selloff.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:57:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:54.268891+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
@@ -80672,6 +81859,25 @@
       "published_at": "2026-12-09T00:01:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T15:28:54.478795+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:a7b459e708fd903b1027779c657ee5d46958fb01",
+      "title": "How Investors Are Reacting To Synopsys (SNPS) Earnings And 2027 Guidance",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1903e8a34c4169a55e688701d2366a&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2finvestors-reacting-synopsys-snps-earnings-031215151.html&c=17253052658573056371&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Synopsys reported past fourth quarter revenue of US$2,612.35 million and net income of US$162.03 million, alongside full year sales of US$9,773.96 million and net income of US$789.9 million, and also ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:01:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T15:31:54.268891+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
