@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-10T03:20:23.807527+08:00",
-  "count": 276,
+  "generated_at": "2026-12-10T03:23:15.178640+08:00",
+  "count": 284,
   "sources": [
     {
       "name": "cls",
@@ -15,17 +15,36 @@
     {
       "name": "jin10",
       "status": "ok",
-      "count": 47,
+      "count": 49,
       "error": ""
     },
     {
       "name": "sina",
       "status": "ok",
-      "count": 30,
+      "count": 31,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9849274.shtml",
+      "title": "美联储如预期所料升息25基点 点阵图预示明年还将加息两次",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqww9849274.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "以下是美联储周三利率决议的要点： 联邦公开市场委员会（FOMC）一致投票决定，将基准利率上调至4%-4.25%的目标区间 “点阵图”显示...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:20:29+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:23:10.958410+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-10/doc-inkcqqwv3821298.shtml",
       "title": "FOMC对2027年利率预测中值为4.625% 前值为4.125%",
@@ -101,6 +120,153 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261210031546002800",
+      "title": "英伟达(NVDA.O)发言人：目前没有迹象表明网络攻击者掌握了英伟达客户或员工的数据。",
+      "url": "https://www.jin10.com/#/flash/20261210031546002800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "英伟达(NVDA.O)发言人：目前没有迹象表明网络攻击者掌握了英伟达客户或员工的数据。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:15:46+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:23:09.333674+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261210031540194800",
+      "title": "金十快讯",
+      "url": "https://www.jin10.com/#/flash/20261210031540194800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:15:40+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:23:09.333674+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261210031520465800",
+      "title": "美联储点阵图：2028年利率路径更多偏向降息",
+      "url": "https://www.jin10.com/#/flash/20261210031520465800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "美联储点阵图中位数显示，以2027年底利率水平为基准，美联储预计2028年将至少降息两次。17名官员中，有2位官员认为到2028年底应累计降息25个基点，有5位官员认为到2028年底应累计降息50个基点，有5位官员认为到2028年底应累计降息75个基点，有1位官员认为到2028年底应累计降息100个基点，有3位官员认为到2028年底应维持利率在2027年底的水平不变，有3位官员认为到2028年底应累计加息25个基点。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:15:20+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:23:09.333674+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261210031509287800",
+      "title": "Richard正在直播解读中",
+      "url": "https://www.jin10.com/#/flash/20261210031509287800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "美联储利率和点阵图已公布，如何定调本次决议？沃什待会的讲话，国际黄金走势会反转吗？Richard正在多角度剖析，点击马上看！",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:15:09+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:23:09.333674+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261210031506944800",
+      "title": "美联储点阵图上调2028年利率预期，维持2029年利率预期不变",
+      "url": "https://www.jin10.com/#/flash/20261210031506944800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "美联储10日宣布加息25个基点，为今年第二次加息。美联储点阵图预测中值显示，2028年末将与本次加息后的水平持平，为4.1%，而9月预测中值指向未来两年累计降息25个基点。到2029年末，美联储将累计净降息50个基点，利率降至3.6%，与9月预测一致。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:15:06+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:23:09.333674+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261210031458719800",
+      "title": "恒指期货夜盘收跌0.03%，报22451点，高水8点。",
+      "url": "https://www.jin10.com/#/flash/20261210031458719800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "恒指期货夜盘收跌0.03%，报22451点，高水8点。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:14:58+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:23:09.333674+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261210031420340800",
+      "title": "美联储2027年点阵图大幅上移，现货黄金自美联储利率决议公布以来累跌超60美元，美元指数DXY上扬50点，三大股指跳水均跌约0.8%。",
+      "url": "https://www.jin10.com/#/flash/20261210031420340800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "美联储2027年点阵图大幅上移，现货黄金自美联储利率决议公布以来累跌超60美元，美元指数DXY上扬50点，三大股指跳水均跌约0.8%。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:14:20+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T03:23:09.333674+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 1
+      }
     },
     {
       "id": "jin10:20261210031405095800",
