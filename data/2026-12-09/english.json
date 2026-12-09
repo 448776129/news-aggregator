@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-09T14:01:57.545357+08:00",
-  "count": 2966,
+  "generated_at": "2026-12-09T14:04:56.517896+08:00",
+  "count": 2974,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 22,
+      "count": 24,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 5,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:140032148",
+      "title": "Marula Mining Signs Binding Term Sheet for Manganese Mine Development in Kenya",
+      "url": "https://www.share-talk.com/marula-mining-signs-binding-agreement-for-large-scale-manganese-mine-development-in-kenya/",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Marula Mining PLC has entered into a binding agreement with Leibra Investments Limited to develop a large-scale open-pit manganese mine in Kilifi County, Kenya.",
+      "content": "Marula Mining PLC has signed a binding term sheet with Leibra Investments Limited to fund and manage a large-scale open-pit manganese mine under Mining Licence ML/2025/0319 in Kilifi County, Kenya. Under the agreement, Marula's subsidiary, MMPL, will purchase 100% of the saleable manganese ore produced at the site. Marula will provide an initial advance payment of approximately KES 2.58 million (£15,000 plus VAT) to Leibra to cover local landowner and administrative costs, which is expected to be recovered through future ore purchases. The company aims to complete legal and financial due diligence by 15 December 2026, with the formal mining services and ore purchase agreements targeted for execution by the end of December 2026. Marula noted that its working capital remains constrained and cautioned that there is no guarantee of sufficient funding to complete the development or that initial ore sales will generate the required cash flow.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T14:02:07+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T14:04:51.122220+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "MARU"
+        ]
+      }
+    },
     {
       "id": "tradingview:urn:summary_document_slides:quartr.com:4878447:0",
       "title": "Aerospace Industrial Development: 9M26 profit rose as orders, aerospace programs and energy services expanded",
@@ -1260,6 +1284,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8868507",
+      "title": "US government plane returns to London after second Russia trip in three days - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVjJ5MUxqdGprWXB6TnZzRUlDWUxyUldQT1RWbmloY2drNGU5THJYbFFnclk4alc5TFBnRlhZVWpXdXV6SmhxVEp4am5yR3lsQzlwaTQzNXZqQU4yNnRjanNfNV9fd0FwSldOUml0UUdwZUNXbGI1dXY0YkI1QWVWTUNCZjVUbmhrX0gyZm9IdjRCNFdBdGRUUHp6QV9Rc21NdE9ScjV4MkpZRDVWVmpLMGpYQnRlMm1QaXVNeFBaUFdQWC13MUh2dQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "US government plane returns to London after second Russia trip in three days Reuters",
+      "content": "US government plane returns to London after second Russia trip in three days Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T13:44:42+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T14:04:51.381260+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -4706,6 +4754,30 @@
         "symbols": [
           "EURONEXT:ACA"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8871045",
+      "title": "India allows refiners to use Chinese ships for Gulf oil, gas imports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMTE2V2JaNlhZWU5sdXNvaDFYTGF2TERDME1uUkV0ZHAtLTQzaWMwWGlBYWNxRUo0XzhOcnpCdEJQVkZTYUViVVFqOWtOR1Q3ckt6LXFBdGZnMHpWb1pqbFBPVTF1ZXV3c2xlSDktZkNMdnYtU2VRTDJoQnZKeThlUDJ3OHd6OXhxWnd0T0VZQVpZRkVJTG5keFN5a3V1UHZmbUdTUU5raVNXeXBlQkZIRENn?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "India allows refiners to use Chinese ships for Gulf oil, gas imports Reuters",
+      "content": "India allows refiners to use Chinese ships for Gulf oil, gas imports Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T12:13:54+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T14:04:51.381260+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -29153,6 +29225,25 @@
           "NYSE:VECA"
         ]
       }
+    },
+    {
+      "id": "msn:ff4bd5ad952ee980b16215f2a5ba17aa15b48eec",
+      "title": "Chewy (CHWY) Stock Could Look Fully Valued As Earnings Carry The Story",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ef83bc7f4a81b1fbe8f523e125f8&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fchewy-chwy-stock-could-look-054156013.html&c=14828475944668859002&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Chewy has seen its share price swing sharply in recent years, and that kind of volatility naturally raises a question about whether the current valuation is supported by the pet retailer's earnings ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T05:41:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T14:04:52.943550+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47J21O:0",
@@ -54809,6 +54900,25 @@
       "extra": {}
     },
     {
+      "id": "msn:488d602d7c8dfe0db2ef4aaf1076164a972e53aa",
+      "title": "Stock Market News, Dec. 8, 2026: Tesla Extends Slide After Failed SpaceX Talks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ef836c0e44fcbb8ec8ff104fcefa&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-08-2026&c=8397972837202888671&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T01:08:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T14:04:52.943550+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:9213e8236094b:0",
       "title": "Apple App Store saw 7% revenue growth in November, UBS says",
       "url": "https://seekingalpha.com/news/4680439-apple-app-store-saw-7-revenue-growth-in-november-ubs-says?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -58396,6 +58506,25 @@
       "published_at": "2026-12-09T00:57:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T14:01:55.919951+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:3db2ac76afddc8375c5bf7a0996fffeb8cff47be",
+      "title": "Stock Market News From Dec. 8, 2026: How a Tech Rally Drove the Stock Market Higher Without AI",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ef836c0e44fcbb8ec8ff104fcefa&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-120826&c=4865346700885979533&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq were all pointing higher Tuesday after falling to start the week. Tech stocks were rebounding after a Nvidia-led selloff.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:57:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T14:04:52.943550+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
@@ -62236,6 +62365,25 @@
       "published_at": "2026-12-09T00:35:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T13:04:55.728225+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:640d30489feaca51eb56ec52b4bb710c91b58569",
+      "title": "Petco Health and Wellness Company, Inc. (WOOF) Q3 2026 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ef83bc7f4a81b1fbe8f523e125f8&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976043-petco-health-and-wellness-company-inc-woof-q3-2026-earnings-call-transcript&c=4703859694596831429&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Petco Health and Wellness Company, Inc. ( WOOF) Q3 2026 Earnings Call December 8, 2026 4:15 PM EST ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:35:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T14:04:52.943550+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
@@ -68155,6 +68303,25 @@
       "published_at": "2026-12-09T00:01:00+08:00",
       "published_date": "2026-12-09",
       "fetched_at": "2026-12-09T14:01:55.919951+08:00",
+      "crawl_date": "2026-12-09",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:db08af325ac6ce0cf24b13533a9fb74193d9a3b7",
+      "title": "How Investors Are Reacting To Synopsys (SNPS) Earnings And 2027 Guidance",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b18ef83bc7f4a81b1fbe8f523e125f8&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2finvestors-reacting-synopsys-snps-earnings-031215151.html&c=17253052658573056371&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Synopsys reported past fourth quarter revenue of US$2,612.35 million and net income of US$162.03 million, alongside full year sales of US$9,773.96 million and net income of US$789.9 million, and also ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-09T00:01:00+08:00",
+      "published_date": "2026-12-09",
+      "fetched_at": "2026-12-09T14:04:52.943550+08:00",
       "crawl_date": "2026-12-09",
       "lang": "en",
       "category": "english",
