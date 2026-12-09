@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-10T04:41:13.114278+08:00",
-  "count": 1152,
+  "generated_at": "2026-12-10T04:44:07.669028+08:00",
+  "count": 1156,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,108 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47K1BA:0",
+      "title": "Fed unanimously raises rates; stocks, Treasury yields pull back",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K1BA:0-fed-unanimously-raises-rates-stocks-treasury-yields-pull-back/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T04:42:47+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T04:44:02.234384+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:IXIC",
+          "TVC:US02Y",
+          "TVC:US10Y",
+          "TVC:DXY",
+          "SP:SPX",
+          "NASDAQ:IXIC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:2dafdfb512f79:0",
+      "title": "Anthropic Restricts Use Of Claude In Cryptography Research",
+      "url": "https://www.tradingview.com/news/dpa_afx:2dafdfb512f79:0-anthropic-restricts-use-of-claude-in-cryptography-research/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T04:41:18+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T04:44:02.234384+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:82f90b8f0f433:0",
+      "title": "Stillfront Group AB (publ) (SF) Agrees to Sell North American Games for $30M",
+      "url": "https://www.tradingview.com/news/tradingview:82f90b8f0f433:0-stillfront-group-ab-publ-sf-agrees-to-sell-north-american-games-for-30m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T04:41:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T04:44:02.234384+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:SF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:6fb48e8fd01b5:0",
+      "title": "Stillfront divests its North American games and concludes the strategic review",
+      "url": "https://www.tradingview.com/news/modular_finance:6fb48e8fd01b5:0-stillfront-divests-its-north-american-games-and-concludes-the-strategic-review/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T04:41:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T04:44:02.234384+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:SF",
+          "OMXSTO:EMBRAC_B"
+        ]
+      }
+    },
     {
       "id": "tradingview:dpa_afx:79ad6d5f3ae2b:0",
       "title": "Amadeus System Outage Disrupts Flights Across Japan, Hong Kong",
