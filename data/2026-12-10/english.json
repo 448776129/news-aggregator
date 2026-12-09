@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-10T05:47:05.399004+08:00",
-  "count": 1609,
+  "generated_at": "2026-12-10T05:50:07.290292+08:00",
+  "count": 1611,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 17,
+      "count": 18,
       "error": ""
     },
     {
@@ -990,6 +990,25 @@
           "NASDAQ:PPIH"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/tesla-stock-tsla-may-become-214100762.html?.tsrc=rss",
+      "title": "Tesla Stock (TSLA) May Have Become Too Expensive Even for Elon Musk",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stock-tsla-may-become-214100762.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Tesla (TSLA) may have become too expensive even for Elon Musk himself. The collapse of merger talks with SpaceX (SPCX), announced on December 7, is a major blow to investors. Many saw the deal as a way to justify the electric vehicle (EV) company’s valuation. Ironically, the stock’s high valuation appears to have been one of the main obstacles to closing the deal. TSLA’s recent sell-off has done little to make its valuation more reasonable. Wall Street’s earnings expectations have also been movi",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T05:41:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T05:50:02.081152+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:ca683b7c8094b:0",
@@ -2732,6 +2751,30 @@
         "symbols": [
           "NYSE:STE"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8875868",
+      "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+      "url": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Legislators and auto executives have said the ban is needed for national security reasons and to protect the American market from unfair business practices by China.",
+      "content": "Legislators and auto executives have said the ban is needed for national security reasons and to protect the American market from unfair business practices by China.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T05:32:30+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T05:50:02.492185+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "business",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108373886-1791368699021-gettyimages-2244760464-CHINA_BYD.jpeg?v=1791369118&w=1920&h=1080"
       }
     },
     {
