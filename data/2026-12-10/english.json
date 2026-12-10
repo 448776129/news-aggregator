@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-10T14:34:59.455133+08:00",
-  "count": 3068,
+  "generated_at": "2026-12-10T14:38:12.794624+08:00",
+  "count": 3070,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -6777,6 +6777,25 @@
           "TWSE:1762"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/zacks-earnings-trends-highlights-nvidia-052500450.html?.tsrc=rss",
+      "title": "Zacks Earnings Trends Highlights: Nvidia Micron and Alphabet",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/zacks-earnings-trends-highlights-nvidia-052500450.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia Micron and Alphabet have been highlighted in this Earnings Trends article.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T13:25:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T14:38:08.865350+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:cnbctv:506a3fe8e094b:0",
@@ -50171,6 +50190,25 @@
       "published_at": "2026-12-10T03:32:00+08:00",
       "published_date": "2026-12-10",
       "fetched_at": "2026-12-10T14:34:55.589060+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:01442fae87a42efa971a0038376ac6deb9bc1a7d",
+      "title": "Coca-Cola: The Next Big Catalyst Is Not Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a48d16e234276bb1e614402f5a4b0&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976549-coca-cola-the-next-big-catalyst-is-not-earnings-maintain-hold&c=8697419392087020793&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Coca-Cola's 5% case volume growth contrasts with flat North American volume; a tax verdict expected by mid-2027 could reshape leverage and returns.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:32:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T14:38:10.538480+08:00",
       "crawl_date": "2026-12-10",
       "lang": "en",
       "category": "english",
