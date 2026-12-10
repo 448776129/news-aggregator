@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T06:53:15.074802+08:00",
-  "count": 1788,
+  "generated_at": "2026-12-11T06:56:19.340134+08:00",
+  "count": 1790,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 15,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261210010390:0",
+      "title": "Shares of Planet Labs Tumble After Cutting Revenue Guidance",
+      "url": "https://www.tradingview.com/news/DJN_DN20261210010390:0-shares-of-planet-labs-tumble-after-cutting-revenue-guidance/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T06:54:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T06:56:13.686069+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:PL"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47L2MK:0",
       "title": "India's Svatantra Microfin Sets Price Band Of 104-110 Rupees Per Share For IPO - Newspaper Ad",
@@ -702,6 +726,25 @@
           "OTC:CYDY"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/10/2-no-brainer-growth-stocks-to-buy-for-2027-no-matter-what-happens-with-ai/?.tsrc=rss",
+      "title": "2 No-Brainer Growth Stocks To Buy for 2027 No Matter What Happens With AI",
+      "url": "https://www.fool.com/investing/2026/12/10/2-no-brainer-growth-stocks-to-buy-for-2027-no-matter-what-happens-with-ai/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The sector might be struggling, but you can still find winning growth stocks in the market.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T06:41:01+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T06:56:13.620446+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:business_wire:484eccf5d4ece:0",
