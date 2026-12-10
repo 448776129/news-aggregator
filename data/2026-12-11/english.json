@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T02:59:11.278610+08:00",
-  "count": 812,
+  "generated_at": "2026-12-11T03:02:13.001143+08:00",
+  "count": 814,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 6,
+      "count": 7,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 36,
+      "count": 37,
       "error": ""
     }
   ],
@@ -204,6 +204,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8880370",
+      "title": "Nvidia stock sinks below where it stood before Huang’s surprise comeback",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-stock-sinks-below-where-it-stood-before-huangs-surprise-comeback.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Jensen Huang's sudden rehiring at Nvidia last month sent the stock soaring. Less than three weeks later, that rally has been erased.",
+      "content": "Jensen Huang's sudden rehiring at Nvidia last month sent the stock soaring. Less than three weeks later, that rally has been erased.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:56:07+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T03:02:09.006659+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108564934-1796413863574-gettyimages-2307475191-nvidia_banking_TW_081_120326.jpeg?v=1796413916&w=1920&h=1080"
       }
     },
     {
@@ -476,6 +500,25 @@
           "NYSE:GEV"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://unchainedcrypto.com/jensen-huang-takes-1-salary-as-nvidias-late-filing-warns-of-export-rule-penalties/?.tsrc=rss",
+      "title": "Jensen Huang Takes $1 Salary as Nvidia’s Late Filing Warns of Export-Rule Penalties",
+      "url": "https://unchainedcrypto.com/jensen-huang-takes-1-salary-as-nvidias-late-filing-warns-of-export-rule-penalties/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The chipmaker also said its disclosure controls were not effective and, for the first time, acknowledged a federal grand jury subpoena it received in December 2025 seeking information on Megaspeed.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:49:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T03:02:09.344738+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:7ada5830ebbe7:0",
