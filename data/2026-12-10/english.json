@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-10T20:17:06.423181+08:00",
-  "count": 5040,
+  "generated_at": "2026-12-10T20:20:00.740130+08:00",
+  "count": 5042,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 33,
+      "count": 34,
       "error": ""
     },
     {
@@ -2212,6 +2212,30 @@
         "symbols": [
           "TITC"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8878885",
+      "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+      "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
+      "content": "Nvidia shares rose after the company belatedly filed its quarterly financials, but now CEO Jensen Huang heads back to Capitol Hill.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T20:02:22+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T20:19:56.757289+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108565063-1796422733490-gettyimages-2307622710-nvidia_banking_TW_028_120326.jpeg?v=1796768857&w=1920&h=1080"
       }
     },
     {
@@ -95911,6 +95935,25 @@
       "published_at": "2026-12-10T03:32:00+08:00",
       "published_date": "2026-12-10",
       "fetched_at": "2026-12-10T20:17:05.267947+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:5ad3d16cb290ead8fb26db38ade270c597dd00ac",
+      "title": "Coca-Cola: The Next Big Catalyst Is Not Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a98ec674b4c3892081b97bb66a79e&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976549-coca-cola-the-next-big-catalyst-is-not-earnings-maintain-hold&c=8697419392087020793&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Coca-Cola's 5% case volume growth contrasts with flat North American volume; a tax verdict expected by mid-2027 could reshape leverage and returns.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:32:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T20:19:58.280072+08:00",
       "crawl_date": "2026-12-10",
       "lang": "en",
       "category": "english",
