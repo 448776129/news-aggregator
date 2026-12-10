@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T05:56:26.311946+08:00",
-  "count": 1561,
+  "generated_at": "2026-12-11T05:59:19.621092+08:00",
+  "count": 1581,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,131 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 46,
+      "count": 48,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUA7T75FH:0",
+      "title": "Johnson & Johnson Receives FDA Approval For Talvey Plus Darzalex Faspro, The First And Only Gprc5d-Targeted Regimen, As Early As Second-Line Relapsed Or Refractory Multiple Myeloma",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA7T75FH:0-johnson-johnson-receives-fda-approval-for-talvey-plus-darzalex-faspro-the-first-and-only-gprc5d-targeted-regimen-as-early-as-second-line-relapsed-or-refractory-multiple-myeloma/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:58:31+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.218049+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:JNJ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:live_audio:quartr.com:758234:0",
+      "title": "Stitch Fix Q1 2027 Earnings Call Is Live",
+      "url": "https://www.tradingview.com/news/urn:live_audio:quartr.com:758234:0-stitch-fix-q1-2027-earnings-call-is-live/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:58:19+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.218049+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SFIX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUA5PCCGD:0",
+      "title": "Pfizer Declares First-Quarter 2027 Dividend",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA5PCCGD:0-pfizer-declares-first-quarter-2027-dividend/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:57:56+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.218049+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:PFE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:live_audio:quartr.com:726943:0",
+      "title": "Live Ventures Q4 2026 Earnings Call Is Live",
+      "url": "https://www.tradingview.com/news/urn:live_audio:quartr.com:726943:0-live-ventures-q4-2026-earnings-call-is-live/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:57:33+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.218049+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:LIVE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:live_audio:quartr.com:714464:0",
+      "title": "Mitek Systems Q4 2026 Earnings Call Is Live",
+      "url": "https://www.tradingview.com/news/urn:live_audio:quartr.com:714464:0-mitek-systems-q4-2026-earnings-call-is-live/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:57:03+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.218049+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MITK"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47L2K9:0",
       "title": "Palantir And Quicknode Partner To Strengthen Trust In Digital Assets",
@@ -83,6 +203,50 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "tradingview:seekingalpha:31e10ccf7094b:0",
+      "title": "Vertex to cut about 8% of global workforce through voluntary exit program",
+      "url": "https://seekingalpha.com/news/4681410-vertex-to-cut-about-8-of-global-workforce-through-voluntary-exit-program?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:55:19+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.218049+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:VERX",
+          "NASDAQ:VRTX"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://app.moby.co/home/research/tools/earningsCalendar/earnings-ciena-corporation-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "title": "Ciena Corporation Q4 2026 Earnings Call Summary",
+      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-ciena-corporation-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Moby summary of Ciena Corporation's Q4 2026 earnings call",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:55:15+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.055913+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:prnewswire:a915548313d57:0",
@@ -205,6 +369,78 @@
       }
     },
     {
+      "id": "tradingview:tradingview:10486f8b5e2cd:0",
+      "title": "Burtech Acquisition Corp II (BRKH) Agrees to $1.56B Merger With Lia Invest",
+      "url": "https://www.tradingview.com/news/tradingview:10486f8b5e2cd:0-burtech-acquisition-corp-ii-brkh-agrees-to-1-56b-merger-with-lia-invest/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:55:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.218049+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:BRKH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:08ab94580094b:0",
+      "title": "CORRECTING AND REPLACING – Burtech Acquisition Corp II (Nasdaq: BRKH) and Lia Invest, LLC (to be renamed Power Upp Holdings, LLC) Announce Definitive Merger Agreement to Create Power Upp Inc.",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419665/0/en/correcting-and-replacing-burtech-acquisition-corp-ii-nasdaq-brkh-and-lia-invest-llc-to-be-renamed-power-upp-holdings-llc-announce-definitive-merger-agreement-to-create-power-upp-in.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:55:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.218049+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:BRKH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:d71eb5d88fe50:0",
+      "title": "Johnson & Johnson (JNJ) Wins FDA Approval for Earlier-Line Myeloma Treatments",
+      "url": "https://www.tradingview.com/news/tradingview:d71eb5d88fe50:0-johnson-johnson-jnj-wins-fda-approval-for-earlier-line-myeloma-treatments/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:55:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.218049+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:JNJ"
+        ]
+      }
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5237721:0",
       "title": "PENG: AI demand is broadening, while memory and infrastructure offerings target better cost and GPU utilization",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5237721:0-peng-ai-demand-is-broadening-while-memory-and-infrastructure-offerings-target-better-cost-and-gpu-utilization/",
@@ -249,6 +485,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://app.moby.co/home/research/tools/earningsCalendar/earnings-duluth-holdings-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "title": "Duluth Holdings Inc. Q3 2026 Earnings Call Summary",
+      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-duluth-holdings-inc-q3-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Moby summary of Duluth Holdings Inc.'s Q3 2026 earnings call",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:54:09+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.055913+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47L2K8:0",
@@ -463,6 +718,30 @@
         "urgency": 2,
         "symbols": [
           "NYSE:TDW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:7f62eeb90094b:0",
+      "title": "Affirm Wins FDIC Greenlight For Its Nevada-Chartered Bank, Targeting Fiscal 2028 Launch",
+      "url": "https://stocktwits.com/news-articles/markets/equity/affirm-wins-fdic-greenlight-for-its-nevada-chartered-bank-targeting-fiscal-2028-launch/cN5NiKUR9U7",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:52:51+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.218049+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AFRM"
         ]
       }
     },
@@ -786,6 +1065,73 @@
           "TVC:DJI",
           "SP:SPX",
           "NASDAQ:IXIC"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://app.moby.co/home/research/tools/earningsCalendar/earnings-lee-enterprises-incorporated-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "title": "Lee Enterprises, Incorporated Q4 2026 Earnings Call Summary",
+      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-lee-enterprises-incorporated-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Moby summary of Lee Enterprises, Incorporated's Q4 2026 earnings call",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:50:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.055913+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tradingview:ed7e796360aa2:0",
+      "title": "Hasbro (HAS) Brings Clue Characters to Interactive Audiobook",
+      "url": "https://www.tradingview.com/news/tradingview:ed7e796360aa2:0-hasbro-has-brings-clue-characters-to-interactive-audiobook/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:50:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.218049+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:HAS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:17ff0eb5e094b:0",
+      "title": "The Clue Characters Take On Sherlock Holmes' Most Famous Case in ElevenLabs' Interactive Audiobook, Powered by Hasbro's Sixth Wall",
+      "url": "https://www.globenewswire.com/news-release/2026/12/10/3419663/0/en/the-clue-characters-take-on-sherlock-holmes-most-famous-case-in-elevenlabs-interactive-audiobook-powered-by-hasbro-s-sixth-wall.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:50:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.218049+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:HAS"
         ]
       }
     },
@@ -1301,6 +1647,25 @@
       }
     },
     {
+      "id": "yahoo:https://www.tikr.com/blog/terawulf-sinks-9-applied-digital-down-11-as-nvidia-flags-funding-risks-for-neocloud-partners?ref=yahoofinance&tlnk=yf-261210-mrcj56hr&.tsrc=rss",
+      "title": "TeraWulf Sinks 9%, Applied Digital Down 11% as Nvidia Flags Funding Risks for Neocloud Partners",
+      "url": "https://www.tikr.com/blog/terawulf-sinks-9-applied-digital-down-11-as-nvidia-flags-funding-risks-for-neocloud-partners?ref=yahoofinance&tlnk=yf-261210-mrcj56hr&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysTeraWulf and Applied Digital fell after Nvidia’s filing flagged funding risks for its AI cloud partners. Alphabet’s Google backs the rent Anthropic will pay on TeraWulf’s Kentucky campus, but only once it’s delivered.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:43:42+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.055913+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:83760dd8c2172:0",
       "title": "Ashford Hospitality Trust Received Notice of Delisting",
       "url": "https://www.tradingview.com/news/tradingview:83760dd8c2172:0-ashford-hospitality-trust-received-notice-of-delisting/",
@@ -1515,6 +1880,25 @@
       }
     },
     {
+      "id": "yahoo:https://www.tikr.com/blog/vertiv-sinks-8-nebius-down-as-nvidia-warns-of-delays-at-ai-data-center-builders?ref=yahoofinance&tlnk=yf-261210-4f223mpc&.tsrc=rss",
+      "title": "Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI Data Center Builders",
+      "url": "https://www.tikr.com/blog/vertiv-sinks-8-nebius-down-as-nvidia-warns-of-delays-at-ai-data-center-builders?ref=yahoofinance&tlnk=yf-261210-4f223mpc&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysVertiv shares fell 8% after Nvidia’s delayed filing warned that its neocloud partners have struggled to raise money and finish data centers. Nebius and CoreWeave, both Nvidia-backed neoclouds, fell too.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:42:59+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.055913+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5237694:0",
       "title": "MWC: Higher-value SDV work lifted margins as international growth and DynaPlanet investment advanced",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5237694:0-mwc-higher-value-sdv-work-lifted-margins-as-international-growth-and-dynaplanet-investment-advanced/",
@@ -1537,6 +1921,25 @@
           "NASDAQ:MWC"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/bloom-energy-sinks-7-as-nvidia-warns-ai-builders-face-trouble-securing-land-and-power?ref=yahoofinance&tlnk=yf-261210-3wxrpw46&.tsrc=rss",
+      "title": "Bloom Energy Sinks 7% as Nvidia Warns AI Builders Face Trouble “Securing Land and Power”",
+      "url": "https://www.tikr.com/blog/bloom-energy-sinks-7-as-nvidia-warns-ai-builders-face-trouble-securing-land-and-power?ref=yahoofinance&tlnk=yf-261210-3wxrpw46&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysBloom Energy fell 7% today after Nvidia warned that neoclouds have faced delays raising capital and trouble securing land and power. Scarce power drives Bloom’s sales, but that demand turns into revenue on schedule only when customers can fund their campuses.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:42:17+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.055913+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:urn:summary_document_slides:quartr.com:4247506:0",
@@ -3702,6 +4105,25 @@
           "NASDAQ:GLBE"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/video/nvidias-huang-voices-regret-poor-212655344.html?.tsrc=rss",
+      "title": "Nvidia's Huang Voices Regret for 'Poor Judgment' on Security",
+      "url": "https://finance.yahoo.com/video/nvidias-huang-voices-regret-poor-212655344.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia CEO Jensen Huang apologized to US lawmakers for \"poor judgment\" about security in his extramarital affair with Alice Huang, a former Megaspeed International executive suspected of spying for China, and said the company would shore up its standards to prevent future lapses. In a statement released Thursday, shortly before his closed-door hearing with the House Intelligence Committee, Huang laid out a series of missteps, including a failure to properly safeguard his electronic devices and fully understand protocols for the government security clearances that he held. We get reaction from Aaron Cutler, Partner at Hogan Lovells Cadwalader.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:26:55+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.055913+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47L12O:0",
@@ -13683,6 +14105,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.foxbusiness.com/markets/stocks-12-10-2026?.tsrc=rss",
+      "title": "Dow plunges over 1,500 points as investors reassess AI spending, Fed rate outlook",
+      "url": "https://www.foxbusiness.com/markets/stocks-12-10-2026?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Stocks tumbled on Thursday as renewed AI spending worries and rising rate-hike bets weighed on markets, even as November consumer prices eased.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T03:52:40+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T05:59:14.055913+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5234322:0",
