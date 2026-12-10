@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T03:53:20.301772+08:00",
-  "count": 962,
+  "generated_at": "2026-12-11T03:59:36.971397+08:00",
+  "count": 963,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 36,
+      "count": 37,
       "error": ""
     }
   ],
@@ -566,6 +566,25 @@
           "CBOT:ZC1!"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-climb-3-15-193453641.html?.tsrc=rss",
+      "title": "Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-stocks-climb-3-15-193453641.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The shares snapped a four-session slide that began when Tesla disclosed on December 7 that merger talks with SpaceX had ended over valuation.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T03:34:53+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T03:59:10.124882+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:9e88cbb30e10d:0",
