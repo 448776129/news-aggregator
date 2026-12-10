@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T00:08:08.421651+08:00",
-  "count": 45,
+  "generated_at": "2026-12-11T00:11:07.226677+08:00",
+  "count": 48,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 1,
+      "count": 4,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/10/why-micron-stock-is-still-going-up/?.tsrc=rss",
+      "title": "Why Micron Stock Is Still Going Up",
+      "url": "https://www.fool.com/investing/2026/12/10/why-micron-stock-is-still-going-up/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A big buyback plan keeps boosting Micron stock, and UBS names it a top pick.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:07:48+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T00:11:01.213543+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-10:newsml_RSJ8305Ga:0",
       "title": "REG - Time Finance PLC - Rule 2.9 Announcement",
@@ -419,6 +438,25 @@
           "NASDAQ:PCAR"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/10/netflix-says-subscribers-stuck-around-after-its-latest-price-increase-here-s-what-i-think-of-the-stock-now/?.tsrc=rss",
+      "title": "Netflix Says Subscribers Stuck Around After Its Latest Price Increase. Here's What I Think of the Stock Now.",
+      "url": "https://www.fool.com/investing/2026/12/10/netflix-says-subscribers-stuck-around-after-its-latest-price-increase-here-s-what-i-think-of-the-stock-now/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Members are paying the streaming giant more without leaving, but that hasn't stopped its growth from slowing.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:03:02+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T00:11:01.213543+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47L21O:0",
@@ -1118,6 +1156,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/wistron-named-winner-gartner-eye-160000586.html?.tsrc=rss",
+      "title": "Wistron Named Winner at Gartner Eye on Innovation Awards for Advanced Manufacturing - Americas",
+      "url": "https://finance.yahoo.com/technology/ai/articles/wistron-named-winner-gartner-eye-160000586.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Wistron Corporation (\"Wistron\") has been named the winner of the Gartner Eye on Innovation Awards for Advanced Manufacturing 2026 – Americas region, hosted by Gartner, a leading global technology research and advisory firm. Under the theme \"Reshaping Global AI Server Manufacturing Through Autonomous Physical AI Operations and AI Agents,\" Wistron demonstrated how it is deploying physical AI, digital twins, and AI agents to bring digital technologies onto the AI server manufacturing floor in the U",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T00:11:01.213543+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     }
   ]
 }
