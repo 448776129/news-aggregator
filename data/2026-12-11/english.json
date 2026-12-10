@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T00:11:07.226677+08:00",
-  "count": 48,
+  "generated_at": "2026-12-11T00:14:08.111093+08:00",
+  "count": 50,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 4,
+      "count": 6,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/10/prediction-ge-vernova-stock-will-be-worth-this-much-by-year-end-2027/?.tsrc=rss",
+      "title": "Prediction: GE Vernova Stock Will Be Worth This Much By Year-End 2027",
+      "url": "https://www.fool.com/investing/2026/12/10/prediction-ge-vernova-stock-will-be-worth-this-much-by-year-end-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "GE Vernova has a credible path to $1,000 per share over the next year or so.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:08:01+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T00:14:04.674124+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/10/why-micron-stock-is-still-going-up/?.tsrc=rss",
       "title": "Why Micron Stock Is Still Going Up",
@@ -757,6 +776,25 @@
           "NASDAQ:TSLA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/2c685a0e-f367-3734-a6a5-f15d884332ed/nscale%E2%80%99s-data-center.html?.tsrc=rss",
+      "title": "Nscale’s Data-Center Pause—and Elon Musk—Rattle CoreWeave and Other Neocloud Stocks",
+      "url": "https://finance.yahoo.com/m/2c685a0e-f367-3734-a6a5-f15d884332ed/nscale%E2%80%99s-data-center.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nscale pauses work on its West Virginia data center, fueling fears of a cash crunch for AI cloud computing providers.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:01:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T00:14:04.674124+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUC3LB1PR:0",
