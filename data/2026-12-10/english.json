@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-10T21:32:15.830151+08:00",
-  "count": 5725,
+  "generated_at": "2026-12-10T21:35:25.539844+08:00",
+  "count": 5732,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,49 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:141258119",
+      "title": "Deutsche Bank Lowers Price Target on Aeromexico",
+      "url": "https://www.marketscreener.com/news/deutsche-bank-lowers-price-target-to-aeromexico-to-23-from-25-keeps-buy-rating-ce7850dbd080f621",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Deutsche Bank has adjusted its price target for Grupo Aeroméxico, S.A.B. de C.V. to $23 from $25 while maintaining a 'Buy' rating.",
+      "content": "On December 10, 2026, Deutsche Bank updated its outlook on Grupo Aeroméxico, S.A.B. de C.V. by lowering the price target from $25 to $23. Despite the reduction in the target price, the firm reaffirmed its 'Buy' rating on the stock. This adjustment reflects the bank's current assessment of the company's valuation and market position.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T21:34:28+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T21:35:19.762357+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "AERO"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/article/chip-stock-declines-as-market-digests-hawkish-fed-133138667.html?.tsrc=rss",
+      "title": "Chip stocks mixed as market digests AI financing concerns, hawkish Fed signals",
+      "url": "https://finance.yahoo.com/markets/article/chip-stock-declines-as-market-digests-hawkish-fed-133138667.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Chip stocks were mixed on Thursday as the overall market was on pace to decline as it priced in a hawkish Fed.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T21:31:38+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T21:35:19.239610+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "alpaca:141256594",
       "title": "TRAI Releases Mobile Network Quality Assessment for Pali and Jaipur-Jodhpur Rail Route",
@@ -1304,6 +1347,25 @@
           "TSXV:VCG"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/data-center-capex-surged-95-133000675.html?.tsrc=rss",
+      "title": "Data Center Capex Surged 95 Percent in 3Q 2026 as AI Infrastructure Investments Broadened, According to Dell'Oro Group",
+      "url": "https://finance.yahoo.com/technology/ai/articles/data-center-capex-surged-95-133000675.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "According to a recently published report by Dell'Oro Group, the trusted source for market information about the telecommunications, security, networks, and data center industries, the worldwide data center capital expenditures surged 95 percent year-over-year in 3Q 2026. Rapid AI infrastructure deployments and rising component costs fueled spending growth, along with an ongoing surge in server average selling prices.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T21:30:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T21:35:19.239610+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:80448d271f658:0",
@@ -69382,6 +69444,25 @@
       "extra": {}
     },
     {
+      "id": "msn:f8b32b98464c2a6e30cfbee57e5220cf020a7f04",
+      "title": "Hooker Furniture (HOFT) Q3 Earnings and Revenues Lag Estimates",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1aaa98e70642228844cd800c501614&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fhooker-furniture-hoft-q3-earnings-111501332.html&c=2728107079906453426&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Hooker Furniture (HOFT) delivered earnings and revenue surprises of -33.33% and -6.39%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T11:15:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T21:35:21.522144+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47L02G:0",
       "title": "India expects higher sugar output than industry forecast, government sources say",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L02G:0-india-expects-higher-sugar-output-than-industry-forecast-government-sources-say/",
@@ -107679,6 +107760,25 @@
       "extra": {}
     },
     {
+      "id": "msn:8682691d1dc3b4e13b2985ce6647146a622683f1",
+      "title": "Skillsoft Corp. (SKIL) Q3 2027 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1aaa98e70642228844cd800c501614&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976520-skillsoft-corp-skil-q3-2027-earnings-call-transcript&c=17052133033211080357&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Skillsoft Corp. ( SKIL) Q3 2027 Earnings Call December 9, 2026 5:00 PM EST ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:44:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T21:35:21.522144+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:macenews:437422dc4094b:0",
       "title": "FED'S WARSH OPENING STATEMENT: OTHER MAJOR CENTRAL BANKS PURSUING POLICY SIMILAR TO FED",
       "url": "https://www.tradingview.com/news/macenews:437422dc4094b:0-fed-s-warsh-opening-statement-other-major-central-banks-pursuing-policy-similar-to-fed/",
@@ -111967,6 +112067,25 @@
       "published_at": "2026-12-10T03:32:00+08:00",
       "published_date": "2026-12-10",
       "fetched_at": "2026-12-10T21:32:14.742347+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:35f592c34c390198fd5f1909fa3dfe09ea4aa4b3",
+      "title": "Coca-Cola: The Next Big Catalyst Is Not Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1aaa98e70642228844cd800c501614&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976549-coca-cola-the-next-big-catalyst-is-not-earnings-maintain-hold&c=8697419392087020793&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Coca-Cola's 5% case volume growth contrasts with flat North American volume; a tax verdict expected by mid-2027 could reshape leverage and returns.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:32:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T21:35:21.522144+08:00",
       "crawl_date": "2026-12-10",
       "lang": "en",
       "category": "english",
@@ -133375,6 +133494,25 @@
       "published_at": "2026-12-10T00:14:00+08:00",
       "published_date": "2026-12-10",
       "fetched_at": "2026-12-10T21:32:14.742347+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:5a1426aec21224933abbd558f40454295a2d7b27",
+      "title": "Stock Market News From Dec. 9, 2026: Stocks Stage Comeback, but Hawkish Fed Could Spell Trouble",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1aaa97727d40baa27ba8bbef9f5176&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-120926&c=6666853898298701505&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The Dow, S&P 500, and Nasdaq were all pointing lower ahead of the open as the market prepared for an expected Fed rate hike and what could come next. The new deadline for Nvidia's delayed 10-Q filing ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T00:14:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T21:35:21.522144+08:00",
       "crawl_date": "2026-12-10",
       "lang": "en",
       "category": "english",
