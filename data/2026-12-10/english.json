@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-10T18:32:18.996017+08:00",
-  "count": 4378,
+  "generated_at": "2026-12-10T18:35:19.720525+08:00",
+  "count": 4383,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 32,
+      "count": 33,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 0,
       "error": ""
     },
     {
@@ -587,6 +587,63 @@
           "MYX:FCPO1!"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/?.tsrc=rss",
+      "title": "Apple and Amazon Are by Far the Best-Performing “Magnificent Seven” Stocks This Year. Here’s the Better Buy for 2027.",
+      "url": "https://www.fool.com/investing/2026/12/10/apple-and-amazon-are-by-far-the-best-performing-magnificent-seven-stocks-this-year-heres-the-better-buy-for-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Amazon's custom chip business could become a fourth pillar, and that's what tips the scales for Amazon heading into 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T18:25:02+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T18:35:13.783289+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/10/warren-buffett-died-at-age-96-here-are-his-5-greatest-lessons-for-everyday-investors/?.tsrc=rss",
+      "title": "Warren Buffett Died at Age 96. Here Are His 5 Greatest Lessons for Everyday Investors.",
+      "url": "https://www.fool.com/investing/2026/12/10/warren-buffett-died-at-age-96-here-are-his-5-greatest-lessons-for-everyday-investors/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The Oracle of Omaha's record may owe less to brilliance and more to a handful of simple habits.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T18:25:02+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T18:35:13.783289+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/10/prediction-spacex-stock-will-be-worth-this-much-end-of-2027/?.tsrc=rss",
+      "title": "Prediction: SpaceX Stock Will Be Worth This Much at the End of 2027",
+      "url": "https://www.fool.com/investing/2026/12/10/prediction-spacex-stock-will-be-worth-this-much-end-of-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Elon Musk's space transportation company is growing rapidly, but its valuation might become a problem in the new year.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T18:25:02+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T18:35:13.783289+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261210002752:0",
@@ -5515,6 +5572,25 @@
       }
     },
     {
+      "id": "yahoo:https://finance.yahoo.com/news/nvidia-flags-material-fines-warsh-093458104.html?.tsrc=rss",
+      "title": "Nvidia flags \"material\" fines; Warsh comments; CPI ahead - what’s moving markets",
+      "url": "https://finance.yahoo.com/news/nvidia-flags-material-fines-warsh-093458104.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Investing.com - U.S. equity futures fall, dragged down by technology stocks, as investors parse a Federal Reserve interest rate hike and ongoing turmoil at Nvidia. The chip titan’s CEO Jensen Huang is due to make yet another appearance before lawmakers in Washington, shortly after Nvidia warned of \"material\" fines and cut Huang’s salary. A November reading of U.S. consumer prices will highlight the economic agenda, while Nvidia rival Broadcom predicts solid artificial intelligence chip demand.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T17:34:58+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T18:35:13.783289+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L8N47K0PK:0",
       "title": "Italian banks' lending to firms up in October",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47K0PK:0-italian-banks-lending-to-firms-up-in-october/",
@@ -8624,6 +8700,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8878466",
+      "title": "Gold falls from 3-week peak as Fed's hawkish outlook dents appeal - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Gold falls from 3-week peak as Fed's hawkish outlook dents appeal Reuters",
+      "content": "Gold falls from 3-week peak as Fed's hawkish outlook dents appeal Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T17:02:25+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T18:35:15.535819+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
