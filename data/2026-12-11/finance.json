@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T00:20:19.881800+08:00",
-  "count": 22,
+  "generated_at": "2026-12-11T00:29:23.502863+08:00",
+  "count": 24,
   "sources": [
     {
       "name": "cls",
@@ -15,17 +15,36 @@
     {
       "name": "jin10",
       "status": "ok",
-      "count": 17,
+      "count": 18,
       "error": ""
     },
     {
       "name": "sina",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcspqi6590448.shtml",
+      "title": "“新美联储通讯社”解读CPI：单月数据难逆转通胀趋势，1月加息概率升至80%",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcspqi6590448.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "素有“新美联储通讯社”之称的经济记者尼克·蒂米劳斯（Nick Timiraos）撰文指出，受汽油价格下跌带动的11月消费者价格回落，并不足以动摇美联储在明年1月继续加息的决定。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:27:21+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T00:29:20.871897+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-11/doc-inkcspqa6275493.shtml",
       "title": "美国大型银行股逼近熊市 CPI未能扭转美联储加息预期",
@@ -63,6 +82,27 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261211001747795800",
+      "title": "俄罗斯罗斯托夫州州长：乌克兰袭击俄罗斯塔甘罗格市造成的死亡人数已升至14人。",
+      "url": "https://www.jin10.com/#/flash/20261211001747795800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "俄罗斯罗斯托夫州州长：乌克兰袭击俄罗斯塔甘罗格市造成的死亡人数已升至14人。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:17:47+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T00:29:18.332733+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
     },
     {
       "id": "jin10:20261211001728316800",

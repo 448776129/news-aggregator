@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T00:26:14.437449+08:00",
-  "count": 126,
+  "generated_at": "2026-12-11T00:29:23.499185+08:00",
+  "count": 127,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 10,
+      "count": 11,
       "error": ""
     }
   ],
@@ -894,6 +894,25 @@
           "NASDAQ:RENT"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/f03cfc97-eb59-3414-abb3-0753c6f4d4b5/palantir-expands-%27sovereign.html?.tsrc=rss",
+      "title": "Palantir Expands 'Sovereign AI' Strategy As Anthropic, OpenAI Competition Grows",
+      "url": "https://finance.yahoo.com/m/f03cfc97-eb59-3414-abb3-0753c6f4d4b5/palantir-expands-%27sovereign.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Palantir announced a partnership with AI system maker Thinking Machines Lab at a customer conference.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:16:10+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T00:29:20.312251+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026-12-10:newsml_APNC0PVIO:0",
