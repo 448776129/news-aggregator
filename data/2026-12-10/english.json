@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-10T08:23:02.036390+08:00",
-  "count": 2188,
+  "generated_at": "2026-12-10T08:26:03.934985+08:00",
+  "count": 2190,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47K1W2:0",
+      "title": "Endeavour Group Appoints Owen Wilson As Independent Non-Executive Director",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47K1W2:0-endeavour-group-appoints-owen-wilson-as-independent-non-executive-director/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T08:25:08+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T08:25:58.187916+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:EDV"
+        ]
+      }
+    },
     {
       "id": "tradingview:tradingview:2d952013f5bce:0",
       "title": "UWM 10% Owner Purchased Shares Worth Over $6.1M",
@@ -50934,6 +50958,25 @@
           "BITSTAMP:ETHUSD"
         ]
       }
+    },
+    {
+      "id": "msn:c830d2d08e1b43547ef1d08a49628b8446d033c2",
+      "title": "Fidelity Experts: Even if the AI Stock Boom Is Over, the Stock Market Might Be Fine.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b19f196e1ae4727a1348d16b6d82a15&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2ffidelity-experts-even-if-the-ai-stock-boom-is-over-the-stock-market-might-be-fine%2far-AA2jelrf&c=16443374234319155105&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500 has held up surprisingly well, despite six months of tech stock sell-offs.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T00:08:02+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T08:26:00.218939+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026-12-09:newsml_RSI6334Ga:0",
