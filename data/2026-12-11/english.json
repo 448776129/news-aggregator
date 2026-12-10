@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T02:11:32.499062+08:00",
-  "count": 665,
+  "generated_at": "2026-12-11T02:14:30.222370+08:00",
+  "count": 688,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,514 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 32,
+      "count": 33,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47L15A:0",
+      "title": "US Air Force restricts software delivery platform after discovering Chinese code, sources say",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47L15A:0-us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:13:49+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47L2H6:0",
+      "title": "Fitch Raises Global Growth Forecast on AI Boom, Warns Tightening Intensifies",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47L2H6:0-fitch-raises-global-growth-forecast-on-ai-boom-warns-tightening-intensifies/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:13:46+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:543a0a1fa70cf:0",
+      "title": "European Markets Close Weak On Inflation, Rate Concerns",
+      "url": "https://www.tradingview.com/news/dpa_afx:543a0a1fa70cf:0-european-markets-close-weak-on-inflation-rate-concerns/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:12:57+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "STOXX:SXXP",
+          "TVC:UKX",
+          "XETR:DAX",
+          "TVC:CAC40"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47L22A:0",
+      "title": "Affirm Receives FDIC Approval To Establish Affirm Bank",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47L22A:0-affirm-receives-fdic-approval-to-establish-affirm-bank/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:11:39+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AFRM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47L229:0",
+      "title": "Fitch Expects Brent To Fall To USD80/Barrel In 2027 From USD90/Barrel In 2026 On Oversupply",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47L229:0-fitch-expects-brent-to-fall-to-usd80-barrel-in-2027-from-usd90-barrel-in-2026-on-oversupply/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:11:23+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:newsbtc:bdba4917a094b:0",
+      "title": "Bitcoin Quantum Risk Drops After 600,000 BTC Move to Safer Wallets",
+      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-quantum-risk-600000-btc/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:10:50+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47L0YD:0",
+      "title": "Basel vote shows the perils of political see-saw",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47L0YD:0-basel-vote-shows-the-perils-of-political-see-saw/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:10:03+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261210007966:0",
+      "title": "ASI, SpaceX Collaborate on System to Coordinate Rocket Launches, Airline Flights",
+      "url": "https://www.tradingview.com/news/DJN_DN20261210007966:0-asi-spacex-collaborate-on-system-to-coordinate-rocket-launches-airline-flights/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:10:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5233258:0",
+      "title": "FTAI: 2030 targets: 33% CFM56 share, $30B in Strategic Capital assets and 300 Mod-1 units/year",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5233258:0-ftai-2030-targets-33-cfm56-share-30b-in-strategic-capital-assets-and-300-mod-1-units-year/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:09:56+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:FTAI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:business_wire:f937114c1967c:0",
+      "title": "Crawford White Paper Examines Why the Same Cargo Loss Can Produce Different Outcomes Across Global Markets",
+      "url": "https://www.tradingview.com/news/business_wire:f937114c1967c:0-crawford-white-paper-examines-why-the-same-cargo-loss-can-produce-different-outcomes-across-global-markets/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BusinessWire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:09:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CRD.A"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261210007963:0",
+      "title": "Oil-And-Gas Industry Sees War-Driven $1 Trillion Windfall — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261210007963:0-oil-and-gas-industry-sees-war-driven-1-trillion-windfall-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:09:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:3d95b113e8337:0",
+      "title": "JP Morgan maintains Werner Enterprises at Underweight, lowers price target to $29 from $34",
+      "url": "https://www.tradingview.com/news/tradingview:3d95b113e8337:0-jp-morgan-maintains-werner-enterprises-at-underweight-lowers-price-target-to-29-from-34/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:07:45+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:WERN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5233253:0",
+      "title": "STLAM: Two E-segment launches expand market coverage as partnerships target lower costs",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5233253:0-stlam-two-e-segment-launches-expand-market-coverage-as-partnerships-target-lower-costs/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:07:12+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MIL:STLAM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5233238:0",
+      "title": "ACOG: ZUNVEYL’s launch is advancing despite payer hurdles, with 2027 growth levers in access and evidence",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5233238:0-acog-zunveyl-s-launch-is-advancing-despite-payer-hurdles-with-2027-growth-levers-in-access-and-evidence/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:06:56+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ACOG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:36eef0083839b:0",
+      "title": "Affirm Holdings, Inc. (AFRM) Receives FDIC Approval for Proposed Bank",
+      "url": "https://www.tradingview.com/news/tradingview:36eef0083839b:0-affirm-holdings-inc-afrm-receives-fdic-approval-for-proposed-bank/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:06:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AFRM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:business_wire:b33eda4866654:0",
+      "title": "Affirm receives FDIC approval to establish Affirm Bank",
+      "url": "https://www.tradingview.com/news/business_wire:b33eda4866654:0-affirm-receives-fdic-approval-to-establish-affirm-bank/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BusinessWire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:06:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AFRM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:090294080094b:0",
+      "title": "Skydance is the leader gainer in the S&P 500 after insider buying lifts sentiment",
+      "url": "https://seekingalpha.com/news/4681305-skydance-is-the-leader-gainer-in-the-sp-500-after-insider-buying-lifts-sentiment?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:05:27+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SKYD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47L13F:0",
+      "title": "RBA: In 2027, diversification may do more than reduce risk",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47L13F:0-rba-in-2027-diversification-may-do-more-than-reduce-risk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:05:10+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:EEM",
+          "AMEX:SIXL",
+          "AMEX:SPLV",
+          "SP:SPX",
+          "TVC:DJI",
+          "SP:MID",
+          "SP:SPN",
+          "SP:SVX",
+          "NASDAQ:IXIC",
+          "FTSE:RUT",
+          "STOXX:SXXP",
+          "CBOE:VIX"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/10/nvidia-and-apple-stocks-wall-street-says-to-buy-1-and-avoid-the-other-for-2027/?.tsrc=rss",
+      "title": "Nvidia and Apple Stocks: Wall Street Says to Buy 1 and Avoid the Other in 2027",
+      "url": "https://www.fool.com/investing/2026/12/10/nvidia-and-apple-stocks-wall-street-says-to-buy-1-and-avoid-the-other-for-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The mega-cap tech companies have drastically different outlooks.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:05:02+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.883954+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/10/the-vanguard-tech-etf-is-down-20-from-its-all-time-high-heres-why-im-adding-more-right-now/?.tsrc=rss",
+      "title": "The Vanguard Tech ETF Is Down 20% From Its All-Time High. Here's Why I'm Adding More Right Now.",
+      "url": "https://www.fool.com/investing/2026/12/10/the-vanguard-tech-etf-is-down-20-from-its-all-time-high-heres-why-im-adding-more-right-now/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The Vanguard Information Technology ETF has seen better days, but this pullback is starting to look interesting.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:05:02+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.883954+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:DJN_DN20261210007904:0",
+      "title": "FTC Release: FTC Sends Payments to Consumers Harmed by Leader Automotive Group's Deceptive Pricing Practices",
+      "url": "https://www.tradingview.com/news/DJN_DN20261210007904:0-ftc-release-ftc-sends-payments-to-consumers-harmed-by-leader-automotive-group-s-deceptive-pricing-practices/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:05:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:ACQ"
+        ]
+      }
+    },
     {
       "id": "tradingview:tradingview:c0b64a8535733:0",
       "title": "My Size to Acquire Guardian Autonomy Solutions in Stock Deal With Funding Milestones",
@@ -59,6 +562,33 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:MYSZ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:macenews:c9ddd1681094b:0",
+      "title": "US TREASURY 30-YEAR BOND AUCTION HIGH YIELD 5.30%; BID-COVER RATIO MIDRANGE AT 2.57",
+      "url": "https://www.tradingview.com/news/macenews:c9ddd1681094b:0-us-treasury-30-year-bond-auction-high-yield-5-30-bid-cover-ratio-midrange-at-2-57/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Mace News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:03:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EUREX:FGBM1!",
+          "CBOT:ZQ1!",
+          "EUREX:FGBL1!",
+          "CBOT:ZB1!"
         ]
       }
     },
@@ -106,6 +636,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:37de3f585110d:0",
+      "title": "JP Morgan maintains W.P. Carey at Overweight, lowers price target to $81 from $82",
+      "url": "https://www.tradingview.com/news/tradingview:37de3f585110d:0-jp-morgan-maintains-w-p-carey-at-overweight-lowers-price-target-to-81-from-82/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:02:41+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:14:22.985775+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:WPC"
+        ]
       }
     },
     {
