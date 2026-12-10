@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T04:47:10.195295+08:00",
-  "count": 1109,
+  "generated_at": "2026-12-11T04:50:09.380427+08:00",
+  "count": 1111,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 9,
+      "count": 10,
       "error": ""
     },
     {
@@ -1475,6 +1475,25 @@
           "ICEUS:RS1!"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/video/huang-vows-tighten-control-chips-201745469.html?.tsrc=rss",
+      "title": "Huang Vows to Tighten Control of Chips to Fight Smuggling",
+      "url": "https://finance.yahoo.com/video/huang-vows-tighten-control-chips-201745469.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Bloomberg's Ed Ludlow said that Nvidia's announcement that it will retain ownership of complete computers that it sells to regional service providers is a 'massive shift' in how the chip giant does business.  This move prevents cloud providers that are using Nvidia chips in regions outside of the United States from physically reselling the chip and passing them outside of approved areas.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:17:45+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:50:04.291074+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5235213:0",
@@ -3327,6 +3346,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8880682",
+      "title": "The stock at the center of the AI collapse is cracking. Options traders are pouncing",
+      "url": "https://www.cnbc.com/2026/12/10/the-stock-at-the-center-of-the-ai-collapse-is-cracking-options-traders-are-pouncing.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "CoreWeave and other neocloud stocks are falling. Options traders are piling in",
+      "content": "CoreWeave and other neocloud stocks are falling. Options traders are piling in",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T03:47:19+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:50:04.618175+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108285959-1775048846881-gettyimages-2269291724-6e6a0702_copy_dn4ok2wo.jpeg?v=1775048926&w=1920&h=1080"
       }
     },
     {
