@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T02:02:23.372189+08:00",
-  "count": 651,
+  "generated_at": "2026-12-11T02:05:14.598174+08:00",
+  "count": 663,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -33,11 +33,129 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 31,
+      "count": 32,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tradingview:c0b64a8535733:0",
+      "title": "My Size to Acquire Guardian Autonomy Solutions in Stock Deal With Funding Milestones",
+      "url": "https://www.tradingview.com/news/tradingview:c0b64a8535733:0-my-size-to-acquire-guardian-autonomy-solutions-in-stock-deal-with-funding-milestones/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:03:02+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:05:09.956868+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MYSZ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5233074:0",
+      "title": "WDAY: AI adoption expands through agents, consumption pricing and faster payroll and finance workflows",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5233074:0-wday-ai-adoption-expands-through-agents-consumption-pricing-and-faster-payroll-and-finance-workflows/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:02:57+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:05:09.956868+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:WDAY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-10:newsml_AQN2MXBHS:0",
+      "title": "U.S. 29-year 11-month bond high yield 5.300%",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-10:newsml_AQN2MXBHS:0-u-s-29-year-11-month-bond-high-yield-5-300/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:02:53+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:05:09.956868+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261210007861:0",
+      "title": "IBM CEO Says $30B Quantum Revenue Target is Conservative — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261210007861:0-ibm-ceo-says-30b-quantum-revenue-target-is-conservative-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:02:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:05:09.956868+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:IBM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261210007877:0",
+      "title": "London Gatwick Airport Aims to Nearly Double its Capacity",
+      "url": "https://www.tradingview.com/news/DJN_DN20261210007877:0-london-gatwick-airport-aims-to-nearly-double-its-capacity/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:02:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:05:09.956868+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:DG"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47L0R7:0",
       "title": "LME aluminium market not functioning, execs say, after latest squeeze intervention",
@@ -622,6 +740,52 @@
       }
     },
     {
+      "id": "tradingview:tradingview:e20508adcfc32:0",
+      "title": "Terra Clean Energy Corp. (TCEC) Seeks Up to $1.0M for 2027 Drilling",
+      "url": "https://www.tradingview.com/news/tradingview:e20508adcfc32:0-terra-clean-energy-corp-tcec-seeks-up-to-1-0m-for-2027-drilling/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:05:09.956868+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:TCEC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:33358cc6c6336:0",
+      "title": "UAB Urbo bankas Places €3.7M in Tier 2 Bonds at 7.5%",
+      "url": "https://www.tradingview.com/news/tradingview:33358cc6c6336:0-uab-urbo-bankas-places-3-7m-in-tier-2-bonds-at-7-5/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:05:09.956868+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
       "id": "tradingview:tradingview:f072f5ab0b8d4:0",
       "title": "JP Morgan maintains Vail Resorts at Neutral, lowers price target to $147 from $150",
       "url": "https://www.tradingview.com/news/tradingview:f072f5ab0b8d4:0-jp-morgan-maintains-vail-resorts-at-neutral-lowers-price-target-to-147-from-150/",
@@ -1054,6 +1218,28 @@
       }
     },
     {
+      "id": "tradingview:tradingview:cb1735552aadf:0",
+      "title": "Healtion S.r.l. Società Benefit Acquires 100% of Byodo",
+      "url": "https://www.tradingview.com/news/tradingview:cb1735552aadf:0-healtion-s-r-l-societ-benefit-acquires-100-of-byodo/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T01:53:27+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:05:09.956868+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
       "id": "tradingview:tradingview:c943f4756803f:0",
       "title": "JP Morgan maintains Saia at Overweight, lowers price target to $419 from $468",
       "url": "https://www.tradingview.com/news/tradingview:c943f4756803f:0-jp-morgan-maintains-saia-at-overweight-lowers-price-target-to-419-from-468/",
@@ -1100,6 +1286,25 @@
           "AMEX:STCE"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-bad-ugly-175306779.html?.tsrc=rss",
+      "title": "Nvidia’s 10-Q: The bad, the ugly and what the market may be getting wrong",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-10-q-bad-ugly-175306779.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Investing.com – Nvidia at last filed its quarterly report Wednesday evening, offering investors some much-needed reassurance on the accounting front, but little closure on its mounting regulatory and governance troubles.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T01:53:06+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:05:09.535105+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261210007790:0",
@@ -1400,6 +1605,25 @@
           "NASDAQ:ADBE"
         ]
       }
+    },
+    {
+      "id": "yahoo:c7b317be60e4648e2647ed73c4e88e0472b2583b",
+      "title": "Nscale Is Pausing Construction of a Data Center That Anthropic Had Committed $45 Billion to Rent Compute From. Is This the First Major Crack in the AI Trade?",
+      "url": "https://www.fool.com/investing/2026/12/10/nscale-is-pausing-construction-of-a-data-center-that-anthropic-had-committed-usd45-billion-to-rent-compute-from-is-this-the-first-major-crack-in-the-ai-trade/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The funding environment for data centers powering the artificial intelligence revolution has gotten much tougher.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T01:50:29+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:05:09.535105+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47L2H5:0",
@@ -5673,6 +5897,25 @@
       }
     },
     {
+      "id": "yahoo:https://finance.yahoo.com/m/6bf066e6-de9b-3ab1-8e48-8525f70c9535/money-problems-at.html?.tsrc=rss",
+      "title": "Money Problems at Nvidia-Backed Nscale Throw a Wrench in Its IPO Plans",
+      "url": "https://finance.yahoo.com/m/6bf066e6-de9b-3ab1-8e48-8525f70c9535/money-problems-at.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The AI cloud provider is pausing work on a West Virginia data center tied to a $44.6 billion deal with Anthropic.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T01:13:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:05:09.535105+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:1e700b23f079a:0",
       "title": "Morgan Stanley upgrades Freeport-McMoRan to Overweight from Equal-Weight, lowers price target to $70 from $75",
       "url": "https://www.tradingview.com/news/tradingview:1e700b23f079a:0-morgan-stanley-upgrades-freeport-mcmoran-to-overweight-from-equal-weight-lowers-price-target-to-70-from-75/",
@@ -8662,6 +8905,30 @@
         "symbols": [
           "EURONEXT:DG"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8879953",
+      "title": "Trump says US will extend trade truce with China - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPT1d3V0lTMi1YYVFOcmtwUENUOXV5cVBPdF9VWHdJaEx2N096bW5DdnVFNEh3Z3p2NnRmYXN1bnUzVm9VX0dKUjFkS1E2RExQTDBQN3d3MUFwU0VnYU9GYjh2MWs4VFJOU0JrMnBIVnp4ang1MnI2Vk5YaFpDMjY0TnE3QzVRNS1sdU1yNzhMUmNCNy1IcDBtS3hLdDU?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Trump says US will extend trade truce with China Reuters",
+      "content": "Trump says US will extend trade truce with China Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:48:45+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T02:05:09.959976+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
