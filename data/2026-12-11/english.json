@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T04:32:26.041008+08:00",
-  "count": 1051,
+  "generated_at": "2026-12-11T04:35:11.511398+08:00",
+  "count": 1078,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 8,
+      "count": 9,
       "error": ""
     },
     {
@@ -39,6 +39,129 @@
   ],
   "items": [
     {
+      "id": "tradingview:DJN_DN20261210008656:0",
+      "title": "Cryptocurrencies Follow Equities Lower — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261210008656:0-cryptocurrencies-follow-equities-lower-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:31:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD",
+          "BINANCE:BTCUSDT.P",
+          "CRYPTO:ETHUSD",
+          "BINANCE:ETHUSDT.P"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5235256:0",
+      "title": "PLTH: Shareholders preliminarily approved Vireo Growth’s proposed acquisition",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5235256:0-plth-shareholders-preliminarily-approved-vireo-growth-s-proposed-acquisition/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:30:49+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:PLTH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:066f587e70b47:0",
+      "title": "Lockheed Martin (LMT) Plans February Kill Vehicle Flight Test",
+      "url": "https://www.tradingview.com/news/tradingview:066f587e70b47:0-lockheed-martin-lmt-plans-february-kill-vehicle-flight-test/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:30:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LMT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:2ac8f53736efb:0",
+      "title": "Lockheed Martin Announces Upcoming Flight Test of New Kill Vehicle",
+      "url": "https://www.tradingview.com/news/prnewswire:2ac8f53736efb:0-lockheed-martin-announces-upcoming-flight-test-of-new-kill-vehicle/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:30:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LMT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:0fbca29e0094b:0",
+      "title": "Wall Street Analyst Sees SpaceX Stock Tumbling Below IPO Price",
+      "url": "https://www.gurufocus.com/news/9250169/wall-street-analyst-sees-spacex-stock-tumbling-below-ipo-price",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:29:37+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html?.tsrc=rss",
       "title": "How the Fed just crushed the stock market",
       "url": "https://finance.yahoo.com/markets/article/how-the-fed-just-crushed-the-stock-market-202930309.html?.tsrc=rss",
@@ -58,6 +181,76 @@
       "extra": {}
     },
     {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47L18O:0",
+      "title": "Megaspeed disavowed indicted Chinese exec, but records show business dealings",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47L18O:0-megaspeed-disavowed-indicted-chinese-exec-but-records-show-business-dealings/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:28:54+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_S0N46X01I:0",
+      "title": "Brazil's Itau Unibanco gets approval from FDIC to constitute multiple bank in US",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_S0N46X01I:0-brazil-s-itau-unibanco-gets-approval-from-fdic-to-constitute-multiple-bank-in-us/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:28:34+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BMFBOVESPA:ITUB3"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47K0E4:0",
+      "title": "Israel's Gadi Eisenkot, the ex-military chief who unseated Netanyahu",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K0E4:0-israel-s-gadi-eisenkot-the-ex-military-chief-who-unseated-netanyahu/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:28:11+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
       "id": "yahoo:https://uk.finance.yahoo.com/news/nvidia-vows-tighter-control-ai-202807159.html?.tsrc=rss",
       "title": "Nvidia vows tighter control of AI chips after China smuggling scandal",
       "url": "https://uk.finance.yahoo.com/news/nvidia-vows-tighter-control-ai-202807159.html?.tsrc=rss",
@@ -75,6 +268,54 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47L22K:0",
+      "title": "Energy SpA Announces Confirmation Of Asset Protection Measures Pursuant To Art. 18 Of Business Crisis And Insolvency Code",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47L22K:0-energy-spa-announces-confirmation-of-asset-protection-measures-pursuant-to-art-18-of-business-crisis-and-insolvency-code/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:26:01+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MIL:ENY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261210008624:0",
+      "title": "Focus on January Weather Lifts Natural Gas — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261210008624:0-focus-on-january-weather-lifts-natural-gas-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:26:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:NG1!"
+        ]
+      }
     },
     {
       "id": "tradingview:DJN_DN20261210008616:0",
@@ -125,6 +366,33 @@
       }
     },
     {
+      "id": "tradingview:gurufocus:f4686650e094b:0",
+      "title": "JPMorgan Issues Stark Warning on UPS Stock for 2027",
+      "url": "https://www.gurufocus.com/news/9249994/jpmorgan-issues-stark-warning-on-ups-stock-for-2027",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:23:53+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:UPS",
+          "NYSE:JPM",
+          "NYSE:FDX",
+          "NASDAQ:AMZN"
+        ]
+      }
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/amazon-takes-aim-apples-turf-202324971.html?.tsrc=rss",
       "title": "Amazon Takes Aim at Apple's Turf With Major AI Push",
       "url": "https://finance.yahoo.com/technology/ai/articles/amazon-takes-aim-apples-turf-202324971.html?.tsrc=rss",
@@ -142,6 +410,83 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:gurufocus:76f776a0d094b:0",
+      "title": "Amazon Takes Aim at Apple's Turf With Major AI Push",
+      "url": "https://www.gurufocus.com/news/9250013/amazon-takes-aim-at-apples-turf-with-major-ai-push",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:23:24+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMZN",
+          "NASDAQ:AAPL",
+          "NASDAQ:GOOGL",
+          "NASDAQ:META"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:cdcd24797094b:0",
+      "title": "Honda Bets on New CEO to Reverse Costly Slump",
+      "url": "https://www.gurufocus.com/news/9250037/honda-bets-on-new-ceo-to-reverse-costly-slump",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:23:11+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:HMC",
+          "TSE:7267"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:b18fc3163094b:0",
+      "title": "Bank of America Makes Surprising U-Turn on SoFi Stock",
+      "url": "https://www.gurufocus.com/news/9249995/bank-of-america-makes-surprising-uturn-on-sofi-stock",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:23:01+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SOFI",
+          "NYSE:BAC"
+        ]
+      }
     },
     {
       "id": "tradingview:DJN_DN20261210008609:0",
@@ -164,6 +509,62 @@
         "urgency": 2,
         "symbols": [
           "NYMEX:PL1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:b8f1b6dd1094b:0",
+      "title": "Michael Burry Bucks Wall Street With Major Adobe Stock Bet",
+      "url": "https://www.gurufocus.com/news/9250050/michael-burry-bucks-wall-street-with-major-adobe-stock-bet",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:23:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ADBE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:327332115094b:0",
+      "title": "Wells Fargo Investment Institute lowers equity price targets across the board",
+      "url": "https://seekingalpha.com/news/4681346-wells-fargo-investment-institute-lowers-equity-price-targets-across-the-board?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:22:06+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:XLK",
+          "AMEX:IWM",
+          "AMEX:XLB",
+          "AMEX:XLY",
+          "TVC:US10Y",
+          "TVC:US30Y",
+          "NYSE:WFC",
+          "SP:SPX",
+          "FTSE:RUT"
         ]
       }
     },
@@ -252,6 +653,32 @@
       "extra": {}
     },
     {
+      "id": "tradingview:gurufocus:ec8406409094b:0",
+      "title": "DeepSeek's Massive IPO Plan Raises Fresh Questions for Nvidia",
+      "url": "https://www.gurufocus.com/news/9250144/deepseeks-massive-ipo-plan-raises-fresh-questions-for-nvidia",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:19:58+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA",
+          "NYSE:BABA",
+          "AMEX:IPO"
+        ]
+      }
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5235216:0",
       "title": "MDB: Enterprise expansion sustains Atlas growth as AI reshapes modernization and product investment",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5235216:0-mdb-enterprise-expansion-sustains-atlas-growth-as-ai-reshapes-modernization-and-product-investment/",
@@ -297,6 +724,28 @@
         "symbols": [
           "NYSE:OGS"
         ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_S0N46X01H:0",
+      "title": "Brazil's upcoming Finance Minister Trabuco will keep tax authority chief in the post",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_S0N46X01H:0-brazil-s-upcoming-finance-minister-trabuco-will-keep-tax-authority-chief-in-the-post/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:18:20+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -477,6 +926,30 @@
       "extra": {}
     },
     {
+      "id": "tradingview:gurufocus:08a29a584094b:0",
+      "title": "Bristol Myers Strikes Major Deal Amid Looming Revenue Threat",
+      "url": "https://www.gurufocus.com/news/9250163/bristol-myers-strikes-major-deal-amid-looming-revenue-threat",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:14:56+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BMY"
+        ]
+      }
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5235207:0",
       "title": "GTM: GTM One and rising consumption underpin the path to stronger growth in H2 2027",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5235207:0-gtm-gtm-one-and-rising-consumption-underpin-the-path-to-stronger-growth-in-h2-2027/",
@@ -518,6 +991,33 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:gurufocus:dfb9a593d094b:0",
+      "title": "Wall Street may be overlooking a critical AI bottleneck",
+      "url": "https://www.gurufocus.com/news/9250161/wall-street-may-be-overlooking-a-critical-ai-bottleneck",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:13:08+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SHAZ",
+          "NASDAQ:ALAB",
+          "NASDAQ:NVDA",
+          "NASDAQ:AMD"
+        ]
+      }
     },
     {
       "id": "tradingview:prnewswire:0253e88f1b5fc:0",
@@ -657,6 +1157,105 @@
       }
     },
     {
+      "id": "tradingview:gurufocus:c7dad108f094b:0",
+      "title": "Wedbush Sees Major Upside in AppLovin Stock Despite Risks",
+      "url": "https://www.gurufocus.com/news/9250441/wedbush-sees-major-upside-in-applovin-stock-despite-risks",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:10:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:APP",
+          "NASDAQ:META",
+          "NASDAQ:GOOGL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:9d8e1f7a2094b:0",
+      "title": "TSMC Stocks Move Lower as November Revenue Rises 63.5% but Trails October",
+      "url": "https://www.gurufocus.com/news/9250465/tsmc-stocks-move-lower-as-november-revenue-rises-635-but-trails-october",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:09:35+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:TSM",
+          "TWSE:2330"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:085d26df7094b:0",
+      "title": "Oracle Stocks Climb 3.02% as AI Financing Scare Spreads Before December 14 Earnings",
+      "url": "https://www.gurufocus.com/news/9250483/oracle-stocks-climb-302-as-ai-financing-scare-spreads-before-december-14-earnings",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:09:21+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ORCL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:a696a1fc1094b:0",
+      "title": "AMD Stocks Rise 0.5% as Broadcom's 270% Custom Chip Growth Tests Merchant GPU Case",
+      "url": "https://www.gurufocus.com/news/9250480/amd-stocks-rise-05-as-broadcoms-270-custom-chip-growth-tests-merchant-gpu-case",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:09:19+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:cryptobriefing:d29a149b6094b:0",
       "title": "Bitcoin retail long positions fell from 82% to 58% in five days, Maartunn says",
       "url": "https://cryptobriefing.com/bitcoin-retail-long-positions-drop-82-58/?utm_source=tickers&utm_medium=rss",
@@ -725,6 +1324,54 @@
         "urgency": 2,
         "symbols": [
           "NYSE:CWK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:72bd99cce094b:0",
+      "title": "Anthropic CEO Lands TIME Honor as Wall Street Eyes Next Move",
+      "url": "https://www.gurufocus.com/news/9250456/anthropic-ceo-lands-time-honor-as-wall-street-eyes-next-move",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:08:53+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:d0d357cdc094b:0",
+      "title": "Micron Stocks Climb 4% as $35.16 Billion Buyback Authorization Becomes Usable",
+      "url": "https://www.gurufocus.com/news/9250461/micron-stocks-climb-4-as-3516-billion-buyback-authorization-becomes-usable",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T04:08:34+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.187651+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MU"
         ]
       }
     },
@@ -19561,6 +20208,30 @@
         "symbols": [
           "NYSE:LEU"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8880579",
+      "title": "US terminating deportation protections for Lebanese nationals - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSnJXU19XMGdFQkVNT2dDdldsS1A5U0VPWG1XR24wMEViVGVMWlVVdXJDaGRFYUpfYUl6S1lLSzZwYmxpNkZNVklMX0lSZDFwdld5cjA3ZXFrdnlaRURsV2dVZEc1YV9GaVZaeXBUZmw1MmdPY0I4VEEzS0FyNHZkQ3JSVWN0bk9pNC1PeWNLcnZXcWtIVmI4c05nY1FoLS0tSHlnYmw2TjVlT3M5c183RA?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "US terminating deportation protections for Lebanese nationals Reuters",
+      "content": "US terminating deportation protections for Lebanese nationals Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:40:01+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T04:35:05.549171+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
