@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-10T20:47:20.915019+08:00",
-  "count": 5273,
+  "generated_at": "2026-12-10T20:50:03.592122+08:00",
+  "count": 5277,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 34,
+      "count": 35,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -224,6 +224,30 @@
         "symbols": [
           "NYSE:KWR"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8878994",
+      "title": "Gold bars and security patches: How the wealthy are protecting fortunes from AI hackers",
+      "url": "https://www.cnbc.com/2026/12/10/how-the-wealthy-are-protecting-fortunes-from-ai-hackers.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
+      "content": "Six in ten family offices have experienced a cyberattack and AI will help fuel future attacks. Some families are taking steps to counter the hackers.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T20:39:53+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T20:49:58.099117+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108567750-1796853451263-gettyimages-2216739512-029a8767copy.jpeg?v=1796853457&w=1920&h=1080"
       }
     },
     {
@@ -634,6 +658,25 @@
           "NASDAQ:ACIU"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/10/1-growth-stock-up-43-this-year-that-still-looks-cheap/?.tsrc=rss",
+      "title": "1 Growth Stock Up 43% This Year That Still Looks Cheap",
+      "url": "https://www.fool.com/investing/2026/12/10/1-growth-stock-up-43-this-year-that-still-looks-cheap/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "This stock is up 31% in just the past two weeks.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T20:35:01+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T20:49:57.353728+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:676fb3afd1b85:0",
@@ -59148,6 +59191,25 @@
       }
     },
     {
+      "id": "msn:83f5c50b757f840bdc687a4b5a7f049d73ec1978",
+      "title": "Hooker Furniture (HOFT) Q3 Earnings and Revenues Lag Estimates",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9ff5f182461d98a3d74037791f8d&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fhooker-furniture-hoft-q3-earnings-111501332.html&c=2728107079906453426&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Hooker Furniture (HOFT) delivered earnings and revenue surprises of -33.33% and -6.39%, respectively, for the quarter ended October 2026. Do the numbers hold clues to what lies ahead for the stock?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T11:15:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T20:49:59.203648+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47L02G:0",
       "title": "India expects higher sugar output than industry forecast, government sources say",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47L02G:0-india-expects-higher-sugar-output-than-industry-forecast-government-sources-say/",
@@ -101372,6 +101434,25 @@
       "published_at": "2026-12-10T03:32:00+08:00",
       "published_date": "2026-12-10",
       "fetched_at": "2026-12-10T20:47:08.138350+08:00",
+      "crawl_date": "2026-12-10",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e9f70bc7e4d52d84763fd24e056002c92a92f87f",
+      "title": "Coca-Cola: The Next Big Catalyst Is Not Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1a9ff5f182461d98a3d74037791f8d&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976549-coca-cola-the-next-big-catalyst-is-not-earnings-maintain-hold&c=8697419392087020793&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Coca-Cola's 5% case volume growth contrasts with flat North American volume; a tax verdict expected by mid-2027 could reshape leverage and returns.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-10T03:32:00+08:00",
+      "published_date": "2026-12-10",
+      "fetched_at": "2026-12-10T20:49:59.203648+08:00",
       "crawl_date": "2026-12-10",
       "lang": "en",
       "category": "english",
