@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T00:08:49.066953+08:00",
-  "count": 31,
+  "generated_at": "2026-12-12T00:11:24.297485+08:00",
+  "count": 32,
   "sources": [
     {
       "name": "cls",
@@ -15,17 +15,36 @@
     {
       "name": "jin10",
       "status": "ok",
-      "count": 27,
+      "count": 11,
       "error": ""
     },
     {
       "name": "sina",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwvf6170495.shtml",
+      "title": "以色列新任总理加迪・艾森科特简介",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcuwvf6170495.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "核心要点 以色列议会（克奈塞特）周四通过信任投票，支持加迪・艾森科特组建少数派政府，他正式接替本雅明・内塔尼亚胡，出任以色列总理。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:09:42+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:11:17.998098+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-12/doc-inkcusnx3343583.shtml",
       "title": "美联储古尔斯比警告美国通胀正从供应冲击转向需求过热，若物价压力持续或需加快加息",
