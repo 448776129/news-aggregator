@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T09:44:20.601847+08:00",
-  "count": 2294,
+  "generated_at": "2026-12-11T09:47:05.032523+08:00",
+  "count": 2298,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 2,
       "error": ""
     },
     {
@@ -33,11 +33,33 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 49,
+      "count": 50,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:dpa_afx:4ffed4f40d109:0",
+      "title": "CHINA PBOC CONDUCTS CNY256 BLN VIA O/N REVERSE REPO FRI",
+      "url": "https://www.tradingview.com/news/dpa_afx:4ffed4f40d109:0-china-pboc-conducts-cny256-bln-via-o-n-reverse-repo-fri/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T09:44:26+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T09:47:00.696234+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:dpa_afx:d66db4b46b485:0",
       "title": "Japanese Market Sharply Lower",
@@ -59,6 +81,30 @@
         "urgency": 2,
         "symbols": [
           "TVC:NI225"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:102edf26f094b:0",
+      "title": "GME Stock Plunges Overnight After GameStop Opens Door To 600M-Share Offering Amid eBay Acquisition Push",
+      "url": "https://stocktwits.com/news-articles/markets/equity/gme-stock-gamestop-600-million-share-offering-ebay-acquisition/cN5Ft9pR9UL",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T09:40:46+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T09:47:00.696234+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:GME"
         ]
       }
     },
@@ -49979,6 +50025,25 @@
       "extra": {}
     },
     {
+      "id": "msn:c135a6f7a5a3eda249da47cf15e5576f3d22af9f",
+      "title": "Sensex Today | Stock Market Live Updates: GIFT Nifty hints at a 200-point gap-down start ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b5614dd2a453db99b28355441a5dd&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-nifty-50-sensex-today-levels-ril-it-banks-navin-fluorine-mtar-ausfb-niit-learning-share-price-liveblog-20052588.htm&c=7747638979802771248&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "After a rally like the one in November, the Nifty bulls seem to be in no rush to push past the previous record high levels, as 26,000 continues to remain a barrier on the upside for the index. They ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:33:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T09:47:02.792978+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5231051:0",
       "title": "TCL.A: Q4 growth and lower leverage underpin stable FY2027 EBITDA guidance and targeted investment",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5231051:0-tcl-a-q4-growth-and-lower-leverage-underpin-stable-fy2027-ebitda-guidance-and-targeted-investment/",
@@ -54146,6 +54211,25 @@
       "published_at": "2026-12-11T00:00:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T09:41:07.208772+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:9ab7c49c81520b207f27a5bf802025cb3fa892cd",
+      "title": "What Costco Wholesale (COST) Said on Its Q1 Earnings Call",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b5615d2044516aa5a9886cf654ac1&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fcostco-wholesale-cost-said-q1-011246264.html&c=12697527986129494171&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Costco Wholesale (NASDAQ:COST) reported higher fiscal first-quarter earnings and sales, helped by membership growth, increased shopping frequency and a benefit from tariff refunds. The retailer said ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T09:47:02.792978+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
