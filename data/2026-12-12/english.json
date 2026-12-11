@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T06:02:10.915659+08:00",
-  "count": 1187,
+  "generated_at": "2026-12-12T06:05:07.020815+08:00",
+  "count": 1189,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 12,
+      "count": 14,
       "error": ""
     },
     {
@@ -1361,6 +1361,30 @@
         "symbols": [
           "NYSE:IP"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8885849",
+      "title": "FDA approves Eli Lilly's Foundayo pill for Type 2 diabetes, expanding use beyond obesity",
+      "url": "https://www.cnbc.com/2026/12/11/fda-approves-foundayo-for-type-2-diabetes.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The agency first cleared Foundayo for weight management in April.",
+      "content": "The agency first cleared Foundayo for weight management in April.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T05:43:24+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T06:05:03.994400+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "business",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108345367-1785944365993-gettyimages-2275860755-64393_48_mso6316.jpeg?v=1797022642&w=1920&h=1080"
       }
     },
     {
@@ -8774,6 +8798,30 @@
         "symbols": [
           "NASDAQ:NFLX"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8885749",
+      "title": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPejM5ZXEweEVCZTQtQXhlZ2o0ZmpjeUhSUlZWeGh6aGtjLVJKTldZeWdWZE9yTGE3T0lVOE54UC00WlkwbThzRFhyNENnb29kODFuT1NraXJUZzkyRGtxZGNTbHZlWmdhZ3djN1dmWkxKQ2pod0M0d0tuWUZoYVB1NndPck1nNlctQWpPcGtNU2hMLUZSNDE1NTE1Rmdnb0Mwb29lb0cxU1hwb2xjZWRwTXF0RkY0Y0J3LTVORw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters",
+      "content": "Palestinian basketball player among 10 killed in Israeli strikes in Gaza Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T04:32:50+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T06:05:03.994400+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
