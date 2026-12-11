@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T07:17:06.551325+08:00",
-  "count": 1375,
+  "generated_at": "2026-12-12T07:26:12.128739+08:00",
+  "count": 1378,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,57 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47M1I2:0",
+      "title": "US FDA approves Lilly's Foundayo pill for adults with type 2 diabetes",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47M1I2:0-us-fda-approves-lilly-s-foundayo-pill-for-adults-with-type-2-diabetes/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T07:22:32+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T07:26:04.109714+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LLY",
+          "OMXCOP:NOVO_B"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47M16P:0",
+      "title": "Philips sues rival Gillette over lime-green razor branding",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M16P:0-philips-sues-rival-gillette-over-lime-green-razor-branding/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T07:20:41+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T07:26:04.109714+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:PHIA",
+          "NYSE:PG",
+          "NSE:GILLETTE"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47M14J:0",
       "title": "Trump’s DOJ clears path to exclude migrants without legal status from US census",
@@ -227,6 +278,25 @@
           "TSXV:GRZ"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/microsoft-msft-azure-named-eu-230840360.html?.tsrc=rss",
+      "title": "Microsoft (MSFT) Azure Was Named An EU Gatekeeper Under The DMA",
+      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-azure-named-eu-230840360.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Microsoft (NasdaqGS:MSFT) has had its Azure cloud platform designated a \"gatekeeper\" under the EU Digital Markets Act by the European Commission. The designation introduces new interoperability, anti-lock-in, and anti-self-preferencing obligations that directly apply to Azure services in the EU. Microsoft has publicly criticized the decision, arguing that the ruling does not adequately address practices of other large cloud competitors. The EU's gatekeeper label for Azure under the DMA is a...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T07:08:40+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T07:26:04.008363+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47M1QG:0",
