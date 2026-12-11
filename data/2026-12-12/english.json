@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T07:47:09.000413+08:00",
-  "count": 1389,
+  "generated_at": "2026-12-12T07:53:29.447538+08:00",
+  "count": 1391,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47M14W:0",
+      "title": "Wizz Air - Confirms A Security Incident Affecting Several Wizzair.Com Customer Accounts",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47M14W:0-wizz-air-confirms-a-security-incident-affecting-several-wizzair-com-customer-accounts/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T07:50:32+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T07:53:26.084484+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:WIZZ"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261211007973_20261211007979:0",
       "title": "Elauwit Connection Gets Nasdaq Notice of Non-Compliance With $35M Market Value Requirement",
@@ -2233,6 +2257,25 @@
           "COMEX:SI1!"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/8d78dbcf-4694-33be-bd9c-01f415374d93/dell%2C-nvidia%2C-chevron%2C.html?.tsrc=rss",
+      "title": "Dell, Nvidia, Chevron, United, GameStop, and More Stocks That Explain Today’s Market",
+      "url": "https://finance.yahoo.com/m/8d78dbcf-4694-33be-bd9c-01f415374d93/dell%2C-nvidia%2C-chevron%2C.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Dell drops after Nvidia plans a change to its chip supply model.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T06:26:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T07:53:25.375895+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261211007706:0",
