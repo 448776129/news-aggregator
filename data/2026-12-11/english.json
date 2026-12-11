@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T16:32:20.706054+08:00",
-  "count": 3723,
+  "generated_at": "2026-12-11T16:35:08.372399+08:00",
+  "count": 3740,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 41,
       "error": ""
     },
     {
@@ -39,6 +39,294 @@
   ],
   "items": [
     {
+      "id": "alpaca:142081716",
+      "title": "JPMorgan Adjusts Price Target for SCHOTT Pharma",
+      "url": "https://www.comdirect.de/inf/news/allenews.html?OFFSET=1",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "JPMorgan has updated its price target for SCHOTT Pharma while maintaining an 'Overweight' rating.",
+      "content": "JPMorgan has lowered its price target for SCHOTT Pharma AG & Co. KGaA. The firm continues to maintain an 'Overweight' rating on the company's stock. This adjustment was reported on December 11, 2026.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T16:33:06+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:35:03.343039+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "1SXP"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:142081403",
+      "title": "Ericsson Announces Global Deployment of AI-Powered RAN",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261211hs17728/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Ericsson has confirmed that its AI-powered Radio Access Network (AI RAN) software is now live and operational at more than 60,000 sites across commercial 5G networks globally.",
+      "content": "Ericsson announced that its AI RAN technology is currently delivering performance improvements, including increased spectral efficiency and faster download speeds, for service providers in North America, Asia, Europe, and the Middle East. The company stated that these gains are achieved through software activation on existing infrastructure, with negligible additional energy consumption. With over 90 percent of its Massive MIMO sites globally considered AI-ready, Ericsson indicated the potential to scale the deployment to hundreds of thousands of additional sites. The update was highlighted during the 6G Vision Fest 2026 in South Korea, where Ericsson executives emphasized that AI-powered network capabilities are already commercially available and operational.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T16:32:52+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:35:03.343039+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "ERIC"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:142081402",
+      "title": "JPMorgan Raises Price Target for Springer Nature to 34 Euro",
+      "url": "https://www.comdirect.de/inf/news/allenews.html?OFFSET=1",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "JPMorgan has updated its outlook on Springer Nature, raising the price target to 34 euros while maintaining an 'Overweight' rating.",
+      "content": "Investment bank JPMorgan has adjusted its financial target for Springer Nature AG & Co. KGaA, increasing the price target to 34 euros. The firm continues to maintain an 'Overweight' rating on the company's stock. This update reflects the bank's current assessment of the company's market position and future performance expectations.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T16:32:50+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:35:03.343039+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "SPG"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:142081401",
+      "title": "Alibaba's Wan 3.0 AI Video Model Leads OpenRouter Leaderboard",
+      "url": "https://www.chinadailyasia.com/article/644132",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Alibaba's Wan 3.0 video generation model secured the top position on the OpenRouter weekly leaderboard for API request volume.",
+      "content": "Alibaba's Wan 3.0 model ranked first on the US-based model aggregation platform OpenRouter's weekly leaderboard for video generation models. During the period of November 23-29, the model recorded approximately 61,000 weekly API requests, representing a 28 percent increase. This performance highlights the growing adoption of Alibaba's AI technology in the studio-grade production sector.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T16:32:49+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:35:03.343039+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "BABA"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:142081400",
+      "title": "Metaplanet Revises Capital Allocation Policy and Withdraws Bitcoin Accumulation Target",
+      "url": "https://www.moomoo.com/stock/3350-JP?chain_id=Name1K9-3FXPhg.1lhn4b0&global_content=%7B%22promote_id%22%3A13764%2C%22sub_promote_id%22%3A57%2C%22f%22%3A%22www.moomoo.com%2Fstock%2F3350-JP%2Fcommunity%22%7D",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Metaplanet Inc. has announced a shift in its capital allocation strategy, which includes the potential phased sale of approximately 15% of its Bitcoin holdings and the withdrawal of its year-end target of 100,000 BTC.",
+      "content": "Metaplanet Inc. has revised its capital allocation policy, granting the company the flexibility to sell approximately 15% of its Bitcoin holdings in phases. As part of this strategic shift, the company has officially withdrawn its previous year-end target of accumulating 100,000 BTC. Management indicated that proceeds from these potential sales may be utilized for share buybacks or the redemption of debt obligations. This development marks a significant change in the company's aggressive Bitcoin-focused treasury strategy.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T16:32:45+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:35:03.343039+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "3350"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:142081399",
+      "title": "Akkodis Expands Global Portfolio with PROVEtech AI-Powered Testing Solutions",
+      "url": "https://www.openpr.de/pr-agentur/handel/",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Akkodis, a digital engineering consultancy and subsidiary of the Adecco Group, has announced the global expansion of its PROVEtech platform, which provides AI-supported testing, validation, and diagnostics.",
+      "content": "Akkodis, a global digital engineering consultancy under the Adecco Group, has announced the worldwide rollout of its PROVEtech platform. The platform integrates hardware-independent, AI-driven test automation, simulation, and diagnostics to support product validation from early virtual development stages through to real-world testing. This expansion aims to enhance the company's digital engineering capabilities by providing comprehensive validation solutions. The announcement highlights the company's ongoing focus on integrating advanced AI technologies into its service offerings.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T16:32:22+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:35:03.343039+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "ADEN"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:142081398",
+      "title": "Leonardo Board Approves Potential Increase in Avio Stake to 29.9%",
+      "url": "https://it.marketscreener.com/notizie/europa-in-profondo-rosso-con-milano-a-2-1-a-picco-il-petrolio-ce7850d8df8af420",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "The board of directors of Leonardo S.p.A. has authorized the potential increase of its equity stake in Avio S.p.A. up to 29.9% of the company's capital.",
+      "content": "Leonardo S.p.A.'s board of directors has given approval to increase the company's shareholding in Avio S.p.A. to a maximum of 29.9% of its capital. This strategic move follows reports that Leonardo is strengthening its position in the aerospace firm. The announcement was noted as a factor in Avio's stock performance on December 11, 2026, where the company's shares traded in positive territory despite broader market declines. The decision represents a significant development in the ownership structure and governance landscape surrounding Avio.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T16:32:14+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:35:03.343039+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "AVIO"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:142081397",
+      "title": "Volkswagen Postpones Decision on New Audi Plant in the USA",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/vw-aktie-stabil-entscheidung-ueber-audi-werk-in-den-usa-vertagt-1036837043",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Volkswagen's supervisory board has delayed its decision regarding the construction of a new Audi manufacturing facility in the United States.",
+      "content": "The supervisory board of Volkswagen AG has officially postponed a decision concerning a proposed new production plant for its subsidiary, Audi, in the United States. The board held intensive discussions regarding the planned facility and the company's broader North American strategy before reaching the decision to delay. This development reflects ongoing deliberations within the group regarding its manufacturing footprint and strategic direction in the North American market.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T16:32:09+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:35:03.343039+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "VOW3"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:142081396",
+      "title": "Bekaert Provides Update on Liquidity Agreement",
+      "url": "https://www.globenewswire.com/news/industrials-utilities/industrials",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Bekaert has released a routine update regarding its liquidity agreement with Kepler Cheuvreux for the period from 3 December 2026 to 9 December 2026.",
+      "content": "Bekaert has issued a routine update concerning its liquidity agreement with Kepler Cheuvreux. The disclosure covers the period from 3 December 2026 to 9 December 2026. This agreement was originally announced on 25 June 2024 and is part of the company's standard financial reporting and market maintenance activities.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T16:32:06+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:35:03.343039+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "BEKB"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:142081395",
+      "title": "Partners Group Announces Executive Board Changes and Partner Promotions",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/partners-group-aktie-weit-im-minus-neue-mitglieder-in-der-geschaftsleitung-berufen-1036837546",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Partners Group has appointed two new members to its executive board and promoted eight leaders to partners, effective January 1, 2027.",
+      "content": "Partners Group announced that Andrew Bellis and Yves Schneller will join its executive board on January 1, 2027, subject to regulatory approval from FINMA. Andrew Bellis, who has been with the firm since 2017, currently leads the private credit business, while Yves Schneller, a member of the firm since 2008, will take on the role of Chief Legal Officer in addition to his current responsibilities in product solutions. Concurrently, Anette Waygood will step down from the executive board as part of a rotation, though she will remain with the firm as Deputy Chief Legal Officer and head of the Compliance, Legal, and Tax department. Additionally, the company promoted eight individuals to the position of partner. The firm continues its transition to a co-CEO leadership structure under Roberto Cagnati and Juri Jenkner.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T16:32:02+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:35:03.343039+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "PGHN"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:142081394",
+      "title": "DZ BANK Downgrades Fresenius Medical Care Stock to 'Hold'",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/analyse-dz-bank-senkt-fresenius-medical-care-fmc-st-aktie-auf-halten-herab-1036837620",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "DZ BANK has downgraded Fresenius Medical Care's stock from 'Buy' to 'Hold' and lowered its fair value estimate from 50 to 40 euros, citing uncertainty following allegations from Viceroy Research.",
+      "content": "DZ BANK analyst Sven Kürten downgraded Fresenius Medical Care shares to 'Hold' from 'Buy' and reduced the fair value target to 40 euros from 50 euros. The downgrade is attributed to uncertainty stemming from serious allegations made by short-seller Viceroy Research. According to the report, the company has not yet provided a substantive response to the claims and is currently in the process of reviewing the situation.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T16:32:01+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:35:03.343039+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "FMS"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:142081393",
+      "title": "SoftBank Corp. and Ericsson Collaborate on AI-RAN Technology Trials",
+      "url": "https://www.manilatimes.net/2026/12/11/tmt-newswire/pr-newswire/ericsson-ai-ran-live-and-delivering-tangible-benefits-in-multiple-regions/2488367",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "SoftBank Corp. and Ericsson have conducted trials and demonstrations focused on integrating AI into Radio Access Networks (RAN) and physical AI applications.",
+      "content": "SoftBank Corp., a subsidiary of SoftBank Group Corp., has engaged in collaborative trials with Ericsson to advance AI-native autonomous networks. The initiatives include testing AI in Radio Access Networks (RAN) on Japan's 5G infrastructure and demonstrating network-enabled Physical AI. Additionally, the companies achieved successful interworking between the AITRAS Orchestrator and the Ericsson Intelligent Automation Platform. These efforts are part of a broader industry push to enhance network efficiency and autonomy through AI-RAN technology.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T16:32:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:35:03.343039+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "9984"
+        ]
+      }
+    },
+    {
       "id": "alpaca:142081091",
       "title": "Danone Issues No Stabilisation Notice",
       "url": "https://www.globenewswire.com/news-release/2026/12/11/3419754/0/en/hsbc-continental-europe-post-stabilisation-notice.html",
@@ -59,6 +347,30 @@
         "source": "fiscal.ai",
         "symbols": [
           "BN"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:142081391",
+      "title": "Aker Solutions Signs Substantial Five-Year Maintenance Contract with Brunei Shell Petroleum",
+      "url": "https://www.akersolutions.com/news/news-archive/2026/aker-solutions-signs-brownfield-services-contract-in-brunei/",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Aker Solutions has secured a five-year contract with Brunei Shell Petroleum Company Sdn Bhd (BSP) for integrated maintenance, turnaround, and construction services on its offshore assets.",
+      "content": "Aker Solutions, through its joint venture PTAS Aker Solutions Sdn Bhd, has signed a five-year contract with Brunei Shell Petroleum Company Sdn Bhd (BSP) to provide maintenance, turnaround, and construction services. The agreement includes an option to extend the contract by an additional two years. The scope of work encompasses work planning, fabrication, offshore execution, and specialist services for BSP's offshore assets. Aker Solutions classifies the contract as \"substantial,\" with a value estimated between NOK 2.5 billion and NOK 4.0 billion, and expects to book it as order intake in its Life Cycle segment for the fourth quarter of 2026. Mobilization and transition activities are set to begin immediately, with full contract commencement scheduled for July 1, 2027.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T16:31:54+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:35:03.343039+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "AKER"
         ]
       }
     },
@@ -31583,6 +31895,25 @@
       "extra": {}
     },
     {
+      "id": "msn:3d218cb4962e5ee1bb11298858c11c1bcd5833a2",
+      "title": "Costco: Earnings Strength Doesn't Justify The Premium Valuation (Rating Downgrade)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bb5b7425f43bb8e0e61849b569dfa&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976994-costco-q1-earnings-strength-doesnt-justify-premium-valuation-downgrade&c=8396050724228267773&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The bear case on Costco stock: shares trade above 52x trailing earnings, while a reverse DCF requires 41% annual levered free cash flow growth for five years.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T08:20:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:35:05.235109+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:stocktwits:915f51eef094b:0",
       "title": "Citi Trims AT&T Price Target After ‘Too Aggressive’ Pricing; CEO Stankey Calls SpaceX Just Another Competitor",
       "url": "https://stocktwits.com/news-articles/markets/equity/citi-trims-at-and-t-price-target-after-too-aggressive-pricing-ceo-stankey-calls-space-x-just-another-competitor/cN5FA20R9UO",
@@ -45679,6 +46010,25 @@
       "published_at": "2026-12-11T05:33:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T16:32:16.988517+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d6f98cf5f1c2b26616f9b67e71b997de6778eed8",
+      "title": "First Advantage: Savings From The Sterling Merger And Reducing Debt Will Support Earnings ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bb5b7425f43bb8e0e61849b569dfa&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976969-first-advantage-stock-savings-from-sterling-merger-and-reducing-debt-will-support-earnings-growth-2027&c=15836555977254991144&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Sterling savings and debt repayment could support 2027 earnings growth; valuation assumes $535 million adjusted EBITDA.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:33:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:35:05.235109+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
@@ -79783,6 +80133,25 @@
       "extra": {}
     },
     {
+      "id": "msn:810fdbb614184a90efad33f67841fd8a86d6d97d",
+      "title": "Sensex Today | Stock Market Live Updates: Nifty surges 160 points; Tata Motors PV, NTPC top ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bb5b71f0f4a80a382b013f4739cbd&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-nifty-50-sensex-today-levels-ril-it-banks-navin-fluorine-mtar-ausfb-niit-learning-share-price-liveblog-20052588.htm&c=7747638979802771248&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "After a rally like the one in November, the Nifty bulls seem to be in no rush to push past the previous record high levels, as 26,000 continues to remain a barrier on the upside for the index. They ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:33:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:35:05.235109+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5231051:0",
       "title": "TCL.A: Q4 growth and lower leverage underpin stable FY2027 EBITDA guidance and targeted investment",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5231051:0-tcl-a-q4-growth-and-lower-leverage-underpin-stable-fy2027-ebitda-guidance-and-targeted-investment/",
@@ -86420,6 +86789,25 @@
       "published_at": "2026-12-11T00:00:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T16:32:16.988517+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:8cf64d3e30141db9565df7c1ddb1f193c25f84d4",
+      "title": "Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bb5b7425f43bb8e0e61849b569dfa&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2ftech-forward-earnings-estimates-topped-034011693.html&c=132952097027105699&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Key TakeawaysSchwab’s Kevin Gordon said tech’s blended 12-month forward earnings estimates had risen more than 90% year over year at one point, a pace he had never seen before. Analysts expect Nvidia ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:35:05.235109+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
