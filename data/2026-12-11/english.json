@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T13:11:16.244396+08:00",
-  "count": 2755,
+  "generated_at": "2026-12-11T13:14:10.120459+08:00",
+  "count": 2762,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,61 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47L2L9:0",
+      "title": "Novatek Is Courting Chinese Buyers For Long-Term Sales Agreements - Bloomberg News",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47L2L9:0-novatek-is-courting-chinese-buyers-for-long-term-sales-agreements-bloomberg-news/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T13:12:22+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:14:05.853533+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "RUS:NVTK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:4728d7d7d2146:0",
+      "title": "UBS: HK Banks Raise Prime Rate by 12.5 bps; Negative Read-Through for Property Stocks",
+      "url": "https://www.tradingview.com/news/moodys:4728d7d7d2146:0-ubs-hk-banks-raise-prime-rate-by-12-5-bps-negative-read-through-for-property-stocks/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "AASTOCKS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T13:10:16+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:14:05.853533+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:2388",
+          "HKEX:16",
+          "HKEX:12",
+          "HKEX:1113",
+          "HKEX:83",
+          "HKEX:4",
+          "HKEX:823",
+          "HKEX:1972"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47M03X:0",
       "title": "Dollar reigns supreme as AI trade turns sour",
@@ -69,6 +124,30 @@
           "FX:USDCNH",
           "FX:USDCAD",
           "FX:USDJPY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:2ced83df0094b:0",
+      "title": "Explained - Key factors currently pressuring metal prices and stocks",
+      "url": "https://www.tradingview.com/news/cnbctv:2ced83df0094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T13:08:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:14:05.853533+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:CNXMETAL"
         ]
       }
     },
@@ -122,6 +201,28 @@
           "NYMEX:PA1!",
           "OANDA:XAUUSD"
         ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:154d87878094b:0",
+      "title": "India remains a buy on dips market; Quant MF's Sandeep Tandon flags risks in midcaps",
+      "url": "https://www.tradingview.com/news/cnbctv:154d87878094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T13:02:19+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:14:05.853533+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -45868,6 +45969,25 @@
       "extra": {}
     },
     {
+      "id": "msn:9549d5fa0655cbbc65cdf4942d87923805bacd48",
+      "title": "Imperial Petroleum: Better Earnings, Same Capital Allocation Concerns",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b869e1b054af7ac892eecf5b29db3&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976948-imperial-petroleum-better-earnings-same-capital-allocation-concerns&c=6354879242331912226&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Imperial Petroleum Inc. remains a Sell: stronger earnings and buybacks do not offset concerns about dilution, capital allocation, and weaker tanker earnings. Q3 adjusted EPS rose to $0.49 from $0.32 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:13:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:14:07.550321+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:dpa_afx:543a0a1fa70cf:0",
       "title": "European Markets Close Weak On Inflation, Rate Concerns",
       "url": "https://www.tradingview.com/news/dpa_afx:543a0a1fa70cf:0-european-markets-close-weak-on-inflation-rate-concerns/",
@@ -64486,6 +64606,44 @@
       "published_at": "2026-12-11T00:00:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T13:11:15.620356+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:0f940a1b44a0433d06c80b1d5549a9d7db32de5a",
+      "title": "How Full Year Earnings At IntegraFin Holdings Shares Has Changed Its Investment Story",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b869e1b054af7ac892eecf5b29db3&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2ffull-earnings-integrafin-holdings-shares-042744981.html&c=8319338270707421720&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "IntegraFin Holdings reported full year 2026 results showing net income of £71.6 million compared with £51.3 million a year earlier, alongside higher basic and diluted earnings per share from ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:14:07.550321+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:328097c8badac8fdc98aae5cd4542d6ea5f8da20",
+      "title": "Is International Seaways (INSW) Still Reasonably Priced After Strong Earnings?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b869e1b054af7ac892eecf5b29db3&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2finternational-seaways-insw-still-reasonably-043006011.html&c=14261455222148044652&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "International Seaways has rewarded shareholders with a very large 5 year gain, so the key issue now is whether the current share price still lines up with the earnings that support it. After such a ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:14:07.550321+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
