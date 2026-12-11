@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T13:02:07.503292+08:00",
-  "count": 2736,
+  "generated_at": "2026-12-11T13:05:14.093395+08:00",
+  "count": 2743,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 38,
+      "count": 39,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -38,6 +38,61 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47M0BQ:0",
+      "title": "China blue-chips head for weekly loss as AI jitters hit tech",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47M0BQ:0-china-blue-chips-head-for-weekly-loss-as-ai-jitters-hit-tech/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T13:01:51+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:05:08.152138+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SZSE:399300",
+          "SSE:000001",
+          "SSE:930713",
+          "SZSE:399006",
+          "SSE:000688",
+          "HSI:HSI",
+          "HSI:HSTECH",
+          "SSE:000300"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:142057041",
+      "title": "Neurovia AI Partners with Cross Point Middle East Technologies for UAE Deployment",
+      "url": "https://www.prnewswire.com/news-releases/roboais-neurovia-ai-signs-strategic-partnership-with-cross-point-targeting-a-us90-million-commercial-opportunity-in-the-uae-302963390.html",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Neurovia AI, a subsidiary of Robo.ai Inc., has entered a strategic partnership with Cross Point Middle East Technologies LLC to accelerate the deployment of its NeuroStream technology in the UAE.",
+      "content": "The partnership, announced at GITEX GLOBAL 2026, aims to integrate NeuroStream technology into large-scale surveillance and critical infrastructure networks across the United Arab Emirates. The collaboration targets a commercial opportunity estimated at approximately US$90 million over a 12-month period. This initiative is part of Robo.ai's broader strategy to expand its AI-driven visual data infrastructure and intelligent industry solutions in the region.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T13:01:44+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:05:08.119909+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "AIIO"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47M09O:0",
       "title": "India bonds ride Treasury rally before new 10-year sale",
@@ -30502,6 +30557,30 @@
       }
     },
     {
+      "id": "finnhub:8882233",
+      "title": "Salman Rushdie attacker is sentenced to additional 10 years in prison - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPbHJzR0hTbDlnXzhKX1g0SU1lbnktWDZhRl9LVmwyRnRVU0UwOU9KZ1NMcVRDZ1pJMlFHQktwVHZhLWtEQTE5MGhSNG5BU3VXUk83XzNtMEUwMFdHLTRabjdjZmNKOTZfYjNNdmUwa3pLSFBUXzVSQ2xsejRBZHNtR1QzeTlad1pkelNzcm5QYnJFSEwtMU5nY2FVSktyNktTdmlENWJvdmE?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Salman Rushdie attacker is sentenced to additional 10 years in prison Reuters",
+      "content": "Salman Rushdie attacker is sentenced to additional 10 years in prison Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:13:36+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:05:08.325897+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUA384JJV:0",
       "title": "Edison International Board Elects Steven D. Powell As Next CEO Sce Board Elects Jill C. Anderson President",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA384JJV:0-edison-international-board-elects-steven-d-powell-as-next-ceo-sce-board-elects-jill-c-anderson-president/",
@@ -45595,6 +45674,25 @@
       "extra": {}
     },
     {
+      "id": "msn:36aac33bf24292c2517b9f33ed899242bf88d627",
+      "title": "Imperial Petroleum: Better Earnings, Same Capital Allocation Concerns",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b84844aa24adc8ae0d8f264651075&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976948-imperial-petroleum-better-earnings-same-capital-allocation-concerns&c=6354879242331912226&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Imperial Petroleum Inc. remains a Sell: stronger earnings and buybacks do not offset concerns about dilution, capital allocation, and weaker tanker earnings. Q3 adjusted EPS rose to $0.49 from $0.32 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:13:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:05:10.017547+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:dpa_afx:543a0a1fa70cf:0",
       "title": "European Markets Close Weak On Inflation, Rate Concerns",
       "url": "https://www.tradingview.com/news/dpa_afx:543a0a1fa70cf:0-european-markets-close-weak-on-inflation-rate-concerns/",
@@ -54673,6 +54771,25 @@
       "published_at": "2026-12-11T01:00:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T11:59:06.317754+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:c679d0f319342ff97b592315c68dedd8b8c94392",
+      "title": "Stock Market News, Dec. 10, 2026: Stocks Slide After CPI Data Cements Fed-Hike Expectations",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b84840118475483c285763974a3b4&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-cpi-report-inflation-12-10-2026&c=143234265567728693&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T01:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:05:10.017547+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
@@ -64061,6 +64178,44 @@
       "published_at": "2026-12-11T00:00:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T13:02:06.215221+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:ef6b1bfa9988fe1b795b2612daf60ff3f8c41d2a",
+      "title": "How Full Year Earnings At IntegraFin Holdings Shares Has Changed Its Investment Story",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b84844aa24adc8ae0d8f264651075&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2ffull-earnings-integrafin-holdings-shares-042744981.html&c=8319338270707421720&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "IntegraFin Holdings reported full year 2026 results showing net income of £71.6 million compared with £51.3 million a year earlier, alongside higher basic and diluted earnings per share from ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:05:10.017547+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d25589a74bafd734260d0da396a5f819aca0ff87",
+      "title": "Is International Seaways (INSW) Still Reasonably Priced After Strong Earnings?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b84844aa24adc8ae0d8f264651075&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2finternational-seaways-insw-still-reasonably-043006011.html&c=14261455222148044652&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "International Seaways has rewarded shareholders with a very large 5 year gain, so the key issue now is whether the current share price still lines up with the earnings that support it. After such a ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:05:10.017547+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
