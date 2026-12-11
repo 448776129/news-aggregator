@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T01:26:26.501417+08:00",
-  "count": 295,
+  "generated_at": "2026-12-12T01:29:08.592767+08:00",
+  "count": 313,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,333 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 32,
+      "count": 34,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47M149:0",
+      "title": "Wall St bounces back as oil price slump powers AI recovery",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47M149:0-wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:28:02+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.266785+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AVGO",
+          "NASDAQ:MU",
+          "NASDAQ:AMD",
+          "NASDAQ:SOX",
+          "NASDAQ:NVDA",
+          "NASDAQ:META",
+          "SP:S5TELS",
+          "NASDAQ:GOOG",
+          "NASDAQ:AMZN",
+          "SP:S5COND",
+          "NASDAQ:ANT",
+          "ICEEUR:BRN1!",
+          "SP:SPN",
+          "NYSE:XOM",
+          "NYSE:CVX",
+          "NASDAQ:CRWV",
+          "NASDAQ:IREN",
+          "NASDAQ:NBIS",
+          "DJ:DJI",
+          "TVC:IXIC",
+          "NYSE:GME",
+          "NASDAQ:ABNB",
+          "NASDAQ:PFG",
+          "NYSE:LUV",
+          "NASDAQ:UAL",
+          "NYSE:DAL",
+          "SP:SPX",
+          "TVC:DJI",
+          "NASDAQ:IXIC",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47M0YS:0",
+      "title": "North Sea Crude - WTI, Forties drop",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M0YS:0-north-sea-crude-wti-forties-drop/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:26:29+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.266785+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47M1PV:0",
+      "title": "US CDC Reports 17 Measles-Related Deaths In US In 2026",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47M1PV:0-us-cdc-reports-17-measles-related-deaths-in-us-in-2026/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:26:16+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.266785+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261211005265:0",
+      "title": "Austria's Government Bond Issuance Set to Decline in 2027",
+      "url": "https://www.tradingview.com/news/DJN_DN20261211005265:0-austria-s-government-bond-issuance-set-to-decline-in-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:26:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.266785+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:3b3244128139b:0",
+      "title": "David Rosen Discloses 9.0% Stake in Golar LNG",
+      "url": "https://www.tradingview.com/news/tradingview:3b3244128139b:0-david-rosen-discloses-9-0-stake-in-golar-lng/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:26:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.266785+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GLNG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261211005266:0",
+      "title": "Wheat Down Without Catalyst to Lift It — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261211005266:0-wheat-down-without-catalyst-to-lift-it-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:26:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.266785+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZW1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261211005261:0",
+      "title": "Bill Gates Criticizes White House Intervention in Nvidia Saga — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261211005261:0-bill-gates-criticizes-white-house-intervention-in-nvidia-saga-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:25:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.266785+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:440f13b6b094b:0",
+      "title": "Oil prices will decline due to oversupply, says Niles Investment Management’s Dan Niles",
+      "url": "https://seekingalpha.com/news/4681759-oil-prices-will-decline-due-to-oversupply-says-niles-investment-management-s-dan-niles?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:24:03+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.266785+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:08679bc311868:0",
+      "title": "Stifel maintains RH at Hold, lowers price target to $65 from $120",
+      "url": "https://www.tradingview.com/news/tradingview:08679bc311868:0-stifel-maintains-rh-at-hold-lowers-price-target-to-65-from-120/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:22:42+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.266785+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:RH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47M0WW:0",
+      "title": "Europe's STOXX 600 ends at two-week low as energy and banks weigh; rate outlook in focus",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M0WW:0-europe-s-stoxx-600-ends-at-two-week-low-as-energy-and-banks-weigh-rate-outlook-in-focus/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:21:48+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.266785+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:SXXP",
+          "STOXX:SXEP",
+          "XETR:LHA",
+          "TMP:RYAI",
+          "STOXX:SX7P",
+          "ATHEX:EUROB",
+          "LSE:STAN",
+          "EURONEXT:PX1",
+          "TVC:UKX",
+          "STOXX:SXXP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:1271d98f7276f:0",
+      "title": "Stifel downgrades Inventiva to Hold from Buy, lowers price target to $3 from $12",
+      "url": "https://www.tradingview.com/news/tradingview:1271d98f7276f:0-stifel-downgrades-inventiva-to-hold-from-buy-lowers-price-target-to-3-from-12/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:20:55+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.266785+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:IVA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261211005241:0",
+      "title": "Stocks Rise After Thursday's Freakout — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261211005241:0-stocks-rise-after-thursday-s-freakout-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:20:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.266785+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47M19I:0",
       "title": "Alter Ego Media Sets Final Offering Price At €5.80 Per Share In Euronext Athens Public Offering",
@@ -111,6 +433,25 @@
       }
     },
     {
+      "id": "yahoo:73f4a7df0954cfbae41971e5b756b8af9c62f1fb",
+      "title": "She Stays in Her Own Home at 84 With a Robot Companion on the Counter and a Medicaid-Paid Aide, Avoiding the Nursing Home. After She Dies, the State Bills Her Estate $120,000 for the Care at Home",
+      "url": "https://247wallst.com/personal-finance/2026/12/11/she-stays-in-her-own-home-at-84-with-a-robot-companion-on-the-counter-and-a-medicaid-paid-aide-avoiding-the-nursing-home-after-she-dies-the-state-bills-her-estate-120000-for-the-care-at-home/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Consider a widow, 84, whose main asset is the house she paid off decades ago, choosing a Medicaid-paid aide at home over institutional care. She dies there as she wanted, and Medicaid officials in her state then file a claim for $120,000 against her estate. The bill comes from the Medicaid Estate Recovery Program. For […]",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:18:38+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.202054+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261211005201:0",
       "title": "Disney Seeks to Renew Jimmy Kimmel Deal, but Wants to Slash Costs — WSJ",
       "url": "https://www.tradingview.com/news/DJN_DN20261211005201:0-disney-seeks-to-renew-jimmy-kimmel-deal-but-wants-to-slash-costs-wsj/",
@@ -158,6 +499,25 @@
           "MIL:LDO"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/11/nvidia-isnt-the-only-ai-chip-stock-that-could-make-investors-rich-2/?.tsrc=rss",
+      "title": "Nvidia Isn’t the Only AI Chip Stock That Could Make Investors Rich",
+      "url": "https://247wallst.com/investing/2026/12/11/nvidia-isnt-the-only-ai-chip-stock-that-could-make-investors-rich-2/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "AMD has already nearly doubled this year, yet Wall Street still sees room to run. What would it take for the chipmaker to push past a price few expected, and what could derail it before 2027 arrives?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:17:32+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.202054+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:cryptobriefing:057ff7e73094b:0",
@@ -374,6 +734,25 @@
       "extra": {}
     },
     {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/11/the-nasdaqs-2026-gain-is-almost-gone-after-a-3-plunge/?.tsrc=rss",
+      "title": "The Nasdaq’s 2026 Gain Is Almost Gone After a 3% Plunge",
+      "url": "https://247wallst.com/investing/2026/12/11/the-nasdaqs-2026-gain-is-almost-gone-after-a-3-plunge/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A stalled West Virginia data center, hot inflation, and a surprise Fed hike have rattled the AI trade. Two specific price levels could show whether this selloff is contained or about to spread.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:13:28+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.202054+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:cnbctv:ea4d08eee094b:0",
       "title": "Rubicon Research gets VAI status from USFDA for Satara manufacturing facility",
       "url": "https://www.tradingview.com/news/cnbctv:ea4d08eee094b:0/",
@@ -395,6 +774,76 @@
         "symbols": [
           "NSE:RUBICON"
         ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47M1EZ:0",
+      "title": "Fresenius Medical Care rejects short seller allegations",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47M1EZ:0-fresenius-medical-care-rejects-short-seller-allegations/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:12:45+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.266785+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:FME"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:3dc24bc8e094b:0",
+      "title": "U.S. Bancorp Sees Strong Fourth Quarter, Pledges Positive Operating Leverage in 2027",
+      "url": "https://www.marketbeat.com/instant-alerts/event-us-bancorp-sees-strong-fourth-quarter-pledges-positive-operating-leverage-in-2027-2026-12-11/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:12:33+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.266785+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:USB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:c0c94250d094b:0",
+      "title": "Xtract One Technologies Q1 Earnings Call Highlights",
+      "url": "https://www.marketbeat.com/instant-alerts/transcript-xtract-one-technologies-q1-earnings-call-highlights-2026-12-11/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:12:32+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:29:04.266785+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
