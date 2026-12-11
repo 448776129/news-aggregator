@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T17:20:11.703085+08:00",
-  "count": 4007,
+  "generated_at": "2026-12-11T17:23:09.433177+08:00",
+  "count": 4017,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -38,6 +38,127 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47L2NU:0",
+      "title": "UniCredit's voting rights in Commerzbank total 50.05%, filing shows",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47L2NU:0-unicredit-s-voting-rights-in-commerzbank-total-50-05-filing-shows/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T17:21:33+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T17:23:03.439509+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MIL:UCG",
+          "XETR:CBK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-11:newsml_RSK9387Ga:0",
+      "title": "REG - Helix Exploration - Exercise of Options",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-11:newsml_RSK9387Ga:0-reg-helix-exploration-exercise-of-options/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T17:20:01+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T17:23:03.439509+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:HEX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:3cee04dddf98e:0",
+      "title": "Report from the Extraordinary General Meeting of Surgical Science Sweden AB (publ)",
+      "url": "https://www.tradingview.com/news/modular_finance:3cee04dddf98e:0-report-from-the-extraordinary-general-meeting-of-surgical-science-sweden-ab-publ/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T17:20:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T17:23:03.439509+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:SUS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:8e144ae00eba7:0",
+      "title": "Surgical Science Sweden AB (publ) (SUS) Gets Authority to Acquire Up to 10% of Shares",
+      "url": "https://www.tradingview.com/news/tradingview:8e144ae00eba7:0-surgical-science-sweden-ab-publ-sus-gets-authority-to-acquire-up-to-10-of-shares/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T17:20:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T17:23:03.439509+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:SUS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261211001839:0",
+      "title": "Taiwan Central Bank's Decision Next Week Could Be Close Call — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261211001839:0-taiwan-central-bank-s-decision-next-week-could-be-close-call-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T17:20:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T17:23:03.439509+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ECONOMICS:TWBLR"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47L2NV:0",
       "title": "Ind Bank Housing Enters One-Time Settlement With Major Mortgagor",
@@ -35354,6 +35475,25 @@
       "extra": {}
     },
     {
+      "id": "msn:ca9d26843aab2736e933d12ddb18cc51a9aeed2e",
+      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set for further losses as November inflation ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bc0f7b9294f53bc56ed04ca15b7bc&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-s-p-500-nasdaq-stubborn-november-inflation-fed-rate-hikes-ai-funding&c=9095852484379040232&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow all the latest U.S. market action for Friday here as traders respond to November's sticky consumer price index.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T08:38:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T17:23:05.643206+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261210010835_20261210010836:0",
       "title": "*Mizuho Financial Raises FY Dividend to Y200.00",
       "url": "https://www.tradingview.com/news/DJN_DN20261210010835_20261210010836:0-mizuho-financial-raises-fy-dividend-to-y200-00/",
@@ -37092,6 +37232,25 @@
       "published_at": "2026-12-11T08:20:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T17:20:08.119934+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:ae99e7b04e2dad244982d5c25da9ba3b53bdf001",
+      "title": "Costco: Earnings Strength Doesn't Justify The Premium Valuation (Rating Downgrade)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bc0f8825d45e58b8b8bd459f11546&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976994-costco-q1-earnings-strength-doesnt-justify-premium-valuation-downgrade&c=8396050724228267773&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The bear case on Costco stock: shares trade above 52x trailing earnings, while a reverse DCF requires 41% annual levered free cash flow growth for five years.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T08:20:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T17:23:05.643206+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
@@ -51574,6 +51733,25 @@
       "published_at": "2026-12-11T05:33:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T17:20:08.119934+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:cc4b664008a659cf1f70ddb506dbd03e98fed51a",
+      "title": "First Advantage: Savings From The Sterling Merger And Reducing Debt Will Support Earnings ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bc0f8825d45e58b8b8bd459f11546&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976969-first-advantage-stock-savings-from-sterling-merger-and-reducing-debt-will-support-earnings-growth-2027&c=15836555977254991144&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Sterling savings and debt repayment could support 2027 earnings growth; valuation assumes $535 million adjusted EBITDA.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:33:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T17:23:05.643206+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
@@ -92866,6 +93044,44 @@
       "published_at": "2026-12-11T00:00:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T17:20:08.119934+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:cd57a8e26715879a1742c5cad3e2c735ef762966",
+      "title": "Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bc0f8825d45e58b8b8bd459f11546&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2ftech-forward-earnings-estimates-topped-034011693.html&c=132952097027105699&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Key TakeawaysSchwab’s Kevin Gordon said tech’s blended 12-month forward earnings estimates had risen more than 90% year over year at one point, a pace he had never seen before. Analysts expect Nvidia ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T17:23:05.643206+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4414aa8133d2057f996e662b762f8f5ed891f39e",
+      "title": "What Costco Wholesale (COST) Said on Its Q1 Earnings Call",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bc0f8825d45e58b8b8bd459f11546&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fcostco-wholesale-cost-said-q1-011246264.html&c=12697527986129494171&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Costco Wholesale (NASDAQ:COST) reported higher fiscal first-quarter earnings and sales, helped by membership growth, increased shopping frequency and a benefit from tariff refunds. The retailer said ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T17:23:05.643206+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
