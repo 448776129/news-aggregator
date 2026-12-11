@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T18:02:22.900985+08:00",
-  "count": 4218,
+  "generated_at": "2026-12-11T18:05:10.912250+08:00",
+  "count": 4224,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 41,
+      "count": 0,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 6,
+      "count": 5,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:142113611",
+      "title": "Lion Finance Group Subsidiary Secures EUR 30 Million Loan",
+      "url": "https://www.marketscreener.com/news/lion-finance-group-unit-bags-eur30-million-loan-ce7850d8df88f022",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "The JSC Bank of Georgia, a subsidiary of Lion Finance Group, has obtained a EUR 30 million subordinated loan from the Black Sea Trade and Development Bank.",
+      "content": "JSC Bank of Georgia, a subsidiary of Lion Finance Group, has secured a EUR 30 million subordinated loan from the Black Sea Trade and Development Bank. The financing is structured with a ten-year term. This capital injection supports the subsidiary's ongoing operations and financial positioning within the region.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T18:02:47+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T18:05:07.337117+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "BGEO"
+        ]
+      }
+    },
     {
       "id": "alpaca:142113219",
       "title": "Novo Nordisk Commits Over $260 Million to UK Clinical Trial Partnership",
@@ -34369,6 +34393,25 @@
       "extra": {}
     },
     {
+      "id": "msn:70837f82ab40bd93ae0b72fecf2a349430843827",
+      "title": "Is Eton Pharmaceuticals (ETON) Getting Too Expensive On Earnings?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bcad381e643e0835184d6ed93e349&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2feton-pharmaceuticals-eton-getting-too-091409636.html&c=17955810225988089900&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Eton Pharmaceuticals has delivered very strong long term share price gains, and that kind of move naturally raises the question of whether the current valuation is still supported by its earnings ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T09:14:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T18:05:08.950269+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47L2KH:0",
       "title": "Asara Resources Seeks Trading Halt",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47L2KH:0-asara-resources-seeks-trading-halt/",
@@ -34589,6 +34632,25 @@
       "published_at": "2026-12-11T09:12:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T18:02:20.515453+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:dc7f4f730e57d27079fa101f8742e104b968c521",
+      "title": "Earnings Upgrades Put Powell Industries Stock In Focus",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bcad381e643e0835184d6ed93e349&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fearnings-upgrades-put-powell-industries-091231557.html&c=10186794590489569581&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Powell Industries has recently attracted increased attention after a series of analyst earnings upgrades highlighted the company’s record year for revenue, earnings, cash flow, orders and backlog. The ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T09:12:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T18:05:08.950269+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
@@ -39320,6 +39382,25 @@
       "extra": {}
     },
     {
+      "id": "msn:8de2df7e3b6e6ccfea61a8abe03e881a45afadaa",
+      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set for further losses as November inflation ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bcad37efa47478cf2cbba9b696d18&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-s-p-500-nasdaq-stubborn-november-inflation-fed-rate-hikes-ai-funding&c=9095852484379040232&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow all the latest U.S. market action for Friday here as traders respond to November's sticky consumer price index.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T08:38:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T18:05:08.950269+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261210010835_20261210010836:0",
       "title": "*Mizuho Financial Raises FY Dividend to Y200.00",
       "url": "https://www.tradingview.com/news/DJN_DN20261210010835_20261210010836:0-mizuho-financial-raises-fy-dividend-to-y200-00/",
@@ -41324,6 +41405,25 @@
       "published_at": "2026-12-11T08:20:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T18:02:20.515453+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:cba12154a0b3e249b147bdeaa8e1a8892b8fed8e",
+      "title": "Costco: Earnings Strength Doesn't Justify The Premium Valuation (Rating Downgrade)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bcad381e643e0835184d6ed93e349&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976994-costco-q1-earnings-strength-doesnt-justify-premium-valuation-downgrade&c=8396050724228267773&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The bear case on Costco stock: shares trade above 52x trailing earnings, while a reverse DCF requires 41% annual levered free cash flow growth for five years.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T08:20:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T18:05:08.950269+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
@@ -56110,6 +56210,25 @@
       "published_at": "2026-12-11T05:33:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T18:02:20.515453+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:9d22c71ff2b4e92c76bf15904accf71490fd42da",
+      "title": "First Advantage: Savings From The Sterling Merger And Reducing Debt Will Support Earnings ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bcad381e643e0835184d6ed93e349&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976969-first-advantage-stock-savings-from-sterling-merger-and-reducing-debt-will-support-earnings-growth-2027&c=15836555977254991144&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Sterling savings and debt repayment could support 2027 earnings growth; valuation assumes $535 million adjusted EBITDA.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:33:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T18:05:08.950269+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
