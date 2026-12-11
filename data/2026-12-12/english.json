@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T00:17:38.056820+08:00",
-  "count": 78,
+  "generated_at": "2026-12-12T00:20:15.135974+08:00",
+  "count": 80,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 6,
+      "count": 7,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/liberty-star-growth-fund-inc-161800732.html?.tsrc=rss",
+      "title": "Liberty All-Star® Growth Fund, Inc. November 2026 Monthly Update",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/liberty-star-growth-fund-inc-161800732.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "BOSTON, December 11, 2026--Liberty All-Star® Growth Fund, Inc. November 2026 Monthly Update",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:18:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:20:11.562128+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5268928:0",
       "title": "OPNW: BeyondAI anchors a cash-flow-led push into tokenized AI and energy finance",
@@ -493,6 +512,30 @@
         "symbols": [
           "NYSE:BIRK"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8884610",
+      "title": "U.S. hemp THC restrictions take effect after shoppers rush to stock up",
+      "url": "https://www.cnbc.com/2026/12/11/federal-hemp-thc-limits-take-effect.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
+      "content": "The restrictions threaten an industry for hemp-based THC products that grew rapidly in recent years.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:07:17+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:20:12.331351+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "business",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108568509-1796929222877-A_Hemp_Harvest_As_Croptober_Is_Going_Up_In_Smoke_A-1229089827-Getty.jpg?v=1796929296&w=1920&h=1080"
       }
     },
     {
