@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T13:08:01.141211+08:00",
-  "count": 2746,
+  "generated_at": "2026-12-11T13:11:16.244396+08:00",
+  "count": 2755,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -38,6 +38,92 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47M03X:0",
+      "title": "Dollar reigns supreme as AI trade turns sour",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M03X:0-dollar-reigns-supreme-as-ai-trade-turns-sour/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T13:08:01+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:11:13.912247+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX:GBPUSD",
+          "FX:NZDUSD",
+          "FX:AUDUSD",
+          "FX:EURUSD",
+          "TVC:DXY",
+          "FX_IDC:USDJPY",
+          "FX:EURCHF",
+          "FX:EURJPY",
+          "FX:USDCNH",
+          "FX:USDCAD",
+          "FX:USDJPY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47M0AP:0",
+      "title": "Goldman sees tanker freight rates staying above historical norms through 2027",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47M0AP:0-goldman-sees-tanker-freight-rates-staying-above-historical-norms-through-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T13:05:54+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:11:13.912247+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:GS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47M044:0",
+      "title": "Gold heads for weekly loss on firm dollar, Fed tightening outlook",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M044:0-gold-heads-for-weekly-loss-on-firm-dollar-fed-tightening-outlook/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T13:05:25+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:11:13.912247+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COMEX:GC1!",
+          "COMEX:SI1!",
+          "NYMEX:PL1!",
+          "NYMEX:PA1!",
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47M0BQ:0",
       "title": "China blue-chips head for weekly loss as AI jitters hit tech",
@@ -235,6 +321,57 @@
         "urgency": 2,
         "symbols": [
           "OMXSTO:VERT_B"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:acceswire:428caa114094b:0",
+      "title": "Gamma Resources Acquires Historic Exploration Data at Mesa Arc Uranium Project in New Mexico",
+      "url": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/gamma-resources-acquires-historic-exploration-data-at-mesa-arc-uranium-project-in-1552504",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "ACCESS Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T13:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:11:13.912247+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:GAMA",
+          "OTC:GAMXF",
+          "FWB:MRD0",
+          "LSE:GAMA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:9b0a0f0d0ddbf:0",
+      "title": "Gamma Resources Ltd (GAMA) Acquires Historic Mesa Arc Exploration Data",
+      "url": "https://www.tradingview.com/news/tradingview:9b0a0f0d0ddbf:0-gamma-resources-ltd-gama-acquires-historic-mesa-arc-exploration-data/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T13:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:11:13.912247+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:GAMA"
         ]
       }
     },
@@ -45712,6 +45849,25 @@
       "extra": {}
     },
     {
+      "id": "msn:15bc5cfe4f5b7a2b4170664a75bd2bdc23568982",
+      "title": "Imperial Petroleum: Better Earnings, Same Capital Allocation Concerns",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b85f2c35941e7a78410525716364d&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976948-imperial-petroleum-better-earnings-same-capital-allocation-concerns&c=6354879242331912226&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Imperial Petroleum Inc. remains a Sell: stronger earnings and buybacks do not offset concerns about dilution, capital allocation, and weaker tanker earnings. Q3 adjusted EPS rose to $0.49 from $0.32 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:13:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:11:15.620356+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:dpa_afx:543a0a1fa70cf:0",
       "title": "European Markets Close Weak On Inflation, Rate Concerns",
       "url": "https://www.tradingview.com/news/dpa_afx:543a0a1fa70cf:0-european-markets-close-weak-on-inflation-rate-concerns/",
@@ -54809,6 +54965,25 @@
       "published_at": "2026-12-11T01:00:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T13:05:10.017547+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:de01279e3f3323c5b5251711a96ae00932696698",
+      "title": "Stock Market News, Dec. 10, 2026: Stocks Slide After CPI Data Cements Fed-Hike Expectations",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b85f251fd4206b00a3a7a15cf6ca5&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-cpi-report-inflation-12-10-2026&c=143234265567728693&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T01:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:11:15.620356+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
@@ -64273,6 +64448,44 @@
       "published_at": "2026-12-11T00:00:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T13:07:59.821944+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d00e931ec3d8925d36d51789150e8ce43c8df892",
+      "title": "How Full Year Earnings At IntegraFin Holdings Shares Has Changed Its Investment Story",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b85f2c35941e7a78410525716364d&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2ffull-earnings-integrafin-holdings-shares-042744981.html&c=8319338270707421720&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "IntegraFin Holdings reported full year 2026 results showing net income of £71.6 million compared with £51.3 million a year earlier, alongside higher basic and diluted earnings per share from ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:11:15.620356+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:f772d4d6771205cc3f15f81c8f134530288fb3c0",
+      "title": "Is International Seaways (INSW) Still Reasonably Priced After Strong Earnings?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b85f2c35941e7a78410525716364d&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2finternational-seaways-insw-still-reasonably-043006011.html&c=14261455222148044652&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "International Seaways has rewarded shareholders with a very large 5 year gain, so the key issue now is whether the current share price still lines up with the earnings that support it. After such a ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T13:11:15.620356+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
