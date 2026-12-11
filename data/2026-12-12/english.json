@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T02:14:14.910391+08:00",
-  "count": 480,
+  "generated_at": "2026-12-12T02:20:08.675009+08:00",
+  "count": 502,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,396 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 42,
+      "count": 43,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47M18G:0",
+      "title": "Ryanair says third-party data breach affected about 500,000 customers' personal data",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47M18G:0-ryanair-says-third-party-data-breach-affected-about-500-000-customers-personal-data/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:19:36+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TMP:RYAI",
+          "EURONEXT:RYA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47M10N:0",
+      "title": "US energy firms add rigs for first time in three weeks, Baker Hughes says",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M10N:0-us-energy-firms-add-rigs-for-first-time-in-three-weeks-baker-hughes-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:19:24+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:BKR",
+          "NYMEX:CL1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:73cadffc93937:0",
+      "title": "Citigroup maintains AT&T at Buy, lowers price target to $27 from $28",
+      "url": "https://www.tradingview.com/news/tradingview:73cadffc93937:0-citigroup-maintains-at-t-at-buy-lowers-price-target-to-27-from-28/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:19:02+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:T"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261211003471:0",
+      "title": "2 Threats That Are Dragging Dell Stock Down — Barrons.com",
+      "url": "https://www.tradingview.com/news/DJN_DN20261211003471:0-2-threats-that-are-dragging-dell-stock-down-barrons-com/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:18:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT",
+          "NYSE:DELL",
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261211005560:0",
+      "title": "Lutnick Slams Bessent to Senators Ahead of Nvidia Hearing Next Week — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261211005560:0-lutnick-slams-bessent-to-senators-ahead-of-nvidia-hearing-next-week-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:18:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47M0Y9:0",
+      "title": "Nvidia trades chip security for financial danger",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M0Y9:0-nvidia-trades-chip-security-for-financial-danger/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:17:53+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:a568c95c12a92:0",
+      "title": "Citigroup maintains IBM at Buy, raises price target to $345 from $280",
+      "url": "https://www.tradingview.com/news/tradingview:a568c95c12a92:0-citigroup-maintains-ibm-at-buy-raises-price-target-to-345-from-280/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:17:45+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:IBM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:f2a8baf6b3f7c:0",
+      "title": "MNI: BAKER HUGHES US RIG COUNT 608; OIL RIGS 472; GAS RIGS 126",
+      "url": "https://www.tradingview.com/news/dpa_afx:f2a8baf6b3f7c:0-mni-baker-hughes-us-rig-count-608-oil-rigs-472-gas-rigs-126/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:16:48+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:BKR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47M0JG:0",
+      "title": "Appeals court appears open to reviving Trump orders on transgender youth care funds",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M0JG:0-appeals-court-appears-open-to-reviving-trump-orders-on-transgender-youth-care-funds/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:16:20+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47M14B:0",
+      "title": "Ryanair Notifies Customers Of A Data Breach",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47M14B:0-ryanair-notifies-customers-of-a-data-breach/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:16:10+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TMP:RYAI",
+          "EURONEXT:RYA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261211002665:0",
+      "title": "Micron's Next Big AI Bet Has Nothing to Do With Data Centers — Barrons.com",
+      "url": "https://www.tradingview.com/news/DJN_DN20261211002665:0-micron-s-next-big-ai-bet-has-nothing-to-do-with-data-centers-barrons-com/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:16:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MU"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:47f613a047409:0",
+      "title": "MNI: BAKER HUGHES US RIG COUNT 608; CANADA 244",
+      "url": "https://www.tradingview.com/news/dpa_afx:47f613a047409:0-mni-baker-hughes-us-rig-count-608-canada-244/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:15:07+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:BKR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261211005537:0",
+      "title": "Fed's Barkin Expects Companies to Make Price Hikes Stick — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261211005537:0-fed-s-barkin-expects-companies-to-make-price-hikes-stick-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:15:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:9104dad5d5a51:0",
+      "title": "Johnson Outdoors FY 2026: Revenue $629.02M, EPS $0.79 — 10-K Summary",
+      "url": "https://www.tradingview.com/news/tradingview:9104dad5d5a51:0-johnson-outdoors-fy-2026-revenue-629-02m-eps-0-79-10-k-summary/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:15:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:JOUT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:edb357b97094b:0",
+      "title": "Lego owner agrees to buy Legoland operator from Blackstone, CPPIB",
+      "url": "https://seekingalpha.com/news/4681785-lego-owner-agrees-to-buy-legoland-operator-from-blackstone-cppib?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:14:06+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_report:quartr.com:3888468:0",
+      "title": "JOUT: Tariff refunds and Fishing growth helped restore FY26 profitability as inventory absorbed cash",
+      "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:3888468:0-jout-tariff-refunds-and-fishing-growth-helped-restore-fy26-profitability-as-inventory-absorbed-cash/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:13:15+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:JOUT"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261211005524:0",
       "title": "Netflix Advances on Reports of Streaming Deal for Men's World Cup Tournaments",
@@ -59,6 +444,80 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:NFLX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:4451488d5741c:0",
+      "title": "Three U.S.-Listed Drug Developers Win Positive Opinions in Europe on the Same Friday",
+      "url": "https://www.tradingview.com/news/prnewswire:4451488d5741c:0-three-u-s-listed-drug-developers-win-positive-opinions-in-europe-on-the-same-friday/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:13:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MRNA",
+          "NYSE:NUVB",
+          "NASDAQ:MIST"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:754dfb01e094b:0",
+      "title": "Quanex Building Products Q4 Earnings Call Highlights",
+      "url": "https://www.marketbeat.com/instant-alerts/transcript-quanex-building-products-q4-earnings-call-highlights-2026-12-11/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:12:21+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:f2854fc18094b:0",
+      "title": "What Johnson Outdoors (JOUT) Said on Its Q4 Earnings Call",
+      "url": "https://www.marketbeat.com/instant-alerts/transcript-what-johnson-outdoors-jout-said-on-its-q4-earnings-call-2026-12-11/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:12:20+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.537941+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:JOUT"
         ]
       }
     },
@@ -261,6 +720,25 @@
       }
     },
     {
+      "id": "yahoo:b2a79ca72f9dd5bbf0d9075a23b1e2c488777ccf",
+      "title": "Broadcom Climbs 8% as Citi Says ‘Google Demand Is Increasing,’ Weeks After Reports That Google Cut Its Chip Orders Sank the Stock",
+      "url": "https://247wallst.com/investing/2026/12/11/broadcom-climbs-8-as-citi-says-google-demand-is-increasing-weeks-after-reports-that-google-cut-its-chip-orders-sank-the-stock/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Fresh analyst confidence in a key custom-chip customer is lifting Broadcom (NASDAQ:AVGO), a month after a report on that customer's order cuts sent the chipmaker to a 52-week low. Broadcom stock is at $348.66 in midday trading, up 8%. That customer is Alphabet (NASDAQ:GOOGL) unit Google, which a November report said had cut its 2027 […]",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:08:37+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.234301+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:247301c840ca3:0",
       "title": "HC Wainwright & Co. maintains Glaukos at Buy, raises price target to $280 from $248",
       "url": "https://www.tradingview.com/news/tradingview:247301c840ca3:0-hc-wainwright-co-maintains-glaukos-at-buy-raises-price-target-to-280-from-248/",
@@ -379,6 +857,25 @@
           "TSX:BDT"
         ]
       }
+    },
+    {
+      "id": "yahoo:0a1b4cb16960c261b16d04070edf68a9a60654b6",
+      "title": "Nebius Sinks 6% as Wells Fargo Warns Neocloud “Credit Risk Is Beginning to Translate Into Project Delays”",
+      "url": "https://www.tikr.com/blog/nebius-sinks-6-as-wells-fargo-warns-neocloud-credit-risk-is-beginning-to-translate-into-project-delays?ref=yahoofinance&tlnk=yf-261211-wjwp3vrx&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysNebius fell 6% this morning as Wells Fargo warned neocloud credit risk is delaying projects, after Nscale paused a campus for Anthropic. Customer prepayments cover more than 100% of Nebius’s new capacity, so its real risk is Microsoft’s deadline.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T02:05:12+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.234301+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261211005450_20261211005482:0",
@@ -1220,6 +1717,25 @@
           "MIL:STLAM"
         ]
       }
+    },
+    {
+      "id": "yahoo:27e52876fb073eb3935893355714caf1f083ff31",
+      "title": "Tim Cook and Seven Insiders Sold $167.5 Million in Apple Stock Amid Growing Industry Fears Cupertino Finally Lost Its Mojo in the AI Race",
+      "url": "https://247wallst.com/investing/2026/12/11/tim-cook-and-seven-insiders-sold-167-5-million-in-apple-stock-amid-growing-industry-fears-cupertino-finally-lost-its-mojo-in-the-ai-race/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Apple just posted its biggest revenue year ever, yet the people running it sold stock and bought none. Siri's stumbles, a rented Google brain, and a privacy promise now point to a problem Wall Street keeps shrugging off.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:57:39+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T02:20:05.234301+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:123110f39df16:0",
