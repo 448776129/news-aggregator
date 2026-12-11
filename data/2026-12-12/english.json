@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T00:05:18.935492+08:00",
-  "count": 30,
+  "generated_at": "2026-12-12T00:08:49.064332+08:00",
+  "count": 57,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,317 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 29,
+      "count": 50,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 0,
+      "count": 4,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tmx_newsfile:4428f6f1e094b:0",
+      "title": "First Atlas Reports C1 to C4 Hydrocarbon Results That Support Helium Targets in Nova Scotia",
+      "url": "https://www.newsfilecorp.com/release/328293/First-Atlas-Reports-C1-to-C4-Hydrocarbon-Results-That-Support-Helium-Targets-in-Nova-Scotia",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:06:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:HHE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:3b6e319a67119:0",
+      "title": "First Atlas Resources Corp. (HHE) Reports 31 Samples With C1/C2+C3 Ratios Below 50",
+      "url": "https://www.tradingview.com/news/tradingview:3b6e319a67119:0-first-atlas-resources-corp-hhe-reports-31-samples-with-c1-c2-c3-ratios-below-50/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:06:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:HHE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47M199:0",
+      "title": "Shanghai Microport Medbot (Group) Says Chao He Nominated For Re-Election As Executive Director For Third Session",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47M199:0-shanghai-microport-medbot-group-says-chao-he-nominated-for-re-election-as-executive-director-for-third-session/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:05:30+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:2252"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47M0WV:0",
+      "title": "US House passes five-year farm bill, including food aid provision backed by Democrats",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M0WV:0-us-house-passes-five-year-farm-bill-including-food-aid-provision-backed-by-democrats/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:05:25+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/11/the-tesla-spacex-merger-is-off-or-is-it/?.tsrc=rss",
+      "title": "The Tesla-SpaceX Merger Is Off. Or Is It?",
+      "url": "https://www.fool.com/investing/2026/12/11/the-tesla-spacex-merger-is-off-or-is-it/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The talks broke down over price, not purpose. Here's why investors in either company should expect a sequel, but own the stocks as if one never comes.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:05:02+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.588704+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/11/i-ve-been-investing-for-25-years-these-3-rules-have-never-let-me-down/?.tsrc=rss",
+      "title": "I've Been Investing for 25 Years. These 3 Rules Have Never Let Me Down.",
+      "url": "https://www.fool.com/investing/2026/12/11/i-ve-been-investing-for-25-years-these-3-rules-have-never-let-me-down/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Mastering your psychology as it relates to your investment process is key to succeeding as an investor over the long term.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:05:02+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.588704+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-11:newsml_RSK0124Ha:0",
+      "title": "REG - Thames Wtr.Utltes. - Recapitalisation Update – TSA Support Threshold",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-11:newsml_RSK0124Ha:0-reg-thames-wtr-utltes-recapitalisation-update-tsa-support-threshold/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:05:01+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:94NA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:aaf641393f84b:0",
+      "title": "ExpreS2ion Biotech: Functional antibodies and first signs of clinical activity",
+      "url": "https://www.tradingview.com/news/modular_finance:aaf641393f84b:0-expres2ion-biotech-functional-antibodies-and-first-signs-of-clinical-activity/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:05:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:EXPRS2"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:f22976b0af565:0",
+      "title": "Genovis: Buyback launched, putting idle cash to work",
+      "url": "https://www.tradingview.com/news/modular_finance:f22976b0af565:0-genovis-buyback-launched-putting-idle-cash-to-work/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:05:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:GENO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47M13U:0",
+      "title": "China Asia Valley Enters MoU With Huayun (Zhongshan) Intelligent Equipment For Baijiu Aging Technology Industrialisation",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47M13U:0-china-asia-valley-enters-mou-with-huayun-zhongshan-intelligent-equipment-for-baijiu-aging-technology-industrialisation/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:04:50+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:63"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:138706057a5ca:0",
+      "title": "Piper Sandler initiates coverage of Veradermics at Overweight, sets price target at $230",
+      "url": "https://www.tradingview.com/news/tradingview:138706057a5ca:0-piper-sandler-initiates-coverage-of-veradermics-at-overweight-sets-price-target-at-230/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:04:50+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MANE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:f37df2977094b:0",
+      "title": "Trulieve applauds revised guidance on cannabis banking policy",
+      "url": "https://seekingalpha.com/news/4681725-trulieve-welcomes-revised-cannabis-banking-policy?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:04:44+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:TRLV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:d5c339abb094b:0",
+      "title": "Amazon to invest $3B for data center in Ohio - Report",
+      "url": "https://seekingalpha.com/news/4681682-amazon-to-invest-3b-for-data-center-in-ohio---report?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:04:37+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMZN"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-11:newsml_RSK0125Ha:0",
       "title": "REG - UPL Limited - Notice convening EGM of the Company - 04.01.2027",
@@ -327,6 +627,54 @@
       }
     },
     {
+      "id": "tradingview:tradingview:e8a20c20dded4:0",
+      "title": "SAP SE (SAP) Related Person Receives 7 Shares Through Employee Programme",
+      "url": "https://www.tradingview.com/news/tradingview:e8a20c20dded4:0-sap-se-sap-related-person-receives-7-shares-through-employee-programme/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:02:29+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:SAP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:79897378b094b:0",
+      "title": "SAP SE: Eva Klein, Receipt of 7 SAP shares in connection with participation in the SAP employee participation programme ‘MOVE SAP’.",
+      "url": "https://www.eqs-news.com/news/managers-transactions/sap-se-eva-klein-receipt-of-7-sap-shares-in-connection-with-participation-in-the-sap-employee-participation-programme-move-sap/2cf041dd-864b-48d1-a54c-d936951498dd_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:02:29+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:SAP"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47M13F:0",
       "title": "Voyah Automotive Technology Says Lu Fang Resigns As Chairman And Executive Director",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47M13F:0-voyah-automotive-technology-says-lu-fang-resigns-as-chairman-and-executive-director/",
@@ -513,6 +861,265 @@
           "LSE:MRO"
         ]
       }
+    },
+    {
+      "id": "tradingview:tradingview:60bc070fbf735:0",
+      "title": "ProCredit Holding AG (PCZ) Member Acquires Shares Worth €3.6K",
+      "url": "https://www.tradingview.com/news/tradingview:60bc070fbf735:0-procredit-holding-ag-pcz-member-acquires-shares-worth-3-6k/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:00:28+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:PCZ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:95bfe9e23094b:0",
+      "title": "ProCredit Holding AG: Christoph Beeck, buy",
+      "url": "https://www.eqs-news.com/news/managers-transactions/procredit-holding-ag-christoph-beeck-buy/fe8095ff-db47-42d0-9dbb-f218dc4314ae_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:00:28+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:PCZ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:40c09246d04bc:0",
+      "title": "ProCredit Holding AG (PCZ) Member Acquires Shares Through Option Programme",
+      "url": "https://www.tradingview.com/news/tradingview:40c09246d04bc:0-procredit-holding-ag-pcz-member-acquires-shares-through-option-programme/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:00:26+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:PCZ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:61e310354094b:0",
+      "title": "ProCredit Holding AG: Christian Dagrosa, buy",
+      "url": "https://www.eqs-news.com/news/managers-transactions/procredit-holding-ag-christian-dagrosa-buy/5b51f9cb-b12e-474f-acef-dac0be53d3de_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:00:26+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:PCZ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:a902aad041e96:0",
+      "title": "ProCredit Holding AG (PCZ) Board Member Acquires €1,493 in Shares",
+      "url": "https://www.tradingview.com/news/tradingview:a902aad041e96:0-procredit-holding-ag-pcz-board-member-acquires-1-493-in-shares/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:00:24+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:PCZ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:ac31c8434c115:0",
+      "title": "ProCredit Holding AG (PCZ) Manager Acquires Shares Worth €3.2K",
+      "url": "https://www.tradingview.com/news/tradingview:ac31c8434c115:0-procredit-holding-ag-pcz-manager-acquires-shares-worth-3-2k/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:00:24+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:PCZ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:9d07db63b094b:0",
+      "title": "ProCredit Holding AG: Georgios Chatzis, buy",
+      "url": "https://www.eqs-news.com/news/managers-transactions/procredit-holding-ag-georgios-chatzis-buy/0219a5ce-6870-4a67-8a3b-78c110e2c157_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:00:24+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:PCZ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:183035a89094b:0",
+      "title": "ProCredit Holding AG: Jovanka Joleska Popovska, buy",
+      "url": "https://www.eqs-news.com/news/managers-transactions/procredit-holding-ag-jovanka-joleska-popovska-buy/0ccca92f-4a83-412b-a007-db43771030f7_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:00:24+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:PCZ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:55547dd9f15be:0",
+      "title": "ProCredit Holding AG (PCZ) Managing Body Member Acquires Shares for €5,748",
+      "url": "https://www.tradingview.com/news/tradingview:55547dd9f15be:0-procredit-holding-ag-pcz-managing-body-member-acquires-shares-for-5-748/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:00:23+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:PCZ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:7e2d2552a094b:0",
+      "title": "ProCredit Holding AG: Eriola Bibolli, buy",
+      "url": "https://www.eqs-news.com/news/managers-transactions/procredit-holding-ag-eriola-bibolli-buy/ece023a0-9ffe-48c9-9768-d9e74cfcde83_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:00:23+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.654617+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:PCZ"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/9e2390f1-4ec6-3eb1-aa1a-8cd78f998373/fund-favorite-aramark-joins.html?.tsrc=rss",
+      "title": "Fund Favorite Aramark Joins Nvidia, Amazon On Fortune AIQ 75",
+      "url": "https://finance.yahoo.com/m/9e2390f1-4ec6-3eb1-aa1a-8cd78f998373/fund-favorite-aramark-joins.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "While Nvidia, Amazon and other tech giants joined Aramark on Fortune's AIQ 75, top funds feasted on the food services giant.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:00:06+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.588704+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:modular_finance:96c6203337b03:0",
@@ -753,6 +1360,25 @@
           "NASDAQ:PASW"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/video/confidence-still-key-uncertain-market-160000161.html?.tsrc=rss",
+      "title": "Confidence is still key in an uncertain market: Investing 101",
+      "url": "https://finance.yahoo.com/video/confidence-still-key-uncertain-market-160000161.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Yahoo Finance Executive Editor Brian Sozzi shares some of his observations on the market as investors digest earnings results, a weakening AI trade, and the Federal Reserve's latest rate hike.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:00:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:08:44.588704+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     }
   ]
 }
