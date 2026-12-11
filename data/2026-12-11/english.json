@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T08:17:26.372082+08:00",
-  "count": 1976,
+  "generated_at": "2026-12-11T08:23:06.913987+08:00",
+  "count": 1978,
   "sources": [
     {
       "name": "alpaca",
@@ -83,6 +83,54 @@
         "urgency": 2,
         "symbols": [
           "TVC:NI225"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261210010653:0",
+      "title": "Nikkei Falls 3.3%, Dragged by Chip-Related Stocks — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261210010653:0-nikkei-falls-3-3-dragged-by-chip-related-stocks-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T08:14:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T08:23:03.037577+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:99579c8d8094b:0",
+      "title": "S&P 500, Nasdaq Futures Dip As Risks Around AI Funding Emerge Amid Bets For More Rate Hikes — NVDA, AFRM, HIMS, CAT In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-futures-dip-as-risks-around-ai-funding-emerge-amid-bets-for-more-rate-hikes-nvda-afrm-hims-cat-in-focus/cN5FqyUR9Ua",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T08:12:25+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T08:23:03.037577+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SP:SPX",
+          "NASDAQ:NDX",
+          "TVC:DJI"
         ]
       }
     },
