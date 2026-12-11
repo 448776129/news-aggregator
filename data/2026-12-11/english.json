@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T16:41:09.416537+08:00",
-  "count": 3772,
+  "generated_at": "2026-12-11T16:44:27.718800+08:00",
+  "count": 3781,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -38,6 +38,56 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261211001648:0",
+      "title": "Vodafone Shares Lead the FTSE 100 Risers After Xavier Niel Increases Exposure Via Options — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261211001648:0-vodafone-shares-lead-the-ftse-100-risers-after-xavier-niel-increases-exposure-via-options-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T16:43:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:44:23.797658+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:UKX",
+          "LSE:VOD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261211001644:0",
+      "title": "Oil Tumbles Amid Broader Risk-off Mood, Supply Outlook",
+      "url": "https://www.tradingview.com/news/DJN_DN20261211001644:0-oil-tumbles-amid-broader-risk-off-mood-supply-outlook/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T16:41:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:44:23.797658+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:UKOIL",
+          "NYMEX:CL1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47M0IV:0",
       "title": "South Africa's Sanlam names longtime executive Anton Gildenhuys as CEO-designate",
@@ -60,6 +110,30 @@
         "symbols": [
           "JSE:SLM",
           "CSEMA:SAH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_slides:quartr.com:5259069:0",
+      "title": "Helium One Global: US helium sales are underway as Tanzania development advances toward farm-out and financing",
+      "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:5259069:0-helium-one-global-us-helium-sales-are-underway-as-tanzania-development-advances-toward-farm-out-and-financing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T16:39:09+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:44:23.797658+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:HE1"
         ]
       }
     },
@@ -106,6 +180,63 @@
         "urgency": 2,
         "symbols": [
           "NSE:RELIANCE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:smallcaps:60d897bfc094b:0",
+      "title": "Weekly Wrap: Large-Stock Selling Drives ASX 200 Down 3.13% For The Week",
+      "url": "https://smallcaps.com.au/article/asx-weekly-wrap-11-december-2026",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Small Caps",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T16:37:15+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:44:23.797658+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:BHP",
+          "ASX:CBA",
+          "ASX:SMI",
+          "ASX:BBN",
+          "ASX:ANG",
+          "ASX:ANZ",
+          "ASX:WBC",
+          "ASX:NAB",
+          "ASX:TLS",
+          "ASX:TPG",
+          "ASX:WOW",
+          "ASX:MTS",
+          "ASX:NMG",
+          "ASX:STX",
+          "ASX:MI6",
+          "ASX:PPC",
+          "ASX:NST",
+          "ASX:INA",
+          "ASX:NXL",
+          "ASX:AUC",
+          "ASX:BRL",
+          "ASX:HZR",
+          "ASX:IXR",
+          "ASX:MKR",
+          "ASX:NUZ",
+          "ASX:NXT",
+          "ASX:WTC",
+          "ASX:DLI",
+          "ASX:SRL",
+          "ASX:MP1",
+          "ASX:EQR",
+          "ASX:STO",
+          "ASX:DRO",
+          "ASX:EOS"
         ]
       }
     },
@@ -32536,6 +32667,25 @@
       "extra": {}
     },
     {
+      "id": "msn:526b5131ff2e3f73c4951ca2e8dc5656fe6076b9",
+      "title": "Costco: Earnings Strength Doesn't Justify The Premium Valuation (Rating Downgrade)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bb7e85c184e17bc718b593840e867&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976994-costco-q1-earnings-strength-doesnt-justify-premium-valuation-downgrade&c=8396050724228267773&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The bear case on Costco stock: shares trade above 52x trailing earnings, while a reverse DCF requires 41% annual levered free cash flow growth for five years.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T08:20:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:44:25.559786+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:stocktwits:915f51eef094b:0",
       "title": "Citi Trims AT&T Price Target After ‘Too Aggressive’ Pricing; CEO Stankey Calls SpaceX Just Another Competitor",
       "url": "https://stocktwits.com/news-articles/markets/equity/citi-trims-at-and-t-price-target-after-too-aggressive-pricing-ceo-stankey-calls-space-x-just-another-competitor/cN5FA20R9UO",
@@ -46689,6 +46839,25 @@
       "published_at": "2026-12-11T05:33:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T16:41:06.221687+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:c55d58890d8071eaa589ed4609944f0341fb0a5f",
+      "title": "First Advantage: Savings From The Sterling Merger And Reducing Debt Will Support Earnings ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bb7e85c184e17bc718b593840e867&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976969-first-advantage-stock-savings-from-sterling-merger-and-reducing-debt-will-support-earnings-growth-2027&c=15836555977254991144&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Sterling savings and debt repayment could support 2027 earnings growth; valuation assumes $535 million adjusted EBITDA.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T05:33:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:44:25.559786+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
@@ -76053,6 +76222,25 @@
       "extra": {}
     },
     {
+      "id": "msn:c4ea661b0466656f15a67e4fc5cb6674b40a8699",
+      "title": "Stock Market News, Dec. 10, 2026: Stocks Slide After CPI Data Cements Fed-Hike Expectations",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bb7e7e52041ea852dcf0bf352756f&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-cpi-report-inflation-12-10-2026&c=143234265567728693&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T01:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:44:25.559786+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-drops.html?.tsrc=rss",
       "title": "Stock Market Today: Dow Drops 1,100 Points On Inflation Data; Caterpillar Sinks (Live Coverage)",
       "url": "https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-drops.html?.tsrc=rss",
@@ -87544,6 +87732,44 @@
       "published_at": "2026-12-11T00:00:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T16:41:06.221687+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:65f54a932e298898d84b5f81fac9eed0f2782be4",
+      "title": "Tech’s Forward Earnings Estimates Topped 90% Growth, “Which We Have Just Never Seen ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bb7e85c184e17bc718b593840e867&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2ftech-forward-earnings-estimates-topped-034011693.html&c=132952097027105699&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Key TakeawaysSchwab’s Kevin Gordon said tech’s blended 12-month forward earnings estimates had risen more than 90% year over year at one point, a pace he had never seen before. Analysts expect Nvidia ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:44:25.559786+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e0bd4c13b25207868ea9a8f8bad930535ba7a25d",
+      "title": "What Costco Wholesale (COST) Said on Its Q1 Earnings Call",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1bb7e85c184e17bc718b593840e867&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fcostco-wholesale-cost-said-q1-011246264.html&c=12697527986129494171&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Costco Wholesale (NASDAQ:COST) reported higher fiscal first-quarter earnings and sales, helped by membership growth, increased shopping frequency and a benefit from tariff refunds. The retailer said ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T16:44:25.559786+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
