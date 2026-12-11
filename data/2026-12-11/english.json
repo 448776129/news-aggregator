@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T11:53:03.251606+08:00",
-  "count": 2577,
+  "generated_at": "2026-12-11T11:56:02.954613+08:00",
+  "count": 2583,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47M08B:0",
+      "title": "South Korea’s LS to Supply Rare Earths to US - Bloomberg News",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M08B:0-south-korea-s-ls-to-supply-rare-earths-to-us-bloomberg-news/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T11:55:29+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T11:55:59.002686+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LEVI"
+        ]
+      }
+    },
     {
       "id": "tradingview:cointelegraph:cf3bca68e094b:0",
       "title": "Anthropic warns it may be unable to stop AI from deploying itself",
@@ -138,6 +162,56 @@
         "symbols": [
           "NYSE:UNP",
           "NYSE:NSC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:8075b89e2094b:0",
+      "title": "SOFI Stock On Track To Post 2nd Week Of Decline – Here’s Why This Analyst Softened Its Bearish Stance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-on-track-to-post-2nd-week-of-decline-here-s-why-this-analyst-softened-its-bearish-stance/cN5FwptR9Un",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T11:49:45+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T11:55:59.002686+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SOFI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:b99b83266094b:0",
+      "title": "Elon Musk And SemiAnalysis See Signs Of Cheaper RAM — Beth Kindig Eyes New Highs For AI Stocks After Chip Rout",
+      "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-semianalysis-cheaper-ram-beth-kindig-new-highs-ai-stocks-chip-rout/cN5FwosR9UV",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T11:48:20+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T11:55:59.002686+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MU",
+          "NASDAQ:NVDA",
+          "NASDAQ:SOX"
         ]
       }
     },
@@ -42732,6 +42806,25 @@
       "extra": {}
     },
     {
+      "id": "msn:52a41ed63bae76fc399bde1bb6933ca4d1373951",
+      "title": "Imperial Petroleum: Better Earnings, Same Capital Allocation Concerns",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b744faee04df89d4184436d8e9549&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976948-imperial-petroleum-better-earnings-same-capital-allocation-concerns&c=6354879242331912226&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Imperial Petroleum Inc. remains a Sell: stronger earnings and buybacks do not offset concerns about dilution, capital allocation, and weaker tanker earnings. Q3 adjusted EPS rose to $0.49 from $0.32 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:13:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T11:56:00.870874+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:dpa_afx:543a0a1fa70cf:0",
       "title": "European Markets Close Weak On Inflation, Rate Concerns",
       "url": "https://www.tradingview.com/news/dpa_afx:543a0a1fa70cf:0-european-markets-close-weak-on-inflation-rate-concerns/",
@@ -55891,6 +55984,25 @@
       "extra": {}
     },
     {
+      "id": "msn:6d4e92328ef63013ff3b5317f7f38343f4f33914",
+      "title": "Sensex Today | Stock Market Live Updates: GIFT Nifty down 170 points; Paytm in focus",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b744fa60845359c56c911b7308fd2&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-nifty-50-sensex-today-levels-ril-it-banks-navin-fluorine-mtar-ausfb-niit-learning-share-price-liveblog-20052588.htm&c=7747638979802771248&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "After a rally like the one in November, the Nifty bulls seem to be in no rush to push past the previous record high levels, as 26,000 continues to remain a barrier on the upside for the index. They ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:33:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T11:56:00.870874+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5231051:0",
       "title": "TCL.A: Q4 growth and lower leverage underpin stable FY2027 EBITDA guidance and targeted investment",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5231051:0-tcl-a-q4-growth-and-lower-leverage-underpin-stable-fy2027-ebitda-guidance-and-targeted-investment/",
@@ -60533,6 +60645,25 @@
       "published_at": "2026-12-11T00:00:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T11:53:00.516548+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4ae230320c400ccccbe1a1a6e77cedfd39b935f1",
+      "title": "Cascades (TSX:CAS) Stock Looks Below Fair Value On Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b744faee04df89d4184436d8e9549&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fcascades-tsx-cas-stock-looks-032146721.html&c=10856005320840609842&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Cascades has rewarded long term holders with a solid gain over recent years, which naturally raises the question of whether the current share price still lines up with what its earnings can support.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T11:56:00.870874+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
