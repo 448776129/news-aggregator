@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T11:17:10.107368+08:00",
-  "count": 2521,
+  "generated_at": "2026-12-11T11:20:11.839334+08:00",
+  "count": 2526,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,65 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47M02A:0",
+      "title": "Stocks dive on AI financing worries, lifting bonds and dollar",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M02A:0-stocks-dive-on-ai-financing-worries-lifting-bonds-and-dollar/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T11:17:05+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T11:20:06.376815+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:KOSPI",
+          "TVC:NI225",
+          "TVC:IXIC",
+          "CME_MINI:NQ1!",
+          "EUREX:FESX1!",
+          "NASDAQ:NVDA",
+          "FX:EURUSD",
+          "FX:GBPUSD",
+          "TVC:DXY",
+          "FX_IDC:USDJPY",
+          "TVC:US10Y",
+          "NASDAQ:IXIC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261210011589:0",
+      "title": "BOJ Likely to Raise Rate Next Week, With More Hikes in March, June — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261210011589:0-boj-likely-to-raise-rate-next-week-with-more-hikes-in-march-june-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T11:17:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T11:20:06.376815+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:8301"
+        ]
+      }
+    },
     {
       "id": "tradingview:dpa_afx:a334fd1578d24:0",
       "title": "Asian Markets A Sea Of Red",
@@ -128,6 +187,54 @@
         "urgency": 2,
         "symbols": [
           "ASX:SNX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:9e59772ca094b:0",
+      "title": "ORCL Stock Near 3-Year Low: ‘Customer Concentration Risk Is Real,’ Say Analysts Ahead Of Earnings",
+      "url": "https://stocktwits.com/news-articles/markets/equity/orcl-stock-near-3-year-low-customer-concentration-risk-is-real-say-analysts-ahead-of-earnings/cN5FvsFR9Um",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T11:13:40+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T11:20:06.376815+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ORCL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:85bfb434b094b:0",
+      "title": "COST Stock Edges Up Overnight: Costco Plans To Use $305M Q1 Tariff Refund To Lower Prices",
+      "url": "https://stocktwits.com/news-articles/markets/equity/cost-stock-costco-tariff-refund-price-cuts-q2-earnings-impact/cN5Fvs2R9Ul",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T11:13:05+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T11:20:06.376815+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:COST"
         ]
       }
     },
@@ -41704,6 +41811,25 @@
       "published_at": "2026-12-11T02:13:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T11:17:06.817725+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e72c0f40250a08e85744a22581fa0178c8194370",
+      "title": "Imperial Petroleum: Better Earnings, Same Capital Allocation Concerns",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b6be6fbdb4e42a1ba44395a6306c3&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976948-imperial-petroleum-better-earnings-same-capital-allocation-concerns&c=6354879242331912226&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Imperial Petroleum Inc. remains a Sell: stronger earnings and buybacks do not offset concerns about dilution, capital allocation, and weaker tanker earnings. Q3 adjusted EPS rose to $0.49 from $0.32 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:13:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T11:20:08.113538+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
