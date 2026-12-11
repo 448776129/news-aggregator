@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T00:14:27.567064+08:00",
-  "count": 64,
+  "generated_at": "2026-12-12T00:17:38.056820+08:00",
+  "count": 78,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,311 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 29,
+      "count": 50,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 4,
+      "count": 6,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5268928:0",
+      "title": "OPNW: BeyondAI anchors a cash-flow-led push into tokenized AI and energy finance",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5268928:0-opnw-beyondai-anchors-a-cash-flow-led-push-into-tokenized-ai-and-energy-finance/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:15:29+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:17:21.058480+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:OPNW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-11:newsml_APNC1XZQU:0",
+      "title": "POLONIA Rate rises 0.34 pp.",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-11:newsml_APNC1XZQU:0-polonia-rate-rises-0-34-pp/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:15:06+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:17:21.058480+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:baystreet:9098a4a5c094b:0",
+      "title": "Cineplex, Cargojet, High Arctic at 52-Week Highs on News",
+      "url": "https://www.baystreet.ca/articles/breakoutstocks/126095/cineplex-cargojet-high-arctic-at-52-week-highs-on-news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BayStreet",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:15:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:17:21.058480+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:CGX",
+          "TSX:CJT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261211004726:0",
+      "title": "Fed's Goolsbee: Inflation May Warrant More Aggressiveness — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261211004726:0-fed-s-goolsbee-inflation-may-warrant-more-aggressiveness-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:15:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:17:21.058480+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-11:newsml_RSK0116Ha:0",
+      "title": "REG - Babcock Intnl Group - Director/PDMR Shareholding",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-11:newsml_RSK0116Ha:0-reg-babcock-intnl-group-director-pdmr-shareholding/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:15:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:17:21.058480+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:BAB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-11:newsml_RSK0094Ha:0",
+      "title": "REG - Boohoo Group Plc - TR-1: Notification of Major Holdings",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-11:newsml_RSK0094Ha:0-reg-boohoo-group-plc-tr-1-notification-of-major-holdings/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:15:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:17:21.058480+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:DEBS",
+          "LSE:FRAS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:54b7d41e5094b:0",
+      "title": "Coinbase reports delays on some wire transfer, direct deposit transactions",
+      "url": "https://seekingalpha.com/news/4681730-coinbase-reports-delays-on-some-wire-transfer-direct-deposit-transactions?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:14:44+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:17:21.058480+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:COIN"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/article/google-puts-ai-on-your-face-with-new-smart-glasses-161345647.html?.tsrc=rss",
+      "title": "Google puts AI on your face with new smart glasses",
+      "url": "https://finance.yahoo.com/technology/article/google-puts-ai-on-your-face-with-new-smart-glasses-161345647.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Google is hoping AI and sleek designs will turn its smart glasses into a winner.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:13:45+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:17:20.665773+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tradingview:a88bfca52baa7:0",
+      "title": "American Vanguard Disclosed Failure to Satisfy a Continued Listing Rule or Standard",
+      "url": "https://www.tradingview.com/news/tradingview:a88bfca52baa7:0-american-vanguard-disclosed-failure-to-satisfy-a-continued-listing-rule-or-standard/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:13:02+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:17:21.058480+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:AVD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47M0JA:0",
+      "title": "US stocks bounce back as oil prices tumble",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M0JA:0-us-stocks-bounce-back-as-oil-prices-tumble/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:11:50+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:17:21.058480+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:IXIC",
+          "ICEEUR:BRN1!",
+          "NASDAQ:NVDA",
+          "TVC:SXXP",
+          "KRX:KOSPI",
+          "TVC:NI225",
+          "TVC:US10Y",
+          "TVC:DXY",
+          "FX:EURUSD",
+          "FX_IDC:USDJPY",
+          "SP:SPX",
+          "NASDAQ:IXIC",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:ec1024e850609:0",
+      "title": "Culp 4Q 2026: Revenue $52.49M, EPS $0 — 10-Q Summary",
+      "url": "https://www.tradingview.com/news/tradingview:ec1024e850609:0-culp-4q-2026-revenue-52-49m-eps-0-10-q-summary/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:11:07+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:17:21.058480+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CULP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:553e87557094b:0",
+      "title": "Oil tumbles to a four-month low on Iran de-escalation hopes",
+      "url": "https://seekingalpha.com/news/4681727-oil-tumbles-to-a-four-month-low-on-iran-de-escalation-hopes?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:10:45+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:17:21.058480+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
     {
       "id": "tradingview:tradingview:430bc3f788280:0",
       "title": "Wells Fargo maintains Humana at Overweight, raises price target to $621 from $602",
@@ -85,6 +379,25 @@
           "LSE:SSE"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/tesla-optimus-ambitions-already-priced-160927856.html?.tsrc=rss",
+      "title": "Tesla’s Optimus ambitions are already priced into the stock, Wells Fargo says",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-optimus-ambitions-already-priced-160927856.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Investing.com -- Wells Fargo initiated coverage of Tesla with an Equal Weight rating and a $345 price target in a note to clients on Friday, telling investors it was bullish on the company’s robotaxi plans but that its humanoid robot ambitions already appear priced into the shares.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:09:27+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:17:20.665773+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026-12-11:newsml_RSK0126Ha:0",
@@ -274,6 +587,32 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:6adadfce9094b:0",
+      "title": "US stock market today: Dow and Nasdaq gain as AI stocks rebound on Wall Street",
+      "url": "https://www.tradingview.com/news/cnbctv:6adadfce9094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:05:13+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T00:17:21.058480+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:IXIC",
+          "TVC:DJI",
+          "TVC:UKOIL"
+        ]
       }
     },
     {
