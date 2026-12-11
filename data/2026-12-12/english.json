@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T00:56:30.732792+08:00",
-  "count": 194,
+  "generated_at": "2026-12-12T01:02:21.927362+08:00",
+  "count": 223,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 2,
+      "count": 4,
       "error": ""
     },
     {
@@ -33,11 +33,388 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 28,
+      "count": 29,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:the_block:be5741743094b:0",
+      "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:00:11+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:723d5ae930bd9:0",
+      "title": "CME Group FX Spot+ Hits $13.6B Daily Volume Record",
+      "url": "https://www.tradingview.com/news/tradingview:723d5ae930bd9:0-cme-group-fx-spot-hits-13-6b-daily-volume-record/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:00:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:af9fcbe9de16b:0",
+      "title": "CME Group sets Single-Day Volume Records in FX Spot+ and EUR/USD Futures",
+      "url": "https://www.tradingview.com/news/prnewswire:af9fcbe9de16b:0-cme-group-sets-single-day-volume-records-in-fx-spot-and-eur-usd-futures/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:00:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CME"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261211004947:0",
+      "title": "Medtronic Has a Plan to Challenge Intuitive Surgical's Robotic Surgery Dominance — Barrons.com",
+      "url": "https://www.tradingview.com/news/DJN_DN20261211004947:0-medtronic-has-a-plan-to-challenge-intuitive-surgical-s-robotic-surgery-dominance-barrons-com/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:00:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MDT",
+          "NASDAQ:ISRG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47M0YY:0",
+      "title": "Medtronic may exit lower-growth China segments amid pricing pressure",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47M0YY:0-medtronic-may-exit-lower-growth-china-segments-amid-pricing-pressure/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T01:00:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MDT",
+          "NYSE:BSX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c582d94d98654:0",
+      "title": "Truist Securities maintains Costco Wholesale at Hold, raises price target to $1048 from $1027",
+      "url": "https://www.tradingview.com/news/tradingview:c582d94d98654:0-truist-securities-maintains-costco-wholesale-at-hold-raises-price-target-to-1048-from-1027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:59:02+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:COST"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261211004913:0",
+      "title": "Caught Between Trump and China, Japan to Boost Defense Spending — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261211004913:0-caught-between-trump-and-china-japan-to-boost-defense-spending-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:59:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:690f01c7ef717:0",
+      "title": "Seegnal Inc. (SEGN) Appoints Gadi Levin CEO and Alan Rootenberg CFO",
+      "url": "https://www.tradingview.com/news/tradingview:690f01c7ef717:0-seegnal-inc-segn-appoints-gadi-levin-ceo-and-alan-rootenberg-cfo/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:59:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:SEGN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:e704f297ef7dd:0",
+      "title": "Seegnal Inc. Announces Gadi Levin as new CEO and Alan Rootenberg as new CFO",
+      "url": "https://www.tradingview.com/news/prnewswire:e704f297ef7dd:0-seegnal-inc-announces-gadi-levin-as-new-ceo-and-alan-rootenberg-as-new-cfo/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:59:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:SEGN"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-dell-hpe-165651897.html?.tsrc=rss",
+      "title": "Top Midday Stories: Dell, HPE Shares Fall on Change to Nvidia Business Model; Anthropic Says Catastrophic AI Risk Has Grown",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-dell-hpe-165651897.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "All three major US stock indexes were up in late-morning trading Friday, as artificial intelligence",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:56:51+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.063891+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47M19G:0",
+      "title": "Cerebras Systems Brings Thinking Machines Lab's Inkling 2 Small To Cerebras Cloud As Limited Preview Through Jan 13",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47M19G:0-cerebras-systems-brings-thinking-machines-lab-s-inkling-2-small-to-cerebras-cloud-as-limited-preview-through-jan-13/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:56:44+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CBRS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47M0W5:0",
+      "title": "Fed may need to get more aggressive if inflation worsens, Goolsbee says",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47M0W5:0-fed-may-need-to-get-more-aggressive-if-inflation-worsens-goolsbee-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:55:47+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:c7104318f094b:0",
+      "title": "Capitol Hill now turns focus on Trump Administration over Nvidia - report",
+      "url": "https://seekingalpha.com/news/4681745-capitol-hill-now-turns-focus-on-trump-administration-over-nvidia---report?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:55:32+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-11:newsml_RSK0159Ha:0",
+      "title": "REG - EcofinGlobal U&I Tst - Sale of Shares from Treasury",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-11:newsml_RSK0159Ha:0-reg-ecofinglobal-u-i-tst-sale-of-shares-from-treasury/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:54:38+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:EGL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:8824ade300080:0",
+      "title": "Piper Sandler maintains Simmons First Ntl at Overweight, raises price target to $28 from $27.50",
+      "url": "https://www.tradingview.com/news/tradingview:8824ade300080:0-piper-sandler-maintains-simmons-first-ntl-at-overweight-raises-price-target-to-28-from-27-50/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:54:25+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SFNC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:0629de8cfd416:0",
+      "title": "U.S. Stocks Showing Strong Move Back To The Upside After Yesterday's Sell-Off",
+      "url": "https://www.tradingview.com/news/dpa_afx:0629de8cfd416:0-u-s-stocks-showing-strong-move-back-to-the-upside-after-yesterday-s-sell-off/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:53:11+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:IXIC",
+          "SP:SPX",
+          "TVC:DJI"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://finance.yahoo.com/economy/policy/article/chicago-feds-goolsbee-warns-central-bank-may-need-to-hike-more-aggressively-if-inflation-worsens-165204921.html?.tsrc=rss",
       "title": "Chicago Fed's Goolsbee warns central bank may need to hike more aggressively if inflation worsens",
@@ -56,6 +433,58 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:seekingalpha:09e1366e8094b:0",
+      "title": "Sports shocker: Netflix may have the next two Men's World Cups behind a paywall",
+      "url": "https://seekingalpha.com/news/4681743-sports-shocker-netflix-may-have-the-next-two-mens-world-cups-behind-a-paywall?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:51:56+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NFLX",
+          "NASDAQ:FOX",
+          "NASDAQ:FOXA",
+          "NASDAQ:CMCSA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47M0L9:0",
+      "title": "Soybean, corn bids mixed following USDA report",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M0L9:0-soybean-corn-bids-mixed-following-usda-report/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:51:53+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZC1!",
+          "CBOT:ZS1!"
+        ]
+      }
     },
     {
       "id": "tradingview:moodys:881cfb1055706:0",
@@ -77,6 +506,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:53a74c6b873a4:0",
+      "title": "Piper Sandler maintains Boston Beer Co at Neutral, raises price target to $222 from $195",
+      "url": "https://www.tradingview.com/news/tradingview:53a74c6b873a4:0-piper-sandler-maintains-boston-beer-co-at-neutral-raises-price-target-to-222-from-195/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:51:05+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SAM"
+        ]
       }
     },
     {
@@ -191,6 +644,30 @@
       "extra": {}
     },
     {
+      "id": "tradingview:cnbctv:fe82ccc4b094b:0",
+      "title": "Cupid gets 9-acre land in West Bengal on 99-year lease for healthcare manufacturing unit",
+      "url": "https://www.tradingview.com/news/cnbctv:fe82ccc4b094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:48:45+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:CUPID"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47M147:0",
       "title": "KBC Ancora Appoints Dirk Vanderschrick As New CEO",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47M147:0-kbc-ancora-appoints-dirk-vanderschrick-as-new-ceo/",
@@ -239,6 +716,32 @@
       }
     },
     {
+      "id": "tradingview:gurufocus:e1e5a5527094b:0",
+      "title": "JPMorgan Turns Bullish on 3 Popular Tech Stocks for 2027",
+      "url": "https://www.gurufocus.com/news/9252431/jpmorgan-turns-bullish-on-3-popular-tech-stocks-for-2027",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:48:09+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:APP",
+          "NASDAQ:DUOL",
+          "NYSE:RBLX"
+        ]
+      }
+    },
+    {
       "id": "yahoo:https://247wallst.com/investing/2026/12/11/the-ai-race-is-creating-three-very-different-opportunities-for-nvidia-tsmc-and-micron/?.tsrc=rss",
       "title": "The AI Race Is Creating Three Very Different Opportunities for Nvidia, TSMC, and Micron",
       "url": "https://247wallst.com/investing/2026/12/11/the-ai-race-is-creating-three-very-different-opportunities-for-nvidia-tsmc-and-micron/?.tsrc=rss",
@@ -279,6 +782,50 @@
         "symbols": [
           "LSE:IPX"
         ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:58e4c79d82234:0",
+      "title": "Central Government Sets 2027 Bond Issuance Target at kr. 65 Billion",
+      "url": "https://www.tradingview.com/news/tradingview:58e4c79d82234:0-central-government-sets-2027-bond-issuance-target-at-kr-65-billion/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:47:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:034b6da79094b:0",
+      "title": "Central government borrowing strategy 2027",
+      "url": "https://www.globenewswire.com/news-release/2026/12/11/3420163/0/en/central-government-borrowing-strategy-2027.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:47:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -356,6 +903,25 @@
           "NASDAQ:FULC"
         ]
       }
+    },
+    {
+      "id": "yahoo:a4c71dd3b39438f86767bd04056dc427c88b968a",
+      "title": "Opinion: Stay “As Far From the Blast Radius” of AI as Possible, per Jeffrey Gundlach. Nvidia Sits at Ground Zero",
+      "url": "https://www.tikr.com/blog/opinion-stay-as-far-from-the-blast-radius-of-ai-as-possible-per-jeffrey-gundlach-nvidia-sits-at-ground-zero?ref=yahoofinance&tlnk=yf-261211-p2fwr4xc&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysAfter the Fed’s Dec. 9 rate hike, DoubleLine CEO Jeffrey Gundlach said he wants distance from AI’s problems and named the equal-weighted S&P 500 a core holding.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:45:31+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.063891+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:e26700c1a3be0:0",
@@ -538,6 +1104,33 @@
       }
     },
     {
+      "id": "tradingview:gurufocus:a62ac8d12094b:0",
+      "title": "These 5 Chip Stocks to Buy for 2027",
+      "url": "https://www.gurufocus.com/news/9252477/these-5-chip-stocks-to-buy-for-2027",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:44:35+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AVGO",
+          "NASDAQ:TXN",
+          "NASDAQ:KLAC",
+          "NASDAQ:SNPS"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUC4XCHFC:0",
       "title": "Sundae Bar AI Says CEO Jill Kenney Expected To Resign From Board Effective 10 March 2027",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC4XCHFC:0-sundae-bar-ai-says-ceo-jill-kenney-expected-to-resign-from-board-effective-10-march-2027/",
@@ -633,6 +1226,35 @@
           "FX:GBPUSD",
           "TVC:DXY",
           "FX_IDC:USDJPY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:f81b809fa094b:0",
+      "title": "TSMC Just Delivered Welcome News for Nvidia Stock Investors",
+      "url": "https://www.gurufocus.com/news/9252457/tsmc-just-delivered-welcome-news-for-nvidia-stock-investors",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:43:46+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.191399+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:TSM",
+          "NASDAQ:NVDA",
+          "NASDAQ:AAPL",
+          "NASDAQ:AMD",
+          "NASDAQ:AVGO",
+          "TWSE:2330"
         ]
       }
     },
@@ -978,6 +1600,30 @@
       "extra": {}
     },
     {
+      "id": "finnhub:8884818",
+      "title": "Jim Cramer unpacks why he feels market 'negativity is at a strangely high level'",
+      "url": "https://www.cnbc.com/investingclub/2026/12/11/jim-cramer-unpacks-why-he-feels-market-negativity-is-at-a-strangely-high-level.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "content": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:39:10+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.590502+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/107090828-1658244301273-NUP_198367_00757_copy.jpg?v=1698420179&w=1920&h=1080"
+      }
+    },
+    {
       "id": "tradingview:tmx_newsfile:2e82628e7094b:0",
       "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
       "url": "https://www.newsfilecorp.com/release/328298/SEC-Appoints-Steven-D.-Laughton-to-Second-Term-on-PCAOB",
@@ -1087,6 +1733,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/neocloud-capex-cuts-are-the-first-shoe-to-drop-per-sarah-hunt-coreweave-and-nebius-exposed?ref=yahoofinance&tlnk=yf-261211-9x4m487c&.tsrc=rss",
+      "title": "Neocloud Capex Cuts Are “the First Shoe to Drop,” per Sarah Hunt. CoreWeave and Nebius Exposed",
+      "url": "https://www.tikr.com/blog/neocloud-capex-cuts-are-the-first-shoe-to-drop-per-sarah-hunt-coreweave-and-nebius-exposed?ref=yahoofinance&tlnk=yf-261211-9x4m487c&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysBloomberg Intelligence now expects neoclouds including CoreWeave, Nebius and IREN to spend $754. 8 billion from 2027 through 2030, down from $1.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:36:38+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.063891+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261211004813:0",
@@ -1326,6 +1991,30 @@
         "symbols": [
           "LSE:CTUK"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8884093",
+      "title": "US Senate poised to pass spending bill to avert government shutdown - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "US Senate poised to pass spending bill to avert government shutdown Reuters",
+      "content": "US Senate poised to pass spending bill to avert government shutdown Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T00:32:09+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T01:02:15.590502+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
