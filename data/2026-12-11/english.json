@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T11:35:12.402873+08:00",
-  "count": 2550,
+  "generated_at": "2026-12-11T11:38:11.960867+08:00",
+  "count": 2555,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,80 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moneycontrol:1b865fa84094b:0",
+      "title": "Currency Check | Rupee opens flat at 92.75 per dollar; Asian peers mostly down",
+      "url": "https://www.tradingview.com/news/moneycontrol:1b865fa84094b:0-currency-check-rupee-opens-flat-at-92-75-per-dollar-asian-peers-mostly-down/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T11:32:23+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T11:38:08.432066+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47L1RD:0",
+      "title": "Australia, NZ dollars underwater as greenback rides safe-haven wave",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47L1RD:0-australia-nz-dollars-underwater-as-greenback-rides-safe-haven-wave/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T11:32:12+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T11:38:08.432066+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX:AUDUSD",
+          "FX:NZDUSD",
+          "TVC:AU10Y",
+          "FX:AUDJPY",
+          "FX:AUDNZD",
+          "FX:EURAUD",
+          "TVC:NZ10Y"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261210011614:0",
+      "title": "Yen Weakness Is Likely Result of Sluggish Investment in Japan — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261210011614:0-yen-weakness-is-likely-result-of-sluggish-investment-in-japan-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T11:32:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T11:38:08.432066+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261210011596:0",
       "title": "Japan 13-Wk TD-Bill 99.6225 Lowest Price To Yld 1.3970%",
@@ -42244,6 +42318,25 @@
       "extra": {}
     },
     {
+      "id": "msn:2e475610f9735ff88e54e0f327c7fbc84d2613be",
+      "title": "Imperial Petroleum: Better Earnings, Same Capital Allocation Concerns",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b702130144f28950038b73b77a84f&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4976948-imperial-petroleum-better-earnings-same-capital-allocation-concerns&c=6354879242331912226&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Imperial Petroleum Inc. remains a Sell: stronger earnings and buybacks do not offset concerns about dilution, capital allocation, and weaker tanker earnings. Q3 adjusted EPS rose to $0.49 from $0.32 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T02:13:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T11:38:10.603277+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:dpa_afx:543a0a1fa70cf:0",
       "title": "European Markets Close Weak On Inflation, Rate Concerns",
       "url": "https://www.tradingview.com/news/dpa_afx:543a0a1fa70cf:0-european-markets-close-weak-on-inflation-rate-concerns/",
@@ -55340,6 +55433,25 @@
       "published_at": "2026-12-11T00:33:00+08:00",
       "published_date": "2026-12-11",
       "fetched_at": "2026-12-11T11:30:47.149520+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:cb935f003829d028f33440cf4b313ace7771c84b",
+      "title": "Sensex Today | Stock Market Live Updates: GIFT Nifty down 170 points; Paytm in focus",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b702053044061a12d13e4d1ceb907&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-nifty-50-sensex-today-levels-ril-it-banks-navin-fluorine-mtar-ausfb-niit-learning-share-price-liveblog-20052588.htm&c=7747638979802771248&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "After a rally like the one in November, the Nifty bulls seem to be in no rush to push past the previous record high levels, as 26,000 continues to remain a barrier on the upside for the index. They ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T00:33:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T11:38:10.603277+08:00",
       "crawl_date": "2026-12-11",
       "lang": "en",
       "category": "english",
