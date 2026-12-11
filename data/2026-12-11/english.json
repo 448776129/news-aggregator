@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-11T09:17:07.447994+08:00",
-  "count": 2244,
+  "generated_at": "2026-12-11T09:20:27.169127+08:00",
+  "count": 2248,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,86 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261210011334:0",
+      "title": "Swiss Franc Cheap, Not Risk-Free — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261210011334:0-swiss-franc-cheap-not-risk-free-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T09:18:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T09:20:23.716711+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47M00Y:0",
+      "title": "King dollar reigns as AI trade turns sour",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M00Y:0-king-dollar-reigns-as-ai-trade-turns-sour/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T09:17:09+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T09:20:23.716711+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX:EURUSD",
+          "FX:GBPUSD",
+          "TVC:DXY",
+          "FX:AUDUSD",
+          "FX:NZDUSD",
+          "FX_IDC:USDJPY",
+          "FX:EURCHF",
+          "FX:EURJPY",
+          "FX:USDCNH",
+          "FX:USDCAD",
+          "FX:USDJPY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:01531a3891696:0",
+      "title": "Soft Start Expected For China Stock Market",
+      "url": "https://www.tradingview.com/news/dpa_afx:01531a3891696:0-soft-start-expected-for-china-stock-market/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T09:16:46+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T09:20:23.716711+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SSE:000001"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47L2HP:0",
       "title": "Boab Metals Seeks Trading Halt",
@@ -45219,6 +45299,25 @@
           "NASDAQ:RCAT"
         ]
       }
+    },
+    {
+      "id": "msn:ba892f267aa5e3c170249afd4a3b4a514317a612",
+      "title": "Stock Market News, Dec. 10, 2026: Stocks Slide After CPI Data Cements Fed-Hike Expectations",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b4fd77db84d88b24d15b338390c94&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-cpi-report-inflation-12-10-2026&c=143234265567728693&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-11T01:00:00+08:00",
+      "published_date": "2026-12-11",
+      "fetched_at": "2026-12-11T09:20:26.030332+08:00",
+      "crawl_date": "2026-12-11",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://finance.yahoo.com/m/776e7730-6ce1-3c7e-aa3f-9806f79ad674/stock-market-today%3A-dow-drops.html?.tsrc=rss",
