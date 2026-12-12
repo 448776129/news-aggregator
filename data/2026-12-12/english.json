@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T21:17:03.945082+08:00",
-  "count": 2003,
+  "generated_at": "2026-12-12T21:20:13.070385+08:00",
+  "count": 2006,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 22,
+      "count": 24,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -203,6 +203,54 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8888882",
+      "title": "Amazon’s Fauna wants to build ‘robots for everyone.’ Its humanoids still have a way to go",
+      "url": "https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
+      "content": "Fauna Robotics CEO Rob Cochran said the company's \"north star\" is to have a robot in every home.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T21:00:01+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T21:20:07.987062+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108569663-1797025585125-FAUNA_ROBOTICS_Dance.jpeg?v=1797025659&w=1920&h=1080"
+      }
+    },
+    {
+      "id": "finnhub:8888883",
+      "title": "16-year-old ‘stayed up all night’ to build an AI side hustle—it brought in $23,000 in one day",
+      "url": "https://www.cnbc.com/make-it/2026/12/12/evan-coxon-ride-fx-ai-side-hustle.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "AI can make it easier to start a business and harder to stay ahead. Evan Coxon, a teenager in Boise, Idaho, knows this firsthand.",
+      "content": "AI can make it easier to start a business and harder to stay ahead. Evan Coxon, a teenager in Boise, Idaho, knows this firsthand.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T21:00:01+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T21:20:07.987062+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108566694-1796759871856-IMG_6954.png?v=1796935394&w=1920&h=1080"
+      }
     },
     {
       "id": "yahoo:https://finance.yahoo.com/markets/article/the-stock-market-is-losing-its-most-important-asset-investors-should-be-worried-130000824.html?.tsrc=rss",
@@ -12544,6 +12592,25 @@
       "published_at": "2026-12-12T08:28:00+08:00",
       "published_date": "2026-12-12",
       "fetched_at": "2026-12-12T21:17:00.969717+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:193fd4db42ee7790ae59fdee6a2ea3ad25dc63c4",
+      "title": "Ternium: More Earnings, But Shareholders Still Have To Wait",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d4a078c234b7ea0f80b439cf743c1&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4977334-ternium-more-earnings-but-shareholders-still-have-to-wait&c=3916397860224753117&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Mexico volumes and prices each rose sequentially in Q3; Pesquería's capacity could lift profits after its early 2027 startup.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T08:28:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T21:20:09.323668+08:00",
       "crawl_date": "2026-12-12",
       "lang": "en",
       "category": "english",
