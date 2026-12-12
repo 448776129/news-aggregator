@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T02:23:15.301614+08:00",
-  "count": 56,
+  "generated_at": "2026-12-13T02:35:06.623932+08:00",
+  "count": 58,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 17,
+      "count": 18,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/12/forget-1-tech-yields-4-stocks-quietly-collecting-ai-rent-from-data-centers-in-2027/?.tsrc=rss",
+      "title": "Forget 1% Tech Yields: 4 Stocks Quietly Collecting \"AI Rent\" From Data Centers in 2027.",
+      "url": "https://www.fool.com/investing/2026/12/12/forget-1-tech-yields-4-stocks-quietly-collecting-ai-rent-from-data-centers-in-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "You don't have to settle for tiny tech dividends to profit from artificial intelligence. These four real estate investment trusts are collecting long-term \"AI rent\" from data centers -- with yields ranging from 2.1% to 5.6%.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T02:24:02+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T02:35:03.230285+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:cryptobriefing:f6f4ea456094b:0",
       "title": "Bitcoin holders sit on a record $355 billion in paper losses, Glassnode says",
@@ -863,6 +882,30 @@
         "symbols": [
           "NYSE:PL"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8889894",
+      "title": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOa2dMMmNTcTAwNXlSQUNVaU9Kdk9ZQl85d3NSWGF0dEdNSnUwSzV2eTh0c2RlcXVwcDR1ZEFFNjd5SU5ZQ3lTWnQ2VUVzczUzX3A2a1lvNzh6NTVuMGgtTVR2MVA5S0hyalhTUGNxeHNrYk91WlJwS2RmbEl1Y19zN0FFMUZkVzFPbHVVMVJzdkhCVzk3dG80TFREZ0QtZXVDc2FIVWxRc0dYc3d6MVpBWFlNVjRfYzVrWnRmSWtHZlgwUGJm?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says Reuters",
+      "content": "No final Saudi nuclear power deal until Riyadh recognizes Israel, US says Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:44:31+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T02:35:03.324331+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
