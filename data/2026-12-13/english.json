@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T04:29:48.157709+08:00",
-  "count": 102,
+  "generated_at": "2026-12-13T04:32:44.787786+08:00",
+  "count": 104,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47N007:0",
+      "title": "Pepsico’s Board Considers Replacements For CEO Ramon Laguarta - WSJ",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47N007:0-pepsico-s-board-considers-replacements-for-ceo-ramon-laguarta-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T04:31:26+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T04:32:05.261615+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PEP"
+        ]
+      }
+    },
+    {
+      "id": "finnhub:8890397",
+      "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+      "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+      "content": "President Donald Trump is expected to sign a trade deal with Vietnam on Monday at the G20 summit in Florida.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T04:28:14+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T04:32:05.594741+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108554923-1795068346389-gettyimages-2305268004-AFP_D7XJ9WY.jpeg?v=1796782377&w=1920&h=1080"
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUA1NWTLY:0",
       "title": "Disc Medicine Presents Updated Positive Phase 2 Rally-MF Data Of Selcodebart In Anemia Of Myelofibrosis; To Initiate Phase 3 Studies By Mid-2027",
