@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T01:29:14.333242+08:00",
-  "count": 36,
+  "generated_at": "2026-12-13T01:32:14.912638+08:00",
+  "count": 38,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 21,
+      "count": 22,
       "error": ""
     },
     {
@@ -38,6 +38,28 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47N04R:0",
+      "title": "India allows unrestricted duty-free raw sugar imports until July 2027",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47N04R:0-india-allows-unrestricted-duty-free-raw-sugar-imports-until-july-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T01:29:50+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T01:32:07.544597+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/12/ionq-is-up-50-since-nov-20-is-this-end-of-year-quantum-rally-a-sign-for-2027/?.tsrc=rss",
       "title": "IonQ Is Up 50% Since Nov. 20. Is This End-of-Year Quantum Rally a Sign for 2027?",
@@ -332,6 +354,30 @@
         "symbols": [
           "NSE:ITC"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8889692",
+      "title": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUlhzZzN0aHF2dmJJMDVtWElUQ1NnTXQzd3oxLXlNSVlKNEh2bVNQRGw1VFVOY1V3cGNseUpvM0VvYTFyYlZOZ1ZoT1EtLU1NV2xGVUxqUmVzSWo2SmZDVUI0RlNsa0ljMXZEMHA0RThNQ0tMWXhrQUFYN2h2am9aalFVM3Q0ZEd1aC1NVlJzX0MxN0FYdU9OanFERV9IVUxYSFc5U0tBNHpVYWZfdHdDekNtSVpSTjJwR2ZlMGp6ZzhpcFRRcXpubDNUSVU5WjA?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority Reuters",
+      "content": "Iran's Khamenei rejects calls to act as top Shi'ite Muslim authority Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:50:49+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T01:32:07.800930+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
