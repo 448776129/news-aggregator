@@ -3,13 +3,13 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T08:02:10.542641+08:00",
-  "count": 1405,
+  "generated_at": "2026-12-12T08:05:17.296758+08:00",
+  "count": 1408,
   "sources": [
     {
       "name": "alpaca",
       "status": "ok",
-      "count": 7,
+      "count": 8,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:143021678",
+      "title": "SpaceX Announces Sound Barrier Construction for Mississippi Data Center Power Plant",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/spacexs-ai-division-to-build-a-64-foot-sound-barrier-for-the-power-plant-in-mississippi-1036838823",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "SpaceX's AI division plans to construct a 64-foot sound barrier around the power plant serving its Colossus data centers in Southaven, Mississippi, to mitigate noise complaints.",
+      "content": "SpaceX's AI division announced plans to build a 64-foot sound barrier around the power plant supplying its Colossus data centers in Southaven, Mississippi, following ongoing noise complaints from local residents. The six-story wall is expected to be operational by the end of January 2027. In addition to the barrier, the company plans to reduce the number of temporary turbines at the site from 45 to 12. The data center campus has been the subject of multiple lawsuits from residents alleging sleep disruption and noise pollution, which the company has addressed by investing in various noise-mitigation technologies.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T08:02:01+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T08:05:08.643793+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "SPCX"
+        ]
+      }
+    },
     {
       "id": "alpaca:143021670",
       "title": "Morgan Stanley Raises Price Target on IBM",
@@ -279,6 +303,25 @@
       }
     },
     {
+      "id": "yahoo:https://www.thestreet.com/investing/nvidia-backed-nscale-anthropic-site-stalls?.tsrc=rss",
+      "title": "A Nvidia-backed firm's stalled $1.65B deal to save a data center site",
+      "url": "https://www.thestreet.com/investing/nvidia-backed-nscale-anthropic-site-stalls?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nscale’s two retreats landed on the same day. The customer watching most closely can walk away if the timing slips.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T08:00:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T08:05:08.456457+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261211008005:0",
       "title": "Elauwit Connection CEO Rubens to Retire, Gets Nasdaq Noncompliance Notice",
       "url": "https://www.tradingview.com/news/DJN_DN20261211008005:0-elauwit-connection-ceo-rubens-to-retire-gets-nasdaq-noncompliance-notice/",
@@ -395,6 +438,25 @@
           "LSE:WIZZ"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/11/stock-market-ups-and-downs-plus-10-black-friday-stock-picks/?.tsrc=rss",
+      "title": "Stock Market Ups and Downs — Plus 10 Black Friday Stock Picks",
+      "url": "https://www.fool.com/investing/2026/12/11/stock-market-ups-and-downs-plus-10-black-friday-stock-picks/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Long-term investing opportunities, plus CEOs who've taught investors the most.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T07:50:02+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T08:05:08.456457+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261211007973_20261211007979:0",
