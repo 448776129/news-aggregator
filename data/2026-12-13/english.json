@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T01:08:08.454370+08:00",
-  "count": 31,
+  "generated_at": "2026-12-13T01:17:23.573422+08:00",
+  "count": 33,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 19,
+      "count": 21,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:marketbeat:7ad3dc1a8094b:0",
+      "title": "Cadence Design Systems CEO Sees No AI Spending Impact as Agent Adoption Accelerates",
+      "url": "https://www.marketbeat.com/instant-alerts/event-cadence-design-systems-ceo-sees-no-ai-spending-impact-as-agent-adoption-accelerates-2026-12-12/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T01:12:09+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T01:17:15.785789+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CDNS"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:1c00002ca094b:0",
       "title": "Microsoft 365 outage hits desktop clients, company says",
@@ -705,6 +729,31 @@
         "urgency": 2,
         "symbols": [
           "NSE:SAMMAANCAP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:u_today:3d792c4a0094b:0",
+      "title": "20,000 BTC Shift Explained: Binance Cofounder Reveals Wallet Reorganization",
+      "url": "https://u.today/20000-btc-shift-explained-binance-cofounder-reveals-wallet-reorganization",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:00:30+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T01:17:15.785789+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BNBUSD",
+          "CRYPTO:BTCUSD"
         ]
       }
     },
