@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T03:08:19.895838+08:00",
-  "count": 69,
+  "generated_at": "2026-12-13T03:23:50.621717+08:00",
+  "count": 71,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 43,
+      "count": 45,
       "error": ""
     },
     {
@@ -38,6 +38,58 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:8338fb021094b:0",
+      "title": "U.S. govt. shutdown averted as Trump signs short-term funding bill",
+      "url": "https://seekingalpha.com/news/4681914-trump-signs-short-term-funding-bill?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T03:15:37+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T03:23:10.868092+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:QQQ",
+          "NASDAQ:TQQQ",
+          "NASDAQ:SQQQ",
+          "NASDAQ:QQQM",
+          "NASDAQ:DEMZ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:42e2459c2094b:0",
+      "title": "Arrowhead Pharmaceuticals’ Obesity Drug Combo Shows Greater Weight Loss in Early Study",
+      "url": "https://www.marketbeat.com/instant-alerts/event-arrowhead-pharmaceuticals-obesity-drug-combo-shows-greater-weight-loss-in-early-study-2026-12-12/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T03:12:11+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T03:23:10.868092+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ARWR"
+        ]
+      }
+    },
     {
       "id": "tradingview:the_block:9a5c8539e094b:0",
       "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
