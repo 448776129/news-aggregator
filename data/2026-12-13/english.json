@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T00:11:22.785358+08:00",
-  "count": 4,
+  "generated_at": "2026-12-13T00:20:12.767735+08:00",
+  "count": 8,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 3,
+      "count": 7,
       "error": ""
     },
     {
@@ -38,6 +38,106 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261211007697:0",
+      "title": "Anthropic and 4 Other Stocks Are Joining the Nasdaq 100-and These 5 Are Leaving — Barrons.com",
+      "url": "https://www.tradingview.com/news/DJN_DN20261211007697:0-anthropic-and-4-other-stocks-are-joining-the-nasdaq-100-and-these-5-are-leaving-barrons-com/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:18:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T00:20:03.596582+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT",
+          "NASDAQ:GM",
+          "NASDAQ:HLT",
+          "NASDAQ:KMB",
+          "NASDAQ:MDLN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:495f706e7094b:0",
+      "title": "Beam updates Phase 1/2 trial data for sickle cell disease therapy",
+      "url": "https://seekingalpha.com/news/4681910-beam-updates-data-sickle-cell-disease-drug?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:13:51+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T00:20:03.596582+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:BEAM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:the_block:96e3d7f79094b:0",
+      "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+      "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:12:33+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T00:20:03.596582+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:SOLUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:d5d591c7d094b:0",
+      "title": "KKR & Co. Tops Fundraising Goal With $330 Billion, Sees Record Investor Returns",
+      "url": "https://www.marketbeat.com/instant-alerts/event-kkr-co-tops-fundraising-goal-with-330-billion-sees-record-investor-returns-2026-12-12/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:12:09+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T00:20:03.596582+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:KKR"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:439af912f094b:0",
       "title": "Insider trades: Tesla, Target, Kinder Morgan among notable names",
