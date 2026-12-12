@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T16:44:16.540861+08:00",
-  "count": 1728,
+  "generated_at": "2026-12-12T16:50:08.705382+08:00",
+  "count": 1731,
   "sources": [
     {
       "name": "alpaca",
@@ -39,6 +39,30 @@
   ],
   "items": [
     {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47N025:0",
+      "title": "Bridgewater China stumbles, investor letters show, as 'all-weather' strategy tested",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47N025:0-bridgewater-china-stumbles-investor-letters-show-as-all-weather-strategy-tested/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T16:48:37+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T16:50:02.807611+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SZSE:399300"
+        ]
+      }
+    },
+    {
       "id": "tradingview:cnbctv:fe16125d1094b:0",
       "title": "Waaree Renewable Technologies names Madhavan Raghavan CEO, reshuffles board",
       "url": "https://www.tradingview.com/news/cnbctv:fe16125d1094b:0/",
@@ -59,6 +83,32 @@
         "urgency": 2,
         "symbols": [
           "NSE:WAAREERTL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:a023bda2a094b:0",
+      "title": "Arthur Hayes Loads Up On UNI, HYPE, ENA And ZEC After Fed's $10B Treasury Bill Move",
+      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/arthur-hayes-loads-up-on-uni-hype-ena-and-zec-after-fed-s-10-b-treasury-bill-move/cN5q9NCR9zf",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T16:39:34+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T16:50:02.807611+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:UNIUSD",
+          "CRYPTO:HYPEHUSD",
+          "CRYPTO:ENAUSD"
         ]
       }
     },
@@ -109,6 +159,25 @@
           "NASDAQ:OPENAI"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://beincrypto.com/armstrong-ai-crypto-coinbase-bots-dollars/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "title": "Will AI Agents Ever Pay in Bitcoin? Brian Armstrong's Case vs. Coinbase's Data",
+      "url": "https://beincrypto.com/armstrong-ai-crypto-coinbase-bots-dollars/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Brian Armstrong says AI will pick crypto as money. Coinbase's AI agents pay in USDC, a dollar token that earns Coinbase millions.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T16:16:15+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T16:50:02.701468+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:marketbeat:c59bcbc32094b:0",
