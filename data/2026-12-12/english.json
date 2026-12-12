@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T11:56:07.229454+08:00",
-  "count": 1540,
+  "generated_at": "2026-12-12T12:05:15.896671+08:00",
+  "count": 1541,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 15,
+      "count": 16,
       "error": ""
     },
     {
@@ -585,6 +585,30 @@
         "urgency": 2,
         "symbols": [
           "CRYPTO:SUIUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:u_today:121b318b4094b:0",
+      "title": "+10 Billion Shiba Inu (SHIB) in Last 24 Hours: What Pushes Holders to Sell Again?",
+      "url": "https://u.today/10-billion-shiba-inu-shib-in-last-24-hours-what-pushes-holders-to-sell-again",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T11:00:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T12:05:08.896075+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:SHIBUSD"
         ]
       }
     },
