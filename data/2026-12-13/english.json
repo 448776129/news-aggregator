@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T03:44:47.706051+08:00",
-  "count": 77,
+  "generated_at": "2026-12-13T03:53:41.972073+08:00",
+  "count": 80,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,64 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 46,
+      "count": 47,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:32d085740094b:0",
+      "title": "SA Asks: What should Tesla investors be watching for near term?",
+      "url": "https://seekingalpha.com/news/4681915-sa-asks-what-should-tesla-investors-be-watching-for-near-term?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T03:48:43+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T03:53:02.917036+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA",
+          "NASDAQ:SPCX",
+          "OTC:BYDDY",
+          "NASDAQ:GOOGL",
+          "NASDAQ:GOOG"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/opinion-demand-goes-to-oversupply-when-one-more-gpu-is-built-than-we-need-per-ibms-gary-cohn?ref=yahoofinance&tlnk=yf-261212-9mmfmxqq&.tsrc=rss",
+      "title": "Opinion: Demand Goes to Oversupply “When One More GPU Is Built Than We Need,” per IBM’s Gary Cohn",
+      "url": "https://www.tikr.com/blog/opinion-demand-goes-to-oversupply-when-one-more-gpu-is-built-than-we-need-per-ibms-gary-cohn?ref=yahoofinance&tlnk=yf-261212-9mmfmxqq&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysIBM’s Gary Cohn warned that chip demand turns to oversupply once one more GPU is built than the market needs. Wall Street expects Nvidia’s earnings to more than quadruple by fiscal 2029, which assumes that tipping point is still far off.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T03:36:36+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T03:53:02.769677+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/12/you-can-now-trade-stocks-at-3-a-m-please-dont/?.tsrc=rss",
       "title": "You Can Now Trade Stocks at 3 a.m. Please Don't.",
@@ -115,6 +162,25 @@
       "published_at": "2026-12-13T03:25:02+08:00",
       "published_date": "2026-12-13",
       "fetched_at": "2026-12-13T03:44:07.217133+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:c7f11cfa49b19ad9ab2e0f1718b3f63da4edee41",
+      "title": "Losing Control of AI Is “No Longer a Theoretical Risk,” Says Microsoft’s Brad Smith. Rules Are Coming for Microsoft Too",
+      "url": "https://www.tikr.com/blog/losing-control-of-ai-is-no-longer-a-theoretical-risk-says-microsofts-brad-smith-rules-are-coming-for-microsoft-too?ref=yahoofinance&tlnk=yf-261212-2f3xjf76&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysMicrosoft President Brad Smith said losing human control over AI is now a practical problem, and Microsoft wants lawmakers to set AI safety rules as soon as the first half of 2027. Microsoft’s own proposal would reach its cloud, the OpenAI and Anthropic models it sells, and its own AI agents.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T03:20:43+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T03:53:02.769677+08:00",
       "crawl_date": "2026-12-13",
       "lang": "en",
       "category": "english",
