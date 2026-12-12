@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T13:02:21.508890+08:00",
-  "count": 1580,
+  "generated_at": "2026-12-12T13:17:03.911042+08:00",
+  "count": 1582,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:marketbeat:099652edc094b:0",
+      "title": "M&T Bank Targets 17% Return in 2027 While Boosting Technology Investment",
+      "url": "https://www.marketbeat.com/instant-alerts/event-mt-bank-targets-17-return-in-2027-while-boosting-technology-investment-2026-12-11/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T13:12:09+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T13:17:00.641047+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MTB"
+        ]
+      }
+    },
     {
       "id": "alpaca:143030696",
       "title": "Neurovia AI and Dubai's RTA Sign MoU for Visual Data Management Cooperation",
@@ -936,6 +960,31 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:benzinga:0e2de0ce9094b:0",
+      "title": "Lilly's Foundayo Gets FDA Approval for Type 2 Diabetes, Heating Up Race With Rival Novo Nordisk's Ozempic Pill",
+      "url": "https://www.tradingview.com/news/benzinga:0e2de0ce9094b:0-lilly-s-foundayo-gets-fda-approval-for-type-2-diabetes-heating-up-race-with-rival-novo-nordisk-s-ozempic-pill/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T12:07:56+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T13:17:00.641047+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LLY",
+          "NYSE:NVO"
+        ]
       }
     },
     {
