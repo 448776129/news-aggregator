@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T00:44:09.096384+08:00",
-  "count": 15,
+  "generated_at": "2026-12-13T00:50:20.861129+08:00",
+  "count": 16,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 10,
+      "count": 11,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:marketbeat:b293ce20d094b:0",
+      "title": "Planet Labs Is Putting More Into Orbit Than Wall Street Is Pricing In",
+      "url": "https://www.marketbeat.com/articles/planet-labs-is-putting-more-into-orbit-than-wall-street-is-pricing-in/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:45:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T00:50:13.902010+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:PL"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:2301903083306:0",
       "title": "Should you subscribe to Social Worth Technologies IPO?",
