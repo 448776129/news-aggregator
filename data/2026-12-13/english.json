@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T01:35:11.863479+08:00",
-  "count": 38,
+  "generated_at": "2026-12-13T01:41:12.919092+08:00",
+  "count": 40,
   "sources": [
     {
       "name": "alpaca",
@@ -27,13 +27,13 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 21,
+      "count": 23,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 14,
+      "count": 15,
       "error": ""
     }
   ],
@@ -58,6 +58,37 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:4038fa2a6094b:0",
+      "title": "Ryanair, Wizz Air, Jet2 report data breaches affecting over half a million customers",
+      "url": "https://seekingalpha.com/news/4681912-ryanair-wizz-air-jet2-report-data-breaches?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T01:29:12+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T01:41:04.188017+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:RYAAY",
+          "OTC:WZZAF",
+          "OTC:DRTGF",
+          "OTC:RYAOF",
+          "OTC:WZZZY",
+          "EURONEXT:RYA",
+          "LSE:WIZZ",
+          "LSE:JET2"
+        ]
       }
     },
     {
@@ -93,6 +124,25 @@
       "published_at": "2026-12-13T01:20:02+08:00",
       "published_date": "2026-12-13",
       "fetched_at": "2026-12-13T01:29:05.592968+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/articles/apple-aapl-deepens-ireland-footprint-171702889.html?.tsrc=rss",
+      "title": "Apple (AAPL) Deepens Its Ireland Footprint",
+      "url": "https://finance.yahoo.com/technology/articles/apple-aapl-deepens-ireland-footprint-171702889.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Apple (NasdaqGS:AAPL) is expanding its Irish operations, deepening the tech giant's role in Ireland's wider economy and tax base. Irish policymakers are assessing how greater reliance on foreign technology groups like Apple could affect long term fiscal stability. Apple is advancing collaborations on AI smart glasses and wellness wearables that target connected health and augmented reality use cases. Analysts tracking Apple's Ireland build out and AI wearables push see this expansion story...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T01:17:02+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T01:41:04.314809+08:00",
       "crawl_date": "2026-12-13",
       "lang": "en",
       "category": "english",
