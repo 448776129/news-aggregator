@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T13:17:03.911042+08:00",
-  "count": 1582,
+  "generated_at": "2026-12-12T13:29:27.789467+08:00",
+  "count": 1584,
   "sources": [
     {
       "name": "alpaca",
@@ -39,6 +39,30 @@
   ],
   "items": [
     {
+      "id": "tradingview:cnbctv:f58cfbcb4094b:0",
+      "title": "Baazar Style Retail subsidiary gets 18.29 acres in West Bengal for warehousing hub",
+      "url": "https://www.tradingview.com/news/cnbctv:f58cfbcb4094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T13:19:45+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T13:29:22.498452+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:STYLEBAAZA"
+        ]
+      }
+    },
+    {
       "id": "tradingview:marketbeat:099652edc094b:0",
       "title": "M&T Bank Targets 17% Return in 2027 While Boosting Technology Investment",
       "url": "https://www.marketbeat.com/instant-alerts/event-mt-bank-targets-17-return-in-2027-while-boosting-technology-investment-2026-12-11/",
@@ -59,6 +83,30 @@
         "urgency": 2,
         "symbols": [
           "NYSE:MTB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:c48e4b2dd094b:0",
+      "title": "Bitcoin holders move $30B from addresses at risk to future quantum computers: Chainalysis",
+      "url": "https://cryptobriefing.com/bitcoin-holders-move-30b-from-addresses-at-risk-to-future-quantum-computers/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T13:06:41+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T13:29:22.498452+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
         ]
       }
     },
