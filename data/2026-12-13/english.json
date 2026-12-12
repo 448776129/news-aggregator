@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T00:41:12.863515+08:00",
-  "count": 10,
+  "generated_at": "2026-12-13T00:44:09.096384+08:00",
+  "count": 15,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,39 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 9,
+      "count": 10,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 1,
+      "count": 5,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:2301903083306:0",
+      "title": "Should you subscribe to Social Worth Technologies IPO?",
+      "url": "https://www.tradingview.com/news/moodys:2301903083306:0-should-you-subscribe-to-social-worth-technologies-ipo/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:42:01+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T00:44:01.466128+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:urn:summary_document_report:quartr.com:5367650:0",
       "title": "Kirin Holdings Company: Ziftomenib plus gilteritinib showed 67% ORR at 600 mg in R/R NPM1/FLT3-mutated AML",
@@ -85,6 +107,25 @@
           "NASDAQ:NVDA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/jason-calacanis-vera-rubin-tokens-per-dollar-nvidia?ref=yahoofinance&tlnk=yf-261212-h74q5hmv&.tsrc=rss",
+      "title": "Vera Rubin Will “Do Five Times the Tokens per Dollar” on Open Models, Says Jason Calacanis. Nvidia’s Edge Is Back",
+      "url": "https://www.tikr.com/blog/jason-calacanis-vera-rubin-tokens-per-dollar-nvidia?ref=yahoofinance&tlnk=yf-261212-h74q5hmv&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysJason Calacanis said Nvidia (NVDA:NASDAQ)‘s Vera Rubin chips will “do five times the tokens per dollar” on open models. Cheaper tokens are Nvidia’s best answer to custom chips, and Rubin’s fast ramp suggests customers agree.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:21:54+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T00:44:01.237867+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261211007697:0",
@@ -185,6 +226,63 @@
           "NYSE:KKR"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/nebius-is-down-4-in-a-year-despite-571-revenue-growth-is-it-really-a-hyperscaler-model?ref=yahoofinance&tlnk=yf-261212-x24vc85w&.tsrc=rss",
+      "title": "Nebius Is Down 4% in a Year Despite 571% Revenue Growth. Is It Really “a Hyperscaler Model”?",
+      "url": "https://www.tikr.com/blog/nebius-is-down-4-in-a-year-despite-571-revenue-growth-is-it-really-a-hyperscaler-model?ref=yahoofinance&tlnk=yf-261212-x24vc85w&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysNebius is down 4% in a year: its own deals and results carried it to a June high, and then a neocloud financing scare that also hit CoreWeave and IREN knocked it down 72% from there. Third-quarter revenue rose 571% to $980.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:06:42+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T00:44:01.237867+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/credo-is-down-39-in-2026-and-just-hit-a-new-52-week-low-is-the-selling-overdone?ref=yahoofinance&tlnk=yf-261212-v5g9jxp5&.tsrc=rss",
+      "title": "Credo Is Down 39% in 2026 and Just Hit a New 52-Week Low. Is the Selling Overdone?",
+      "url": "https://www.tikr.com/blog/credo-is-down-39-in-2026-and-just-hit-a-new-52-week-low-is-the-selling-overdone?ref=yahoofinance&tlnk=yf-261212-v5g9jxp5&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysCredo Technology is down 39% in 2026 and just hit a new 52-week low, even though its second-quarter revenue rose 101. 5% to $540.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:06:39+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T00:44:01.237867+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:100b9ffeaf623553f96fb8a1931d0cddd3b6a160",
+      "title": "“Basically Completely Booked Out”: Coherent Is Up 32% in 2026 but Still Far Below Its June High. Time to Buy?",
+      "url": "https://www.tikr.com/blog/basically-completely-booked-out-coherent-is-up-32-in-2026-but-still-far-below-its-june-high-time-to-buy?ref=yahoofinance&tlnk=yf-261212-mj655gpr&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysCoherent stock is up 32% in 2026, though fears about AI spending cut its value by nearly two-thirds between its June high and its November low. Nvidia’s $2 billion stake helped drive the first-half run, while Lumentum and Marvell rode the same AI optics trade.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:06:36+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T00:44:01.237867+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:439af912f094b:0",
