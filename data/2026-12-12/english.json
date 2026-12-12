@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T20:17:12.101733+08:00",
-  "count": 1920,
+  "generated_at": "2026-12-12T20:20:11.957739+08:00",
+  "count": 1930,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 18,
+      "count": 21,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:marketbeat:da39ff814094b:0",
+      "title": "Apollo Global Management Ties Executive Pay to $220 Share Price, Revamps Earnings Reporting",
+      "url": "https://www.marketbeat.com/instant-alerts/event-apollo-global-management-ties-executive-pay-to-220-share-price-revamps-earnings-reporting-2026-12-12/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T20:12:13+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T20:20:02.533426+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:APO"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261212000878:0",
       "title": "The 10-Point: Vance Warns of 'Revolution' if GOP Rejects Populism — WSJ Newsletter",
@@ -179,6 +203,78 @@
           "CRYPTO:ZETACUSD",
           "NYSE:ZETA"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8888675",
+      "title": "Why the largest used car auction in the U.S. isn't worried about Carvana",
+      "url": "https://www.cnbc.com/2026/12/12/manheim-used-car-auctions-carvana.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
+      "content": "Nearly 12 million used cars will flow through auctions in 2026. The industry's biggest player, Manheim, is investing to fend off rivals.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T20:00:01+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T20:20:02.801794+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "business",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108565887-1796675649239-UPDATED_261204_cn-03-con_manheim_finalized_sequence_Copy_0100_00_39_01Still005.png?v=1796676160&w=1920&h=1080"
+      }
+    },
+    {
+      "id": "finnhub:8888676",
+      "title": "'Dunesday' tickets for $300? Movie resale listings surge ahead of 'Avengers' and 'Dune' premieres",
+      "url": "https://www.cnbc.com/2026/12/12/avengers-doomsday-dune-resale-tickets.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
+      "content": "As anticipation builds ahead of the release of \"Avengers: Doomsday\" and \"Dune: Part Three,\" some moviegoers are turning to resale websites to find seats.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T20:00:01+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T20:20:02.801794+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "business",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108569221-1797003796542-Untitled-1.jpg?v=1797018110&w=1920&h=1080"
+      }
+    },
+    {
+      "id": "finnhub:8888677",
+      "title": "Cyberattack onslaught has companies shuffling staff and racing to hire",
+      "url": "https://www.cnbc.com/2026/12/12/cyberattack-onslaught-has-companies-shuffling-staff-and-racing-to-hire.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Security companies are stretched thin and working nonstop to hire talent during an intensifying period of cyberattacks and warnings in Washington.",
+      "content": "Security companies are stretched thin and working nonstop to hire talent during an intensifying period of cyberattacks and warnings in Washington.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T20:00:01+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T20:20:02.801794+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108346932-1786142984872-gettyimages-2288655895-cpu_data41.jpeg?v=1786143082&w=1920&h=1080"
       }
     },
     {
@@ -333,6 +429,31 @@
         "urgency": 2,
         "symbols": [
           "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:beincrypto:60c07310b094b:0",
+      "title": "Investors Poured $769 Million Into Fidelity's Bitcoin ETF. Then the Fed Hiked",
+      "url": "https://beincrypto.com/fidelity-bitcoin-etf-outflows-fed-hike/?utm_source=tv-coins&utm_medium=syndication",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Beincrypto",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T19:50:51+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T20:20:02.533426+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD",
+          "CAPITALCOM:IBIT"
         ]
       }
     },
@@ -842,6 +963,30 @@
       }
     },
     {
+      "id": "tradingview:u_today:27cd20558094b:0",
+      "title": "Satoshi Nakamoto's Final Public Bitcoin Post Turns 16",
+      "url": "https://u.today/satoshi-nakamotos-final-public-bitcoin-post-turns-16",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T18:55:14+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T20:20:02.533426+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/alice-huang-remained-involved-megaspeed-105411298.html?.tsrc=rss",
       "title": "Alice Huang remained involved in Megaspeed after stepping down - Reuters",
       "url": "https://finance.yahoo.com/markets/stocks/articles/alice-huang-remained-involved-megaspeed-105411298.html?.tsrc=rss",
@@ -880,6 +1025,30 @@
       "extra": {}
     },
     {
+      "id": "tradingview:u_today:6e25c7bf9094b:0",
+      "title": "'Bitcoin Changes You,' Anthony Scaramucci Says Amid Market Rebound",
+      "url": "https://u.today/bitcoin-changes-you-anthony-scaramucci-says-amid-market-rebound",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T18:46:45+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T20:20:02.533426+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
       "id": "yahoo:60a4d90254b6da5c0e40c3909f9166ad93a2bc66",
       "title": "If You Had Invested $5,000 in Nvidia at the Beginning of the Year, Here’s How Much You’d Have Today -- and How Much You Could Have by 2028",
       "url": "https://www.fool.com/investing/2026/12/12/if-you-had-invested-usd5-000-in-nvidia-at-the-beginning-of-the-year-here-s-how-much-you-d-have-today-and-how-much-you-could-have-by-2028/?.tsrc=rss",
@@ -897,6 +1066,31 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:coinpedia:e6b5750f8094b:0",
+      "title": "Why Is Pi Network (PI) Coin Up by 12% Today?",
+      "url": "https://coinpedia.org/news/why-is-pi-network-pi-coin-up-by-12-today/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Coinpedia",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T18:40:37+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T20:20:02.533426+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:PIUSD",
+          "CRYPTO:PI3USD"
+        ]
+      }
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_P8N45203F:0",
@@ -967,6 +1161,38 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:coinpedia:4a0ced827094b:0",
+      "title": "Binance Exchange Review 2026: Fees, Features and Security",
+      "url": "https://coinpedia.org/exchange/binance-review/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Coinpedia",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T18:25:46+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T20:20:02.533426+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD",
+          "CRYPTO:ETHUSD",
+          "CRYPTO:SOLUSD",
+          "CRYPTO:DOGEUSD",
+          "CRYPTO:LTCUSD",
+          "CRYPTO:ADAUSD",
+          "CRYPTO:AVAXUSD",
+          "CRYPTO:USDTUSD",
+          "CRYPTO:BNBUSD"
+        ]
       }
     },
     {
@@ -10796,6 +11022,25 @@
       "published_at": "2026-12-12T08:28:00+08:00",
       "published_date": "2026-12-12",
       "fetched_at": "2026-12-12T20:17:08.708820+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:823919b7be73dea87e23565663d97e1f3497f257",
+      "title": "Ternium: More Earnings, But Shareholders Still Have To Wait",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d3bf3565b4c4393f96b86cc0dd268&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4977334-ternium-more-earnings-but-shareholders-still-have-to-wait&c=3916397860224753117&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Mexico volumes and prices each rose sequentially in Q3; Pesquería's capacity could lift profits after its early 2027 startup.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T08:28:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T20:20:04.437124+08:00",
       "crawl_date": "2026-12-12",
       "lang": "en",
       "category": "english",
