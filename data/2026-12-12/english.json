@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T00:02:08.729939+08:00",
-  "count": 2372,
+  "generated_at": "2026-12-13T00:05:12.498891+08:00",
+  "count": 2379,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 26,
+      "count": 27,
       "error": ""
     },
     {
@@ -27,17 +27,74 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 50,
+      "count": 49,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 50,
+      "count": 49,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:marketbeat:d43f9b33f094b:0",
+      "title": "Costco's $30 Dividend Is Paid—Now Investors May Get a Better Entry Point",
+      "url": "https://www.marketbeat.com/articles/costcos-30-dividend-is-paidnow-investors-may-get-a-better-entry-point/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T23:55:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-13T00:05:07.479916+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:COST"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:acceswire:37097f58e094b:0",
+      "title": "New to The Street Show #784 Premieres Tonight on Bloomberg Television with Graphene Manufacturing Group, BioVie, CleanGo Innovations and Opportunity Austin",
+      "url": "https://www.accessnewswire.com/newsroom/en/publishing-and-media/new-to-the-street-show-%23784-premieres-tonight-on-bloomberg-television-with-g-1553015",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "ACCESS Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T23:55:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-13T00:05:07.479916+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:GMG",
+          "OTC:GMGMF",
+          "NASDAQ:BIVI",
+          "CSE:CGII",
+          "OTC:CLGOF",
+          "NASDAQ:AIIO",
+          "OTC:SSGC",
+          "NASDAQ:BSIN",
+          "OTC:TRXA",
+          "NASDAQ:ACXP"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.tikr.com/blog/a-taiwan-crisis-means-a-10-trillion-gdp-loss-per-a-hard-fork-guest-tsmc-holders-own-that-risk?ref=yahoofinance&tlnk=yf-261212-88fjrjm2&.tsrc=rss",
       "title": "A Taiwan Crisis Means “a $10 Trillion GDP Loss,” per a Hard Fork Guest. TSMC Holders Own That Risk",
@@ -832,6 +889,33 @@
         "urgency": 2,
         "symbols": [
           "CRYPTO:AVUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:e6e77f9a4094b:0",
+      "title": "Sergey Brin Planned to Study Physics in Cafes and Thought He Was Done With Google — Until the ChatGPT-Gemini AI Race Changed Things",
+      "url": "https://www.tradingview.com/news/benzinga:e6e77f9a4094b:0-sergey-brin-planned-to-study-physics-in-cafes-and-thought-he-was-done-with-google-until-the-chatgpt-gemini-ai-race-changed-things/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T23:00:06+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-13T00:05:07.479916+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOGL",
+          "NASDAQ:GOOG",
+          "NASDAQ:META",
+          "NASDAQ:ANT"
         ]
       }
     },
@@ -8050,6 +8134,30 @@
       }
     },
     {
+      "id": "finnhub:8889392",
+      "title": "Japan fans mourn death of Punch, the lonely monkey, with flowers - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOb0swWEZtUEJOTWhXclRNV3JUa3BKSDA0ZmxVa045bng3RUV4MnpzZHh2RkFRYmMwdUNPSmtHaW1GaHNES0lHVTNJNTdYYUR3ZDFpa3ZUeXd0TkIzakl0bnFnVTFNdmNfcGlvMkVpYWZjWGlrSVRuT0thNDlmTzBISXBYMUxjQVFQbHZndTNnT283VlczVkNRNFVGaGJaQQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Japan fans mourn death of Punch, the lonely monkey, with flowers Reuters",
+      "content": "Japan fans mourn death of Punch, the lonely monkey, with flowers Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T17:01:44+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-13T00:05:07.729252+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "alpaca:143049066",
       "title": "Advanced Medical Solutions Group plc Publishes Rule 2.9 Announcement",
       "url": "https://www.investegate.co.uk/announcement/rns/advanced-medical-solutions-group--ams/rule-2-9-announcement/9921574",
@@ -12669,6 +12777,25 @@
       "extra": {}
     },
     {
+      "id": "msn:a69470d3151b88d6037e4482aed8cf178237c544",
+      "title": "Pro-Dex Multiple Has Expanded Ahead Of Earnings, But It Remains A Speculative Buy",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d70b38a1b4712a7592dddec134187&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4977376-pro-dex-multiple-has-expanded-ahead-of-earnings-but-it-remains-a-speculative-buy&c=3695351054799223723&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The bull case for Pro-Dex (PDEX): a handpiece rollout and supplier acquisition support earnings, though shares trade at 21x–22x estimated recurring earnings.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T13:21:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-13T00:05:09.232379+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:cnbctv:f58cfbcb4094b:0",
       "title": "Baazar Style Retail subsidiary gets 18.29 acres in West Bengal for warehousing hub",
       "url": "https://www.tradingview.com/news/cnbctv:f58cfbcb4094b:0/",
@@ -14189,6 +14316,25 @@
       "published_at": "2026-12-12T12:13:00+08:00",
       "published_date": "2026-12-12",
       "fetched_at": "2026-12-13T00:02:05.814694+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:7480dd7adbf930e59e04a1fbaef8ce7148dcc4e3",
+      "title": "Can Lapidoth Capital (TASE:LAPD) Justify Its Price On Earnings?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d70b38a1b4712a7592dddec134187&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2flapidoth-capital-tase-lapd-justify-121358481.html&c=16059563665704259412&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Lapidoth Capital has rewarded long term holders with a strong 5 year share price gain, yet the stock has fallen this year. This raises a simple question for investors about how well the current price ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T12:13:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-13T00:05:09.232379+08:00",
       "crawl_date": "2026-12-13",
       "lang": "en",
       "category": "english",
@@ -20487,6 +20633,25 @@
       "published_at": "2026-12-12T08:28:00+08:00",
       "published_date": "2026-12-12",
       "fetched_at": "2026-12-13T00:02:05.814694+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:2460659fa4527d592b5acb76a49e307c6a11c8a9",
+      "title": "Ternium: More Earnings, But Shareholders Still Have To Wait",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1d70b38a1b4712a7592dddec134187&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4977334-ternium-more-earnings-but-shareholders-still-have-to-wait&c=3916397860224753117&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Mexico volumes and prices each rose sequentially in Q3; Pesquería's capacity could lift profits after its early 2027 startup.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T08:28:00+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-13T00:05:09.232379+08:00",
       "crawl_date": "2026-12-13",
       "lang": "en",
       "category": "english",

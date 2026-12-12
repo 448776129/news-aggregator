@@ -1,0 +1,85 @@
+{
+  "date": "2026-12-13",
+  "category": "english",
+  "category_name": "英文新闻",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-13T00:05:12.567533+08:00",
+  "count": 2,
+  "sources": [
+    {
+      "name": "alpaca",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "finnhub",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "msn",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "tradingview",
+      "status": "ok",
+      "count": 1,
+      "error": ""
+    },
+    {
+      "name": "yahoo",
+      "status": "ok",
+      "count": 1,
+      "error": ""
+    }
+  ],
+  "items": [
+    {
+      "id": "tradingview:moodys:98be4c8cc53d1:0",
+      "title": "Sammaan Capital seeks shareholder approval to appoint Board Chair from Directors",
+      "url": "https://www.tradingview.com/news/moodys:98be4c8cc53d1:0-sammaan-capital-seeks-shareholder-approval-to-appoint-board-chair-from-directors/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:01:03+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T00:05:07.479916+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:SAMMAANCAP"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/bank-america-names-cloud-9-160000076.html?.tsrc=rss",
+      "title": "Bank of America names the ‘Cloud 9 haven’ stocks that are collectively up 23% this year — nearly 8x the S&P 500",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-names-cloud-9-160000076.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "As the AI selloff erodes much of the stock market’s gains for the year, a group of nine companies has largely escaped the turmoil.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:00:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T00:05:07.377066+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    }
+  ]
+}
