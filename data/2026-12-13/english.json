@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T02:20:09.380048+08:00",
-  "count": 54,
+  "generated_at": "2026-12-13T02:23:15.301614+08:00",
+  "count": 56,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 35,
+      "count": 37,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:cryptobriefing:f6f4ea456094b:0",
+      "title": "Bitcoin holders sit on a record $355 billion in paper losses, Glassnode says",
+      "url": "https://cryptobriefing.com/bitcoin-holders-record-355-billion-paper-losses/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T02:13:49+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T02:23:08.729566+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:bf901d063094b:0",
+      "title": "AppLovin Targets 2027 Ad Model Breakthrough After Early Results Lift Growth",
+      "url": "https://www.marketbeat.com/instant-alerts/event-applovin-targets-2027-ad-model-breakthrough-after-early-results-lift-growth-2026-12-12/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T02:12:19+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T02:23:08.729566+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:APP"
+        ]
+      }
+    },
     {
       "id": "tradingview:tmx_newsfile:82c92324f094b:0",
       "title": "Patriot Nickel Announces Mineral Resource Estimate for the Cleopatra Nickel-Cobalt Laterite Deposit",
