@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-12T13:29:27.789467+08:00",
-  "count": 1584,
+  "generated_at": "2026-12-12T13:35:15.601266+08:00",
+  "count": 1585,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 16,
+      "count": 15,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:cnbctv:51827f234094b:0",
+      "title": "Nasdaq 100 reshuffle: Anthropic, General Motors, Hilton among five new entrants",
+      "url": "https://www.tradingview.com/news/cnbctv:51827f234094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-12T13:29:26+08:00",
+      "published_date": "2026-12-12",
+      "fetched_at": "2026-12-12T13:35:05.018980+08:00",
+      "crawl_date": "2026-12-12",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NDX"
+        ]
+      }
+    },
     {
       "id": "tradingview:cnbctv:f58cfbcb4094b:0",
       "title": "Baazar Style Retail subsidiary gets 18.29 acres in West Bengal for warehousing hub",
