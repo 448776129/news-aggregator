@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T00:20:12.767735+08:00",
-  "count": 8,
+  "generated_at": "2026-12-13T00:29:26.716430+08:00",
+  "count": 9,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 7,
+      "count": 8,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47N04G:0",
+      "title": "Trump to host Xi for dinner at end of G20 summit",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47N04G:0-trump-to-host-xi-for-dinner-at-end-of-g20-summit/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:23:18+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T00:29:19.067714+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261211007697:0",
       "title": "Anthropic and 4 Other Stocks Are Joining the Nasdaq 100-and These 5 Are Leaving — Barrons.com",
