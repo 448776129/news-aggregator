@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T01:50:16.183524+08:00",
-  "count": 43,
+  "generated_at": "2026-12-13T01:53:23.705590+08:00",
+  "count": 44,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 23,
+      "count": 25,
       "error": ""
     },
     {
@@ -38,6 +38,28 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47N04T:0",
+      "title": "Mexico moves to freeze accounts of governors in corruption probe",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47N04T:0-mexico-moves-to-freeze-accounts-of-governors-in-corruption-probe/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T01:43:44+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T01:53:19.035423+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "yahoo:https://www.tikr.com/blog/broadcom-net-beneficiary-nvidia-trouble-stonex?ref=yahoofinance&tlnk=yf-261212-7mhcxpm9&.tsrc=rss",
       "title": "Broadcom Is “a Net Beneficiary” of Any Nvidia Trouble, per an Analyst. Nvidia’s Mess Is Broadcom’s Opening",
