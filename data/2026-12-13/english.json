@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T01:05:09.494349+08:00",
-  "count": 24,
+  "generated_at": "2026-12-13T01:08:08.454370+08:00",
+  "count": 31,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,145 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 15,
+      "count": 19,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 8,
+      "count": 11,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:1c00002ca094b:0",
+      "title": "Microsoft 365 outage hits desktop clients, company says",
+      "url": "https://seekingalpha.com/news/4681911-microsoft-365-outage-hits-desktop-clients?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T01:01:42+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T01:08:02.327651+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MSFT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:1114432a1094b:0",
+      "title": "Real estate stocks decline on Fed rate hike; 2027 could see slowing housing inflation",
+      "url": "https://seekingalpha.com/news/4681877-real-estate-stocks-decline-on-fed-rate-hike-2027-could-see-slowing-housing-inflation?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T01:00:59+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T01:08:02.327651+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:XLRE",
+          "NYSE:EGP",
+          "NYSE:DLR",
+          "NYSE:VICI",
+          "NYSE:DOC",
+          "NYSE:IRM",
+          "NYSE:HHH",
+          "NASDAQ:LINE",
+          "NYSE:RYN",
+          "NASDAQ:FRMI",
+          "NYSE:SDHC",
+          "NYSE:MPT",
+          "NASDAQ:SRET",
+          "NASDAQ:KBWY",
+          "NASDAQ:DTCR",
+          "NASDAQ:REIT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:7de2da47cb62d:0",
+      "title": "CDMO sector in spotlight",
+      "url": "https://www.tradingview.com/news/moodys:7de2da47cb62d:0-cdmo-sector-in-spotlight/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T01:00:57+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T01:08:02.327651+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261212000991:0",
+      "title": "StubHub Rewrites the Rules for Customers Who Complain — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261212000991:0-stubhub-rewrites-the-rules-for-customers-who-complain-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T01:00:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T01:08:02.327651+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:STUB"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/12/democratic-blue-wave-in-november-raises-new-concern-for-trump-bull-market-not-debt-ceiling/?.tsrc=rss",
+      "title": "The Democratic Blue Wave in November Raises a New Concern for the Trump Bull Market (and It Has Nothing to Do With the Debt Ceiling)",
+      "url": "https://www.fool.com/investing/2026/12/12/democratic-blue-wave-in-november-raises-new-concern-for-trump-bull-market-not-debt-ceiling/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A midterm election surprise may threaten Wall Street’s foundational catalyst.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:56:02+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T01:08:02.114671+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:dpa_afx:72fcea86aa2c1:0",
       "title": "AbbVie : Epcoritamab-Lenalidomide Combo Cuts Risk Of DLBCL Progression By Up To 60% In Phase 3 Trial",
@@ -62,6 +190,44 @@
           "OMXCOP:GMAB"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/12/prediction-nvidia-stock-worth-this-much-by-end-of-2027/?.tsrc=rss",
+      "title": "Prediction: Nvidia Stock Will Be Worth This Much by the End of 2027",
+      "url": "https://www.fool.com/investing/2026/12/12/prediction-nvidia-stock-worth-this-much-by-end-of-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The company is going through serious upheaval, but it's still growing fast.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:52:02+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T01:08:02.114671+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/12/quantum-computing-heading-make-or-break-2027-if-only-buy-1-stock-before-it-starts-ionq/?.tsrc=rss",
+      "title": "Quantum Computing Is Heading Into a Make-or-Break 2027. If You Could Only Buy 1 Stock Before It Starts, This Is It.",
+      "url": "https://www.fool.com/investing/2026/12/12/quantum-computing-heading-make-or-break-2027-if-only-buy-1-stock-before-it-starts-ionq/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "One of quantum's biggest names may have the most to prove.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:52:02+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T01:08:02.114671+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:moodys:b3a19ff8cf230:0",
