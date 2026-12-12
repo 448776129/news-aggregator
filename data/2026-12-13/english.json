@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T00:05:12.567533+08:00",
-  "count": 2,
+  "generated_at": "2026-12-13T00:11:22.785358+08:00",
+  "count": 4,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 1,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,38 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:439af912f094b:0",
+      "title": "Insider trades: Tesla, Target, Kinder Morgan among notable names",
+      "url": "https://seekingalpha.com/news/4681797-insider-trades-tesla-target-kinder-morgan-among-notable-names?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:03:04+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T00:11:17.431403+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA",
+          "NYSE:KMI",
+          "NYSE:TGT",
+          "NYSE:SNOW",
+          "NYSE:ABT",
+          "NASDAQ:LUMN",
+          "NYSE:CLF",
+          "NYSE:RIG",
+          "NYSE:CMI"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:98be4c8cc53d1:0",
       "title": "Sammaan Capital seeks shareholder approval to appoint Board Chair from Directors",
@@ -60,6 +92,28 @@
         "symbols": [
           "NSE:SAMMAANCAP"
         ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47N02T:0",
+      "title": "India allows duty-free raw sugar imports until July 2027",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47N02T:0-india-allows-duty-free-raw-sugar-imports-until-july-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:00:12+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T00:11:17.431403+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
