@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T01:02:14.051158+08:00",
-  "count": 22,
+  "generated_at": "2026-12-13T01:05:09.494349+08:00",
+  "count": 24,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 7,
+      "count": 8,
       "error": ""
     }
   ],
@@ -201,6 +201,25 @@
       }
     },
     {
+      "id": "yahoo:https://www.tikr.com/blog/palantir-has-the-best-financials-of-any-company-in-the-market-says-ceo-alex-karp-is-he-right?ref=yahoofinance&tlnk=yf-261212-fr5fj2x3&.tsrc=rss",
+      "title": "Palantir Has “the Best Financials” of Any Company in the Market, Says CEO Alex Karp. Is He Right?",
+      "url": "https://www.tikr.com/blog/palantir-has-the-best-financials-of-any-company-in-the-market-says-ceo-alex-karp-is-he-right?ref=yahoofinance&tlnk=yf-261212-fr5fj2x3&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysPalantir CEO Alex Karp said on CNBC on Dec. 10 that Palantir has “the best financials” of any company in the market.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:35:47+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T01:05:04.682210+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:urn:summary_document_report:quartr.com:5367650:0",
       "title": "Kirin Holdings Company: Ziftomenib plus gilteritinib showed 67% ORR at 600 mg in R/R NPM1/FLT3-mutated AML",
       "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:5367650:0-kirin-holdings-company-ziftomenib-plus-gilteritinib-showed-67-orr-at-600-mg-in-r-r-npm1-flt3-mutated-aml/",
@@ -242,6 +261,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8889492",
+      "title": "Trump to host Xi for dinner at end of G20 summit - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOeFdRSDFvQUs0Rjl6Vzd2TGxrLU5WNm1veXZlUUVEUldTdnBlMHR5OFA5N3JXWUpVZkJhdmV0SkpGMjlnMkJvMXhadndyWFVXNDRYSF9YSkNYaTdRLWRvWDdlUEdZMW1heEEzcXBBWUZfemdvTTFBV2Z3VjliOHdBTWNHVkpleEJYSEQtcg?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Trump to host Xi for dinner at end of G20 summit Reuters",
+      "content": "Trump to host Xi for dinner at end of G20 summit Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T00:23:57+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T01:05:04.861826+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47N04G:0",
