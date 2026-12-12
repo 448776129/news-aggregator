@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T02:59:14.421702+08:00",
-  "count": 62,
+  "generated_at": "2026-12-13T03:05:17.199328+08:00",
+  "count": 67,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 39,
+      "count": 43,
       "error": ""
     },
     {
@@ -38,6 +38,78 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:the_block:9a5c8539e094b:0",
+      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+      "url": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T03:01:02+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T03:05:10.783107+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47N05K:0",
+      "title": "Engie fails to clinch deal with Belgium over nuclear assets, talks to continue",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47N05K:0-engie-fails-to-clinch-deal-with-belgium-over-nuclear-assets-talks-to-continue/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T03:00:13+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T03:05:10.783107+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ENGI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47N044:0",
+      "title": "Cryptography experts and academics slam Anthropic's decision to limit cryptography research - Business Insider",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47N044:0-cryptography-experts-and-academics-slam-anthropic-s-decision-to-limit-cryptography-research-business-insider/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T02:56:30+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T03:05:10.783107+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_SN20261210009139:0",
       "title": "These investors didn't blink when their retirement accounts fell 30%",
@@ -335,6 +407,31 @@
       }
     },
     {
+      "id": "tradingview:benzinga:269793918094b:0",
+      "title": "Kevin O’Leary Says Shrug Off the ‘Bad Outcomes’ — Bitcoin Bull Says Never Let Them ‘Define’ Who You Are",
+      "url": "https://www.tradingview.com/news/benzinga:269793918094b:0-kevin-o-leary-says-shrug-off-the-bad-outcomes-bitcoin-bull-says-never-let-them-define-who-you-are/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T02:00:06+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T03:05:10.783107+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD",
+          "AMEX:BTC"
+        ]
+      }
+    },
+    {
       "id": "tradingview:acceswire:2872135d5094b:0",
       "title": "Ensysce Biosciences Urges Stockholders to Vote \"FOR\" the Reverse Stock Split",
       "url": "https://www.accessnewswire.com/newsroom/en/healthcare-and-pharmaceutical/ensysce-biosciences-urges-stockholders-to-vote-%22for%22-the-reverse-1553020",
@@ -402,6 +499,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8889995",
+      "title": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeXhENGNzdFZ6dDI0X0VRdk5fNTdFRS12Xzd3a3RUMmpLc2NBOThfWUpqWmVNRzBBa0g1cVBGa2JjcEdnM1BMa25HeW5IVE03UVRGRmMzN3NKZksxUW1UaFZkV2ZzUVVjTEtfZVV6QXVYZnRQcHBzNnRralIzb19zbE9TMDNTT21wY3dCVzgzN002M0E2TnRfUTRNQVBCMUN6ckh4bWxjOE9Mdk5hdG5ONVFn?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen Reuters",
+      "content": "Houthi-run news agency reports 55 killed in Saudi strikes on Yemen Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T01:40:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T03:05:11.207803+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
