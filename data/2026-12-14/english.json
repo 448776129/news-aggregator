@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T04:05:15.003912+08:00",
-  "count": 96,
+  "generated_at": "2026-12-14T04:14:10.853772+08:00",
+  "count": 98,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 19,
+      "count": 20,
       "error": ""
     }
   ],
@@ -520,6 +520,25 @@
       }
     },
     {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/incredibly-strong-leader-palantir-ceo-190010046.html?.tsrc=rss",
+      "title": "‘Incredibly Strong Leader’: Palantir CEO Alex Karp Breaks Silence on Jensen Huang Scandal, Says ‘There Is No Replacing Nvidia’",
+      "url": "https://finance.yahoo.com/technology/ai/articles/incredibly-strong-leader-palantir-ceo-190010046.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Quick Read Palantir CEO Alex Karp defended Nvidia CEO Jensen Huang amid national security scrutiny, calling him an \"incredibly strong leader\" and saying Nvidia’s role in the AI industry cannot be replaced. Karp highlighted the complementary roles of Nvidia’s computing...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T03:00:10+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T04:14:06.678205+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L3N47O03S:0",
       "title": "India's SpiceJet names SRGA & Co as new auditor in race to file results, raise cash",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47O03S:0-india-s-spicejet-names-srga-co-as-new-auditor-in-race-to-file-results-raise-cash/",
@@ -697,6 +716,31 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:u_today:e0e521456094b:0",
+      "title": "Cathie Wood Raises Concerns Over Bitcoin's AI Readiness",
+      "url": "https://u.today/cathie-wood-raises-concerns-over-bitcoins-ai-readiness",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T02:21:45+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T04:14:06.777902+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD",
+          "CAPITALCOM:AI"
+        ]
       }
     },
     {
