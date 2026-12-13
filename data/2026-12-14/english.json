@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T02:50:14.576082+08:00",
-  "count": 69,
+  "generated_at": "2026-12-14T02:56:16.082521+08:00",
+  "count": 71,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,60 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 46,
+      "count": 47,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 15,
+      "count": 16,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47O05M:0",
+      "title": "Spicejet Appoints M/S. S R G A & Co. As Statutory Auditors Effective December 13, 2026",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47O05M:0-spicejet-appoints-m-s-s-r-g-a-co-as-statutory-auditors-effective-december-13-2026/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T02:51:27+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T02:56:08.605843+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BSE:SPICEJET"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/13/want-to-make-a-fortune-in-artificial-intelligence-start-with-these-3-stocks/?.tsrc=rss",
+      "title": "Want to Make a Fortune in Artificial Intelligence? Start With These 3 Stocks.",
+      "url": "https://www.fool.com/investing/2026/12/13/want-to-make-a-fortune-in-artificial-intelligence-start-with-these-3-stocks/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Artificial intelligence can't exist without what these three companies produce, and demand is only expected to increase from here.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T02:50:02+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T02:56:08.990080+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47O063:0",
       "title": "BP nearing deal to sell its North Sea operations to Serica Energy, Sky News reports",
