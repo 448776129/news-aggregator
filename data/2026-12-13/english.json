@@ -3,19 +3,19 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T23:58:37.864379+08:00",
-  "count": 931,
+  "generated_at": "2026-12-14T00:02:14.721024+08:00",
+  "count": 948,
   "sources": [
     {
       "name": "alpaca",
       "status": "ok",
-      "count": 50,
+      "count": 0,
       "error": ""
     },
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 16,
+      "count": 18,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 50,
+      "count": 46,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:cryptobriefing:7f7369b56094b:0",
+      "title": "Developer reportedly inscribes open-source AI language model on Bitcoin to resist censorship",
+      "url": "https://cryptobriefing.com/developer-inscribes-ai-model-bitcoin-blockchain/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T23:55:42+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-14T00:02:08.452526+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47O04D:0",
       "title": "Visa CEO elected Business Roundtable chair, Axios reports",
@@ -59,6 +83,64 @@
         "urgency": 2,
         "symbols": [
           "NYSE:V"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:329e94222094b:0",
+      "title": "The 'Cloud 9' havens where investors are hiding from AI risk - BofA",
+      "url": "https://seekingalpha.com/news/4681929-the-cloud-9-havens-where-investors-are-hiding-from-ai-risk-bofa?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T23:54:42+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-14T00:02:08.452526+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:COST",
+          "NASDAQ:WMT",
+          "NYSE:LLY",
+          "NASDAQ:AAPL",
+          "NYSE:PG",
+          "NASDAQ:BIIB",
+          "NYSE:V",
+          "NYSE:MA",
+          "AMEX:SPY",
+          "AMEX:IVV",
+          "AMEX:VOO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:4ca45a922094b:0",
+      "title": "J&J’s Imaavy sustains anemia treatment benefits, reduces steroid use",
+      "url": "https://seekingalpha.com/news/4681930-jjs-imaavy-sustains-anemia-treatment-benefits-reduces-steroid-use?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T23:51:56+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-14T00:02:08.452526+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:JNJ"
         ]
       }
     },
@@ -1081,6 +1163,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8894125",
+      "title": "Netanyahu says 'We've only just begun' after protest ends in violence - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFWWVFXYlJ5R0E5U3ZuSHA3d01VUVdSQWtkR040cUxmMjg2MW5KUG9CdUZWNnB5bWUyTEFSa3U0YjBFOFMwUHRoS1pmbzNpbXQxQWNCMnRfN0txeEtLbzR5UWs0RDZtVkg5cFlGZUlCbVhGQ3FfNjNNcmlZYlN5SzNKNF91T0lsd29rQnlleUpBOUJISzVKS2dXUWRLdkNUQXJoVWpfamw2OGl0UGZsQ21nUTZTOEhl?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Netanyahu says 'We've only just begun' after protest ends in violence Reuters",
+      "content": "Netanyahu says 'We've only just begun' after protest ends in violence Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T22:24:07+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-14T00:02:08.703978+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "tradingview:binance_news:578016a84094b:0",
@@ -4430,6 +4536,30 @@
           "CRYPTO:BTCUSD",
           "NASDAQ:COIN"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8894127",
+      "title": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmkyUHRaVWU4UkVYVHBVVkhHTVJObjlLcTdZR253MVh6RTluWkhpdGt1VXZCakNNWmxHWDBnWmJpME12S0N5QWVDOTN6NVFwbjBXbWhHQ29MdzhUSVJkMi1QM0RYdnF6a0g4RmlGeGVoNzBseHlwYnIzSHEzdjNPNjFmQ083Tjlfb3pxeVBGaW1uU1hHNU9MQmRDNnhISHJiblpfVkFORGllMHc4enQzUGs1bktVbU5keTRNd1N3?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports Reuters",
+      "content": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T21:07:02+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-14T00:02:08.703978+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -9850,6 +9980,25 @@
       "extra": {}
     },
     {
+      "id": "msn:306dc8b2a32e7aa16760c0bd07c3ffb456abc2e0",
+      "title": "Affordable defensive stocks with earnings on the upswing - Goldman",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ec1802525435497a759ba5c89d88a&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2faffordable-defensive-stocks-with-earnings-on-the-upswing-goldman%2far-AA2jsePx&c=241223400337303598&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Goldman Sachs highlighted a group of defensive stocks that combine relatively undemanding valuations with improving earnings expectations, as investors weigh whether the recent rally in defensive ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T14:03:34+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-14T00:02:10.527289+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47O010:0",
       "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47O010:0-astrazeneca-nears-deal-to-buy-obesity-drugmaker-rhythm-for-10-billion-ft-reports/",
@@ -11800,6 +11949,25 @@
       "published_date": "2026-12-13",
       "fetched_at": "2026-12-14T00:00:01.163622+08:00",
       "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:cce57d95cb8548d9ba4ec93aa00619b2fa6d0067",
+      "title": "We Witnessed the Stock Market Do Something for Only the 3rd Time in 156 Years in 2026, and ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ec180eb8841ab95e2759f4bad3d2b&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwitnessed-stock-market-something-only-115101948.html&c=16589851526391269526&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Although the artificial intelligence (AI) infrastructure build-out has been the stock market's primary catalyst, it's not the only one. Record S&P 500 share buybacks, game-changing initial public ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T11:52:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-14T00:02:10.527289+08:00",
+      "crawl_date": "2026-12-14",
       "lang": "en",
       "category": "english",
       "extra": {}
@@ -15846,6 +16014,25 @@
       "extra": {}
     },
     {
+      "id": "msn:e410494ed6a9e5c776de5fdaf2853c047eb20ed9",
+      "title": "The Stock Market Just Did Something for Only the 2nd Time in 145 Years, and History Says ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ec180eb8841ab95e2759f4bad3d2b&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f13%2fstock-market-2nd-time-145-years-this-happens-next%2f&c=6472963970618813120&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500 recently reached a valuation not seen since the dot-com era, but Wall Street remains optimistic about 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T09:48:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-14T00:02:10.527289+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:dpa_afx:cd00690052f4c:0",
       "title": "LG Display To Unveil Humanoid Robot Face Display At CES 2027",
       "url": "https://www.tradingview.com/news/dpa_afx:cd00690052f4c:0-lg-display-to-unveil-humanoid-robot-face-display-at-ces-2027/",
@@ -16492,6 +16679,25 @@
       "published_date": "2026-12-13",
       "fetched_at": "2026-12-14T00:00:01.163622+08:00",
       "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:c0fd4f16f2dcb3fbd039629827a134a5c35196ee",
+      "title": "Will the Stock Market Soar or Sink in 2027? Here's What History Shows",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ec180eb8841ab95e2759f4bad3d2b&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f13%2fwill-the-stock-market-soar-or-sink-in-2027-here-s-what-history-shows%2f&c=11174173799919726791&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "It's only natural that investors wonder what could be in store for the stock market in the new year. I can't think of a more compelling seasonal stock market pattern than the post-midterm year bounce.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T09:45:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-14T00:02:10.527289+08:00",
+      "crawl_date": "2026-12-14",
       "lang": "en",
       "category": "english",
       "extra": {}
