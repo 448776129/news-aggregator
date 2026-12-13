@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T23:32:21.502404+08:00",
-  "count": 881,
+  "generated_at": "2026-12-13T23:35:12.950278+08:00",
+  "count": 888,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 14,
+      "count": 15,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -33,11 +33,35 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 43,
+      "count": 44,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "alpaca:143383292",
+      "title": "Tata Consultancy Services Selected for IT Outsourcing by Bunnings",
+      "url": "https://www.moomoo.com/stock/WES-AU?chain_id=Name1K9-3FXPhg.1kvafk0&global_content=%7B%22promote_id%22%3A13764,%22sub_promote_id%22%3A57,%22f%22%3A%22www.moomoo.com%2Fstock%2FIMO-CA%2Fnews%22%7D",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Bunnings, a subsidiary of Wesfarmers, has announced it will outsource 350 technology roles to Tata Consultancy Services as part of a restructuring effort.",
+      "content": "Bunnings, the Australian home improvement retailer owned by Wesfarmers, has confirmed plans to reduce its internal technology workforce by 350 positions. The company will transition these functions to Tata Consultancy Services (TCS) as part of a new outsourcing arrangement. This development represents a significant operational shift for the retailer. The move was reported in the context of Wesfarmers' recent corporate updates and market activity.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T23:32:03+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:35:07.671295+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "TCS"
+        ]
+      }
+    },
     {
       "id": "alpaca:143383054",
       "title": "Maruti Suzuki Developing New Micro-SUV Codename Y43",
@@ -85,6 +109,44 @@
           "HDB"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/13/3-consumer-related-stocks-i-d-buy-now-and-hold-through-2027/?.tsrc=rss",
+      "title": "3 Consumer-Related Stocks I'd Buy Now and Hold Through 2027",
+      "url": "https://www.fool.com/investing/2026/12/13/3-consumer-related-stocks-i-d-buy-now-and-hold-through-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A turnaround, a product cycle, and a Dividend King: Each offers a different path to long-term gains.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T23:25:01+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:35:07.492420+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:a465387fbec8c7355061c3f3fb44a8ae5252e658",
+      "title": "Sitting on a Big Loss in Rocket Lab, AST SpaceMobile, or Archer Aviation? Here's the Tax Move to Make Before Dec. 31 -- and the 30-Day Rule That Can Ruin It.",
+      "url": "https://www.fool.com/investing/2026/12/13/sitting-on-a-big-loss-in-rocket-lab-ast-spacemobile-or-archer-aviation-heres-the-tax-move-to-make-before-dec-31-and-the-30-day-rule-that-can-ruin-it/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "These three space and aviation companies are well off their peaks this year. If you invested at a high, you could turn that into a tax write-off.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T23:20:03+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:35:07.492420+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:moodys:5f1095b9448bb:0",
@@ -9080,6 +9142,25 @@
       "extra": {}
     },
     {
+      "id": "msn:7d5b1bb0243e2c30204e76bc2684a4064211420f",
+      "title": "Affordable defensive stocks with earnings on the upswing - Goldman",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ebb2cf60c437db481be512b99cfae&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2faffordable-defensive-stocks-with-earnings-on-the-upswing-goldman%2far-AA2jsePx&c=241223400337303598&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Goldman Sachs highlighted a group of defensive stocks that combine relatively undemanding valuations with improving earnings expectations, as investors weigh whether the recent rally in defensive ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T14:03:34+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:35:09.685944+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47O010:0",
       "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47O010:0-astrazeneca-nears-deal-to-buy-obesity-drugmaker-rhythm-for-10-billion-ft-reports/",
@@ -9450,6 +9531,25 @@
       "published_at": "2026-12-13T13:37:55+08:00",
       "published_date": "2026-12-13",
       "fetched_at": "2026-12-13T23:26:10.537262+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:b2796b3c079a24160d896721e18a3ff5f4d4b8ab",
+      "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ebb2b8439491fa393dc88de953264&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fmarkets%2fhedge-funds-gave-an-early-hint-about-the-rapid-repricing-of-risk-in-the-2026-stock-market%2far-AA2jsIE3&c=6213695412312288036&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T13:37:55+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:35:09.685944+08:00",
       "crawl_date": "2026-12-13",
       "lang": "en",
       "category": "english",
@@ -10820,6 +10920,25 @@
       "published_at": "2026-12-13T11:52:00+08:00",
       "published_date": "2026-12-13",
       "fetched_at": "2026-12-13T23:32:14.856315+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:1c1d40e229eaab3ece5bfd5bae5fee45b2d014f3",
+      "title": "We Witnessed the Stock Market Do Something for Only the 3rd Time in 156 Years in 2026, and ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ebb2b8439491fa393dc88de953264&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwitnessed-stock-market-something-only-115101948.html&c=16589851526391269526&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Although the artificial intelligence (AI) infrastructure build-out has been the stock market's primary catalyst, it's not the only one. Record S&P 500 share buybacks, game-changing initial public ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T11:52:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:35:09.685944+08:00",
       "crawl_date": "2026-12-13",
       "lang": "en",
       "category": "english",
@@ -14690,6 +14809,25 @@
       "published_at": "2026-12-13T09:48:00+08:00",
       "published_date": "2026-12-13",
       "fetched_at": "2026-12-13T23:32:14.856315+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d859ac88bd7cdb456c26ce0ad07fbedf8160edbe",
+      "title": "The Stock Market Just Did Something for Only the 2nd Time in 145 Years, and History Says ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ebb2b8439491fa393dc88de953264&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f13%2fstock-market-2nd-time-145-years-this-happens-next%2f&c=6472963970618813120&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500 recently reached a valuation not seen since the dot-com era, but Wall Street remains optimistic about 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T09:48:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:35:09.685944+08:00",
       "crawl_date": "2026-12-13",
       "lang": "en",
       "category": "english",
