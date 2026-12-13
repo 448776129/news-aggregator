@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T16:47:21.154241+08:00",
-  "count": 410,
+  "generated_at": "2026-12-13T16:53:11.493452+08:00",
+  "count": 413,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47O00W:0",
+      "title": "China Nonferrous Metal Industry's Foreign Engineering Says CFO Resigns",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47O00W:0-china-nonferrous-metal-industry-s-foreign-engineering-says-cfo-resigns/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T16:49:24+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T16:53:04.849411+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SZSE:000758"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L3N47O00V:0",
       "title": "Suzhou Oriental's Board Approves To Terminate 2026 Convertible Bonds Issue",
@@ -61,6 +85,25 @@
           "SSE:688261"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/ai-capex-is-running-into-a-lot-of-its-own-frications-per-a-cnbc-guest-nvidia-sells-into-it?ref=yahoofinance&tlnk=yf-261213-f77rrh8m&.tsrc=rss",
+      "title": "AI Capex Is “Running Into a Lot of Its Own Frications,” per a CNBC Guest. Nvidia Sells Into It",
+      "url": "https://www.tikr.com/blog/ai-capex-is-running-into-a-lot-of-its-own-frications-per-a-cnbc-guest-nvidia-sells-into-it?ref=yahoofinance&tlnk=yf-261213-f77rrh8m&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysNvidia (NVDA) generated nearly 93% of its latest quarterly revenue from data centers, leaving it particularly exposed to AI infrastructure spending. Microsoft (MSFT) increased annual capital spending nearly fivefold in four years, whileMeta Platforms (META) increased spending 87% in 2025.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T16:36:04+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T16:53:04.658491+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:stocktwits:dd9cd6557094b:0",
@@ -6088,6 +6131,25 @@
       "published_at": "2026-12-13T07:55:00+08:00",
       "published_date": "2026-12-13",
       "fetched_at": "2026-12-13T16:44:05.818694+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:44550b20b591461ac23acefe8117c54c82b8b636",
+      "title": "Could a stock market fall help the Fed beat inflation? Wall Street divided",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e5cf00a8b4b8b903389a6272c0a0a&url=https%3a%2f%2fwww.financialexpress.com%2fmarket%2fglobal-markets%2fcould-a-stock-market-fall-help-the-fed-beat-inflation-wall-street-divided%2f4408556%2f&c=7111331695537034957&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The US Federal Reserve raised interest rates and signals more hikes in 2027, sparking debate on whether a stock market fall is needed to curb inflation amid differing views from Bank of America and ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T07:55:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T16:53:06.486348+08:00",
       "crawl_date": "2026-12-13",
       "lang": "en",
       "category": "english",
