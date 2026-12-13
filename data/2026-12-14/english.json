@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T02:35:17.144057+08:00",
-  "count": 66,
+  "generated_at": "2026-12-14T02:41:16.830019+08:00",
+  "count": 68,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,41 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 43,
+      "count": 45,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 14,
+      "count": 15,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:6909acce1094b:0",
+      "title": "Senate may seek Rubio, Bessent testimony over Nvidia chip scandal",
+      "url": "https://seekingalpha.com/news/4681941-senate-may-seek-rubio-bessent-testimony-over-nvidia-chip-scandal?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T02:34:34+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T02:41:10.019588+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:e64545456094b:0",
       "title": "Israel’s Eisenkot seeks reset in EU relations, urges removal of sanctions proposals",
@@ -111,6 +135,25 @@
       "published_at": "2026-12-14T02:20:02+08:00",
       "published_date": "2026-12-14",
       "fetched_at": "2026-12-14T02:32:07.780040+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://247wallst.com/investing/cryptocurrency/2026/12/13/can-you-exchange-xrp-for-tokenized-nvidia-and-tesla-shares/?.tsrc=rss",
+      "title": "Can You Exchange XRP for Tokenized Nvidia and Tesla Shares?",
+      "url": "https://247wallst.com/investing/cryptocurrency/2026/12/13/can-you-exchange-xrp-for-tokenized-nvidia-and-tesla-shares/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A new XRP Ledger integration lets holders trade into Nvidia and Tesla exposure, yet the token's price barely noticed. Learn what buyers actually receive, who gets locked out, and the empty order books that could decide whether this matters.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T02:19:31+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T02:41:09.873187+08:00",
       "crawl_date": "2026-12-14",
       "lang": "en",
       "category": "english",
