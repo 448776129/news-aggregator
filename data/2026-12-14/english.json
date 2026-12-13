@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T01:32:15.627159+08:00",
-  "count": 41,
+  "generated_at": "2026-12-14T01:35:20.617756+08:00",
+  "count": 43,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 31,
+      "count": 32,
       "error": ""
     },
     {
@@ -38,6 +38,55 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:urn:summary_document_slides:quartr.com:5403966:0",
+      "title": "NLBR: Albania entry and DBS consolidation lift pro forma assets to €36bn",
+      "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:5403966:0-nlbr-albania-entry-and-dbs-consolidation-lift-pro-forma-assets-to-36bn/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:33:56+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:35:10.680825+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LJSE:NLBR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47O05E:0",
+      "title": "Vietnam Air contracts to lease 19 Boeing planes at $3.3 billion, Bloomberg News reports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47O05E:0-vietnam-air-contracts-to-lease-19-boeing-planes-at-3-3-billion-bloomberg-news-reports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:33:14+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:35:10.680825+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HOSE:HVN",
+          "NYSE:BA"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/bought-jim-cramer-picks-1-172055805.html?.tsrc=rss",
       "title": "If You Bought Jim Cramer’s Picks 1 Year Ago Today, Here’s What You’d Have",
