@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T16:14:15.141478+08:00",
-  "count": 395,
+  "generated_at": "2026-12-13T16:17:41.904049+08:00",
+  "count": 397,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,52 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47O02Z:0",
+      "title": "Al Ahliah Vegetable Oil Q3 Income 96.6 Million New Pounds",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47O02Z:0-al-ahliah-vegetable-oil-q3-income-96-6-million-new-pounds/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T16:14:34+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T16:17:13.063514+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:1ba38b302094b:0",
+      "title": "Groupon Targets Repeat Buyers and AI as It Reins In Marketing Spend",
+      "url": "https://www.marketbeat.com/instant-alerts/event-groupon-targets-repeat-buyers-and-ai-as-it-reins-in-marketing-spend-2026-12-13/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T16:12:13+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T16:17:13.063514+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GRPN"
+        ]
+      }
+    },
     {
       "id": "alpaca:143312020",
       "title": "Gabather Announces Rights Issue, Share Capital Reduction, and Bridge Loan",
