@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T03:05:14.429333+08:00",
-  "count": 73,
+  "generated_at": "2026-12-14T03:08:11.677442+08:00",
+  "count": 75,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 47,
+      "count": 50,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:cryptobriefing:6a430ea15094b:0",
+      "title": "Binance cold-wallet moves drove most of Bitcoin's Dec. 6 coin days destroyed spike, CryptoQuant estimates",
+      "url": "https://cryptobriefing.com/binance-cold-wallet-bitcoin-coin-days-destroyed/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T03:01:44+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T03:08:07.193828+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:newsbtc:a7ce0c0f3094b:0",
+      "title": "Bitcoin Realized Price Near $50,000: ARK Sees a Bottom Signal",
+      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-realized-price-ark-bottom-signal/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T03:00:32+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T03:08:07.193828+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L3N47O03S:0",
       "title": "India's SpiceJet names SRGA & Co as new auditor in race to file results, raise cash",
