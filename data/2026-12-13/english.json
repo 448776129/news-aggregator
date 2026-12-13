@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T16:35:09.737351+08:00",
-  "count": 403,
+  "generated_at": "2026-12-13T16:38:17.399121+08:00",
+  "count": 405,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 7,
       "error": ""
     },
     {
@@ -38,6 +38,32 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:stocktwits:dd9cd6557094b:0",
+      "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-amd-avgo-stocks-in-focus-us-closes-3-china-ai-chip-loopholes/cN5tKjAR9zM",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T16:30:50+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T16:38:12.152170+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA",
+          "NASDAQ:AMD",
+          "NASDAQ:AVGO"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47O004:0",
       "title": "Arabian Cement's 22.3 Million Shares Block Traded For EGP 1.28 Billion - EGX",
@@ -5940,6 +5966,25 @@
       "published_at": "2026-12-13T07:55:00+08:00",
       "published_date": "2026-12-13",
       "fetched_at": "2026-12-13T16:35:07.341173+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:a511d237b86e1fbeb954bafcea2ebd1e16c001ff",
+      "title": "Could a stock market fall help the Fed beat inflation? Wall Street divided",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e5974cea14501be53e646e2a3c546&url=https%3a%2f%2fwww.financialexpress.com%2fmarket%2fglobal-markets%2fcould-a-stock-market-fall-help-the-fed-beat-inflation-wall-street-divided%2f4408556%2f&c=7111331695537034957&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The US Federal Reserve raised interest rates and signals more hikes in 2027, sparking debate on whether a stock market fall is needed to curb inflation amid differing views from Bank of America and ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T07:55:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T16:38:13.972061+08:00",
       "crawl_date": "2026-12-13",
       "lang": "en",
       "category": "english",
