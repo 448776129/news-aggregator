@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T19:08:29.020925+08:00",
-  "count": 495,
+  "generated_at": "2026-12-13T19:11:13.072757+08:00",
+  "count": 497,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:cryptobriefing:ec216fd88094b:0",
+      "title": "Bitcoin's MVRV falls to 0.93, putting the average holder below cost",
+      "url": "https://cryptobriefing.com/bitcoin-mvrv-drops-093-average-holder-loss/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T19:03:26+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T19:11:06.384702+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:6456f6f6332bc:0",
       "title": "Tata’s Iveco lands 280-truck fleet order from Bulgaria’s PIMK",
@@ -6895,6 +6919,25 @@
       "published_at": "2026-12-13T09:45:00+08:00",
       "published_date": "2026-12-13",
       "fetched_at": "2026-12-13T19:05:06.484691+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:000d8e81a1a5b947c4c92f2e91493cea007a5742",
+      "title": "Will the Stock Market Soar or Sink in 2027? Here's What History Shows",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1e7d4a0ead41deb04644c7341fcb1b&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f13%2fwill-the-stock-market-soar-or-sink-in-2027-here-s-what-history-shows%2f&c=11174173799919726791&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "It's only natural that investors wonder what could be in store for the stock market in the new year. I can't think of a more compelling seasonal stock market pattern than the post-midterm year bounce.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T09:45:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T19:11:08.224471+08:00",
       "crawl_date": "2026-12-13",
       "lang": "en",
       "category": "english",
