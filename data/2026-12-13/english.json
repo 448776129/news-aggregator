@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T17:44:15.075801+08:00",
-  "count": 437,
+  "generated_at": "2026-12-13T17:47:16.781594+08:00",
+  "count": 439,
   "sources": [
     {
       "name": "alpaca",
@@ -39,6 +39,30 @@
   ],
   "items": [
     {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47O014:0",
+      "title": "Lionhead To Buy 97.44% Stake In Hangzhou Leaper For 662.4 Mln Yuan",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47O014:0-lionhead-to-buy-97-44-stake-in-hangzhou-leaper-for-662-4-mln-yuan/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T17:42:47+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T17:47:08.539101+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SSE:600539"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L2N47O01I:0",
       "title": "November shipments of foreign-branded phones in China drop 32.2% y/y, CAICT data shows",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47O01I:0-november-shipments-of-foreign-branded-phones-in-china-drop-32-2-y-y-caict-data-shows/",
@@ -59,6 +83,32 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:AAPL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:c73432212094b:0",
+      "title": "What To Expect In Markets This Week: ORCL, MU, NKE, BB, ACN Earnings, Fed Speeches, PPI And More",
+      "url": "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-13-2026/cN5tjQcR9zw",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T17:38:58+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T17:47:08.539101+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NKE",
+          "TSX:BB",
+          "NYSE:ACN"
         ]
       }
     },
