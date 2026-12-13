@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T00:38:13.859567+08:00",
-  "count": 16,
+  "generated_at": "2026-12-14T00:41:12.230792+08:00",
+  "count": 18,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 12,
+      "count": 16,
       "error": ""
     },
     {
@@ -38,6 +38,43 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:5d8277499094b:0",
+      "title": "Defensive stock rally hinges on earnings outlook and AI sentiment: Goldman Sachs",
+      "url": "https://seekingalpha.com/news/4681931-defensive-stock-rally-hinges-on-earnings-outlook-and-ai-sentiment-goldman-sachs?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T00:33:10+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T00:41:09.160977+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:COST",
+          "NASDAQ:WMT",
+          "NASDAQ:CORT",
+          "NYSE:CNC",
+          "NASDAQ:VTRS",
+          "NYSE:LW",
+          "NYSE:UNH",
+          "NASDAQ:AMGN",
+          "NYSE:CVS",
+          "NYSE:TKO",
+          "NASDAQ:REGN",
+          "NYSE:LLY",
+          "NASDAQ:FCNCA",
+          "SP:SPX"
+        ]
+      }
+    },
     {
       "id": "tradingview:tradingview:295004057dc78:0",
       "title": "Cantargia AB (publ) (CANTA) Reports Responses in 54% of MDS and 57% of AML Patients",
@@ -83,6 +120,30 @@
         "urgency": 2,
         "symbols": [
           "OMXSTO:CANTA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:28f906c11094b:0",
+      "title": "Bitcoin options traders stop adding hedges, now buying puts and calls evenly, Glassnode says",
+      "url": "https://cryptobriefing.com/bitcoin-options-traders-stop-adding-hedges/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T00:28:21+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T00:41:09.160977+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
         ]
       }
     },
