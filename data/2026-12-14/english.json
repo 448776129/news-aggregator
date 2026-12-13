@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T01:47:17.539526+08:00",
-  "count": 45,
+  "generated_at": "2026-12-14T01:50:11.042487+08:00",
+  "count": 48,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,60 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 32,
+      "count": 34,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 6,
+      "count": 7,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.thestreet.com/technology/elon-musk-puts-apple-google-and-microsoft-under-a-new-spotlight?.tsrc=rss",
+      "title": "Elon Musk puts Apple, Google and Microsoft under a new spotlight",
+      "url": "https://www.thestreet.com/technology/elon-musk-puts-apple-google-and-microsoft-under-a-new-spotlight?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A growing concern has prompted an unusual response from Silicon Valley.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:47:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:50:06.882315+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:seekingalpha:4bc44a9d1094b:0",
+      "title": "Rigel’s experimental blood disorder drug reduces transfusion dependence in early-stage study",
+      "url": "https://seekingalpha.com/news/4681934-rigel-s-experimental-blood-disorder-drug-reduces-transfusion-dependence-in-early-stage-study?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:44:48+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:50:06.964487+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:RIGL"
+        ]
+      }
+    },
     {
       "id": "finnhub:8894528",
       "title": "Vance calls on all Fortune 100 CEOs to support Trump Accounts",
@@ -60,6 +103,43 @@
         "category": "top news",
         "related": "",
         "image": "https://image.cnbcfm.com/api/v1/image/108566131-1796711552171-gettyimages-2308214778-AA_08122026_3076953.jpeg?v=1796711562&w=1920&h=1080"
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:9e2202fa6094b:0",
+      "title": "Key deals this week: Magnum, Imperial Brands, Bristol Myers, Ovintiv, and more",
+      "url": "https://seekingalpha.com/news/4681935-key-deals-this-week-magnum-imperial-brands-bristol-myers-ovintiv-and-more?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:42:37+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:50:06.964487+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BX",
+          "OTC:IMBBY",
+          "OTC:JAPAF",
+          "NYSE:MO",
+          "NYSE:MICC",
+          "NASDAQ:VNDA",
+          "NYSE:BHC",
+          "NYSE:BMY",
+          "NASDAQ:VKTX",
+          "NYSE:ABBV",
+          "NASDAQ:QBTS",
+          "NYSE:OVV",
+          "LSE:IMB",
+          "EURONEXT:MICC"
+        ]
       }
     },
     {
