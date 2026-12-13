@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T13:23:36.529364+08:00",
-  "count": 291,
+  "generated_at": "2026-12-13T13:32:10.009624+08:00",
+  "count": 294,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,36 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 28,
+      "count": 30,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:cnbctv:3a45f3f88094b:0",
+      "title": "Nifty Outlook for December 14: 26,000 back in sight; Trade deal sectors in the spotlight",
+      "url": "https://www.tradingview.com/news/cnbctv:3a45f3f88094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T13:27:12+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T13:32:04.769470+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:NIFTY",
+          "NSE:BANKNIFTY"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47O08C:0",
       "title": "Jazeera Airways Announces Delivery Of One Brand New Aircraft Model A320-Neo",
@@ -61,6 +86,25 @@
           "KSE:JAZEERA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/13/an-nsa-warning-just-rattled-crypto-2-cybersecurity-stocks-poised-to-profit-from-the-fear-heading-into-2027/?.tsrc=rss",
+      "title": "An NSA Warning Just Rattled Crypto. 2 Cybersecurity Stocks Poised to Profit From the Fear Heading Into 2027",
+      "url": "https://www.fool.com/investing/2026/12/13/an-nsa-warning-just-rattled-crypto-2-cybersecurity-stocks-poised-to-profit-from-the-fear-heading-into-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Palo Alto and Cloudflare are already addressing emerging threats.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T13:20:02+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T13:32:04.608854+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47O02U:0",
@@ -2632,6 +2676,25 @@
         "related": "",
         "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/12/bitcoin-bear-market-could-bottom-between-usd18-930-and-usd31-550-if-history-repeats/?.tsrc=rss",
+      "title": "Bitcoin's Bear Market Could Bottom Between $18,930 and $31,550 if History Repeats",
+      "url": "https://www.fool.com/investing/2026/12/12/bitcoin-bear-market-could-bottom-between-usd18-930-and-usd31-550-if-history-repeats/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The leading cryptocurrency's latest crash could have further to fall, which makes sizing a stake more important than timing it.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T09:05:43+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T13:32:04.608854+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "alpaca:143279094",
