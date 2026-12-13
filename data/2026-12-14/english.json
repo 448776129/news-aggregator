@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T04:17:18.486437+08:00",
-  "count": 99,
+  "generated_at": "2026-12-14T04:20:13.787778+08:00",
+  "count": 101,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,36 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47O05G:0",
+      "title": "BP's US shale unit reaches agreement with SOCAR for natural gas assets",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47O05G:0-bp-s-us-shale-unit-reaches-agreement-with-socar-for-natural-gas-assets/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T04:18:12+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T04:20:06.861668+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:BP.",
+          "KRX:403550"
+        ]
+      }
+    },
     {
       "id": "tradingview:marketbeat:da974f333094b:0",
       "title": "Genuine Parts Targets Debt Reduction, 4%–6% Growth After Motion Spinoff",
@@ -1092,6 +1117,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/856bb234-7056-338c-8ebb-c90999db0f29/jesus%2C-taylor-swift-have-a.html?.tsrc=rss",
+      "title": "Jesus, Taylor Swift Have a Message for Tesla, SpaceX Investors",
+      "url": "https://finance.yahoo.com/m/856bb234-7056-338c-8ebb-c90999db0f29/jesus%2C-taylor-swift-have-a.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Some people are feeling betrayed by the end of the potential megamerger between Tesla and SpaceX.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:50:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T04:20:06.707549+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://www.thestreet.com/technology/elon-musk-puts-apple-google-and-microsoft-under-a-new-spotlight?.tsrc=rss",
