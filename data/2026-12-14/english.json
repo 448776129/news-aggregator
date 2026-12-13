@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T01:02:23.015400+08:00",
-  "count": 30,
+  "generated_at": "2026-12-14T01:05:09.186010+08:00",
+  "count": 33,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 22,
+      "count": 24,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUC7J941S:0",
+      "title": "Innoscripta SE Says Independent Investigation Completed; Continues To Strengthen Compliance And Expand Technology Solutions For Its Customers",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC7J941S:0-innoscripta-se-says-independent-investigation-completed-continues-to-strengthen-compliance-and-expand-technology-solutions-for-its-customers/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:03:36+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:05:03.952770+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:1INN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:94bc726b2094b:0",
+      "title": "Addresses tied to 29 Casascius collectibles move 634 BTC in a single day",
+      "url": "https://cryptobriefing.com/casascius-collectibles-move-634-btc/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:00:39+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:05:03.952770+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261213000152:0",
       "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China — WSJ",
@@ -280,6 +328,30 @@
         "symbols": [
           "OTC:RICFY"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8894331",
+      "title": "Death toll from Serbian blasts rises to 13, government seeks cause - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Death toll from Serbian blasts rises to 13, government seeks cause Reuters",
+      "content": "Death toll from Serbian blasts rises to 13, government seeks cause Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T00:34:41+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:05:04.143427+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
