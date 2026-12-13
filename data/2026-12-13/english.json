@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T17:11:09.762755+08:00",
-  "count": 429,
+  "generated_at": "2026-12-13T17:14:22.262941+08:00",
+  "count": 433,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,102 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47O00X:0",
+      "title": "India's Maruti Suzuki warns of output disruption after fire at a supplier's facility",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47O00X:0-india-s-maruti-suzuki-warns-of-output-disruption-after-fire-at-a-supplier-s-facility/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T17:08:42+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T17:14:13.557864+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:MARUTI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:757057359094b:0",
+      "title": "Bank Stocks Could Get Crushed By More Fed Hikes, RBC Analyst Warns — ‘Very Damaging’",
+      "url": "https://stocktwits.com/news-articles/markets/equity/bank-stocks-get-crushed-more-fed-hikes-rbc/cN5tSjvR9zH",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T17:07:45+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T17:14:13.557864+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:QQQ",
+          "NASDAQ:TLT",
+          "NASDAQ:IEF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:newsbtc:2c068b416094b:0",
+      "title": "Bitget Stock Futures: New Dividend Rules Could Squeeze Short Sellers",
+      "url": "https://www.newsbtc.com/crypto-news/bitget-stock-futures-dividend-rules/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T17:07:05+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T17:14:13.557864+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BGBUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:a19ff43e0094b:0",
+      "title": "Fed's Christopher Waller Takes Aim At ‘DeFi Crypto Bros’: Says 'That World Is Long Gone' As Tokenization Goes Mainstream",
+      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/fed-s-christopher-waller-takes-aim-at-de-fi-crypto-bros-says-that-world-is-long-gone-as-tokenization-goes-mainstream/cN5tSi8R9zu",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T17:04:23+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T17:14:13.557864+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "alpaca:143319496",
       "title": "Wyld Networks and Precision Technic Defence Sign Distribution Agreement for Drone Satellite System",
