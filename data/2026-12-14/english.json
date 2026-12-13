@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T00:59:15.576597+08:00",
-  "count": 25,
+  "generated_at": "2026-12-14T01:02:23.015400+08:00",
+  "count": 30,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,60 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 21,
+      "count": 22,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 1,
+      "count": 5,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261213000152:0",
+      "title": "The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261213000152:0-the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:00:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:02:12.828554+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html?.tsrc=rss",
+      "title": "Nvidia investors may be walking into a dangerous trap",
+      "url": "https://finance.yahoo.com/markets/stocks/article/nvidia-investors-may-be-walking-into-a-dangerous-trap-170000698.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "It's time to debate AI trades: Nvidia vs. Broadcom.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:00:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:02:12.846970+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:cryptobriefing:dbf2b47c7094b:0",
       "title": "Bitcoin's next halving is about 70,000 blocks away",
@@ -85,6 +128,63 @@
           "CRYPTO:BTCUSD"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/13/is-broadcom-stock-a-buy-right-now/?.tsrc=rss",
+      "title": "Is Broadcom Stock a Buy Right Now?",
+      "url": "https://www.fool.com/investing/2026/12/13/is-broadcom-stock-a-buy-right-now/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Broadcom's AI chip business alone is expected to outsell the whole company's fiscal 2026 revenue this year.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T00:52:02+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:02:12.846970+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/13/prediction-tesla-spacex-restart-merger-talks-after-june-12-2027/?.tsrc=rss",
+      "title": "Prediction: Tesla and SpaceX Restart Merger Talks After June 12, 2027",
+      "url": "https://www.fool.com/investing/2026/12/13/prediction-tesla-spacex-restart-merger-talks-after-june-12-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The premise still makes sense. Making a deal just requires more clarity and certainty regarding Tesla’s future, and a (relatively) more affordable price for SpaceX.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T00:52:02+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:02:12.846970+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/13/jensen-huang-got-his-nvidia-job-back-a-dec-17-senate-grilling-could-blow-up-his-comeback/?.tsrc=rss",
+      "title": "Jensen Huang Got His Nvidia Job Back. A Dec. 17 Senate Grilling Could Blow Up His Comeback",
+      "url": "https://247wallst.com/investing/2026/12/13/jensen-huang-got-his-nvidia-job-back-a-dec-17-senate-grilling-could-blow-up-his-comeback/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "NVIDIA (NASDAQ:NVDA) got its founder back, but its share price has not recovered. The stock closed at $127.53 on December 11. That is 31.35% lower year to date and 26.47% below the $173.44 close on November 11, the last session before Jensen Huang's resignation became public. The shares also sit about 18% below the $155.60 […]",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T00:48:58+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:02:12.846970+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:55d2446e6094b:0",
