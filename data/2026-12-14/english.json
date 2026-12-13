@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T00:41:12.230792+08:00",
-  "count": 18,
+  "generated_at": "2026-12-14T00:44:17.345413+08:00",
+  "count": 19,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     }
   ],
@@ -74,6 +74,25 @@
           "SP:SPX"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.thestreet.com/markets/happy-holidays-fuel-prices-are-diving-for-now?.tsrc=rss",
+      "title": "Happy Holidays! Fuel prices are diving — for now",
+      "url": "https://www.thestreet.com/markets/happy-holidays-fuel-prices-are-diving-for-now?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Oil prices, down a quarter since October, are accelerating. Here’s what’s ahead.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T00:33:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T00:44:13.604179+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:295004057dc78:0",
