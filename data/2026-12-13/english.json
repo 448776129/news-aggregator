@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T20:44:14.455395+08:00",
-  "count": 575,
+  "generated_at": "2026-12-13T20:48:29.070402+08:00",
+  "count": 576,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -455,6 +455,31 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:beincrypto:cb573eb37094b:0",
+      "title": "BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%",
+      "url": "https://beincrypto.com/blackrock-bitcoin-etf-ibit-death-cross/?utm_source=tv-coins&utm_medium=syndication",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Beincrypto",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T19:48:14+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T20:47:13.758119+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CAPITALCOM:IBIT",
+          "CRYPTO:BTCUSD"
+        ]
+      }
     },
     {
       "id": "tradingview:tradingview:e560e5958941c:0",
