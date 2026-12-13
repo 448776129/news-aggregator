@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T02:29:21.589837+08:00",
-  "count": 64,
+  "generated_at": "2026-12-14T02:32:14.304901+08:00",
+  "count": 65,
   "sources": [
     {
       "name": "alpaca",
@@ -27,13 +27,13 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 43,
+      "count": 42,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 13,
+      "count": 14,
       "error": ""
     }
   ],
@@ -96,6 +96,25 @@
           "NASDAQ:GOOG"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/13/microsoft-vs-amazon-which-cloud-computing-stock-will-outperform-in-2027/?.tsrc=rss",
+      "title": "Microsoft vs. Amazon: Which Cloud Computing Stock Will Outperform in 2027?",
+      "url": "https://www.fool.com/investing/2026/12/13/microsoft-vs-amazon-which-cloud-computing-stock-will-outperform-in-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Amazon and Microsoft are the two largest cloud computing providers.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T02:20:02+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T02:32:07.780040+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:982a3f1c5094b:0",
