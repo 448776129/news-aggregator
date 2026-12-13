@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T16:05:56.573298+08:00",
-  "count": 384,
+  "generated_at": "2026-12-13T16:08:50.419575+08:00",
+  "count": 391,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:143312020",
+      "title": "Gabather Announces Rights Issue, Share Capital Reduction, and Bridge Loan",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F39_efe7c73f-d21d-4498-9692-705a95fe69b2",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Gabather AB has announced plans for a partially guaranteed rights issue of approximately 8.1 million SEK, a reduction of share capital, a reverse share split, and the procurement of a 1.2 million SEK bridge loan.",
+      "content": "Gabather AB has announced a series of financial measures, including a partially guaranteed rights issue intended to raise approximately 8.1 million SEK. To support its capital structure, the company is also proposing a reduction of its share capital and a reverse share split. Additionally, the company has secured a bridge loan amounting to 1.2 million SEK. These actions are part of the company's ongoing financial management strategy.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T16:05:28+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T16:08:10.162784+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "GABA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47O08K:0",
+      "title": "Egyptian Resorts Q2 Consol Loss EGP 907,811",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47O08K:0-egyptian-resorts-q2-consol-loss-egp-907-811/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T16:05:20+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T16:08:10.197094+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EGX:EGTS"
+        ]
+      }
+    },
     {
       "id": "alpaca:143311889",
       "title": "Odinwell CEO Discusses CE Marking for novaQS and Market Strategy",
@@ -973,6 +1021,121 @@
           "ETEX"
         ]
       }
+    },
+    {
+      "id": "tradingview:tradingview:b8f2aad99748f:0",
+      "title": "Key facts: AstraZeneca Reportedly Nears $10B Rhythm Deal; Bank Funding",
+      "url": "https://www.tradingview.com/news/tradingview:b8f2aad99748f:0-key-facts-astrazeneca-reportedly-nears-10b-rhythm-deal-bank-funding/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T16:00:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T16:08:10.197094+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:AZN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:167305cfa5ef2:0",
+      "title": "Key facts: Keysight Revenue Jumps; Data Center Demand, 6G Growth",
+      "url": "https://www.tradingview.com/news/tradingview:167305cfa5ef2:0-key-facts-keysight-revenue-jumps-data-center-demand-6g-growth/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T16:00:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T16:08:10.197094+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:KEYS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:836da7abbdbf5:0",
+      "title": "Key facts: NVIDIA Reports $668B Exposure; Shares Fall; CEO Apologizes",
+      "url": "https://www.tradingview.com/news/tradingview:836da7abbdbf5:0-key-facts-nvidia-reports-668b-exposure-shares-fall-ceo-apologizes/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T16:00:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T16:08:10.197094+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47O00T:0",
+      "title": "BOMESC's Unit Signs 2.2-2.8 Bln Yuan Contract For Building FPSO Vessel Topside Modules",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47O00T:0-bomesc-s-unit-signs-2-2-2-8-bln-yuan-contract-for-building-fpso-vessel-topside-modules/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T15:59:40+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T16:08:10.197094+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SSE:603727"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:5800dd1354d8ad22c63538fc4ba499c4f2f3161d",
+      "title": "“For Every Nvidia, You Have a Broadcom,” per Stephanie Link. Broadcom Holders Get the Steadier Half of AI",
+      "url": "https://www.tikr.com/blog/for-every-nvidia-you-have-a-broadcom-per-stephanie-link-broadcom-holders-get-the-steadier-half-of-ai?ref=yahoofinance&tlnk=yf-261213-xqmxwv6m&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysBroadcom (AVGO) reported fourth-quarter revenue of $35. 4 billion, up 97%, while AI semiconductor revenue surged 245%.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T15:52:02+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T16:08:10.058108+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L3N47O00S:0",
