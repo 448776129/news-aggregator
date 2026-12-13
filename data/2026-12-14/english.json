@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T05:59:14.137634+08:00",
-  "count": 161,
+  "generated_at": "2026-12-14T06:02:27.477106+08:00",
+  "count": 163,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 7,
+      "count": 8,
       "error": ""
     },
     {
@@ -1161,6 +1161,25 @@
           "NASDAQ:MSFT"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/cb3d07fb-f643-30da-9117-f21890cff1fe/stock-futures-poised-to-trade.html?.tsrc=rss",
+      "title": "Stock Futures Poised to Trade Ahead of Oracle, Micron Earnings",
+      "url": "https://finance.yahoo.com/m/cb3d07fb-f643-30da-9117-f21890cff1fe/stock-futures-poised-to-trade.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The week will also feature testimony by Commerce Secretary Howard Lutnick as the Senate questions oversight of U.S. export controls.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T04:37:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T06:02:11.245059+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:b1377ba508624d9ae3294d6afa22bd188202199a",
@@ -3234,6 +3253,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8893412",
+      "title": "What to expect from this week's G20 summit - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSjBYeDROWmVVTENCQkRQdE1yVDFVYjhRVWhIOTlhU1ZlalpEUXVScjFaZE1CSTNzdktoTTV5TXNiY0dDUDhhdU40Q1FxR250dHRDRDZwcUxIX0o4Rk42dXI1amFfTWhYc3BqOVJZYXZ2VVdBWXJTZDdickFDSkZyZEFRTDdHMmhx?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "What to expect from this week's G20 summit Reuters",
+      "content": "What to expect from this week's G20 summit Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T00:48:50+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T06:02:11.535185+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "tradingview:seekingalpha:55d2446e6094b:0",
