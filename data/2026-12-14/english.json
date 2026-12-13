@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T00:11:07.064276+08:00",
-  "count": 5,
+  "generated_at": "2026-12-14T00:17:19.922959+08:00",
+  "count": 9,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 5,
+      "count": 8,
       "error": ""
     },
     {
@@ -38,6 +38,102 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:prnewswire:820c2abd9ee9c:0",
+      "title": "Sobi appoints Tolga Tanguler as Chief Executive Officer",
+      "url": "https://www.tradingview.com/news/prnewswire:820c2abd9ee9c:0-sobi-appoints-tolga-tanguler-as-chief-executive-officer/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T00:15:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T00:17:12.684381+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:SOBI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:121d0a0516b41:0",
+      "title": "Swedish Orphan Biovitrum AB (publ) (SOBI) Names Tolga Tanguler CEO",
+      "url": "https://www.tradingview.com/news/tradingview:121d0a0516b41:0-swedish-orphan-biovitrum-ab-publ-sobi-names-tolga-tanguler-ceo/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T00:15:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T00:17:12.684381+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:SOBI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:e8f305826094b:0",
+      "title": "Regions Financial Sees 25% Jump in Loan Pipeline, Margin Tailwinds Into 2027",
+      "url": "https://www.marketbeat.com/instant-alerts/event-regions-financial-sees-25-jump-in-loan-pipeline-margin-tailwinds-into-2027-2026-12-13/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T00:12:14+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T00:17:12.684381+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:RF"
+        ]
+      }
+    },
+    {
+      "id": "finnhub:8894227",
+      "title": "The No. 1 deathbed regret—and what people often don't understand about success until the end, according to a hospice nurse",
+      "url": "https://www.cnbc.com/make-it/2026/12/13/deathbed-regrets-success-advice-from-a-hospice-nurse.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Julie McFadden has been a hospice nurse for a decade. She shares the most valuable lessons she has learned about success and living a good life.",
+      "content": "Julie McFadden has been a hospice nurse for a decade. She shares the most valuable lessons she has learned about success and living a good life.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T00:05:01+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T00:17:13.399529+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108569550-1797016160640-IMG_1336.jpeg?v=1797016272&w=1920&h=1080"
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUA3VVZDB:0",
       "title": "Novartis Pelabresib Shows Sustained Clinical Benefit At Nearly 3 Years In Phase Iii Manifest-2 Study Of First-Line Myelofibrosis",
