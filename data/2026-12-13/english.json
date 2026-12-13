@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T23:35:12.950278+08:00",
-  "count": 888,
+  "generated_at": "2026-12-13T23:38:13.358287+08:00",
+  "count": 896,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 3,
       "error": ""
     },
     {
@@ -111,6 +111,80 @@
       }
     },
     {
+      "id": "tradingview:moodys:d94aa1868e14e:0",
+      "title": "Shriram Finance and Bajaj Finance up FD rates",
+      "url": "https://www.tradingview.com/news/moodys:d94aa1868e14e:0-shriram-finance-and-bajaj-finance-up-fd-rates/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T23:31:24+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:38:08.727925+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:SHRIRAMFIN",
+          "NSE:BAJFINANCE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c6ae5acd49dfd:0",
+      "title": "AstraZeneca (AZN) Reports Long-Term CALQUENCE CLL Trial Results",
+      "url": "https://www.tradingview.com/news/tradingview:c6ae5acd49dfd:0-astrazeneca-azn-reports-long-term-calquence-cll-trial-results/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T23:30:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:38:08.727925+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:AZN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:business_wire:a4beebf426e40:0",
+      "title": "New data reinforce CALQUENCE® as the leading backbone therapy for 1st-line chronic lymphocytic leukemia, offering durable outcomes and treatment flexibility",
+      "url": "https://www.tradingview.com/news/business_wire:a4beebf426e40:0-new-data-reinforce-calquence-as-the-leading-backbone-therapy-for-1st-line-chronic-lymphocytic-leukemia-offering-durable-outcomes-and-treatment-flexibility/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BusinessWire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T23:30:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:38:08.727925+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:AZN",
+          "LSE:AZN"
+        ]
+      }
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/12/13/3-consumer-related-stocks-i-d-buy-now-and-hold-through-2027/?.tsrc=rss",
       "title": "3 Consumer-Related Stocks I'd Buy Now and Hold Through 2027",
       "url": "https://www.fool.com/investing/2026/12/13/3-consumer-related-stocks-i-d-buy-now-and-hold-through-2027/?.tsrc=rss",
@@ -124,6 +198,25 @@
       "published_at": "2026-12-13T23:25:01+08:00",
       "published_date": "2026-12-13",
       "fetched_at": "2026-12-13T23:35:07.492420+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:525be8b313c47941e05e41d0a947e092a4b676d8",
+      "title": "AI Demand Comes From “a Handful of Entities Operating on Unshakable Conviction,” per François Chollet. That’s Good News for Nvidia",
+      "url": "https://www.tikr.com/blog/ai-demand-comes-from-a-handful-of-entities-operating-on-unshakable-conviction-per-francois-chollet-thats-good-news-for-nvidia?ref=yahoofinance&tlnk=yf-261213-jh7j2952&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysAI researcher François Chollet says AI chip demand comes from a handful of buyers betting on AGI, and one CEO says five frontier model builders drive more than 80% of AI workloads. That’s good news for Nvidia, since the ROI bear case gets wrong who places the orders.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T23:21:17+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:38:08.627886+08:00",
       "crawl_date": "2026-12-13",
       "lang": "en",
       "category": "english",
@@ -481,6 +574,30 @@
         "urgency": 2,
         "symbols": [
           "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:c67a70591094b:0",
+      "title": "Anthropic CEO Dario Amodei Thinks AI Could End Humanity: He Turns to Horses to Calm Himself - ‘It Sounds Crazy, but It’s Surprisingly Effective’",
+      "url": "https://www.tradingview.com/news/benzinga:c67a70591094b:0-anthropic-ceo-dario-amodei-thinks-ai-could-end-humanity-he-turns-to-horses-to-calm-himself-it-sounds-crazy-but-it-s-surprisingly-effective/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T22:30:06+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:38:08.727925+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT"
         ]
       }
     },
@@ -9161,6 +9278,25 @@
       "extra": {}
     },
     {
+      "id": "msn:c8743890ef387fbd8a85c9f57cb75669053f0d2a",
+      "title": "Affordable defensive stocks with earnings on the upswing - Goldman",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ebbe139994b6c9286a8313558098d&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2faffordable-defensive-stocks-with-earnings-on-the-upswing-goldman%2far-AA2jsePx&c=241223400337303598&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Goldman Sachs highlighted a group of defensive stocks that combine relatively undemanding valuations with improving earnings expectations, as investors weigh whether the recent rally in defensive ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T14:03:34+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:38:10.889018+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47O010:0",
       "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47O010:0-astrazeneca-nears-deal-to-buy-obesity-drugmaker-rhythm-for-10-billion-ft-reports/",
@@ -10939,6 +11075,25 @@
       "published_at": "2026-12-13T11:52:00+08:00",
       "published_date": "2026-12-13",
       "fetched_at": "2026-12-13T23:35:09.685944+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:7b64c4f4e115f63066de5c4ac1c89e1f2f4a700e",
+      "title": "We Witnessed the Stock Market Do Something for Only the 3rd Time in 156 Years in 2026, and ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ebbe010524be3a404576bffacf474&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwitnessed-stock-market-something-only-115101948.html&c=16589851526391269526&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Although the artificial intelligence (AI) infrastructure build-out has been the stock market's primary catalyst, it's not the only one. Record S&P 500 share buybacks, game-changing initial public ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T11:52:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:38:10.889018+08:00",
       "crawl_date": "2026-12-13",
       "lang": "en",
       "category": "english",
@@ -14828,6 +14983,25 @@
       "published_at": "2026-12-13T09:48:00+08:00",
       "published_date": "2026-12-13",
       "fetched_at": "2026-12-13T23:35:09.685944+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:8eeb32510c6d1ba589effd94d994a289230e4af5",
+      "title": "The Stock Market Just Did Something for Only the 2nd Time in 145 Years, and History Says ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ebbe010524be3a404576bffacf474&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f13%2fstock-market-2nd-time-145-years-this-happens-next%2f&c=6472963970618813120&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500 recently reached a valuation not seen since the dot-com era, but Wall Street remains optimistic about 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T09:48:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:38:10.889018+08:00",
       "crawl_date": "2026-12-13",
       "lang": "en",
       "category": "english",
