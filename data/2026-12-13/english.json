@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T23:44:19.170454+08:00",
-  "count": 902,
+  "generated_at": "2026-12-13T23:47:20.020420+08:00",
+  "count": 914,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 15,
+      "count": 16,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUC1YB75J:0",
+      "title": "SOBI Appoints Tolga Tanguler As Chief Executive Officer",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC1YB75J:0-sobi-appoints-tolga-tanguler-as-chief-executive-officer/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T23:46:51+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:47:14.803022+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:SOBI"
+        ]
+      }
+    },
+    {
+      "id": "finnhub:8894124",
+      "title": "4 big things we're watching in the stock market this week",
+      "url": "https://www.cnbc.com/investingclub/2026/12/13/4-big-things-were-watching-in-the-stock-market-this-week.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The Street's already shaken confidence in the AI trade will face major tests.",
+      "content": "The Street's already shaken confidence in the AI trade will face major tests.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T23:40:54+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:47:15.256946+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108554540-1795030907641-gettyimages-2305215715-TOMORROWX_SUMMIT.jpeg?v=1795030944&w=1920&h=1080"
+      }
+    },
     {
       "id": "alpaca:143383292",
       "title": "Tata Consultancy Services Selected for IT Outsourcing by Bunnings",
@@ -185,6 +233,30 @@
       }
     },
     {
+      "id": "tradingview:binance_news:f02beecab094b:0",
+      "title": "Bitcoin Retests $50,000 as Weekly ETF Flows Turn Positive for First Time in Six Weeks",
+      "url": "https://www.binance.com/en/square/post/398476673506838?utm_source=BinanceNewsRSS",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Binance News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T23:25:44+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:47:14.803022+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/12/13/3-consumer-related-stocks-i-d-buy-now-and-hold-through-2027/?.tsrc=rss",
       "title": "3 Consumer-Related Stocks I'd Buy Now and Hold Through 2027",
       "url": "https://www.fool.com/investing/2026/12/13/3-consumer-related-stocks-i-d-buy-now-and-hold-through-2027/?.tsrc=rss",
@@ -223,6 +295,30 @@
       "extra": {}
     },
     {
+      "id": "tradingview:binance_news:7d4a2e5a1094b:0",
+      "title": "Wall Street Strategists See More Frequent U.S. Volatility Spikes in 2027, With AI Selloff a Key Risk",
+      "url": "https://www.binance.com/en/square/post/398475569843092?utm_source=BinanceNewsRSS",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Binance News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T23:21:14+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:47:14.803022+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SP:SPX"
+        ]
+      }
+    },
+    {
       "id": "yahoo:a465387fbec8c7355061c3f3fb44a8ae5252e658",
       "title": "Sitting on a Big Loss in Rocket Lab, AST SpaceMobile, or Archer Aviation? Here's the Tax Move to Make Before Dec. 31 -- and the 30-Day Rule That Can Ruin It.",
       "url": "https://www.fool.com/investing/2026/12/13/sitting-on-a-big-loss-in-rocket-lab-ast-spacemobile-or-archer-aviation-heres-the-tax-move-to-make-before-dec-31-and-the-30-day-rule-that-can-ruin-it/?.tsrc=rss",
@@ -240,6 +336,28 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:binance_news:fcfa89625094b:0",
+      "title": "Global Trade Sets Records as AI Demand Surges and Suez Transits Near Normal",
+      "url": "https://www.binance.com/en/square/post/398474685874189?utm_source=BinanceNewsRSS",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Binance News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T23:17:38+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:47:14.803022+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
     },
     {
       "id": "tradingview:moodys:5f1095b9448bb:0",
@@ -307,6 +425,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:binance_news:70963c64e094b:0",
+      "title": "Apple’s 2027 Roadmap Lists iPhone 20, Glasses, Robot and M7; iOS 28 Multitasking Rethink",
+      "url": "https://www.binance.com/en/square/post/398471450197884?utm_source=BinanceNewsRSS",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Binance News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T23:04:28+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:47:14.803022+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AAPL"
+        ]
+      }
     },
     {
       "id": "tradingview:DJN_SN20261213000274:0",
@@ -489,6 +631,30 @@
       "extra": {}
     },
     {
+      "id": "tradingview:binance_news:7da15a741094b:0",
+      "title": "ARK Invest: Bitcoin’s Fall to Realized Price Typically Signals a Market Bottoming Phase",
+      "url": "https://www.binance.com/en/square/post/398466984792269?utm_source=BinanceNewsRSS",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Binance News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T22:46:18+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:47:14.803022+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/12/13/is-a-teslaspacex-mega-merger-imminent/?.tsrc=rss",
       "title": "Is a Tesla/SpaceX Mega-Merger Imminent?",
       "url": "https://www.fool.com/investing/2026/12/13/is-a-teslaspacex-mega-merger-imminent/?.tsrc=rss",
@@ -649,6 +815,30 @@
       }
     },
     {
+      "id": "tradingview:binance_news:5c01d0306094b:0",
+      "title": "SpaceX Sales Seen Nearly Quadrupling in 2027, Ahead of Anthropic and Nvidia",
+      "url": "https://www.binance.com/en/square/post/398462081437198?utm_source=BinanceNewsRSS",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Binance News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T22:26:21+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:47:14.803022+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
       "id": "tradingview:seekingalpha:a6d455c71094b:0",
       "title": "‘Dunesday’ could deliver record $500M weekend for movie theaters",
       "url": "https://seekingalpha.com/news/4681923-dunesday-could-deliver-record-500m-weekend-for-movie-theaters?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -730,6 +920,30 @@
       "extra": {}
     },
     {
+      "id": "tradingview:binance_news:578016a84094b:0",
+      "title": "Vitalik Buterin Backs ‘Prime Year’ Joke About Ethereum in 2027",
+      "url": "https://www.binance.com/en/square/post/398461187464044?utm_source=BinanceNewsRSS",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Binance News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T22:22:43+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:47:14.803022+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:ETHUSD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:moodys:bf9809cf9e675:0",
       "title": "Shashwat Sinai Salgaocar wins Bengaluru round of The Hindu businessline Cerebration Corporate Quiz 2026",
       "url": "https://www.tradingview.com/news/moodys:bf9809cf9e675:0-shashwat-sinai-salgaocar-wins-bengaluru-round-of-the-hindu-businessline-cerebration-corporate-quiz-2026/",
@@ -772,6 +986,30 @@
         "urgency": 2,
         "symbols": [
           "NSE:NIITLTD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:binance_news:b9cb8e475094b:0",
+      "title": "U.S. $10.8 Trillion Retirement Market May Open to Crypto Under Rule Taking Effect in February 2027",
+      "url": "https://www.binance.com/en/square/post/398460545410550?utm_source=BinanceNewsRSS",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Binance News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T22:20:06+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:47:14.803022+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
         ]
       }
     },
@@ -9335,6 +9573,25 @@
       "extra": {}
     },
     {
+      "id": "msn:ef3aa6df8c75eb6a05f956e0ed19d59042255222",
+      "title": "Affordable defensive stocks with earnings on the upswing - Goldman",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ebe03bf2a4d0c995745f39ed00934&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2faffordable-defensive-stocks-with-earnings-on-the-upswing-goldman%2far-AA2jsePx&c=241223400337303598&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Goldman Sachs highlighted a group of defensive stocks that combine relatively undemanding valuations with improving earnings expectations, as investors weigh whether the recent rally in defensive ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T14:03:34+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:47:16.651214+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47O010:0",
       "title": "AstraZeneca nears deal to buy obesity drugmaker Rhythm for $10 billion, FT reports",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47O010:0-astrazeneca-nears-deal-to-buy-obesity-drugmaker-rhythm-for-10-billion-ft-reports/",
@@ -11170,6 +11427,25 @@
       "published_at": "2026-12-13T11:52:00+08:00",
       "published_date": "2026-12-13",
       "fetched_at": "2026-12-13T23:44:17.457858+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:6b7ed1a3ed92b5edfd4bfb6d5bfb2e777fd3f962",
+      "title": "We Witnessed the Stock Market Do Something for Only the 3rd Time in 156 Years in 2026, and ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ebe02f3594e679aca309f7b2d7596&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwitnessed-stock-market-something-only-115101948.html&c=16589851526391269526&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Although the artificial intelligence (AI) infrastructure build-out has been the stock market's primary catalyst, it's not the only one. Record S&P 500 share buybacks, game-changing initial public ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T11:52:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T23:47:16.651214+08:00",
       "crawl_date": "2026-12-13",
       "lang": "en",
       "category": "english",
