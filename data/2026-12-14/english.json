@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T04:35:15.118678+08:00",
-  "count": 110,
+  "generated_at": "2026-12-14T04:38:14.117595+08:00",
+  "count": 112,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 23,
+      "count": 24,
       "error": ""
     }
   ],
@@ -253,6 +253,25 @@
       "published_at": "2026-12-14T04:23:02+08:00",
       "published_date": "2026-12-14",
       "fetched_at": "2026-12-14T04:35:09.860374+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:ea457ba2f645328bc94648ebed472cd8c4a505bd",
+      "title": "AI Has “a Lot of Warning Signs” of Circular Debt, Says Sen. Adam Schiff. Nvidia’s Financing Is Exhibit A",
+      "url": "https://www.tikr.com/blog/ai-has-a-lot-of-warning-signs-of-circular-debt-says-sen-adam-schiff-nvidias-financing-is-exhibit-a?ref=yahoofinance&tlnk=yf-261213-cx599fmc&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysSen. Adam Schiff warned on Bloomberg that AI shows signs of opaque, circular debt structures.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T04:21:22+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T04:38:09.955619+08:00",
       "crawl_date": "2026-12-14",
       "lang": "en",
       "category": "english",
@@ -1241,6 +1260,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:DJN_DN20261213000167:0",
+      "title": "Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261213000167:0-hit-by-harsh-winds-in-crypto-and-politics-trumps-pivot-to-hot-new-market-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T02:00:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T04:38:10.064427+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:DJT"
+        ]
+      }
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47O00B:0",
