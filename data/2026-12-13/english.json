@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T22:14:17.582377+08:00",
-  "count": 765,
+  "generated_at": "2026-12-13T22:17:14.788219+08:00",
+  "count": 777,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -33,11 +33,106 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 40,
+      "count": 42,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:marketbeat:8b395e330094b:0",
+      "title": "Incyte's Blood Cancer Drug Shows Early Promise as Phase 3 Trial Nears",
+      "url": "https://www.marketbeat.com/instant-alerts/event-incytes-blood-cancer-drug-shows-early-promise-as-phase-3-trial-nears-2026-12-13/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T22:12:14+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T22:17:09.276843+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:INCY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:8d7ceaa734d59:0",
+      "title": "FLY91 to set up third base in Navi Mumbai, double fleet by Dec 27",
+      "url": "https://www.tradingview.com/news/moodys:8d7ceaa734d59:0-fly91-to-set-up-third-base-in-navi-mumbai-double-fleet-by-dec-27/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T22:11:07+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T22:17:09.276843+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_S8N45G08S:0",
+      "title": "Qatar sets January Marine Crude OSP at Oman/Dubai minus $11/bbl",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_S8N45G08S:0-qatar-sets-january-marine-crude-osp-at-oman-dubai-minus-11-bbl/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T22:09:27+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T22:17:09.276843+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:d9c86c52d094b:0",
+      "title": "Cathie Wood says Bitcoin held its ground against gold during crypto scare",
+      "url": "https://cryptobriefing.com/cathie-wood-bitcoin-holds-against-gold/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T22:08:50+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T22:17:09.276843+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "alpaca:143362842",
       "title": "Allegiance Resources Announces Strategic Rebrand and North American Tungsten Strategy",
@@ -483,6 +578,25 @@
           "FBLG"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/13/apple-stock-price-end-2027-wall-street-hint-it-may-shock-you/?.tsrc=rss",
+      "title": "This Will Be Apple's Stock Price by the End of 2027, According to Wall Street (Hint: It May Shock You)",
+      "url": "https://www.fool.com/investing/2026/12/13/apple-stock-price-end-2027-wall-street-hint-it-may-shock-you/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Analysts collectively have a muted view of the world's most valuable company.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T22:05:02+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T22:17:09.080807+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "alpaca:143362825",
@@ -2634,6 +2748,25 @@
       "extra": {}
     },
     {
+      "id": "yahoo:https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+      "title": "The AI race's ultimate endgame: One company",
+      "url": "https://www.axios.com/2026/12/13/anthropic-monopoly-ai-race-superintelligence#utm_source=yahoo_finance&utm_medium=partner&utm_campaign=subs-partner-yahoo-finance-AI?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The race to build superintelligence is raising a radical possibility: that humanity's most consequential technology could — or perhaps should — be controlled by a single company.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T21:53:53+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T22:17:09.080807+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:moodys:39b7beb802e91:0",
       "title": "India’s banks turn to SLMs to power next phase of AI growth",
       "url": "https://www.tradingview.com/news/moodys:39b7beb802e91:0-india-s-banks-turn-to-slms-to-power-next-phase-of-ai-growth/",
@@ -2920,6 +3053,83 @@
         "urgency": 2,
         "symbols": [
           "NYSE:DLR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:a529e31cc094b:0",
+      "title": "This Week in TSLA: EU Weighs Key FSD Decision, Zohran Mamdani's Tax Criticism, Data Center Ambitions And More",
+      "url": "https://www.tradingview.com/news/benzinga:a529e31cc094b:0-this-week-in-tsla-eu-weighs-key-fsd-decision-zohran-mamdani-s-tax-criticism-data-center-ambitions-and-more/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T21:10:51+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T22:17:09.276843+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA",
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:7bd7911da094b:0",
+      "title": "Rivian’s Claude Push, Tesla’s FSD Vote and More: This Week in Mobility",
+      "url": "https://www.tradingview.com/news/benzinga:7bd7911da094b:0-rivian-s-claude-push-tesla-s-fsd-vote-and-more-this-week-in-mobility/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T21:10:46+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T22:17:09.276843+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:RIVN",
+          "NASDAQ:TSLA",
+          "NYSE:F"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:22a674baa094b:0",
+      "title": "From Broadcom’s AI Surge to OpenAI’s GPT-6.3 and More: This Week in Tech",
+      "url": "https://www.tradingview.com/news/benzinga:22a674baa094b:0-from-broadcom-s-ai-surge-to-openai-s-gpt-6-3-and-more-this-week-in-tech/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T21:10:41+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T22:17:09.276843+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AVGO",
+          "NASDAQ:ADBE",
+          "NASDAQ:INTC"
         ]
       }
     },
@@ -8057,6 +8267,25 @@
       "extra": {}
     },
     {
+      "id": "msn:5a6ef2f00035c37a5d8e46d7ba6a65d1bf770f6a",
+      "title": "Hedge funds gave an early hint about the rapid repricing of risk in the 2026 stock market",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ea8e5ef3647279cfb4f799a985685&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fmarkets%2fhedge-funds-gave-an-early-hint-about-the-rapid-repricing-of-risk-in-the-2026-stock-market%2far-AA2jsIE3&c=6213695412312288036&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Heavy days of stock selling and high market volatility have led some investing experts to take a closer look at mass hedge fund moves as a swing factor.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T13:37:55+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T22:17:10.961703+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47O05L:0",
       "title": "Luberef Signs Fuel Oil Supply Agreement With Saudi Aramco",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47O05L:0-luberef-signs-fuel-oil-supply-agreement-with-saudi-aramco/",
@@ -8908,6 +9137,25 @@
       "published_at": "2026-12-13T11:52:00+08:00",
       "published_date": "2026-12-13",
       "fetched_at": "2026-12-13T22:14:10.976013+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:0aba756b158a393de6ae9ff0b3e86f5b66078d64",
+      "title": "We Witnessed the Stock Market Do Something for Only the 3rd Time in 156 Years in 2026, and ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ea8e5ef3647279cfb4f799a985685&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwitnessed-stock-market-something-only-115101948.html&c=16589851526391269526&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Although the artificial intelligence (AI) infrastructure build-out has been the stock market's primary catalyst, it's not the only one. Record S&P 500 share buybacks, game-changing initial public ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T11:52:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T22:17:10.961703+08:00",
       "crawl_date": "2026-12-13",
       "lang": "en",
       "category": "english",
@@ -12288,6 +12536,25 @@
           "CRYPTO:BTCUSD"
         ]
       }
+    },
+    {
+      "id": "msn:1a07a94788ead820db7008fd661c1efc1dc73705",
+      "title": "The Stock Market Just Did Something for Only the 2nd Time in 145 Years, and History Says ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ea8e5ef3647279cfb4f799a985685&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f13%2fstock-market-2nd-time-145-years-this-happens-next%2f&c=6472963970618813120&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500 recently reached a valuation not seen since the dot-com era, but Wall Street remains optimistic about 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T09:48:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T22:17:10.961703+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:dpa_afx:cd00690052f4c:0",
