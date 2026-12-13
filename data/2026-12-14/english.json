@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T01:11:16.626101+08:00",
-  "count": 33,
+  "generated_at": "2026-12-14T01:14:41.478499+08:00",
+  "count": 39,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 24,
+      "count": 30,
       "error": ""
     },
     {
@@ -38,6 +38,80 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:dpa_afx:9a1d9df6d6b1b:0",
+      "title": "Swedish Orphan Biovitrum Names Tolga Tanguler CEO, Succeeding Guido Oelkers",
+      "url": "https://www.tradingview.com/news/dpa_afx:9a1d9df6d6b1b:0-swedish-orphan-biovitrum-names-tolga-tanguler-ceo-succeeding-guido-oelkers/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:12:55+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:14:34.654233+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:SOBI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47O00A:0",
+      "title": "Vietnam Air Contracts To Lease 19 Boeing Planes At $3.3 Billion - Bloomberg News",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47O00A:0-vietnam-air-contracts-to-lease-19-boeing-planes-at-3-3-billion-bloomberg-news/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:06:31+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:14:34.654233+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HOSE:HVN",
+          "NYSE:BA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47O02J:0",
+      "title": "Vietnam Air contracts to lease 19 Boeing planes at $3.3 billion, Bloomberg News reports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47O02J:0-vietnam-air-contracts-to-lease-19-boeing-planes-at-3-3-billion-bloomberg-news-reports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:05:07+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:14:34.654233+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HOSE:HVN",
+          "NYSE:BA"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUC7J941S:0",
       "title": "Innoscripta SE Says Independent Investigation Completed; Continues To Strengthen Compliance And Expand Technology Solutions For Its Customers",
@@ -63,6 +137,30 @@
       }
     },
     {
+      "id": "tradingview:the_block:38fe9cee1094b:0",
+      "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
+      "url": "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:01:42+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:14:34.654233+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:USDTUSD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:cryptobriefing:94bc726b2094b:0",
       "title": "Addresses tied to 29 Casascius collectibles move 634 BTC in a single day",
       "url": "https://cryptobriefing.com/casascius-collectibles-move-634-btc/?utm_source=tickers&utm_medium=rss",
@@ -83,6 +181,54 @@
         "urgency": 2,
         "symbols": [
           "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:072890f2ff746:0",
+      "title": "innoscripta SE (1INN) Investigation Finds No Board Instruction to Falsify Records",
+      "url": "https://www.tradingview.com/news/tradingview:072890f2ff746:0-innoscripta-se-1inn-investigation-finds-no-board-instruction-to-falsify-records/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:00:03+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:14:34.654233+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:1INN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:196ebe8bf094b:0",
+      "title": "innoscripta SE: Independent Investigation Completed – innoscripta Continues to Strengthen Compliance and Expand Technology Solutions for Its Customers",
+      "url": "https://www.eqs-news.com/news/corporate-news/innoscripta-se-independent-investigation-completed-innoscripta-continues-to-strengthen-compliance-and-expand-technology-solutions-for-its-customers/34b6cb67-849c-4470-9082-2fac3202cfab_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:00:03+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:14:34.654233+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:1INN"
         ]
       }
     },
