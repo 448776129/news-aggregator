@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T14:38:16.687994+08:00",
-  "count": 311,
+  "generated_at": "2026-12-13T14:44:58.112207+08:00",
+  "count": 314,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47O08G:0",
+      "title": "Hala Saudi Petroleum Services To Buy Assets Of Asas Al-Kham Investment",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47O08G:0-hala-saudi-petroleum-services-to-buy-assets-of-asas-al-kham-investment/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T14:42:14+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T14:44:07.292353+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TADAWUL:9648"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:623f28ae8094b:0",
+      "title": "Chamath Palihapitiya Says US Crackdown On Open-Source AI Could Trigger A ‘Global Trade War’ — ‘A Huge Disaster And Mess’",
+      "url": "https://stocktwits.com/news-articles/markets/equity/chamath-us-crackdown-open-source-ai-trigger-global-trade-war/cN5tW0PR9zp",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T14:35:42+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T14:44:07.292353+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:45c4955a4d071:0",
       "title": "Fadnavis orders probe into Adani Green’s Tarali project proposal, says company violated rules",
@@ -1123,6 +1171,30 @@
         "symbols": [
           "HKEX:100",
           "HKEX:6082"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:bloomingbit:71b0dc5fb094b:0",
+      "title": "Bitcoin Transfer Error Costs Holder 23.2 BTC as Miner Reaps $1.1 Million",
+      "url": "https://en.bloomingbit.io/feed/news/126479",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Bloomingbit",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T10:40:24+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T14:44:07.292353+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
         ]
       }
     },
