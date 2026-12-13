@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T02:02:14.354512+08:00",
-  "count": 53,
+  "generated_at": "2026-12-14T02:05:55.195110+08:00",
+  "count": 58,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,87 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 37,
+      "count": 39,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 8,
+      "count": 11,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:70451cbb7094b:0",
+      "title": "Vietnam’s Sun PhuQuoc Airways signs $19B Boeing aircraft deal",
+      "url": "https://seekingalpha.com/news/4681937-vietnam-s-sun-phuquoc-airways-signs-19b-boeing-aircraft-deal?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T02:00:42+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T02:05:46.336618+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BA",
+          "OTC:EADSY",
+          "OTC:EADSF",
+          "HOSE:HVN"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/anthropics-dario-amodei-says-348b-180000878.html?.tsrc=rss",
+      "title": "Anthropic's Dario Amodei says $348B titans Jensen Huang and Mark Zuckerberg don't truly understand AI",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropics-dario-amodei-says-348b-180000878.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Anthropic's Dario Amodei says $348B tech titans, Jensen Huang and Mark Zuckerberg, don't truly understand the advanced behaviors of AI.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T02:00:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T02:05:46.485268+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47O00B:0",
+      "title": "Spicejet Says Audit Committee Deliberates Resignation Of Kalyaniwalla & Mistry As Statutory Auditors",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47O00B:0-spicejet-says-audit-committee-deliberates-resignation-of-kalyaniwalla-mistry-as-statutory-auditors/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:58:27+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T02:05:46.336618+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BSE:SPICEJET"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47O05X:0",
       "title": "BP nearing deal to sell its North Sea operations to Serica Energy, Sky News reports",
@@ -130,6 +200,25 @@
       "extra": {}
     },
     {
+      "id": "yahoo:https://www.tikr.com/blog/pinterest-slides-after-wells-fargo-downgrade-as-chatgpt-ads-double-to-2-billion?ref=yahoofinance&tlnk=yf-261213-p9496p8v&.tsrc=rss",
+      "title": "Pinterest Slides After Wells Fargo Downgrade as ChatGPT Ads Double to $2 Billion",
+      "url": "https://www.tikr.com/blog/pinterest-slides-after-wells-fargo-downgrade-as-chatgpt-ads-double-to-2-billion?ref=yahoofinance&tlnk=yf-261213-p9496p8v&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysWells Fargo cut Pinterest to Equal Weight and trimmed its target to $22, warning that ChatGPT advertising will pull ad budgets away in 2027. ChatGPT ads went from $1 billion to $2 billion in annual recurring revenue in about 2.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:44:49+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T02:05:46.485268+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:4bc44a9d1094b:0",
       "title": "Rigel’s experimental blood disorder drug reduces transfusion dependence in early-stage study",
       "url": "https://seekingalpha.com/news/4681934-rigel-s-experimental-blood-disorder-drug-reduces-transfusion-dependence-in-early-stage-study?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -213,6 +302,25 @@
           "EURONEXT:MICC"
         ]
       }
+    },
+    {
+      "id": "yahoo:a8fbe480f236fd6f5168bc6d7639230932182010",
+      "title": "Companies Delivered “10x or Even 50x Savings in the Cost per Token,” Says Microsoft’s AI CEO. Azure’s Margins Should Follow",
+      "url": "https://www.tikr.com/blog/companies-delivered-10x-or-even-50x-savings-in-the-cost-per-token-says-microsofts-ai-ceo-azures-margins-should-follow?ref=yahoofinance&tlnk=yf-261213-r8cr22pc&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysMicrosoft AI CEO Mustafa Suleyman said companies in Microsoft’s custom model program, including Toyota and Alaska Airlines, cut their cost per token 10x to 50x by tailoring Microsoft’s models. Specialized models also cost Microsoft less to run, and while it’s short of capacity, it can sell the GPUs they free up.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:35:35+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T02:05:46.485268+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "finnhub:8894529",
