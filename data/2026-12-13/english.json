@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T21:38:26.141944+08:00",
-  "count": 630,
+  "generated_at": "2026-12-13T21:41:16.794221+08:00",
+  "count": 632,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,39 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47O02Z:0",
+      "title": "Gulf bourses retreat as shipping risks, Saudi-Houthi hostilities weigh",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47O02Z:0-gulf-bourses-retreat-as-shipping-risks-saudi-houthi-hostilities-weigh/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T21:35:03+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T21:41:12.031594+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TADAWUL:TASI",
+          "TADAWUL:2222",
+          "TADAWUL:1180",
+          "TADAWUL:1010",
+          "QSE:GNRI",
+          "QSE:QIBK",
+          "EGX:EGX30",
+          "BAHRAIN:BHBX",
+          "MSX:MSX30",
+          "KSE:BOURSA"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://finance.yahoo.com/m/c098a5d0-5f18-3ad3-9746-2afd63666f0d/dow-jones-futures-due-for.html?.tsrc=rss",
       "title": "Dow Jones Futures Due For Damaged Market With Oracle, Micron Earnings Ahead",
@@ -6206,6 +6239,25 @@
       "published_at": "2026-12-13T11:31:00+08:00",
       "published_date": "2026-12-13",
       "fetched_at": "2026-12-13T21:26:05.557724+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:f8a76c4fc7ee7121cf18a75e2557cb334588f206",
+      "title": "We Witnessed the Stock Market Do Something for Only the 3rd Time in 156 Years in 2026, and ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1ea07804e84f3cb08879ef75dbf17e&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f13%2fwe-witnessed-stock-market-do-something-3rd-time-in-156-years-history-is-clear-what-comes-next-for-stocks%2f&c=17658895518218875160&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "But when the Dow, S&P 500, and Nasdaq Composite generate well-above-average returns for several consecutive years, it raises questions about the sustainability of these gains. In 2026, we witnessed ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T11:31:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T21:41:13.853084+08:00",
       "crawl_date": "2026-12-13",
       "lang": "en",
       "category": "english",
