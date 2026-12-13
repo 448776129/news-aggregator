@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T01:53:16.543122+08:00",
-  "count": 49,
+  "generated_at": "2026-12-14T01:56:19.217702+08:00",
+  "count": 52,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 34,
+      "count": 37,
       "error": ""
     },
     {
@@ -38,6 +38,78 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47O05X:0",
+      "title": "BP nearing deal to sell its North Sea operations to Serica Energy, Sky News reports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47O05X:0-bp-nearing-deal-to-sell-its-north-sea-operations-to-serica-energy-sky-news-reports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:53:09+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:56:09.972708+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:BP.",
+          "LSE:SER"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47O08N:0",
+      "title": "BP Is Nearing A Deal To Sell Its North Sea Operations To London-Listed Serica Energy- Sky News Reporter On X",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47O08N:0-bp-is-nearing-a-deal-to-sell-its-north-sea-operations-to-london-listed-serica-energy-sky-news-reporter-on-x/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:52:39+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:56:09.972708+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:BP.",
+          "LSE:SER"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:27e8a6a7f094b:0",
+      "title": "Fed’s Kashkari reaffirms commitment to curbing inflation after rate hikes",
+      "url": "https://seekingalpha.com/news/4681936-fed-s-kashkari-reaffirms-commitment-to-curbing-inflation-after-rate-hikes?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:51:30+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:56:09.972708+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "yahoo:https://www.thestreet.com/technology/elon-musk-puts-apple-google-and-microsoft-under-a-new-spotlight?.tsrc=rss",
       "title": "Elon Musk puts Apple, Google and Microsoft under a new spotlight",
