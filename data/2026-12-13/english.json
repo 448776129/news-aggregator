@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-13T18:20:32.751970+08:00",
-  "count": 458,
+  "generated_at": "2026-12-13T18:23:22.238548+08:00",
+  "count": 459,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 0,
       "error": ""
     },
     {
@@ -83,6 +83,32 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:KLAC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cointelegraph:934a4540a094b:0",
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "url": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Cointelegraph",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-13T18:11:00+08:00",
+      "published_date": "2026-12-13",
+      "fetched_at": "2026-12-13T18:23:14.891964+08:00",
+      "crawl_date": "2026-12-13",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:OPENAI",
+          "NASDAQ:ANT",
+          "NASDAQ:GOOG"
         ]
       }
     },
