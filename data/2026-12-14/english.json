@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T00:47:12.725208+08:00",
-  "count": 22,
+  "generated_at": "2026-12-14T00:53:30.580520+08:00",
+  "count": 23,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 18,
+      "count": 19,
       "error": ""
     },
     {
@@ -61,6 +61,30 @@
           "NYSE:JNJ",
           "NASDAQ:GMAB",
           "NASDAQ:HALO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptonews:86e267aa6094b:0",
+      "title": "GameStop confirms full Bitcoin exit in Q3 filing: 3,858 BTC sold for $328.7M",
+      "url": "https://cryptonews.com/news/gamestop-bitcoin-exit-q3-filing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CryptoNews",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T00:44:37+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T00:53:23.394309+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:GME"
         ]
       }
     },
