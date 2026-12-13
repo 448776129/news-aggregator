@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T01:14:41.478499+08:00",
-  "count": 39,
+  "generated_at": "2026-12-14T01:20:20.278798+08:00",
+  "count": 40,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 30,
+      "count": 31,
       "error": ""
     },
     {
@@ -59,6 +59,31 @@
         "urgency": 2,
         "symbols": [
           "OMXSTO:SOBI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:c9d4e9763094b:0",
+      "title": "Franco-Nevada Bets $2.75 Billion on Rio Tinto's Utah Silver Stream",
+      "url": "https://www.marketbeat.com/instant-alerts/event-franco-nevada-bets-275-billion-on-rio-tintos-utah-silver-stream-2026-12-13/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:12:21+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T01:20:10.914204+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:FNV",
+          "TSX:FNV"
         ]
       }
     },
