@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T18:29:16.799786+08:00",
-  "count": 2045,
+  "generated_at": "2026-12-14T18:32:20.642550+08:00",
+  "count": 2049,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 39,
+      "count": 40,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 3,
       "error": ""
     },
     {
@@ -15722,6 +15722,30 @@
         "symbols": [
           "MIL:BZU"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8897886",
+      "title": "Bank of England set to raise rates again to tackle Iran war inflation risks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZEdiZUlfZ0tEOTNlWHh0UEpqeW9fMWNjY2ozMDRvcGl2dV9selFLdEI4cUtubV9nc1hyZkJLREllV19VQ2UxazIyODk5RTlSWGNVbVpJNXVscXBuc0RDZzZjbWlLQjFrdS1ZOUpJMHEwMGFtVTFaUmVHMUpLVjh6VmRUNWhBLS1zS1E1WFduSzFyTjBBM2JDUHhMUmY1dTNHQndlWFpkMzFiLTdrZXZ4VkctV1B4eTIwM0ltVUVKdTViMDJ4N3llNHFBcXp2N0NMdm5zeEtTWHJMeWZIdXRsUQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Bank of England set to raise rates again to tackle Iran war inflation risks Reuters",
+      "content": "Bank of England set to raise rates again to tackle Iran war inflation risks Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T15:23:21+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T18:32:13.288604+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -34252,6 +34276,25 @@
       "extra": {}
     },
     {
+      "id": "msn:e470bab401ccf624db3af7ef5a86561875084e23",
+      "title": "Stock Futures Rise to Start Final Big Week of the Year",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fc5ac2d614278ba6b342025bd361a&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-121426&c=1049063196255783912&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq are all set to rise Monday, continuing the rebound momentum from Friday. Oracle earnings after the bell are likely to be today's main event.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T10:01:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T18:32:14.736800+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47P03E:0",
       "title": "India's IndiGo says systems back up after Microsoft outage disrupts flights",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47P03E:0-india-s-indigo-says-systems-back-up-after-microsoft-outage-disrupts-flights/",
@@ -34560,6 +34603,44 @@
       "published_at": "2026-12-14T10:00:00+08:00",
       "published_date": "2026-12-14",
       "fetched_at": "2026-12-14T18:29:10.563323+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:3c66d2b60fc8de2c3495cc34b0c8e68ce4aa27c3",
+      "title": "The Stock Market Is Entering a Historically Bullish Year: What 70 Years of Data Say Will ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fc5ac2d614278ba6b342025bd361a&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f14%2fstock-market-enter-bullish-year-this-will-happen-2027%2f&c=11444844140922736549&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500 has gained an average of 17% in the year after midterm elections, making it the best year of the four-year presidential cycle for the U.S. stock market. The Federal Reserve raised interest ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T10:00:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T18:32:14.736800+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:22002dccf7cc4e1788f54ac3f934d8b55f4dcc74",
+      "title": "The Stock Market Sounds an Alarm for the First Time in Nearly 27 Years. Here Is Where ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1fc5ac2d614278ba6b342025bd361a&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f14%2fthe-stock-market-sounds-an-alarm-for-the-first-time-in-nearly-27-years-here-is-where-history-says-the-s-and-p-500-is-headed-next%2f&c=8748609275192019347&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "During the late 1990s, the proliferation of the internet ushered in an exciting era of technological innovation. Similar to today's artificial intelligence (AI) revolution, growth investors in the ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T10:00:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T18:32:14.736800+08:00",
       "crawl_date": "2026-12-14",
       "lang": "en",
       "category": "english",
