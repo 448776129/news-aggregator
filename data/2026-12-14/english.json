@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T13:29:14.204120+08:00",
-  "count": 936,
+  "generated_at": "2026-12-14T13:32:20.723665+08:00",
+  "count": 943,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 32,
+      "count": 35,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261214000051:0",
+      "title": "U.K. Home Asking Prices Set to Dip Slightly Next Year — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261214000051:0-u-k-home-asking-prices-set-to-dip-slightly-next-year-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T13:30:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T13:32:14.437352+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:RMV"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L5N47P08T:0",
       "title": "Pasifik Eurasia Says It Undertakes To Transport 1,000 Tonnes Of Cargo In First Rail Export Shipment From Turkey To Armenia",
@@ -59,6 +83,56 @@
         "urgency": 2,
         "symbols": [
           "BIST:PASEU"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:a862de270094b:0",
+      "title": "Neutral Relaxo Footwear; target of Rs 270: Motilal Oswal",
+      "url": "https://www.tradingview.com/news/moneycontrol:a862de270094b:0-neutral-relaxo-footwear-target-of-rs-270-motilal-oswal/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T13:27:27+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T13:32:14.437352+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:RELAXO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:ee063b975094b:0",
+      "title": "COIN, HOOD And BLSH: Wells Fargo Cuts Coinbase, Robinhood, Bullish Price Targets In 2027 Outlook",
+      "url": "https://stocktwits.com/news-articles/markets/equity/coin-hood-and-blsh-wells-fargo-cuts-coinbase-robinhood-bullish-price-targets-in-2027-outlook/cN5vkrER9CX",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T13:26:32+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T13:32:14.437352+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:COIN",
+          "NASDAQ:HOOD",
+          "NYSE:BLSH"
         ]
       }
     },
@@ -110,6 +184,25 @@
           "SET:BGRIM"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/14/ranking-the-magnificent-seven-by-upside-into-2027-here-s-where-nvidia-lands/?.tsrc=rss",
+      "title": "Ranking the \"Magnificent Seven\" by Upside Into 2027: Here's Where Nvidia Lands",
+      "url": "https://www.fool.com/investing/2026/12/14/ranking-the-magnificent-seven-by-upside-into-2027-here-s-where-nvidia-lands/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia's chip demand is strong, but the investigations around it make a one-year forecast harder than a five-year one.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T13:25:01+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T13:32:14.393902+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261214000043:0",
@@ -3395,6 +3488,30 @@
           "NSE:HINDALCO",
           "NSE:JSWSTEEL"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8896866",
+      "title": "Iran's IRGC says it targeted US drone communication centre in Kuwait - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPanNGdkxxV3laZkpBZDRXalhJNFJwRHdkRnlNZlJlTUdKdVNMbjg3WGh6VmJmTWpKSTRpU3BneU1mWHVxV1JsMjBPTjllNGVlX2hYWjFXZDdJUmU4NHZsSXh2ZnFHbUZrYW1DVE1PTm53LUs0eEVtMjQ3RGtKeVVlWWR1Q0U1ZjU1X0ZtU2pldFZiUVY0a0tMT2Vma2FhZWU5bUNNbWx3Q1Y2V0N0SFQ3M2otaW1Kb2lVZVE?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Iran's IRGC says it targeted US drone communication centre in Kuwait Reuters",
+      "content": "Iran's IRGC says it targeted US drone communication centre in Kuwait Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T11:42:21+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T13:32:14.945584+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -17455,6 +17572,30 @@
       }
     },
     {
+      "id": "finnhub:8896868",
+      "title": "Shocked survivors rebuild after blast shatters Serbian suburb - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRDR5UUhHMV9Zbllrbk9ERkhqMW1HWVpkcXdvRUNSTEVtanNQQ0gxUUtYRVA2aFU1UXNhanppeVMtTE15UGl0Z2ZDanY4V2ZWTkNyX1Q2U1FjQTNFZWZiNkthX1NBTF9BLTQzWkgwTXhxQTUyUUdHM1JZXzhndnhvX2toOVBkakpXSHU0bzBqQzljcWI1VU5OVFRzbnUtYS1FZ3hSTGRuNG9McnVtb180?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Shocked survivors rebuild after blast shatters Serbian suburb Reuters",
+      "content": "Shocked survivors rebuild after blast shatters Serbian suburb Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T06:25:47+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T13:32:14.945584+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "yahoo:db0ed3def06f40c85a22ffa0508ce5343b6900eb",
       "title": "Steve Ballmer Borrowed to Buy $46 Million of Microsoft Stock at 33 After a 27% Fall in 1989. Those Shares Would Be Worth About $60 Billion Today, and Microsoft Just Fell 21% From Its Record",
       "url": "https://247wallst.com/investing/2026/12/13/steve-ballmer-borrowed-to-buy-46-million-of-microsoft-stock-at-33-after-a-27-fall-in-1989-those-shares-would-be-worth-about-60-billion-today-and-microsoft-just-fell-21-from-its-record/?.tsrc=rss",
@@ -21206,6 +21347,30 @@
       "published_at": "2026-12-14T01:05:44+08:00",
       "published_date": "2026-12-14",
       "fetched_at": "2026-12-14T08:35:09.529374+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
+      "id": "finnhub:8896867",
+      "title": "Armed clashes disrupt MSF operations at Congo displacement camp - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPZlFnLVhwQmR5QmlTNWRqWGdvbXVWMTlpeWozTmRudVlKOW91SzNPQ1AxWWM2MTY0cVFxMlNqRGRNb0VqVGFJUGNoT29OeVA5ZTlfRGpZSkVVLW40ZTBCa1BfcE9aNGxyMHdwUlFtNE9FUkZiYk45Sk9ReDh1SHFSU2E1VTMxcnYzS2JhU2Q0V0tGTkRTUDFpNzI1SzNDUi1ncDJmX3ZaeUxFYURFLUE?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Armed clashes disrupt MSF operations at Congo displacement camp Reuters",
+      "content": "Armed clashes disrupt MSF operations at Congo displacement camp Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:05:30+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T13:32:14.945584+08:00",
       "crawl_date": "2026-12-14",
       "lang": "en",
       "category": "english",
