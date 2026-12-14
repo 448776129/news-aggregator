@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T10:35:17.273711+08:00",
-  "count": 679,
+  "generated_at": "2026-12-14T10:38:11.862808+08:00",
+  "count": 683,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,77 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261213001121:0",
+      "title": "Microsoft Azure Outage Disrupts Cloud Storage, Prompts Flight Cancellations",
+      "url": "https://www.tradingview.com/news/DJN_DN20261213001121:0-microsoft-azure-outage-disrupts-cloud-storage-prompts-flight-cancellations/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T10:37:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T10:38:07.281576+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:INDIGO",
+          "NASDAQ:MSFT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:e5a0624f59044:0",
+      "title": "LG ELECTRONICS EARNS WORLD'S FIRST UL 3115 CERTIFICATION FOR ROBOT AI SOFTWARE",
+      "url": "https://www.tradingview.com/news/prnewswire:e5a0624f59044:0-lg-electronics-earns-world-s-first-ul-3115-certification-for-robot-ai-software/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T10:36:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T10:38:07.281576+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:2ef363724d4c6:0",
+      "title": "LG Electronics, Inc. Receives First UL 3115 Certification for Industrial Robot AI",
+      "url": "https://www.tradingview.com/news/tradingview:2ef363724d4c6:0-lg-electronics-inc-receives-first-ul-3115-certification-for-industrial-robot-ai/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T10:36:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T10:38:07.281576+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:066570"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261213001114:0",
       "title": "South Korean Airline Shares Climb After Oil Prices Tumble",
@@ -16217,6 +16288,25 @@
           "SIX:NOVN"
         ]
       }
+    },
+    {
+      "id": "msn:74fd1e6a51be42370a9e5caa1376539f7d45e4fb",
+      "title": "If Another Stock Market Crash Comes, History Says What Happens to Index Fund Dividends",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f568f77da4b5ca3421ce7ecbcc367&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fanother-stock-market-crash-comes-013902030.html&c=6327494076741116703&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The first of the four came after the dot-com bubble. From March 2000 to October 2002, the index lost 49% of its value. The fund's payout barely moved by comparison. It slipped about 5%, from $1.51 a ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T00:00:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T10:38:09.351789+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     }
   ]
 }
