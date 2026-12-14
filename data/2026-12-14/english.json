@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T16:38:18.955869+08:00",
-  "count": 1653,
+  "generated_at": "2026-12-14T16:41:22.962212+08:00",
+  "count": 1657,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,78 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47P08O:0",
+      "title": "LME aluminium may test support at $2,686 this week",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47P08O:0-lme-aluminium-may-test-support-at-2-686-this-week/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T16:40:06+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T16:41:15.029332+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LME:AH1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261214000948:0",
+      "title": "Smiths Group's Asbestos Liability Exit Removes Balance Sheet Risk — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261214000948:0-smiths-group-s-asbestos-liability-exit-removes-balance-sheet-risk-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T16:39:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T16:41:15.029332+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:SMIN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:68d032828b773:0",
+      "title": "Heimar hf. (HEIMAR) Bought 1.4M Shares for ISK 48.4M in Week 50",
+      "url": "https://www.tradingview.com/news/tradingview:68d032828b773:0-heimar-hf-heimar-bought-1-4m-shares-for-isk-48-4m-in-week-50/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T16:38:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T16:41:15.029332+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXICE:HEIMAR"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261214000941:0",
       "title": "Meta, Microsoft Suffer Outages Across Services— WSJ",
@@ -515,6 +587,30 @@
         "source": "fiscal.ai",
         "symbols": [
           "REP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:de9f1b464094b:0",
+      "title": "CryptoQuant data shows Bitcoin spot buyers stepping in near $43K",
+      "url": "https://cryptobriefing.com/bitcoin-spot-buyers-accumulation-near-43k/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T16:31:21+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T16:41:15.029332+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
         ]
       }
     },
