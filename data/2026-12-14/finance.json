@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T12:41:08.871488+08:00",
-  "count": 771,
+  "generated_at": "2026-12-14T12:44:16.290938+08:00",
+  "count": 773,
   "sources": [
     {
       "name": "cls",
@@ -15,7 +15,7 @@
     {
       "name": "jin10",
       "status": "ok",
-      "count": 47,
+      "count": 45,
       "error": ""
     },
     {
@@ -26,6 +26,46 @@
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkeannf1748731.shtml",
+      "title": "印加贸易协定谈判结束，印度纺织股走高",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-14/doc-inkeannf1748731.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "在印度于周六宣布完成与加拿大的全面贸易协定谈判后，印度纺织制造商的股价随之上涨。 该协定将降低或取消95%双边贸易商品的关税。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:41:21+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:44:08.762425+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
+    {
+      "id": "jin10:20261214123634929800",
+      "title": "Microsoft's service health status shows no Azure issues currently detected.",
+      "url": "https://www.jin10.com/#/flash/20261214123634929800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "Microsoft's service health status shows no Azure issues currently detected.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:36:34+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:44:08.053376+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
     {
       "id": "jin10:20261214123620054800",
       "title": "微软服务健康状态显示目前未检测到Azure问题。",
