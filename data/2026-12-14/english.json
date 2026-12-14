@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T08:32:09.236588+08:00",
-  "count": 366,
+  "generated_at": "2026-12-14T08:35:14.784100+08:00",
+  "count": 369,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 9,
+      "count": 11,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 29,
+      "count": 30,
       "error": ""
     }
   ],
@@ -931,6 +931,25 @@
           "TSE:8301"
         ]
       }
+    },
+    {
+      "id": "yahoo:b94da3f0110117e53d90536b61aabb1c16bdae46",
+      "title": "“More Than One Percentage Point” of GDP Growth Comes From AI, per Torsten Slok. He Sees a Slowdown Next Year",
+      "url": "https://www.tikr.com/blog/more-than-one-percentage-point-of-gdp-growth-comes-from-ai-per-torsten-slok-he-sees-a-slowdown-next-year?ref=yahoofinance&tlnk=yf-261213-r6mf6725&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysThe Fed raised rates by a quarter point on Dec. 9, its second hike of the year, and Chair Kevin Warsh called the US economy strong.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T08:05:22+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T08:35:08.991358+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:9621b5d549a78:0",
@@ -7632,6 +7651,30 @@
       }
     },
     {
+      "id": "finnhub:8894328",
+      "title": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWZSU09WRXdlc2VmbVNvemxjem1jNnYwWFFEUmxGUGQwTC15dG1qTWMzbHRmUlNudEJiMmRIWFF2Yk1fWWpacGpyd05zaEtWRjJ1X3hWWWdjSEJRcGRjNTE1aDcyNVFLRXVVT2R6VkxrLTZVMnVfOFBlZ1YySi1QX182OWNXcHhLX2VibDV0MTROSk9LaEMxSkktLWFFZ1AzTzhj?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks Reuters",
+      "content": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:21:53+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T08:35:09.529374+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/bought-jim-cramer-picks-1-172055805.html?.tsrc=rss",
       "title": "If You Bought Jim Cramer’s Picks 1 Year Ago Today, Here’s What You’d Have",
       "url": "https://finance.yahoo.com/markets/stocks/articles/bought-jim-cramer-picks-1-172055805.html?.tsrc=rss",
@@ -7789,6 +7832,30 @@
           "HOSE:HVN",
           "NYSE:BA"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8894230",
+      "title": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRE5GUExxQVJ1Wi0tc1VBUVI1R09zdlN1VXhDdy1kc1RJNV9mem1wSVNHX2IyRS00UmVNVUdSaktUZzd2TWZhcGNWRHB0ajdlb0lkUjFYWnJDeUF3WkZaWjlzSWNjN09SMkItMmVFRDJXeG9TMUVQWFgwWWRWdE12VTJaM2ZLck9XVG1jb1Z2WUIxeHg2ejlfRUtKSXRvcDE1dlNVaUI2bXl0MnlhZncybnF1X1JQZnc1UnE0clFNTmF1Zw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop Reuters",
+      "content": "Pope Leo to appoint first seven cardinals of his papacy, including New York's archbishop Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:05:44+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T08:35:09.529374+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
