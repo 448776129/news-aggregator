@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T13:08:18.233294+08:00",
-  "count": 892,
+  "generated_at": "2026-12-14T13:11:22.795086+08:00",
+  "count": 897,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,112 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_P8N47E030:0",
+      "title": "Japan upper house passes bill for temporary sales tax cut on food items",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47E030:0-japan-upper-house-passes-bill-for-temporary-sales-tax-cut-on-food-items/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T13:10:14+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T13:11:13.846902+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47P04M:0",
+      "title": "Asia's fuel imports remain soft. Is weak demand replacing supply concerns?: Russell",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47P04M:0-asia-s-fuel-imports-remain-soft-is-weak-demand-replacing-supply-concerns-russell/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T13:10:09+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T13:11:13.846902+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEEUR:ULS1!",
+          "NYMEX:RB1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47P0BE:0",
+      "title": "Indian shares subdued as investors await key inflation data",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47P0BE:0-indian-shares-subdued-as-investors-await-key-inflation-data/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T13:09:53+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T13:11:13.846902+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:NIFTY",
+          "BSE:SENSEX",
+          "NSE:CNXSMALLCAP",
+          "NSE:CNXMIDCAP",
+          "ICEEUR:BRN1!",
+          "NSE:CNXAUTO",
+          "NSE:HEROMOTOCO",
+          "NSE:TVSMOTOR",
+          "NSE:MARUTI",
+          "NSE:CNXPSUBANK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47P03G:0",
+      "title": "South Korea to launch free homegrown AI service in challenge to foreign rivals",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47P03G:0-south-korea-to-launch-free-homegrown-ai-service-in-challenge-to-foreign-rivals/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T13:08:23+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T13:11:13.846902+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:017670",
+          "KRX:030200",
+          "KRX:035720"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47P0GX:0",
       "title": "Goldman Sachs expects BoE to hike rates this week; hold likely in 2027",
@@ -276,6 +382,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/a-lot-of-things-down-50-60-70-percent-since-the-spring-per-jim-chanos-is-the-selloff-done?ref=yahoofinance&tlnk=yf-261213-6c9m2rq3&.tsrc=rss",
+      "title": "“A Lot of Things Down 50, 60, 70 Percent Since the Spring,” per Jim Chanos. Is the Selloff Done?",
+      "url": "https://www.tikr.com/blog/a-lot-of-things-down-50-60-70-percent-since-the-spring-per-jim-chanos-is-the-selloff-done?ref=yahoofinance&tlnk=yf-261213-6c9m2rq3&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysShort seller Jim Chanos warns that the AI selloff could spread in 2027, with some stocks already down 50% to 70% since the spring. Nvidia (NVDA) trades near a five-year valuation low despite expectations for earnings to more than triple by January 2028.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:58:40+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T13:11:13.312076+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261213001272:0",
