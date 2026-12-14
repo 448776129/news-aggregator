@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-15T01:47:27.711134+08:00",
-  "count": 541,
+  "generated_at": "2026-12-15T01:53:29.758734+08:00",
+  "count": 543,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 2,
+      "count": 0,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 31,
+      "count": 32,
       "error": ""
     }
   ],
@@ -404,6 +404,25 @@
           "NYSE:C"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/14/is-nvidia-stock-a-buy-after-hitting-its-lowest-price-since-may-2025/?.tsrc=rss",
+      "title": "Is Nvidia Stock a Buy After Hitting Its Lowest Price Since May 2025?",
+      "url": "https://www.fool.com/investing/2026/12/14/is-nvidia-stock-a-buy-after-hitting-its-lowest-price-since-may-2025/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The chipmaker earns about three times what it did the last time its stock was this low.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T01:43:01+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T01:53:15.187704+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47P10D:0",
@@ -6937,6 +6956,25 @@
           "NYSE:COR"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/intuit-scales-mid-market-business-164200273.html?.tsrc=rss",
+      "title": "Intuit Scales Mid-Market Business: Can Strong Momentum Last?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/intuit-scales-mid-market-business-164200273.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "INTU's mid-market business accelerates as tailored tools and AI-backed services expand its reach.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T00:42:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T01:53:15.187704+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47P0LZ:0",
