@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T12:47:06.342548+08:00",
-  "count": 861,
+  "generated_at": "2026-12-14T12:50:22.417531+08:00",
+  "count": 867,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,121 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47P04C:0",
+      "title": "Chinese copper smelters propose trimming output by 10%, SMM says",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47P04C:0-chinese-copper-smelters-propose-trimming-output-by-10-smm-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:44:30+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:50:17.520960+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:ANTO",
+          "COMEX:HG1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:aa8b5ba87625f:0",
+      "title": "Shanghai Electric Advances Power Solutions for AI Data Centers and Overseas Grid Upgrades",
+      "url": "https://www.tradingview.com/news/prnewswire:aa8b5ba87625f:0-shanghai-electric-advances-power-solutions-for-ai-data-centers-and-overseas-grid-upgrades/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:44:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:50:17.520960+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47P006:0",
+      "title": "Asia stocks rally into rate decisions, Nvidia test",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47P006:0-asia-stocks-rally-into-rate-decisions-nvidia-test/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:43:52+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:50:17.520960+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ORCL",
+          "NASDAQ:MU",
+          "NASDAQ:NVDA",
+          "TVC:NI225",
+          "KRX:KOSPI",
+          "SZSE:399300",
+          "EUREX:FESX1!",
+          "BMFBOVESPA:DAX1!",
+          "ICEEUR:Z1!",
+          "CME_MINI:ES1!",
+          "CME_MINI:NQ1!",
+          "NASDAQ:AAPL",
+          "NASDAQ:WMT",
+          "NASDAQ:BIIB",
+          "ICEEUR:BRN1!",
+          "NYMEX:CL1!",
+          "TVC:US10Y",
+          "FX_IDC:USDJPY",
+          "FX:EURUSD",
+          "COMEX:GC1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:acbc773f0094b:0",
+      "title": "Patanjali Foods shares rally 5% after 4-day fall as company likely to consider share buyback on Dec 16",
+      "url": "https://www.tradingview.com/news/moneycontrol:acbc773f0094b:0-patanjali-foods-shares-rally-5-after-4-day-fall-as-company-likely-to-consider-share-buyback-on-dec-16/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:41:34+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:50:17.520960+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:PATANJALI"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:96e190e871f6a:0",
       "title": "SpiceJet appoints new auditor, aims to file pending results by December-end",
@@ -186,6 +301,25 @@
           "NASDAQ:NVDA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-doj-jensen-huang-too-soon-bottom-nvda-stock/cN5vSKER9CQ?.tsrc=rss",
+      "title": "‘Big Short’ Investor Steve Eisman Doubts DOJ Will Investigate Jensen Huang — But Says Too Soon To Call Bottom In NVDA Stock",
+      "url": "https://stocktwits.com/news-articles/markets/equity/big-short-steve-eisman-doj-jensen-huang-too-soon-bottom-nvda-stock/cN5vSKER9CQ?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "‘Big Short’ Investor Steve Eisman Has A Warning For Nvidia Bulls: ‘The Bottom Can’t Be Predicted Yet’",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:38:28+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:50:16.947372+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:moneycontrol:4e8996349094b:0",
@@ -18713,6 +18847,25 @@
       "published_at": "2026-12-14T02:19:02+08:00",
       "published_date": "2026-12-14",
       "fetched_at": "2026-12-14T12:35:12.398692+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:ae5bf5a15bd49662de8b38848749cb47b210e628",
+      "title": "If Another Stock Market Crash Comes, History Says What Happens to Index Fund Dividends",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f7589258b482194cf59082baaec7e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fif-another-stock-market-crash-comes-history-says-what-happens-to-index-fund-dividends%2far-AA2jtNCJ&c=15288732069572212437&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "In the worst of the past four crashes, stocks lost more than half their value. The dividend fell far less.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T02:19:02+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:50:19.606778+08:00",
       "crawl_date": "2026-12-14",
       "lang": "en",
       "category": "english",
