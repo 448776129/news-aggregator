@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-15T00:41:37.200998+08:00",
-  "count": 221,
+  "generated_at": "2026-12-15T00:44:34.266340+08:00",
+  "count": 223,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 8,
+      "count": 10,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/article/wall-streets-cybersecurity-worries-are-spreading-to-main-street-no-room-for-complacency-164150137.html?.tsrc=rss",
+      "title": "Wall Street's cybersecurity worries are spreading to Main Street: 'No room for complacency'",
+      "url": "https://finance.yahoo.com/markets/article/wall-streets-cybersecurity-worries-are-spreading-to-main-street-no-room-for-complacency-164150137.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "AI advancements are prompting banks to consider bolstering their cybersecurity defenses amid a series of recent outages.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T00:41:50+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T00:44:25.475553+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:DJN_DN20261214004976:0",
       "title": "Hogs Sink as Traders Eye Stronger Dollar — Market Talk",
@@ -251,6 +270,25 @@
           "NYSE:NP"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.ibtimes.com/chip-stocks-nvidia-forecast-cut-semiconductor-selloff-3810852?.tsrc=rss",
+      "title": "Chip Stocks Have Lost More Than A Third Of Their Value Since June. Could A Nvidia Forecast Cut Be The Turning Point?",
+      "url": "https://www.ibtimes.com/chip-stocks-nvidia-forecast-cut-semiconductor-selloff-3810852?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia could help stabilize semiconductor stocks by lowering its revenue growth forecast as tighter U.S. export controls weigh on growth expectations.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T00:33:17+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T00:44:25.475553+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261214004938:0",
