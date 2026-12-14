@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T10:50:12.248367+08:00",
-  "count": 691,
+  "generated_at": "2026-12-14T10:56:18.338276+08:00",
+  "count": 697,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,76 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 32,
+      "count": 33,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:d0399e7441bcb:0",
+      "title": "India's IndiGo says systems back up after Microsoft outage disrupts flights",
+      "url": "https://www.tradingview.com/news/moodys:d0399e7441bcb:0-india-s-indigo-says-systems-back-up-after-microsoft-outage-disrupts-flights/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T10:51:21+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T10:56:12.420637+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:INDIGO"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/13/history-says-investors-who-make-1-simple-decision-during-market-downturns-most-likely-come-out-ahead/?.tsrc=rss",
+      "title": "History Says Investors Who Make This 1 Simple Decision During Market Downturns Are the Most Likely to Come Out Ahead",
+      "url": "https://www.fool.com/investing/2026/12/13/history-says-investors-who-make-1-simple-decision-during-market-downturns-most-likely-come-out-ahead/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Bear markets feel endless while you are in them. But the data says they are short, and the biggest gains show up early.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T10:50:02+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T10:56:12.491989+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:DJN_DN20261213001141:0",
+      "title": "Singapore Dollar Steady as Risk Appetite Offers Support — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261213001141:0-singapore-dollar-steady-as-risk-appetite-offers-support-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T10:50:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T10:56:12.420637+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261213001139_20261213001139:0",
       "title": "Iress Price Target Cut 0.9% to A$11.20/Share by Barrenjoey",
@@ -59,6 +124,51 @@
         "urgency": 2,
         "symbols": [
           "ASX:IRE"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.thestreet.com/investing/stocks/jensen-huangs-nvidia-gets-a-doubling-call-despite-open-probes?.tsrc=rss",
+      "title": "Jensen Huang's Nvidia gets a doubling call despite open probes",
+      "url": "https://www.thestreet.com/investing/stocks/jensen-huangs-nvidia-gets-a-doubling-call-despite-open-probes?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Huang’s company cleared one worry with its delayed filing and opened another. Bank of America still thinks shareholders will be paid for waiting.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T10:47:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T10:56:12.491989+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:cnbctv:33c5177d1094b:0",
+      "title": "Here's why two wheeler names Hero, Bajaj Auto and TVS Motor will be in focus on Monday",
+      "url": "https://www.tradingview.com/news/cnbctv:33c5177d1094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T10:43:31+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T10:56:12.420637+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:HEROMOTOCO",
+          "NSE:BAJAJ_AUTO",
+          "NSE:TVSMOTOR"
         ]
       }
     },
@@ -550,6 +660,25 @@
           "NSE:INDIGO"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/13/did-jensen-huang-s-bombshell-testimony-in-front-of-congress-lead-spacex-and-tesla-to-call-off-their-merger/?.tsrc=rss",
+      "title": "Did Jensen Huang's Bombshell Testimony in Front of Congress Lead SpaceX and Tesla to Call Off Their Merger?",
+      "url": "https://www.fool.com/investing/2026/12/13/did-jensen-huang-s-bombshell-testimony-in-front-of-congress-lead-spacex-and-tesla-to-call-off-their-merger/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "SpaceX and Tesla's decision to abandon merger talks caught investors off guard.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T10:20:02+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T10:56:12.491989+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47P000:0",
