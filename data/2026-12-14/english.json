@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T10:29:10.356898+08:00",
-  "count": 675,
+  "generated_at": "2026-12-14T10:35:17.273711+08:00",
+  "count": 679,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 12,
+      "count": 13,
       "error": ""
     },
     {
@@ -39,6 +39,31 @@
   ],
   "items": [
     {
+      "id": "tradingview:DJN_DN20261213001114:0",
+      "title": "South Korean Airline Shares Climb After Oil Prices Tumble",
+      "url": "https://www.tradingview.com/news/DJN_DN20261213001114:0-south-korean-airline-shares-climb-after-oil-prices-tumble/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T10:30:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T10:35:09.582975+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:UKOIL",
+          "NYMEX:CL1!"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47P04F:0",
       "title": "Vietnam dong, gold rates - December 14",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47P04F:0-vietnam-dong-gold-rates-december-14/",
@@ -59,6 +84,54 @@
         "urgency": 2,
         "symbols": [
           "FX_IDC:USDVND"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:06266b8b1094b:0",
+      "title": "Tim Cook meets PM Modi in Miami, says ‘looking forward to coming to India’",
+      "url": "https://www.tradingview.com/news/cnbctv:06266b8b1094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T10:25:27+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T10:35:09.582975+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AAPL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cointelegraph:7c9e635c4094b:0",
+      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+      "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Cointelegraph",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T10:25:13+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T10:35:09.582975+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
         ]
       }
     },
@@ -12508,6 +12581,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8896253",
+      "title": "Magnitude 5.6 earthquake hits Gansu in China, GFZ says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbHhWc19nbkU3VXNUeEN5bjlaNkFkcmxWa29HaEFnSldoXzZ3R1VmU1llcF9sZDhRMUtvYWxvckZJc2RCenlwT0NyVVdPNFRFcE9RdEtCeHNvY2tsTE8tamhhYWc0THU5WG44Y3VKMHNCTG1DRXllR2tFLW1URGlIQ3J0ZDctakNBREJuZUpIaVpEbkZKZDExQkxKbmkxZnNiemZPQTlJZHRCZw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Magnitude 5.6 earthquake hits Gansu in China, GFZ says Reuters",
+      "content": "Magnitude 5.6 earthquake hits Gansu in China, GFZ says Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T05:27:38+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T10:35:09.931701+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47O07H:0",
