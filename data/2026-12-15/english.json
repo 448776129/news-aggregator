@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-15T03:02:27.839759+08:00",
-  "count": 721,
+  "generated_at": "2026-12-15T03:05:36.687720+08:00",
+  "count": 726,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 3,
+      "count": 5,
       "error": ""
     },
     {
@@ -38,6 +38,78 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47P1SV:0",
+      "title": "SpaceX Says Starship Flight 16 Targeting To Launch As Early As Sunday",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47P1SV:0-spacex-says-starship-flight-16-targeting-to-launch-as-early-as-sunday/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T03:04:54+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T03:05:28.295701+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:business_wire:4d20ea70e5a93:0",
+      "title": "Advisor Practice with Nearly Half a Billion in Assets Joins Ameriprise Financial to Better Serve Complex Needs of High-Net-Worth Clients",
+      "url": "https://www.tradingview.com/news/business_wire:4d20ea70e5a93:0-advisor-practice-with-nearly-half-a-billion-in-assets-joins-ameriprise-financial-to-better-serve-complex-needs-of-high-net-worth-clients/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BusinessWire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T03:02:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T03:05:28.295701+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:AMP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:5706f8e6add6e:0",
+      "title": "Ameriprise Financial (AMP) Adds Advisory Practice With More Than $410M in Client Assets",
+      "url": "https://www.tradingview.com/news/tradingview:5706f8e6add6e:0-ameriprise-financial-amp-adds-advisory-practice-with-more-than-410m-in-client-assets/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T03:02:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T03:05:28.295701+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:AMP"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47P25T:0",
       "title": "Pennsylvania Health Department Reports 1,930 Measles Cases As Of Dec 14, Website Shows",
@@ -261,6 +333,30 @@
           "NYSE:CRK",
           "KRX:403550"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8899669",
+      "title": "Boeing to cut more than 800 workers in Washington state",
+      "url": "https://www.cnbc.com/2026/12/14/boeing-to-cut-more-than-800-workers-in-washington-state.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
+      "content": "The news comes after the company announced plans to cut 5% of its commercial airline workforce in November.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T02:56:51+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T03:05:28.364215+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "business",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108250212-1767906027935-gettyimages-2249102881-BOEING_737_MAX.jpeg?v=1776179424&w=1920&h=1080"
       }
     },
     {
@@ -5855,6 +5951,30 @@
         "symbols": [
           "NSE:FEDFINA"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8899569",
+      "title": "Trump White House plots to run out clock on Democratic investigations, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQTFFLQndIZW5taTdOVkRxSGR1SEhvVDAwLVdTSlRzLVBCMHJJNjc1cWFSemFxdTA3Yl9TZHBhM19mRG5ncWtiWlN3MWJCR0VtQUY0eUJES0p6RHBnTHVmRS14Y2J6NkVYdzltdHFUWTNmVzh6S3RsWkFQMWFsUXJHQjFaUVUzX1lCZGtNdXNwLXMwR3lsSVhEaXZCVlV0VlhEelZSbXI1cWFNWFhWZUlCRGJwU3o2TTFRZFF3OFNrWUk0WFQwWFRZ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Trump White House plots to run out clock on Democratic investigations, sources say Reuters",
+      "content": "Trump White House plots to run out clock on Democratic investigations, sources say Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T01:27:14+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T03:05:28.364215+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
