@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-15T00:38:33.684740+08:00",
-  "count": 220,
+  "generated_at": "2026-12-15T00:41:37.200998+08:00",
+  "count": 221,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 7,
+      "count": 8,
       "error": ""
     }
   ],
@@ -1258,6 +1258,25 @@
           "NASDAQ:NVDA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/bank-america-sends-chilling-warning-162621427.html?.tsrc=rss",
+      "title": "Bank of America Sends a Chilling Warning to Nvidia Stock Investors",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/bank-america-sends-chilling-warning-162621427.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Bank of America Slashes Nvidia Price Target by 36%",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T00:26:21+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T00:41:28.509797+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L2N47P0GH:0",
