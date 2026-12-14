@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-15T05:02:33.802066+08:00",
-  "count": 968,
+  "generated_at": "2026-12-15T05:05:36.440327+08:00",
+  "count": 971,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 9,
+      "count": 11,
       "error": ""
     },
     {
@@ -259,6 +259,25 @@
       "published_at": "2026-12-15T04:51:02+08:00",
       "published_date": "2026-12-15",
       "fetched_at": "2026-12-15T05:02:28.226830+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/applied-digital-sues-rival-nscale-205059796.html?.tsrc=rss",
+      "title": "Applied Digital sues rival Nscale’s CRO over alleged trade secret theft, FT says",
+      "url": "https://finance.yahoo.com/technology/ai/articles/applied-digital-sues-rival-nscale-205059796.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Investing.com -- Applied Digital Corp (NASDAQ:APLD) has filed a lawsuit accusing a senior executive at rival Nscale of stealing proprietary trade secrets to help fuel the U.K.-based neocloud’s rapid expansion, according to reporting from the Financial Times. The complaint, filed in Texas, alleges that Nscale Chief Revenue Officer Tom Burke accessed confidential files on an Applied Digital laptop for nearly a year following his dismissal in March 2025.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T04:50:59+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T05:05:26.865355+08:00",
       "crawl_date": "2026-12-15",
       "lang": "en",
       "category": "english",
@@ -2182,6 +2201,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8900091",
+      "title": "Google dives deeper into AI agents, while Disney welcomes TikTok videos",
+      "url": "https://www.cnbc.com/investingclub/2026/12/14/google-dives-deeper-into-ai-agents-while-disney-welcomes-tiktok-videos.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "content": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T04:12:53+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T05:05:27.334086+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080"
+      }
     },
     {
       "id": "tradingview:marketbeat:e96502cc6094b:0",
@@ -4798,6 +4841,30 @@
         "symbols": [
           "NYSE:NOW"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8896664",
+      "title": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets Reuters",
+      "content": "Gold falls on dollar strength, higher energy prices stir hawkish Fed bets Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T03:19:33+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T05:05:27.334086+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
