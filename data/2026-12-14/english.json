@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T11:59:18.295635+08:00",
-  "count": 786,
+  "generated_at": "2026-12-14T12:02:25.322378+08:00",
+  "count": 792,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,104 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47P03N:0",
+      "title": "Gold slips on Fed rate-hike fears; inflation data in focus",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47P03N:0-gold-slips-on-fed-rate-hike-fears-inflation-data-in-focus/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:01:48+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:02:19.323667+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COMEX:GC1!",
+          "COMEX:SI1!",
+          "NYMEX:PL1!",
+          "NYMEX:PA1!",
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:1304698b9094b:0",
+      "title": "AI boom could trigger financial stability risks; William Lee sees bigger threat from debt",
+      "url": "https://www.tradingview.com/news/cnbctv:1304698b9094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:01:33+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:02:19.323667+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:business_wire:3ae96069fffc0:0",
+      "title": "FPT and GitHub Launch Center of Excellence to Scale AI-Powered Software Development",
+      "url": "https://www.tradingview.com/news/business_wire:3ae96069fffc0:0-fpt-and-github-launch-center-of-excellence-to-scale-ai-powered-software-development/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BusinessWire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:00:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:02:19.323667+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HOSE:FPT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:8897f44e8094b:0",
+      "title": "Rupee rises 15 paise to 92.27 against US dollar: 5 factors supporting the currency",
+      "url": "https://www.tradingview.com/news/cnbctv:8897f44e8094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T11:59:03+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:02:19.323667+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L3N47P0AR:0",
       "title": "Indian shares open higher as investors assess crude oil prices, await inflation data",
@@ -88,6 +186,30 @@
         "urgency": 2,
         "symbols": [
           "FTSEMYX:FBMKLCI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:e8316c0d9094b:0",
+      "title": "MU, SNDK, SKHY In Focus: Memory Stocks Could Rally 40% Even As Chip Prices Cool, JPMorgan Reportedly Says – BofA Sees $2 Trillion Market",
+      "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-skhy-in-focus-memory-stocks-could-rally-40-even-as-chip-prices-cool-jp-morgan-reportedly-says-bof-a-sees-2-trillion-market/cN5vK9zR9C9",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T11:54:45+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:02:19.323667+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MU"
         ]
       }
     },
@@ -17031,6 +17153,25 @@
       "published_at": "2026-12-14T02:19:31+08:00",
       "published_date": "2026-12-14",
       "fetched_at": "2026-12-14T02:41:09.873187+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:1ba8d3fa427488561accff9e82a3f6164acea8ce",
+      "title": "If Another Stock Market Crash Comes, History Says What Happens to Index Fund Dividends",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f6a4b37a14761b2e9e8a985013045&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fif-another-stock-market-crash-comes-history-says-what-happens-to-index-fund-dividends%2far-AA2jtNCJ&c=15288732069572212437&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "In the worst of the past four crashes, stocks lost more than half their value. The dividend fell far less.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T02:19:02+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:02:21.219797+08:00",
       "crawl_date": "2026-12-14",
       "lang": "en",
       "category": "english",
