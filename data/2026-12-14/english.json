@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T09:20:28.004807+08:00",
-  "count": 450,
+  "generated_at": "2026-12-14T09:23:17.676704+08:00",
+  "count": 454,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,50 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261213000950_20261213000951:0",
+      "title": "Hang Seng Tech Index Opens 1.4% Higher at 3609.31",
+      "url": "https://www.tradingview.com/news/DJN_DN20261213000950_20261213000951:0-hang-seng-tech-index-opens-1-4-higher-at-3609-31/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T09:22:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T09:23:11.012514+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261213000950_20261213000950:0",
+      "title": "Hang Seng Index Opens 0.7% Higher at 22388.17",
+      "url": "https://www.tradingview.com/news/DJN_DN20261213000950_20261213000950:0-hang-seng-index-opens-0-7-higher-at-22388-17/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T09:21:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T09:23:11.012514+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L2N47P00K:0",
       "title": "Brent oil may bounce into $87.19-$87.88 range",
@@ -316,6 +360,32 @@
         "urgency": 2,
         "symbols": [
           "ASX:VMM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:3c866df2d094b:0",
+      "title": "Nikkei, KOSPI rise over 2% each as Asian markets surge along with US futures",
+      "url": "https://www.tradingview.com/news/cnbctv:3c866df2d094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T09:14:49+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T09:23:11.012514+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:NI225",
+          "KRX:KOSPI",
+          "NASDAQ:NDX"
         ]
       }
     },
@@ -10260,6 +10330,25 @@
           "OTC:RICFY"
         ]
       }
+    },
+    {
+      "id": "msn:ff2c0d8948ea9bf96d0892ed17abba8f78a19e53",
+      "title": "Sensex Today | Stock Market Live Updates: Nifty futures hint at a positive start as index ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f44ff9ba247b19b2e1f8880bee591&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-nifty-50-sensex-today-indigo-patanjali-black-box-vedanta-oil-textiles-chemicals-share-price-liveblog-20053732.htm&c=13160668875298028223&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The Nifty bulls enter the week on an optimistic note after having witnessed a strong recovery in the second half of Friday's trading session to edge closer to the 26,000 mark, which has proven to be a ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T00:36:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T09:23:13.272071+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "finnhub:8894331",
