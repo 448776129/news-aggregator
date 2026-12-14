@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T12:17:22.299980+08:00",
-  "count": 816,
+  "generated_at": "2026-12-14T12:20:16.843087+08:00",
+  "count": 823,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,79 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:prnewswire:070d307b66f78:0",
+      "title": "Shanghai Electric Advances Power Solutions for AI Data Centers and Overseas Grid Upgrades",
+      "url": "https://www.tradingview.com/news/prnewswire:070d307b66f78:0-shanghai-electric-advances-power-solutions-for-ai-data-centers-and-overseas-grid-upgrades/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:17:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:20:11.016181+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:2b67362e68542:0",
+      "title": "Shanghai Electric Develops AI Data Center Transformer, Plans CNY 1B Industrial Park",
+      "url": "https://www.tradingview.com/news/tradingview:2b67362e68542:0-shanghai-electric-develops-ai-data-center-transformer-plans-cny-1b-industrial-park/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:17:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:20:11.016181+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SSE:601727"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47P02G:0",
+      "title": "Wheat hovers around 10-month lows as ample supply spurs fund selling",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47P02G:0-wheat-hovers-around-10-month-lows-as-ample-supply-spurs-fund-selling/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:13:54+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:20:11.016181+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZW1!",
+          "CBOT:ZC1!",
+          "CBOT:ZS1!",
+          "CBOT:KE1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47P061:0",
       "title": "China's yuan hits lowest in three weeks as Xi-Trump meeting in focus",
@@ -61,6 +134,30 @@
           "FX_IDC:USDCNY",
           "TVC:DXY",
           "FX:USDCNH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:447e16dc8094b:0",
+      "title": "S&P Global Warns of Soft Issuance as Capital IQ Separation Remains Uncertain",
+      "url": "https://www.marketbeat.com/instant-alerts/event-sp-global-warns-of-soft-issuance-as-capital-iq-separation-remains-uncertain-2026-12-13/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:12:11+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:20:11.016181+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SPGI"
         ]
       }
     },
@@ -111,6 +208,30 @@
         "symbols": [
           "BIST:XU100",
           "FX:USDTRY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:newsbtc:0d51443da094b:0",
+      "title": "Bitcoin Bottom in Sight? Key On Chain Indicator Signals Capitulation",
+      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-sopr-bear-market-losses/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:10:49+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:20:11.016181+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
         ]
       }
     },
@@ -18936,6 +19057,25 @@
       "extra": {}
     },
     {
+      "id": "msn:e4ac7f6c7e0f2b7187ebe633417e92276379c7eb",
+      "title": "Sensex Today | Stock Market Live Updates: Nifty off opening highs; Endurance tech up 9%",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f6e7ba6014eeca149022cd13b69cd&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-nifty-50-sensex-today-indigo-patanjali-black-box-vedanta-oil-textiles-chemicals-share-price-liveblog-20053732.htm&c=13160668875298028223&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The Nifty bulls enter the week on an optimistic note after having witnessed a strong recovery in the second half of Friday's trading session to edge closer to the 26,000 mark, which has proven to be a ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T00:36:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:20:12.948743+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "finnhub:8894331",
       "title": "Death toll from Serbian blasts rises to 13, government seeks cause - Reuters",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOX1dkY1Zra0c1WU9IZnRWbDhTMEs5SzhwT3Y2SGZYdEZrQWRaNkhRQ09ycVJ0OGx3aFdXZUp5YmlkWWhLaXF3Vkduam1MdDg1cEN6c0J0ZGRDVzRTSS14c2xpbmJHcll6UFhqOHNuWU01VzFSb2VDRVZmcmEweEs0cHhPbEt3U1BoRmhjSGkyVUZZbkY3a2NYaDM3eVJKZGR5eF84dVZUeXNNMUE0aTIzelctOA?oc=5",
@@ -19476,6 +19616,25 @@
       "published_at": "2026-12-14T00:00:00+08:00",
       "published_date": "2026-12-14",
       "fetched_at": "2026-12-14T12:17:15.545717+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:379908c6e68a25bea531e0a089014b7b2d5b2597",
+      "title": "If Another Stock Market Crash Comes, History Says What Happens to Index Fund Dividends",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f6e7ba6014eeca149022cd13b69cd&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fanother-stock-market-crash-comes-013902030.html&c=6327494076741116703&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The first of the four came after the dot-com bubble. From March 2000 to October 2002, the index lost 49% of its value. The fund's payout barely moved by comparison. It slipped about 5%, from $1.51 a ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T00:00:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:20:12.948743+08:00",
       "crawl_date": "2026-12-14",
       "lang": "en",
       "category": "english",
