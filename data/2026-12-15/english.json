@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-15T03:50:26.123576+08:00",
-  "count": 819,
+  "generated_at": "2026-12-15T03:53:25.900937+08:00",
+  "count": 822,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tradingview:d3d61df513ec6:0",
+      "title": "Jefferies maintains Spotify Technology at Buy, raises price target to $750 from $710",
+      "url": "https://www.tradingview.com/news/tradingview:d3d61df513ec6:0-jefferies-maintains-spotify-technology-at-buy-raises-price-target-to-750-from-710/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T03:50:46+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T03:53:12.188726+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SPOT"
+        ]
+      }
+    },
     {
       "id": "tradingview:tradingview:9b32b030f1250:0",
       "title": "Jefferies maintains Roblox at Underperform, raises price target to $45 from $35",
@@ -365,6 +389,49 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:REGN"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:aff6463544697c82d07b56c82a355683c66f0e65",
+      "title": "APLD Stock Extends Sell-Off: Applied Digital Sues Former Executive Over Alleged Trade Secret Theft For Nscale",
+      "url": "https://stocktwits.com/news-articles/markets/equity/apld-stock-extends-sell-off-applied-digital-sues-former-executive-over-alleged-trade-secret-theft-for-nscale/cN5wdF1R96w?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The Texas lawsuit claims the data aided Nscale’s rapid growth ahead of its delayed $35 billion IPO, including details on dealmaking and go-to-market strategy involving Nvidia, The Financial Times reported.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T03:44:46+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T03:53:12.130767+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:stocktwits:6cd22c407094b:0",
+      "title": "APLD Stock Extends Sell-Off: Applied Digital Sues Former Executive Over Alleged Trade Secret Theft For Nscale",
+      "url": "https://stocktwits.com/news-articles/markets/equity/apld-stock-extends-sell-off-applied-digital-sues-former-executive-over-alleged-trade-secret-theft-for-nscale/cN5wdF1R96w",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T03:44:46+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T03:53:12.188726+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:APLD"
         ]
       }
     },
