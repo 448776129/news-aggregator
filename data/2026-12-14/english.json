@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T13:32:20.723665+08:00",
-  "count": 943,
+  "generated_at": "2026-12-14T13:35:12.115796+08:00",
+  "count": 948,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -33,11 +33,86 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 35,
+      "count": 36,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:59a5bd7e64f5b:0",
+      "title": "India's TVS Motor buys half of Italian Moto2 team",
+      "url": "https://www.tradingview.com/news/moodys:59a5bd7e64f5b:0-india-s-tvs-motor-buys-half-of-italian-moto2-team/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "bne Intellinews",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T13:34:12+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T13:35:03.063151+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:TVSMOTOR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261214000057:0",
+      "title": "Japanese Shipping Companies Set to Benefit From High Energy Carrier Rates — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261214000057:0-japanese-shipping-companies-set-to-benefit-from-high-energy-carrier-rates-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T13:34:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T13:35:03.063151+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:9104",
+          "TSE:9107"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47P040:0",
+      "title": "Fistful of central banks shoot it out with Nvidia",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47P040:0-fistful-of-central-banks-shoot-it-out-with-nvidia/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T13:33:09+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T13:35:03.063151+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA",
+          "NYSE:ORCL",
+          "NASDAQ:MU"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261214000051:0",
       "title": "U.K. Home Asking Prices Set to Dip Slightly Next Year — Market Talk",
@@ -251,6 +326,25 @@
           "TVC:IN10Y"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/indigo-cancels-flights-citing-global-052039154.html?.tsrc=rss",
+      "title": "IndiGo cancels flights citing global Microsoft outage, shares down",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/indigo-cancels-flights-citing-global-052039154.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Investing.com-- Shares of India’s InterGlobe Aviation (NSE:INGL), the operator of IndiGo, fell on Monday after a global Microsoft Azure outage disrupted the airline’s systems, forcing flight cancellations and schedule adjustments.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T13:20:39+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T13:35:02.679966+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47K0UZ:0",
@@ -20611,6 +20705,25 @@
       "published_at": "2026-12-14T02:19:02+08:00",
       "published_date": "2026-12-14",
       "fetched_at": "2026-12-14T13:29:09.734925+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:238e766c4f0130740a52bd022ea48bba7e455816",
+      "title": "If Another Stock Market Crash Comes, History Says What Happens to Index Fund Dividends",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f80077fdf46b99cdb51e1dcc8d56a&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fif-another-stock-market-crash-comes-history-says-what-happens-to-index-fund-dividends%2far-AA2jtNCJ&c=15288732069572212437&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "In the worst of the past four crashes, stocks lost more than half their value. The dividend fell far less.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T02:19:02+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T13:35:04.833744+08:00",
       "crawl_date": "2026-12-14",
       "lang": "en",
       "category": "english",
