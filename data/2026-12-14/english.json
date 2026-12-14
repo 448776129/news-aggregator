@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T11:50:32.453391+08:00",
-  "count": 780,
+  "generated_at": "2026-12-14T11:53:15.943714+08:00",
+  "count": 782,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,35 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47P09C:0",
+      "title": "Iron ore slumps for third session as weak steel demand, mill maintenance weigh",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47P09C:0-iron-ore-slumps-for-third-session-as-weak-steel-demand-mill-maintenance-weigh/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T11:51:25+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T11:53:09.556909+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COMEX:TIO1!",
+          "SGX:ACF1!",
+          "SGX:RBF1!",
+          "COMEX:EHR1!",
+          "COMEX:HRC1!",
+          "SGX:FEF1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_P8N45Y03O:0",
       "title": "Indonesia spends $10.57 billion on free meals programme from January to November, finmin says",
@@ -130,6 +159,31 @@
         "urgency": 2,
         "symbols": [
           "COMEX:HG1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:b8e198646094b:0",
+      "title": "Hindalco shares upgraded by Macquarie on favourable risk-reward; check it's top metal pick",
+      "url": "https://www.tradingview.com/news/cnbctv:b8e198646094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T11:42:28+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T11:53:09.556909+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:HINDALCO",
+          "NSE:JSWSTEEL"
         ]
       }
     },
