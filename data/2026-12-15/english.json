@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-15T01:20:26.893771+08:00",
-  "count": 427,
+  "generated_at": "2026-12-15T01:23:21.382507+08:00",
+  "count": 441,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,187 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-14:newsml_RSN2305Ha:0",
+      "title": "REG - T.H.F.C. Sust.Fin(2) - £2,000,000,000 Secured Euro Medium Term Note",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-14:newsml_RSN2305Ha:0-reg-t-h-f-c-sust-fin-2-2-000-000-000-secured-euro-medium-term-note/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T01:22:48+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T01:23:11.535799+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261214005483:0",
+      "title": "Bristol Myers/J&J Blood Thinner Fails in Late-Stage Stroke Study — 2nd Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261214005483:0-bristol-myers-j-j-blood-thinner-fails-in-late-stage-stroke-study-2nd-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T01:22:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T01:23:11.535799+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BMY",
+          "NYSE:JNJ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:b9968886f28cd:0",
+      "title": "Stifel maintains Viridian Therapeutics at Buy, raises price target to $58 from $43",
+      "url": "https://www.tradingview.com/news/tradingview:b9968886f28cd:0-stifel-maintains-viridian-therapeutics-at-buy-raises-price-target-to-58-from-43/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T01:21:54+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T01:23:11.535799+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:VRDN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-14:newsml_RSN2308Ha:0",
+      "title": "REG - EcofinGlobal U&I Tst - Sale of Shares from Treasury",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-14:newsml_RSN2308Ha:0-reg-ecofinglobal-u-i-tst-sale-of-shares-from-treasury/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T01:21:14+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T01:23:11.535799+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:EGL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c36710b339b45:0",
+      "title": "Stifel maintains Travere Therapeutics at Hold, raises price target to $65 from $62",
+      "url": "https://www.tradingview.com/news/tradingview:c36710b339b45:0-stifel-maintains-travere-therapeutics-at-hold-raises-price-target-to-65-from-62/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T01:20:55+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T01:23:11.535799+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TVTX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47P0QE:0",
+      "title": "Latin American currencies slip ahead of central bank decisions",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47P0QE:0-latin-american-currencies-slip-ahead-of-central-bank-decisions/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T01:20:18+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T01:23:11.535799+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX_IDC:USDMXN",
+          "BMV:ME",
+          "FX_IDC:USDCLP",
+          "FX_IDC:USDBRL",
+          "BMFBOVESPA:IBOV",
+          "BVC:ICAP",
+          "FX_IDC:USDCOP",
+          "FX_IDC:USDPEN",
+          "FX_IDC:USDARS",
+          "FX:USDMXN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-14:newsml_RSN2307Ha:0",
+      "title": "REG - City Natural Res PLC - Sale of Shares from Treasury",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-14:newsml_RSN2307Ha:0-reg-city-natural-res-plc-sale-of-shares-from-treasury/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T01:19:56+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T01:23:11.535799+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:CYN"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L5N47P1L5:0",
       "title": "S&P Upgrades Enel Long-Term Debt Rating To 'BBB+' With Stable Outlook",
@@ -59,6 +235,30 @@
         "urgency": 2,
         "symbols": [
           "MIL:ENEL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:f4cc722af6b36:0",
+      "title": "Stifel maintains Tesla at Buy, lowers price target to $426 from $491",
+      "url": "https://www.tradingview.com/news/tradingview:f4cc722af6b36:0-stifel-maintains-tesla-at-buy-lowers-price-target-to-426-from-491/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T01:19:16+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T01:23:11.535799+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA"
         ]
       }
     },
@@ -96,6 +296,52 @@
           "NYSE:APO",
           "EURONEXT:CVC"
         ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:3b9ee3e34094b:0",
+      "title": "Crypto fear index sinks to 6 as Bitcoin rally fades",
+      "url": "https://cryptobriefing.com/crypto-fear-index-drops-to-6-bitcoin/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T01:18:06+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T01:23:11.535799+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47P20D:0",
+      "title": "Armani Works On European Restructuring Plan Ahead Of Stake Sale - Bloomberg News",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47P20D:0-armani-works-on-european-restructuring-plan-ahead-of-stake-sale-bloomberg-news/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T01:17:50+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T01:23:11.535799+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -212,6 +458,30 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:CABA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:6e56d8daf094b:0",
+      "title": "ORKA Stock Hits 6.5-Year Highs – Oruka’s Psoriasis Trial Data Exceeds Clear Street’s ‘Bull-Case Threshold’",
+      "url": "https://stocktwits.com/news-articles/markets/equity/orka-stock-hits-6-5-year-highs-oruka-s-psoriasis-trial-data-exceeds-clear-street-s-bull-case-threshold/cN5wRpjR96Y",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T01:16:32+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T01:23:11.535799+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ORKA"
         ]
       }
     },
@@ -466,6 +736,30 @@
       }
     },
     {
+      "id": "tradingview:seekingalpha:b33bb1092094b:0",
+      "title": "Trump blames Fed for stifling growth, touts US economic growth at the G20 summit",
+      "url": "https://seekingalpha.com/news/4682244-trump-blames-fed-for-stifling-growth-touts-us-economic-growth-at-g20-summit?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T01:14:06+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T01:23:11.535799+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:DXY"
+        ]
+      }
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/m/2955f51a-7682-3d7f-862b-1db2997d5286/wall-street-lays-out-case-for.html?.tsrc=rss",
       "title": "Wall Street Lays Out Case For Late December Rebound. Don’t Buy it.",
       "url": "https://finance.yahoo.com/m/2955f51a-7682-3d7f-862b-1db2997d5286/wall-street-lays-out-case-for.html?.tsrc=rss",
@@ -505,6 +799,33 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:CRMD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:7d5726bf9094b:0",
+      "title": "Google unveils consumer-focused Gemini AI agent as it looks to take on Muse, Dots",
+      "url": "https://seekingalpha.com/news/4682260-google-unveils-consumer-focused-gemini-ai-agent-as-it-looks-to-take-on-muse-dots?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T01:12:47+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T01:23:11.535799+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOG",
+          "NASDAQ:GOOGL",
+          "NASDAQ:META",
+          "NASDAQ:OPENAI"
         ]
       }
     },
@@ -1807,6 +2128,25 @@
           "KRX:000660"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://moneylion.com/trending/money/dont-own-nvidia-retirement-account-might?.tsrc=rss",
+      "title": "Don’t Own Nvidia? Your Retirement Account Might",
+      "url": "https://moneylion.com/trending/money/dont-own-nvidia-retirement-account-might?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The artificial intelligence Americans fear could cost them their jobs may help pay for their retirement.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T01:00:41+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T01:23:11.373678+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:970e5bc5807bd:0",
