@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T12:32:12.514441+08:00",
-  "count": 833,
+  "generated_at": "2026-12-14T12:35:20.019358+08:00",
+  "count": 847,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 27,
+      "count": 29,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tradingview:990db47f2d27a:0",
+      "title": "Fujitsu Limited Commits $2.5M to Three-Year UNHCR Partnership",
+      "url": "https://www.tradingview.com/news/tradingview:990db47f2d27a:0-fujitsu-limited-commits-2-5m-to-three-year-unhcr-partnership/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:32:09+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:35:10.931044+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:6702"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-14:newsml_JCN112277:0",
+      "title": "Fujitsu launches 3-year partnership with UNHCR to support education and self-reliance for children and youth from refugee and host communities in Kenya and Rwanda",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-14:newsml_JCN112277:0-fujitsu-launches-3-year-partnership-with-unhcr-to-support-education-and-self-reliance-for-children-and-youth-from-refugee-and-host-communities-in-kenya-and-rwanda/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Japan Corporate News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:32:09+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:35:10.931044+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:6702"
+        ]
+      }
+    },
     {
       "id": "alpaca:143541241",
       "title": "National Erebus Memorial Opens in Christchurch",
@@ -60,6 +108,211 @@
         "symbols": [
           "AIR"
         ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261213001253_20261213001253:0",
+      "title": "SGX Sicom Benchmark January TSR20 Rubber Up 0.1 Cent at 258.1 U.S. Cents/Kg",
+      "url": "https://www.tradingview.com/news/DJN_DN20261213001253_20261213001253:0-sgx-sicom-benchmark-january-tsr20-rubber-up-0-1-cent-at-258-1-u-s-cents-kg/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:30:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:35:10.931044+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261213001251_20261213001252:0",
+      "title": "SGX Sicom February RSS3 Rubber Untraded at Midday",
+      "url": "https://www.tradingview.com/news/DJN_DN20261213001251_20261213001252:0-sgx-sicom-february-rss3-rubber-untraded-at-midday/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:30:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:35:10.931044+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261213001251_20261213001251:0",
+      "title": "SGX Sicom March RSS3 Rubber Up 0.2 Cent at 279.0 U.S. Cents/Kg",
+      "url": "https://www.tradingview.com/news/DJN_DN20261213001251_20261213001251:0-sgx-sicom-march-rss3-rubber-up-0-2-cent-at-279-0-u-s-cents-kg/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:30:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:35:10.931044+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:b934f58ff094b:0",
+      "title": "Gujarat Victory Forgings makes flat debut on Dalal Street; IPO was subscribed nearly 3 times",
+      "url": "https://www.tradingview.com/news/cnbctv:b934f58ff094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:27:18+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:35:10.931044+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261213001246:0",
+      "title": "Asia Airline Stocks Climb After Oil Prices Tumble — Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261213001246:0-asia-airline-stocks-climb-after-oil-prices-tumble-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:27:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:35:10.931044+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:UKOIL",
+          "NYMEX:CL1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261213001247:0",
+      "title": "Australia's Economy Is 'Black Sheep' Among Global Peers — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261213001247:0-australia-s-economy-is-black-sheep-among-global-peers-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:27:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:35:10.931044+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261213001245_20261213001245:0",
+      "title": "Bangchak Corp. Target Price Lowered to THB51.00 From THB64.00 by ttb wealth securities >BCP.TH",
+      "url": "https://www.tradingview.com/news/DJN_DN20261213001245_20261213001245:0-bangchak-corp-target-price-lowered-to-thb51-00-from-thb64-00-by-ttb-wealth-securities-bcp-th/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:26:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:35:10.931044+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SET:BCP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:cc697d137094b:0",
+      "title": "This Technology Stock Has Been A Big Winner In 2026 Even As The Sector Struggles To Keep Up",
+      "url": "https://stocktwits.com/news-articles/markets/equity/this-technology-stock-has-been-a-big-winner-in-2026-even-as-the-sector-struggles-to-keep-up/cN5vSdQR9Cf",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:25:37+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:35:10.931044+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AAPL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:4c6abd422094b:0",
+      "title": "Buzzing Stocks: Sun Pharma gains 2% as Nomura maintains Buy; Poonawalla Fincorp rises after block deal",
+      "url": "https://www.tradingview.com/news/moneycontrol:4c6abd422094b:0-buzzing-stocks-sun-pharma-gains-2-as-nomura-maintains-buy-poonawalla-fincorp-rises-after-block-deal/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T12:25:34+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:35:10.931044+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -7458,6 +7711,30 @@
           "TSE:8058",
           "HOSE:MSN"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8896664",
+      "title": "Gold holds steady with inflation data in focus - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Gold holds steady with inflation data in focus Reuters",
+      "content": "Gold holds steady with inflation data in focus Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T09:39:03+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:35:18.379898+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -17178,6 +17455,30 @@
       }
     },
     {
+      "id": "finnhub:8894329",
+      "title": "UK's Burnham arrives at G20 with AI aims, challenge to Putin - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "UK's Burnham arrives at G20 with AI aims, challenge to Putin Reuters",
+      "content": "UK's Burnham arrives at G20 with AI aims, challenge to Putin Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T04:00:53+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:35:18.379898+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L2N47O05B:0",
       "title": "India's SpiceJet names SRGA & Co as new auditor in race to file results, raise cash",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47O05B:0-india-s-spicejet-names-srga-co-as-new-auditor-in-race-to-file-results-raise-cash/",
@@ -18066,6 +18367,25 @@
       "published_at": "2026-12-14T02:19:02+08:00",
       "published_date": "2026-12-14",
       "fetched_at": "2026-12-14T12:05:18.639589+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e1c8fc975de91d1eae75a4a4011f4953fb913dd7",
+      "title": "If Another Stock Market Crash Comes, History Says What Happens to Index Fund Dividends",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f71fe07cd434c97080fecca1b96f8&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fif-another-stock-market-crash-comes-history-says-what-happens-to-index-fund-dividends%2far-AA2jtNCJ&c=15288732069572212437&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "In the worst of the past four crashes, stocks lost more than half their value. The dividend fell far less.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T02:19:02+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T12:35:12.398692+08:00",
       "crawl_date": "2026-12-14",
       "lang": "en",
       "category": "english",
