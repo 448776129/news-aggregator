@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-14T11:29:12.700604+08:00",
-  "count": 750,
+  "generated_at": "2026-12-14T11:32:19.706627+08:00",
+  "count": 758,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 19,
+      "count": 23,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,55 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:smallcaps:b3e3784d1094b:0",
+      "title": "Great Boulder Resources Hits Further High-Grade Gold Ahead of Peak Hill Resource Update",
+      "url": "https://smallcaps.com.au/article/great-boulder-resources-hits-further-high-grade-gold-ahead-of-peak-hill-resource-update",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Small Caps",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T11:30:07+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T11:32:15.181637+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:GBR",
+          "ASX:WGX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5424291:0",
+      "title": "AGT: EGM considered a placement share issue and two unlisted option grants",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5424291:0-agt-egm-considered-a-placement-share-issue-and-two-unlisted-option-grants/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T11:29:09+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T11:32:15.181637+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:AGT"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L3N47P09B:0",
       "title": "Bain Capital - Considering Proposing New Conditions For Kakaku.Com Tender Offer Bid",
@@ -107,6 +156,32 @@
         "symbols": [
           "MYX:MATRIX",
           "MYX:MAHSING"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:af3f04339094b:0",
+      "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Weekly Loss, Markets Await Key Inflation Data — VKTX, PFG, CCMP, ARM, FLUT Stocks In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-climb-overnight-after-weekly-loss-markets-await-key-inflation-data-vktx-pfg-ccmp-arm-flut-stocks-in-focus/cN5v0SAR9C4",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T11:24:56+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T11:32:15.181637+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:DJI",
+          "SP:SPX",
+          "NASDAQ:NDX"
         ]
       }
     },
@@ -6703,6 +6778,30 @@
       }
     },
     {
+      "id": "finnhub:8894125",
+      "title": "Netanyahu says 'We've only just begun' after protest ends in violence - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFWWVFXYlJ5R0E5U3ZuSHA3d01VUVdSQWtkR040cUxmMjg2MW5KUG9CdUZWNnB5bWUyTEFSa3U0YjBFOFMwUHRoS1pmbzNpbXQxQWNCMnRfN0txeEtLbzR5UWs0RDZtVkg5cFlGZUlCbVhGQ3FfNjNNcmlZYlN5SzNKNF91T0lsd29rQnlleUpBOUJISzVKS2dXUWRLdkNUQXJoVWpfamw2OGl0UGZsQ21nUTZTOEhl?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Netanyahu says 'We've only just begun' after protest ends in violence Reuters",
+      "content": "Netanyahu says 'We've only just begun' after protest ends in violence Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T09:31:18+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T11:32:16.216944+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47O05Q:0",
       "title": "Australian Finance Group Identifies Suspicious Activity Affecting Brokerengine Platform",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47O05Q:0-australian-finance-group-identifies-suspicious-activity-affecting-brokerengine-platform/",
@@ -10519,6 +10618,30 @@
       }
     },
     {
+      "id": "finnhub:8896459",
+      "title": "China's Xi meets EU's Costa and von der Leyen in Miami - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeFpoUlQ5VVNnY1U3aVhEdDVpOEVSZlBfLWRVeURZTlZobzVsNVdYNF9CbWd5YndQVlFKY0pzT0FYQTVDWkJOS1g1b3dpR05YSzFxcFQxTW1iMFltNi1pZEZraXRoSkpVcTRqT2RYbkVFVEY4MUZFZnlSZVFCNGpLb0NtVWpQdnhPQ05SVmNyOGUwaG9fQnJERA?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "China's Xi meets EU's Costa and von der Leyen in Miami Reuters",
+      "content": "China's Xi meets EU's Costa and von der Leyen in Miami Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T07:57:43+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T11:32:16.216944+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261213000695_20261213000695:0",
       "title": "Minieye Seeks to Raise Up to HK$66.71M in Gross Proceeds via Share Placement",
       "url": "https://www.tradingview.com/news/DJN_DN20261213000695_20261213000695:0-minieye-seeks-to-raise-up-to-hk-66-71m-in-gross-proceeds-via-share-placement/",
@@ -10589,6 +10712,30 @@
           "NYMEX:CL1!",
           "TVC:UKOIL"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8896460",
+      "title": "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYXFOR2xNODZkbG8yU25XclF2LW84NmdrYzhyNFNndEV6blh3M3FTaXRyQl9sSTdyNmY5dmVTTHZBOENoT1BQWk8zR2RHSXlodl9ocllsVXBCdXFTd1lURmtoeHF0U2EzZlhIcU05TlRMZWNaSXJNSUtENGFWcVNFMkRBdnFpcFhoWmdCS3FiUzZMalZJeVVBTWNWamVHQlQtbV9ZZUNIWHRGc3pReHBZSXZmbGtxVi1CdkJ0RjNMMUtNQ3d3?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister Reuters",
+      "content": "At G20 gathering, Trump says he will meet with leaders of France, Italy, Saudi defense minister Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T07:54:25+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T11:32:16.216944+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -15700,6 +15847,25 @@
       }
     },
     {
+      "id": "msn:ba0878154ebc06c1d64a7433f115f6eb0a532a7a",
+      "title": "Ichor Holdings: Higher Margins, Stronger Earnings, And A Bigger 2027 Opportunity",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1f633fa20b4eaab070e4de5e0d34c7&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4977488-ichor-holdings-higher-margins-stronger-earnings-and-a-bigger-2027-opportunity&c=8722797246851729378&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Ichor Holdings is way off of its highs, while it has kept building revenue, earnings, growth capacity, and margins.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T03:21:00+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T11:32:17.017845+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:fb64f4f9b094b:0",
       "title": "Albemarle is said to weigh sale of Chinese lithium refineries amid price slump",
       "url": "https://seekingalpha.com/news/4681944-albemarle-is-said-to-weigh-sale-of-chinese-lithium-refineries-amid-price-slump?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -17001,6 +17167,30 @@
         "symbols": [
           "XETR:1INN"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8896462",
+      "title": "Somali Airlines resumes flights after 35-year hiatus - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWdtN2pTaVNEOUFDYmZPMU5RZnE2cDJXUnpUeDVCNGtQNHVqOXZ3VG9paUtaV1pKREhYbENJbWZNZ2FUblB5RHZlaVhRbHdFSXpBR191dGlIeTF5NnQwX3dabmlMS0F3amxtMW5LZnRqQTV4RTFsV1FLcFAtZEN5M0o3NXB1UFBTMFUyUV9fQzZTUUZCbFpMZUJDWFNHQkZEdWhF?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Somali Airlines resumes flights after 35-year hiatus Reuters",
+      "content": "Somali Airlines resumes flights after 35-year hiatus Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-14T01:01:57+08:00",
+      "published_date": "2026-12-14",
+      "fetched_at": "2026-12-14T11:32:16.216944+08:00",
+      "crawl_date": "2026-12-14",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
