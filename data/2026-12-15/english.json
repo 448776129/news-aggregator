@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-15T11:11:32.661229+08:00",
-  "count": 2163,
+  "generated_at": "2026-12-15T11:14:29.826300+08:00",
+  "count": 2171,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 5,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,99 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47Q07H:0",
+      "title": "KK Mart rises 5.7% in Malaysia market debut",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47Q07H:0-kk-mart-rises-5-7-in-malaysia-market-debut/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T11:13:33+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T11:14:20.901871+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47Q07E:0",
+      "title": "Spot gold may test resistance at $3,714",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47Q07E:0-spot-gold-may-test-resistance-at-3-714/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T11:13:24+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T11:14:20.901871+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COMEX:GC1!",
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47Q05N:0",
+      "title": "China's November crude steel output nears three-year low on weak margins",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47Q05N:0-china-s-november-crude-steel-output-nears-three-year-low-on-weak-margins/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T11:12:20+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T11:14:20.901871+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261214009165:0",
+      "title": "Bitcoin Retreats Below $46,000 as Selloff Continues — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261214009165:0-bitcoin-retreats-below-46-000-as-selloff-continues-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T11:11:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T11:14:20.901871+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:prnewswire:a72303628d8f0:0",
       "title": "AMBR Launches Agentic Services for Enterprise, Expanding Its AI Agent MIA Beyond Marketing into Management and Security",
@@ -182,6 +275,25 @@
           "NASDAQ:AMBR"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.thestreet.com/investing/stocks/oracles-next-move-could-rattle-more-than-its-own-stock?.tsrc=rss",
+      "title": "Oracle's next move could rattle more than its own stock",
+      "url": "https://www.thestreet.com/investing/stocks/oracles-next-move-could-rattle-more-than-its-own-stock?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Oracle’s results after the close of Dec. 14 could move chip stocks, bond funds and the 401(k)s that hold them.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T11:03:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T11:14:20.620308+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "alpaca:144236164",
@@ -43520,6 +43632,25 @@
       "extra": {}
     },
     {
+      "id": "msn:60e59be044607772804761d31924f834ae62d63e",
+      "title": "Stock Market News From Dec. 14, 2026: Today’s Sharp Market Reversal Has a Silver Lining",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20b08c139c4e18b7e9ab9efb26ec9c&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-121426&c=1049063196255783912&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq are falling to kick off the final full trading week of 2026 for the stock market.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T00:40:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T11:14:22.915116+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:c83f5e3f17303:0",
       "title": "Barclays maintains Brighthouse Finl at Equal-Weight, lowers price target to $25 from $65",
       "url": "https://www.tradingview.com/news/tradingview:c83f5e3f17303:0-barclays-maintains-brighthouse-finl-at-equal-weight-lowers-price-target-to-25-from-65/",
@@ -44317,6 +44448,25 @@
       "published_at": "2026-12-15T00:39:00+08:00",
       "published_date": "2026-12-15",
       "fetched_at": "2026-12-15T11:11:27.932543+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:8aae8a8b3df7d422c21be4a5e577aabc37da1d32",
+      "title": "Stock Market News, Dec. 14, 2026: Stocks Drop to Start the Week",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20b08c139c4e18b7e9ab9efb26ec9c&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-14-2026&c=2538661139996482676&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow along for the latest news and analysis on stocks, bonds, oil markets and indices. Get live updates on the S&P 500, Dow Jones and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T00:39:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T11:14:22.915116+08:00",
       "crawl_date": "2026-12-15",
       "lang": "en",
       "category": "english",
@@ -50928,6 +51078,25 @@
       "published_at": "2026-12-15T00:00:00+08:00",
       "published_date": "2026-12-15",
       "fetched_at": "2026-12-15T11:11:27.932543+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:73d1b7a61416f098be69c8c0a1811a4df799914e",
+      "title": "Trisura Group (TSX:TSU) Stock May Be Reasonable Given Its Earnings Power",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20b08da87d4c42acc744104ac62440&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2ftrisura-group-tsx-tsu-stock-020837355.html&c=15483244842192246773&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Trisura Group has seen its share price decline over several timeframes, and that weak run puts the focus squarely on what investors are paying for its earnings today. With the stock near recent lows, ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T00:00:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T11:14:22.915116+08:00",
       "crawl_date": "2026-12-15",
       "lang": "en",
       "category": "english",
