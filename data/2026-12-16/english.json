@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T03:17:45.171295+08:00",
-  "count": 829,
+  "generated_at": "2026-12-16T03:20:45.187058+08:00",
+  "count": 840,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 7,
+      "count": 8,
       "error": ""
     },
     {
@@ -39,6 +39,131 @@
   ],
   "items": [
     {
+      "id": "tradingview:tag:reuters.com,2026-12-15:newsml_BCLFNEM32:0",
+      "title": "Vulnerabilities in AI financing could amplify a market correction, says Bank of Canada",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-15:newsml_BCLFNEM32:0-vulnerabilities-in-ai-financing-could-amplify-a-market-correction-says-bank-of-canada/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:20:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:20:38.483647+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:NA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261215006371:0",
+      "title": "Crypto Crumbles as U.S. Rate-Rise Bets Hit Sentiment — 3rd Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261215006371:0-crypto-crumbles-as-u-s-rate-rise-bets-hit-sentiment-3rd-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:19:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:20:38.483647+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD",
+          "CRYPTO:ETHUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47Q0UN:0",
+      "title": "Gold rises on bargain hunting; inflation fears keep Fed hike bets alive",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47Q0UN:0-gold-rises-on-bargain-hunting-inflation-fears-keep-fed-hike-bets-alive/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:18:31+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:20:38.483647+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COMEX:GC1!",
+          "COMEX:SI1!",
+          "NYMEX:PL1!",
+          "NYMEX:PA1!",
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:f0d954e230818:0",
+      "title": "Maxim Group reinstates coverage of Wrap Technologies at Buy, sets price target at $3",
+      "url": "https://www.tradingview.com/news/tradingview:f0d954e230818:0-maxim-group-reinstates-coverage-of-wrap-technologies-at-buy-sets-price-target-at-3/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:18:17+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:20:38.483647+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:WRAP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:8cc6c492d094b:0",
+      "title": "Anthropic’s $12.7 Billion Buying Catalyst Is Coming—Will It Be Enough?",
+      "url": "https://www.marketbeat.com/articles/anthropics-127-billion-buying-catalyst-is-comingwill-it-be-enough/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:15:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:20:38.483647+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47Q15C:0",
       "title": "Greek parliament approves 2027 budget targeting living costs ahead of elections",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Q15C:0-greek-parliament-approves-2027-budget-targeting-living-costs-ahead-of-elections/",
@@ -58,6 +183,32 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:440f5954a094b:0",
+      "title": "JPMorgan Sets Wall Street’s Lowest 2027 S&P 500 Target, Adds Microsoft To Top Stock List",
+      "url": "https://stocktwits.com/news-articles/markets/equity/jp-morgan-sets-wall-street-s-lowest-2027-s-and-p-500-target-adds-microsoft-to-top-stock-list/cN5yO6JRabH",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:13:29+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:20:38.483647+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SP:SPX",
+          "NYSE:JPM",
+          "NASDAQ:MSFT"
+        ]
       }
     },
     {
@@ -109,6 +260,79 @@
       }
     },
     {
+      "id": "tradingview:seekingalpha:cac823adb094b:0",
+      "title": "Sweetgreen gains after adding Meta's Muse as an option for ordering",
+      "url": "https://seekingalpha.com/news/4682732-sweetgreen-gains-after-adding-metas-muse-as-an-option-for-ordering?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:12:56+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:20:38.483647+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:9b1e4a9bf094b:0",
+      "title": "BP Targets Buyback Restart by 2027 as CEO Refocuses on Oil and Gas",
+      "url": "https://www.marketbeat.com/instant-alerts/event-bp-targets-buyback-restart-by-2027-as-ceo-refocuses-on-oil-and-gas-2026-12-15/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:12:36+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:20:38.483647+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BP",
+          "LSE:BP."
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cointelegraph:36e437000094b:0",
+      "title": "Ethereum tests faster staking exits as $2B in ETH awaits withdrawal",
+      "url": "https://cointelegraph.com/news/ethereum-tests-faster-staking-exits-2b-eth-awaits-withdrawal?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Cointelegraph",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:10:43+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:20:38.483647+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:ETHUSD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:seekingalpha:48ffced3d094b:0",
       "title": "These 10 small-cap REITs with the strongest momentum heading into year-end",
       "url": "https://seekingalpha.com/news/4682768-these-10-small-cap-reits-with-the-strongest-momentum-heading-into-year-end?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -143,6 +367,30 @@
       }
     },
     {
+      "id": "finnhub:8903772",
+      "title": "Principal's 401(k) outage shows how retirement savers are 'at the mercy' of their providers—here's what you can do",
+      "url": "https://www.cnbc.com/make-it/2026/12/15/principal-401k-outage-what-to-do.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "There's little you can do to prevent a 401(k) outage like the one at Principal, but experts say you can take steps to limit the financial fallout.",
+      "content": "There's little you can do to prevent a 401(k) outage like the one at Principal, but experts say you can take steps to limit the financial fallout.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:10:30+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:20:39.541301+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108569594-1797018608158-gettyimages-2278538142-P1011079.jpeg?v=1797354940&w=1920&h=1080"
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L2N47Q0WA:0",
       "title": "London Tube drivers suspend winter strikes",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47Q0WA:0-london-tube-drivers-suspend-winter-strikes/",
@@ -163,6 +411,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.ibtimes.com/nvidia-suspends-ai-chip-shipments-china-3810904?.tsrc=rss",
+      "title": "Nvidia Spent Years Fighting To Keep China Sales Alive. Now It's Halting Shipments Of AI Chips Washington Hasn't Banned.",
+      "url": "https://www.ibtimes.com/nvidia-suspends-ai-chip-shipments-china-3810904?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The move includes several existing products and the planned RTX Pro 5500, which reportedly drew more than $35 billion in orders from Chinese tech companies.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:10:19+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:20:38.430996+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:888a8334a094b:0",
