@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-15T11:17:23.737222+08:00",
-  "count": 2180,
+  "generated_at": "2026-12-15T11:20:28.484560+08:00",
+  "count": 2185,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 5,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,53 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47Q02C:0",
+      "title": "QatarEnergy offers December naphtha on FOB basis, traders say",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47Q02C:0-qatarenergy-offers-december-naphtha-on-fob-basis-traders-say/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T11:19:07+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T11:20:22.327933+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:2ab6fb061094b:0",
+      "title": "JPMorgan remains cautious on these two non-life insurance players; Check rationale and targets",
+      "url": "https://www.tradingview.com/news/cnbctv:2ab6fb061094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T11:17:43+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T11:20:22.327933+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:ICICIGI",
+          "NSE:STARHEALTH"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47P1YP:0",
       "title": "Kalpataru Projects International Secures New Orders Totaling 25.34 Billion Rupees",
@@ -43786,6 +43833,25 @@
       "extra": {}
     },
     {
+      "id": "msn:af17ec5746251d2386f0c91e44bc63ab099c56dc",
+      "title": "Stock Market News From Dec. 14, 2026: Today’s Sharp Market Reversal Has a Silver Lining",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20b1f6ef2748189e45c87da8e15e52&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-121426&c=1049063196255783912&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq are falling to kick off the final full trading week of 2026 for the stock market.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T00:40:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T11:20:24.264262+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:c83f5e3f17303:0",
       "title": "Barclays maintains Brighthouse Finl at Equal-Weight, lowers price target to $25 from $65",
       "url": "https://www.tradingview.com/news/tradingview:c83f5e3f17303:0-barclays-maintains-brighthouse-finl-at-equal-weight-lowers-price-target-to-25-from-65/",
@@ -44621,6 +44687,25 @@
       "published_at": "2026-12-15T00:39:00+08:00",
       "published_date": "2026-12-15",
       "fetched_at": "2026-12-15T11:17:20.733152+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:cd5b170135bf878bbb53bdcdf35c3ff0c91298b3",
+      "title": "Stock Market News, Dec. 14, 2026: Stocks Drop to Start the Week",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20b1f6ef2748189e45c87da8e15e52&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-14-2026&c=2538661139996482676&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow along for the latest news and analysis on stocks, bonds, oil markets and indices. Get live updates on the S&P 500, Dow Jones and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T00:39:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T11:20:24.264262+08:00",
       "crawl_date": "2026-12-15",
       "lang": "en",
       "category": "english",
@@ -51289,6 +51374,25 @@
       "published_at": "2026-12-15T00:00:00+08:00",
       "published_date": "2026-12-15",
       "fetched_at": "2026-12-15T11:17:20.733152+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:c416ad378dba58ed42bd5e6f780a98d2940bcb78",
+      "title": "Is Zymeworks (ZYME) Stock Too Rich To Trust Its Earnings?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20b1f61bd84f54a2dd85565a4f8090&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fzymeworks-zyme-stock-too-rich-020720879.html&c=14367498077454614368&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Zymeworks has delivered a very strong 3 year share price run, yet the stock has recently given back some ground. This puts fresh focus on whether its current valuation is still supported by earnings.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T00:00:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T11:20:24.264262+08:00",
       "crawl_date": "2026-12-15",
       "lang": "en",
       "category": "english",
