@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T00:56:49.861047+08:00",
-  "count": 238,
+  "generated_at": "2026-12-16T01:03:05.446715+08:00",
+  "count": 241,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 1,
+      "count": 3,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "error": ""
     }
   ],
@@ -133,6 +133,25 @@
           "NYSE:UNH"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/harbormind-launches-self-hosted-platform-165300950.html?.tsrc=rss",
+      "title": "HarborMind Launches Self-Hosted Platform to Map Attack Paths to Sensitive Data Before AI Attackers Do",
+      "url": "https://finance.yahoo.com/technology/ai/articles/harbormind-launches-self-hosted-platform-165300950.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "HarborMind, a Virginia-based data security company, today announced the release of its patent-pending Private Console and Neural Fleet. Together they let security teams find their sensitive data, see who has access to it, and trace the attack paths that lead to it, across AWS, Azure, Microsoft 365, GitHub and Google Workspace. Every component runs inside the customer's own environment, so no vendor ever holds a map of the routes to their most sensitive data.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:53:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T01:02:48.866866+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5500392:0",
@@ -348,6 +367,30 @@
         "symbols": [
           "EURONEXT:COLR"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8903353",
+      "title": "Here's what Jim Cramer says Nvidia must do after the stock hit a 1-year low",
+      "url": "https://www.cnbc.com/investingclub/2026/12/15/heres-what-jim-cramer-says-nvidia-must-do-after-the-stock-hit-a-1-year-low.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "content": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:49:18+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T01:02:51.106860+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108565063-1796422733490-gettyimages-2307622710-nvidia_banking_TW_028_120326.jpeg?v=1796768857&w=1920&h=1080"
       }
     },
     {
@@ -1497,6 +1540,30 @@
           "NYSE:PBR",
           "BMFBOVESPA:PETR3"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8903252",
+      "title": "Iran gas shortage hits industrial users as winter home heating demand rises - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaVhaYnZTOGl2SnlqNDJKdlNTVkZ4NUdOYzZhQ0VJOTRLZUEweFo4dVd3bGk4ZDBEeGk2QUVZVDA0N1Z4clZOM3llVW1OMFE2MGhnQWNSaHM2N0o2cHFxSTctaFR2ZFk5ZkFLOHU4S0hlWkRGMHhrMjJRMVlWQTh0bFprWFREVVdtUmd4b09hRExwZ3k0dThndk5ZRU9SZWlxSlNHQVdrb0hCdjlpX2lKWHc1UTlXZm5fVTJoMXJsQ05jZw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Iran gas shortage hits industrial users as winter home heating demand rises Reuters",
+      "content": "Iran gas shortage hits industrial users as winter home heating demand rises Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:37:52+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T01:02:51.106860+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
