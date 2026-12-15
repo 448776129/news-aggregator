@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T03:05:33.070470+08:00",
-  "count": 759,
+  "generated_at": "2026-12-16T03:08:39.013635+08:00",
+  "count": 800,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,503 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 43,
+      "count": 44,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tradingview:237ff88d338f5:0",
+      "title": "Lake Street downgrades Sportsman's Warehouse to Hold from Buy",
+      "url": "https://www.tradingview.com/news/tradingview:237ff88d338f5:0-lake-street-downgrades-sportsman-s-warehouse-to-hold-from-buy/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:06:31+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SPWH"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.bankless.com/read/news/coinbase-rolls-out-dozens-of-stock-perps-for-us-traders?.tsrc=rss",
+      "title": "Coinbase Rolls Out Dozens of Stock Perps for US Traders",
+      "url": "https://www.bankless.com/read/news/coinbase-rolls-out-dozens-of-stock-perps-for-us-traders?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The 24/5 contracts come with roughly 5x leverage, an Anthropic perp is due Thursday, and 2036-dated versions sit in Coinbase’s filings.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:04:44+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.826229+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:DJN_DN20261215006252:0",
+      "title": "Nucor Raises Quarterly Dividend",
+      "url": "https://www.tradingview.com/news/DJN_DN20261215006252:0-nucor-raises-quarterly-dividend/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:03:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NUE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Q0RB:0",
+      "title": "Citigroup Says Credit Card Charge-Offs 1.86%, Delinquency Rate 1.39% In November",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Q0RB:0-citigroup-says-credit-card-charge-offs-1-86-delinquency-rate-1-39-in-november/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:02:27+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:C"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261215006244:0",
+      "title": "Gold Futures Gain as Yields, U.S. Dollar Slip — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261215006244:0-gold-futures-gain-as-yields-u-s-dollar-slip-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:02:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:9ed18c76c094b:0",
+      "title": "iShares S&P 500 Value ETF declares quarterly distribution of $1.2486",
+      "url": "https://seekingalpha.com/news/4682933-ishares-sp-500-value-etf-declares-quarterly-distribution-of-12486?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:01:28+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:IVE"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/apple-stocks-move-lower-while-190104217.html?.tsrc=rss",
+      "title": "Apple Stocks Move Lower While First Houston-Built Mac Minis Ship",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/apple-stocks-move-lower-while-190104217.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Apple also put a number on Texas: more than $60 billion of investment between 2025 and 2028.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:01:04+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.826229+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:seekingalpha:03d81bc2f094b:0",
+      "title": "iShares Core S&P U.S. Value ETF declares quarterly distribution of $0.6583",
+      "url": "https://seekingalpha.com/news/4682932-ishares-core-sp-us-value-etf-declares-quarterly-distribution-of-06583?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:00:44+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:IUSV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:87b0f3f660813:0",
+      "title": "ChoiceOne Bank Expands Into Oakland County With New Troy Branch",
+      "url": "https://www.tradingview.com/news/prnewswire:87b0f3f660813:0-choiceone-bank-expands-into-oakland-county-with-new-troy-branch/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:00:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:COFS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:812c602918137:0",
+      "title": "ChoiceOne Financial Services (COFS) Opens Troy Branch, Reaching 55 Offices",
+      "url": "https://www.tradingview.com/news/tradingview:812c602918137:0-choiceone-financial-services-cofs-opens-troy-branch-reaching-55-offices/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:00:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:COFS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261215006229_20261215006229:0",
+      "title": "Nucor Announces Increase In Cash Dividend >NUE",
+      "url": "https://www.tradingview.com/news/DJN_DN20261215006229_20261215006229:0-nucor-announces-increase-in-cash-dividend-nue/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:00:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NUE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:71068b3b31af7:0",
+      "title": "Nucor Announces Increase in Cash Dividend",
+      "url": "https://www.tradingview.com/news/prnewswire:71068b3b31af7:0-nucor-announces-increase-in-cash-dividend/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:00:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NUE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:dfe9c70295b50:0",
+      "title": "Nucor Corporation (NUE) Raises Quarterly Dividend to $0.58 Per Share",
+      "url": "https://www.tradingview.com/news/tradingview:dfe9c70295b50:0-nucor-corporation-nue-raises-quarterly-dividend-to-0-58-per-share/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:00:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NUE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261215006229_20261215006239:0",
+      "title": "Nucor Raises Dividend to 58c >NUE",
+      "url": "https://www.tradingview.com/news/DJN_DN20261215006229_20261215006239:0-nucor-raises-dividend-to-58c-nue/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:00:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NUE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:business_wire:9e5538ef33c00:0",
+      "title": "Otter Tail Corporation Foundation Donates $1 Million to Help Feed Families in Local Communities",
+      "url": "https://www.tradingview.com/news/business_wire:9e5538ef33c00:0-otter-tail-corporation-foundation-donates-1-million-to-help-feed-families-in-local-communities/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BusinessWire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:00:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:OTTR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:251a26ace094b:0",
+      "title": "iShares Core S&P U.S. Growth ETF declares quarterly distribution of $0.3103",
+      "url": "https://seekingalpha.com/news/4682930-ishares-core-sp-us-growth-etf-declares-quarterly-distribution-of-03103?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:59:55+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:IUSG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:b47a1825d094b:0",
+      "title": "iShares Core S&P Total U.S. Stock Market ETF declares quarterly distribution of $0.6032",
+      "url": "https://seekingalpha.com/news/4682929-ishares-core-sp-total-us-stock-market-etf-declares-quarterly-distribution-of-06032?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:59:19+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:ITOT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c9a6d37efedcf:0",
+      "title": "Leerink Partners downgrades Rhythm Pharmaceuticals to Market Perform from Outperform",
+      "url": "https://www.tradingview.com/news/tradingview:c9a6d37efedcf:0-leerink-partners-downgrades-rhythm-pharmaceuticals-to-market-perform-from-outperform/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:59:15+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:RYTM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:bac49b50c8251:0",
+      "title": "Nvidia Halts AI Chip Shipments To China Despite U.S. Export Compliance",
+      "url": "https://www.tradingview.com/news/dpa_afx:bac49b50c8251:0-nvidia-halts-ai-chip-shipments-to-china-despite-u-s-export-compliance/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:59:07+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tmx_newsfile:b471c44dc094b:0",
+      "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+      "url": "https://www.newsfilecorp.com/release/328822/SEC-Hosts-Examinations-Summit-With-CFTC-FINRA-and-NFA",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:59:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:b57ec5433094b:0",
+      "title": "iShares U.S. Home Construction ETF declares quarterly distribution of $0.2336",
+      "url": "https://seekingalpha.com/news/4682927-ishares-us-home-construction-etf-declares-quarterly-distribution-of-02336?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:58:41+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOE:ITB"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261215006223:0",
       "title": "MDA Space Expands Global Geointelligence Footprint — Market Talk",
@@ -88,6 +580,141 @@
       }
     },
     {
+      "id": "tradingview:gurufocus:3da6ef9fb094b:0",
+      "title": "Pfizer Stocks Fall 3.25% After 2027 Guidance Points to Lower Revenue and Earnings",
+      "url": "https://www.gurufocus.com/news/9257545/pfizer-stocks-fall-325-after-2027-guidance-points-to-lower-revenue-and-earnings",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:57:42+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:PFE"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-1-21-185734818.html?.tsrc=rss",
+      "title": "TSMC Stocks Fall 1.21% as Nvidia China Shipment Report Hits Taiwan Chip Shares",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-fall-1-21-185734818.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Taiwan's benchmark lost 926 points on Tuesday even though TrendForce data show TSMC at a record 74% foundry share.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:57:34+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.826229+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:gurufocus:779fbea7c094b:0",
+      "title": "TSMC Stocks Fall 1.21% as Nvidia China Shipment Report Hits Taiwan Chip Shares",
+      "url": "https://www.gurufocus.com/news/9257564/tsmc-stocks-fall-121-as-nvidia-china-shipment-report-hits-taiwan-chip-shares",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:57:34+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:TSM",
+          "TWSE:2330"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/amazon-stocks-move-higher-0-185636219.html?.tsrc=rss",
+      "title": "Amazon Stocks Move Higher 0.22% After FT Reports Year-Long Payment Terms on Nvidia Chips",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/amazon-stocks-move-higher-0-185636219.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The reported 364-day window covers tens of billions of dollars of AI chips; neither company has confirmed it.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:56:36+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.826229+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:gurufocus:4a68782a4094b:0",
+      "title": "Amazon Stocks Move Higher 0.22% After FT Reports Year-Long Payment Terms on Nvidia Chips",
+      "url": "https://www.gurufocus.com/news/9257554/amazon-stocks-move-higher-022-after-ft-reports-yearlong-payment-terms-on-nvidia-chips",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:56:36+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMZN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:ece976bac094b:0",
+      "title": "Micron Stocks Rise 2.23% as Chipmakers Rebound Ahead of Thursday's Earnings Report",
+      "url": "https://www.gurufocus.com/news/9257560/micron-stocks-rise-223-as-chipmakers-rebound-ahead-of-thursdays-earnings-report",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:56:20+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MU"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tradingview:6ef0343738743:0",
       "title": "JP Morgan maintains Trex Bio at Overweight, raises price target to $23 from $20",
       "url": "https://www.tradingview.com/news/tradingview:6ef0343738743:0-jp-morgan-maintains-trex-bio-at-overweight-raises-price-target-to-23-from-20/",
@@ -108,6 +735,103 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:TRXB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:macenews:e6256d371094b:0",
+      "title": "NYFED'S WILLIAMS Q&A/GIC: MUST MAKE SURE ENERGY, TARIFF EFFECTS NOT SPILLING OVER INTO BROADER INFL; LOT OF UNCERTAINTY ABOUT HOW A.I. WILL PLAY OUT",
+      "url": "https://www.tradingview.com/news/macenews:e6256d371094b:0-nyfed-s-williams-q-a-gic-must-make-sure-energy-tariff-effects-not-spilling-over-into-broader-infl-lot-of-uncertainty-about-how-a-i-will-play-out/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Mace News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:56:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX:EURUSD",
+          "TVC:DJI",
+          "SP:SPX",
+          "NASDAQ:IXIC",
+          "CBOT:ZB1!",
+          "CBOT:ZQ1!",
+          "TVC:DXY"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-fall-2-69-185540339.html?.tsrc=rss",
+      "title": "Nvidia Stocks Fall 2.69% After Reuters Reports Halt to China-Compliant AI Chip Shipments",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-stocks-fall-2-69-185540339.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The company has not commented, and its own outlook already assumed no data center compute revenue from China.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:55:40+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.826229+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:gurufocus:e6037e508094b:0",
+      "title": "Nvidia Stocks Fall 2.69% After Reuters Reports Halt to China-Compliant AI Chip Shipments",
+      "url": "https://www.gurufocus.com/news/9257551/nvidia-stocks-fall-269-after-reuters-reports-halt-to-chinacompliant-ai-chip-shipments",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:55:40+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:3811d8632094b:0",
+      "title": "Bitcoin Buyers Stack Over $250M In Orders Near $40K, Glassnode Warns A Retest Of Crypto Crash Low Is 'A Real Risk'",
+      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/bitcoin-faces-40-k-retest-risk-with-250-m-buy-wall-below-crash-low-glassnode-says/cN5yaKNRabu",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:55:23+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
         ]
       }
     },
@@ -135,6 +859,30 @@
           "NASDAQ:AAPL",
           "NASDAQ:META",
           "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:acceswire:e6767d99f094b:0",
+      "title": "From Hollywood to Bollywood: Hop-on's Digitalage Expands Cinema Discovery Across Four Continents, Pursues Global Licensing and Revenue-Sharing Partnerships",
+      "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/from-hollywood-to-bollywood-hop-ons-digitalage-expands-cinema-dis-1554004",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "ACCESS Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:55:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:HPNN"
         ]
       }
     },
@@ -206,6 +954,62 @@
       }
     },
     {
+      "id": "tradingview:macenews:5b46376a7094b:0",
+      "title": "NYFED'S WILLIAMS Q&A/GIC: NOW FACING 'A CLASSIC DEMAND SHOCK,' AN 'EASIER' CHALLENGE FOR MONPOL",
+      "url": "https://www.tradingview.com/news/macenews:5b46376a7094b:0-nyfed-s-williams-q-a-gic-now-facing-a-classic-demand-shock-an-easier-challenge-for-monpol/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Mace News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:54:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX:EURUSD",
+          "TVC:DJI",
+          "SP:SPX",
+          "NASDAQ:IXIC",
+          "CBOT:ZB1!",
+          "CBOT:ZQ1!",
+          "TVC:DXY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:5ec77a07e094b:0",
+      "title": "AstraZeneca Stocks Move Lower After $11.2 Billion Deal to Buy Rhythm Pharmaceuticals",
+      "url": "https://www.gurufocus.com/news/9257568/astrazeneca-stocks-move-lower-after-112-billion-deal-to-buy-rhythm-pharmaceuticals",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:53:58+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:AZN",
+          "LSE:AZN",
+          "NASDAQ:RYTM"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L2N47Q0TL:0",
       "title": "Democratic senators wants airline CEOs to detail ticket refund, flight issues",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47Q0TL:0-democratic-senators-wants-airline-ceos-to-detail-ticket-refund-flight-issues/",
@@ -233,6 +1037,61 @@
       }
     },
     {
+      "id": "tradingview:seekingalpha:aaabd9084094b:0",
+      "title": "Not enough bears for this correction to be over - BofA Fund Manager Survey",
+      "url": "https://seekingalpha.com/news/4682918-not-enough-bears-for-this-correction-to-be-over-bofa-fund-manager-survey?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:53:25+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:SPY",
+          "AMEX:IVV",
+          "AMEX:VOO",
+          "NASDAQ:QQQ",
+          "AMEX:DIA",
+          "AMEX:IWM",
+          "AMEX:MDY",
+          "NYSE:BAC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:645d79755094b:0",
+      "title": "AMD Stocks Move Lower After Bank of America Cuts Target to $550",
+      "url": "https://www.gurufocus.com/news/9257576/amd-stocks-move-lower-after-bank-of-america-cuts-target-to-550",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:52:31+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261215006196:0",
       "title": "Analysts Forecast U.S. Ethanol Production to Backtrack — Market Talk",
       "url": "https://www.tradingview.com/news/DJN_DN20261215006196:0-analysts-forecast-u-s-ethanol-production-to-backtrack-market-talk/",
@@ -253,6 +1112,30 @@
         "urgency": 2,
         "symbols": [
           "CBOT:ZC1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:930f663aa094b:0",
+      "title": "Disney Stocks Edge Lower After Bank of America Lifts Target to $195",
+      "url": "https://www.gurufocus.com/news/9257581/disney-stocks-edge-lower-after-bank-of-america-lifts-target-to-195",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:51:02+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:DIS"
         ]
       }
     },
@@ -283,6 +1166,30 @@
           "CBOT:ZB1!",
           "CBOT:ZQ1!",
           "TVC:DXY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:3eaba7f93094b:0",
+      "title": "Bank of America Stocks Move Lower While India Clears Jio Credit Stake",
+      "url": "https://www.gurufocus.com/news/9257571/bank-of-america-stocks-move-lower-while-india-clears-jio-credit-stake",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:50:53+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BAC"
         ]
       }
     },
@@ -336,6 +1243,55 @@
       }
     },
     {
+      "id": "tradingview:acceswire:1455bb922094b:0",
+      "title": "FireFox Announces a Non-Brokered Private Placement",
+      "url": "https://www.accessnewswire.com/newsroom/en/metals-and-mining/firefox-announces-a-non-brokered-private-placement-1554001",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "ACCESS Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:50:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:FFOX",
+          "OTC:FFOXF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:4d9dd058bee19:0",
+      "title": "FireFox Gold Corp. (FFOX) Plans Private Placement of Up to $3.5M",
+      "url": "https://www.tradingview.com/news/tradingview:4d9dd058bee19:0-firefox-gold-corp-ffox-plans-private-placement-of-up-to-3-5m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:50:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:FFOX"
+        ]
+      }
+    },
+    {
       "id": "tradingview:seekingalpha:5d9b0b7dd094b:0",
       "title": "Amylyx gains new Overweight at Morgan Stanley on GLP-1 drug",
       "url": "https://seekingalpha.com/news/4682906-amylyx-stock-new-overweight-morgan-stanley?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -356,6 +1312,31 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:AMLX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:fbf518cb7094b:0",
+      "title": "Novartis Stocks Edge Lower as FDA Approves First Targeted Sjogren's Drug",
+      "url": "https://www.gurufocus.com/news/9257586/novartis-stocks-edge-lower-as-fda-approves-first-targeted-sjgrens-drug",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:48:55+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:08:31.992265+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NVS",
+          "SIX:NOVN"
         ]
       }
     },
