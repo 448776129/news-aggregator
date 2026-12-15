@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T03:32:36.604533+08:00",
-  "count": 869,
+  "generated_at": "2026-12-16T03:35:39.491652+08:00",
+  "count": 874,
   "sources": [
     {
       "name": "alpaca",
@@ -39,6 +39,71 @@
   ],
   "items": [
     {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47Q15G:0",
+      "title": "Oracle jumps but US stocks decline as oil weighs",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Q15G:0-oracle-jumps-but-us-stocks-decline-as-oil-weighs/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:33:10+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:35:33.685621+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ORCL",
+          "NASDAQ:GOOG",
+          "NASDAQ:META",
+          "NASDAQ:SOX",
+          "SP:S5INFT",
+          "SP:S5TELS",
+          "NASDAQ:NVDA",
+          "DJ:DJI",
+          "TVC:IXIC",
+          "NASDAQ:TSLA",
+          "SP:S5COND",
+          "SP:S5REAS",
+          "SP:S5UTIL",
+          "SP:SPN",
+          "SP:SPF",
+          "NYSE:PFE",
+          "SP:SPX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261215006437_20261215006463:0",
+      "title": "High Liner Foods Says Umios Arrangement Expected to Close in 1Q 2027",
+      "url": "https://www.tradingview.com/news/DJN_DN20261215006437_20261215006463:0-high-liner-foods-says-umios-arrangement-expected-to-close-in-1q-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:33:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:35:33.685621+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:HLF",
+          "TSE:1333"
+        ]
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261215006437_20261215006458:0",
       "title": "High Liner Foods Hldrs Approve Acquisition by Umios",
       "url": "https://www.tradingview.com/news/DJN_DN20261215006437_20261215006458:0-high-liner-foods-hldrs-approve-acquisition-by-umios/",
@@ -52,6 +117,31 @@
       "published_at": "2026-12-16T03:32:00+08:00",
       "published_date": "2026-12-16",
       "fetched_at": "2026-12-16T03:32:30.329551+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:HLF",
+          "TSE:1333"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261215006437_20261215006462:0",
+      "title": "High Liner: Special Resolution on Umios Arrangement Approved by 99.66% of Hldr Votes Cast >HLF.T",
+      "url": "https://www.tradingview.com/news/DJN_DN20261215006437_20261215006462:0-high-liner-special-resolution-on-umios-arrangement-approved-by-99-66-of-hldr-votes-cast-hlf-t/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:32:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:35:33.685621+08:00",
       "crawl_date": "2026-12-16",
       "lang": "en",
       "category": "english",
@@ -118,6 +208,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.benzinga.com/markets/prediction-markets/26/12/64182051/nvidia-ai-bubble-odds?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "title": "Nvidia Dips Below $120 as Polymarket’s ‘AI Bubble Burst’ Odds Hit 86%",
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64182051/nvidia-ai-bubble-odds?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia (NASDAQ:NVDA) shares fell as much as 3% to $119.76 Tuesday, slipping below the $121.68 threshold that could decide a Polymarket bet on whether the AI bubble has burst. The dip alone isn’t enough, though. The bet is judged on...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:30:07+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:35:33.280091+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261215006450:0",
@@ -284,6 +393,25 @@
           "TSX:HLF"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-financials-192725633.html?.tsrc=rss",
+      "title": "Update: US Equity Indexes Drop as Financials Hit Bear Market Amid Hotter Core Producer Prices, Nvidia Weighs",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-drop-financials-192725633.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "(Updates with index/price moves, macroeconomic data, and company news from the first paragraph.)",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T03:27:25+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T03:35:33.280091+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:6fb957fd4094b:0",
