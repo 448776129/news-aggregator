@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-15T13:59:23.543793+08:00",
-  "count": 1494,
+  "generated_at": "2026-12-15T14:08:26.033365+08:00",
+  "count": 1499,
   "sources": [
     {
       "name": "cls",
@@ -26,6 +26,111 @@
     }
   ],
   "items": [
+    {
+      "id": "jin10:20261215140337683800",
+      "title": "【DeepSeek新专利公布，兼顾KV Cache命中与节点权重分配】金十数据12月15日讯，企查查APP显示，DeepSeek关联公司杭州深度求索人工智能基础",
+      "url": "https://www.jin10.com/#/flash/20261215140337683800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "【DeepSeek新专利公布，兼顾KV Cache命中与节点权重分配】金十数据12月15日讯，企查查APP显示，DeepSeek关联公司杭州深度求索人工智能基础技术研究有限公司“一种分布式缓存的无状态路由方法”专利公布。企查查专利摘要显示，本发明涉及分布式计算与人工智能推理领域，该方法在配置阶段根据各候选节点的预设权重值校准得到校准偏置值，并以配置快照的形式发布；在请求阶段，对多轮对话推理请求进行请求解析确认会话标识信息，对会话标识与节点标识执行联合哈希并归一化得到伪随机变量，将伪随机变量与校准偏置值之和作为路由指标，选择路由指标最大的节点作为目标存储节点并转发请求，由该节点复用本机存储的历史KV Cache。本方法将概率校准移至配置阶段，请求阶段仅需哈希、加法和比较运算；在理想独立连续均匀哈希模型下，经校准后各节点被选概率等于其权重占比，实际实现按误差阈值验证。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T14:03:37+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T14:08:19.087175+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261215140231164800",
+      "title": "Interfax: Russia bans non-producers from exporting liquefied hydrocarbon gases t",
+      "url": "https://www.jin10.com/#/flash/20261215140231164800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "Interfax: Russia bans non-producers from exporting liquefied hydrocarbon gases through April 30.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T14:02:30+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T14:08:19.087175+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261215140227894800",
+      "title": "据国际文传电讯社：俄罗斯禁止非生产商出口液化烃气体，禁令持续至4月30日。",
+      "url": "https://www.jin10.com/#/flash/20261215140227894800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "据国际文传电讯社：俄罗斯禁止非生产商出口液化烃气体，禁令持续至4月30日。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T14:02:27+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T14:08:19.087175+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261215140116327800",
+      "title": "美银警告AI繁荣暗藏次贷危机式风险：财富增长预期逆转或冲击美国经济",
+      "url": "https://www.jin10.com/#/flash/20261215140116327800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "美国居民持有的股票市值已相当于GDP的384%，远超互联网泡沫破裂前水平。美银警告，AI繁荣若降温，财富缩水可能冲击消费与经济增长。点击查看...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T14:01:16+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T14:08:19.087175+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 1
+      }
+    },
+    {
+      "id": "jin10:20261215135736772800",
+      "title": "金十快讯",
+      "url": "https://www.jin10.com/#/flash/20261215135736772800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T13:57:36+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T14:08:19.087175+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
     {
       "id": "jin10:20261215135721761800",
       "title": "China’s A-share CPO stocks jumped, with Accelink Technologies hitting the 10% da",
