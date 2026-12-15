@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-15T08:32:33.724848+08:00",
-  "count": 1736,
+  "generated_at": "2026-12-15T08:35:28.212923+08:00",
+  "count": 1743,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 18,
+      "count": 19,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,102 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47P1Y3:0",
+      "title": "Pioneer Minerals Secures Amancay Mine Option At San Francisco Project",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47P1Y3:0-pioneer-minerals-secures-amancay-mine-option-at-san-francisco-project/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:34:24+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:35:21.729981+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:PMM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47P20S:0",
+      "title": "Ventia Services Awarded Two-Year Extension To South Australian Government Facilities Contract",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47P20S:0-ventia-services-awarded-two-year-extension-to-south-australian-government-facilities-contract/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:33:57+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:35:21.729981+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:VNT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47P23V:0",
+      "title": "Element 25 Signs Main Construction Contract For Butcherbird Expansion With Qetra",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47P23V:0-element-25-signs-main-construction-contract-for-butcherbird-expansion-with-qetra/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:33:49+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:35:21.729981+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:E25"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47P238:0",
+      "title": "Battery Age Minerals Secures Anbat Gold Project In Egypt Under Open Blocks System",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47P238:0-battery-age-minerals-secures-anbat-gold-project-in-egypt-under-open-blocks-system/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:33:33+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:35:21.729981+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:BM8"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47P1YI:0",
       "title": "T.Krungthai Industries Approves Cessation Of Operations At Kabinburi Factory",
@@ -462,6 +558,25 @@
       }
     },
     {
+      "id": "yahoo:https://finance.yahoo.com/technology/articles/microsoft-msft-said-internal-glitch-001306188.html?.tsrc=rss",
+      "title": "Microsoft (MSFT) Said An Internal Glitch Caused Its Azure Storage Outage",
+      "url": "https://finance.yahoo.com/technology/articles/microsoft-msft-said-internal-glitch-001306188.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Microsoft (NasdaqGS:MSFT) experienced a multi region Azure Storage outage traced to an internal agent glitch, rather than a cyberattack. The disruption affected customers across several cloud regions before services were restored, raising fresh questions about Azure Storage resilience. Microsoft engineers identified the faulty internal component as the source of the incident and began adjustments to help prevent a recurrence. The Azure Storage outage tied to an internal agent fault is only...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:13:06+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:35:21.531023+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261214008727:0",
       "title": "Woolworths's Daily Sales Hit Could Grow — Market Talk",
       "url": "https://www.tradingview.com/news/DJN_DN20261214008727:0-woolworths-s-daily-sales-hit-could-grow-market-talk/",
@@ -555,6 +670,25 @@
           "KRX:005930"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/fsd-subscription-expansion-altering-investment-001237964.html?.tsrc=rss",
+      "title": "Is FSD Subscription Expansion Altering The Investment Case For Tesla (TSLA)?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/fsd-subscription-expansion-altering-investment-001237964.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Tesla has added China to the list of markets eligible for its monthly Full Self-Driving subscription and is preparing to roll out FSD Supervised to four Latin American countries, extending its shift toward software and recurring revenue beyond its core vehicle sales. The move gives Tesla another way to monetize its installed base at a time when China vehicle demand has been under pressure, which may increase the relative importance of software margins and usage based income in the overall...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:12:37+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:35:21.531023+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47P23K:0",
@@ -21528,6 +21662,30 @@
         "symbols": [
           "NYSE:SPOT"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8896767",
+      "title": "Liang killing spurs talk on anti-Asian violence, NYC mayor tells NBC - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWnZJcmtjeXo1T2VPajBvb2I4ZDc0WmV4UkM5cWV0dXBtTEIxTjVoSTdmci0yb1FjVVYzWFlJOU9iYXNkUnAyVFVxUEplV1NCT04zTXRuNVVvdTE2cURQaTdveDhPUUhuTjg0eHdGczE4NXBPd0xkOUxVLXIwY0dxSmZzamFnaGt0SlI4TkkxWjZGWGZOcEJWUXBXVGp0bVcxU09HMEs0S0ZwUnkxQ1E?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Liang killing spurs talk on anti-Asian violence, NYC mayor tells NBC Reuters",
+      "content": "Liang killing spurs talk on anti-Asian violence, NYC mayor tells NBC Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T03:50:10+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:35:21.927168+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
