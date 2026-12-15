@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T00:20:35.571658+08:00",
-  "count": 102,
+  "generated_at": "2026-12-16T00:26:38.181380+08:00",
+  "count": 103,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html?.tsrc=rss",
+      "title": "Nvidia stock sinks 2%, on pace for lowest close since May 2025",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-falls-2-stock-hits-new-2026-low-as-headwinds-mount-162034358.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia shares hit a new intraday low for 2026, with technical levels warning of further downside.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:20:34+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T00:26:30.279267+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-15:newsml_RSO4272Ha:0",
       "title": "REG - Jersey Oil & Gas PLC - Holding(s) in Company",
