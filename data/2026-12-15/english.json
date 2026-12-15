@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-15T14:50:16.843561+08:00",
-  "count": 2879,
+  "generated_at": "2026-12-15T14:53:21.249198+08:00",
+  "count": 2890,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 6,
       "error": ""
     },
     {
@@ -135,6 +135,53 @@
       }
     },
     {
+      "id": "tradingview:moneycontrol:c7c3b2c5d094b:0",
+      "title": "India-US trade deal: Vaibhav Global, Goldiam Intl, PC Jeweller shares rally up to 16% after Modi, Trump sign historic pact",
+      "url": "https://www.tradingview.com/news/moneycontrol:c7c3b2c5d094b:0-india-us-trade-deal-vaibhav-global-goldiam-intl-pc-jeweller-shares-rally-up-to-16-after-modi-trump-sign-historic-pact/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T14:48:12+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T14:53:15.515711+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:0286d908c094b:0",
+      "title": "Tom Lee Expects Stocks To Rebound Strongly In December, While BTIG's Jonathan Krinsky Sees More Downside Ahead",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-expects-stocks-to-rebound-strongly-in-december-while-btig-s-jonathan-krinsky-sees-more-downside-ahead/cN5UtTfRaGl",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T14:47:30+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T14:53:15.515711+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SP:SPX",
+          "NASDAQ:NDX"
+        ]
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261215000408:0",
       "title": "Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves",
       "url": "https://www.tradingview.com/news/DJN_DN20261215000408:0-reserve-bank-of-australia-sells-nearly-half-of-its-gold-reserves/",
@@ -179,6 +226,32 @@
         "urgency": 2,
         "symbols": [
           "PSE:ALI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:573fd0024094b:0",
+      "title": "Warren Buffett’s Wife Could Own Nearly 11 Times More Of NVDA, AAPL And MSFT Than Berkshire Through One Index Fund",
+      "url": "https://stocktwits.com/news-articles/markets/equity/warren-buffett-will-wife-nvidia-apple-microsoft-17-million/cN5Us6nRaGk",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T14:45:01+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T14:53:15.515711+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SP:SPX",
+          "NASDAQ:NVDA",
+          "NASDAQ:AAPL"
         ]
       }
     },
@@ -244,6 +317,49 @@
       "published_at": "2026-12-15T14:45:00+08:00",
       "published_date": "2026-12-15",
       "fetched_at": "2026-12-15T14:50:12.226443+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:SWICH"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/swi-compute-selects-gigabyte-primary-064500406.html?.tsrc=rss",
+      "title": "SWI Compute Selects GIGABYTE as Primary OEM for Its NVIDIA-Accelerated AI Cloud in Europe",
+      "url": "https://finance.yahoo.com/technology/ai/articles/swi-compute-selects-gigabyte-primary-064500406.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "SWI Compute, the AI Infrastructure business of SWI Group (Euronext Amsterdam: SWICH) an NVIDIA Cloud Partner, today announced that it has selected GIGABYTE as its primary OEM partner for its European AI factories. The deployments bring nearly 9,000 NVIDIA GPUs online across Europe, built on GIGABYTE systems spanning NVIDIA HGX B300 and HGX B200 platforms, NVIDIA GB300 NVL72 rack-scale systems and NVIDIA Vera Rubin NVL72.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T14:45:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T14:53:15.380165+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:prnewswire:a1d8c5c77fe0f:0",
+      "title": "SWI Compute Selects GIGABYTE as Primary OEM for Its NVIDIA-Accelerated AI Cloud in Europe",
+      "url": "https://www.tradingview.com/news/prnewswire:a1d8c5c77fe0f:0-swi-compute-selects-gigabyte-as-primary-oem-for-its-nvidia-accelerated-ai-cloud-in-europe/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T14:45:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T14:53:15.515711+08:00",
       "crawl_date": "2026-12-15",
       "lang": "en",
       "category": "english",
@@ -22539,6 +22655,25 @@
       "extra": {}
     },
     {
+      "id": "msn:ea3a0c75e1e429914ebdeb742cfbdc9969e10e71",
+      "title": "Stock Market Live Updates: Sensex falls over 200 pts, Nifty below 25,900; oil & gas stocks ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20e3db75ac48dd8a1b381a888937c0&url=https%3a%2f%2feconomictimes.indiatimes.com%2fmarkets%2fstocks%2flive-blog%2fbse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-lt-mm-share-price-15-december-2026%2fliveblog%2f136744055.cms&c=6057343654733445589&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "GIFT Nifty trades 125 points, or 0.48%, higher at 26,058.5 on the NSE IX, signalling a positive start for Dalal Street on Tuesday.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T06:25:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T14:53:17.305729+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47P19B:0",
       "title": "Corn, soy basis bids mixed in muted trade",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47P19B:0-corn-soy-basis-bids-mixed-in-muted-trade/",
@@ -32801,6 +32936,25 @@
       "published_at": "2026-12-15T05:13:00+08:00",
       "published_date": "2026-12-15",
       "fetched_at": "2026-12-15T14:50:14.148132+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d92e26e770bd9685052653ff5cbbe602d78685a9",
+      "title": "NIKKON HoldingsLtd (TSE:9072) Stock Looks Priced At A Premium To Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20e3db7acb40db853eb2c95f15e6af&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fnikkon-holdingsltd-tse-9072-stock-051337541.html&c=7361079086430322888&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "NIKKON HoldingsLtd has delivered a powerful long term share price run, which naturally raises a question for anyone looking at the chart today. Is the current ¥4,195 price adequately supported by the ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T05:13:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T14:53:17.305729+08:00",
       "crawl_date": "2026-12-15",
       "lang": "en",
       "category": "english",
@@ -50340,6 +50494,25 @@
       "extra": {}
     },
     {
+      "id": "msn:2144a3b8bffa7c7a1df535b55af8d3a2956c7e04",
+      "title": "Oracle Corporation (ORCL) Q2 2027 Earnings Call Transcript",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20e3db7acb40db853eb2c95f15e6af&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4977799-oracle-corporation-orcl-q2-2027-earnings-call-transcript&c=16996346264561348747&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Oracle Corporation ( ORCL) Q2 2027 Earnings Call December 14, 2026 5:00 PM EST Good day, everyone, and welcome to the Oracle Corporation's Second Quarter Fiscal Year 2027 Earnings Call. Just a ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T01:04:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T14:53:17.305729+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-14:newsml_RSN2273Ha:0",
       "title": "REG - IP Group PLC - Holding(s) in Company",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-14:newsml_RSN2273Ha:0-reg-ip-group-plc-holding-s-in-company/",
@@ -55986,6 +56159,25 @@
       "extra": {}
     },
     {
+      "id": "msn:9735647644c78e802a8279b318807a89dbd1ea00",
+      "title": "Stock Market News From Dec. 14, 2026: Today’s Sharp Market Reversal Has a Silver Lining",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20e3db75ac48dd8a1b381a888937c0&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-121426&c=1049063196255783912&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq are falling to kick off the final full trading week of 2026 for the stock market.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T00:40:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T14:53:17.305729+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:c83f5e3f17303:0",
       "title": "Barclays maintains Brighthouse Finl at Equal-Weight, lowers price target to $25 from $65",
       "url": "https://www.tradingview.com/news/tradingview:c83f5e3f17303:0-barclays-maintains-brighthouse-finl-at-equal-weight-lowers-price-target-to-25-from-65/",
@@ -57980,6 +58172,25 @@
       "published_at": "2026-12-15T00:39:00+08:00",
       "published_date": "2026-12-15",
       "fetched_at": "2026-12-15T14:50:14.148132+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4a8274714575b42a4b71b840d5fbca25e7a5fb8b",
+      "title": "Stock Market News, Dec. 14, 2026: Stocks Drop to Start the Week",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20e3db75ac48dd8a1b381a888937c0&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-14-2026&c=2538661139996482676&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow along for the latest news and analysis on stocks, bonds, oil markets and indices. Get live updates on the S&P 500, Dow Jones and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T00:39:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T14:53:17.305729+08:00",
       "crawl_date": "2026-12-15",
       "lang": "en",
       "category": "english",
@@ -66415,6 +66626,25 @@
       "published_at": "2026-12-15T00:00:00+08:00",
       "published_date": "2026-12-15",
       "fetched_at": "2026-12-15T14:47:18.036460+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:650a54a0763e76607cbd70080046ad3355257c52",
+      "title": "How did the global economy survive 2026?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b20e3dbfdc24817bb631ddc94e70c19&url=https%3a%2f%2fwww.economist.com%2finsider%2finside-economics%2fhow-did-the-global-economy-survive-2026&c=84772493192383016&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "After another year of shocks the world economy looks…all right. Global growth has proved stronger than feared in the face of disruption—as it has done in every year of the 2020s so far. Why do the ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T00:00:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T14:53:17.305729+08:00",
       "crawl_date": "2026-12-15",
       "lang": "en",
       "category": "english",
