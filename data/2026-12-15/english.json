@@ -3,13 +3,13 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-15T08:02:33.604337+08:00",
-  "count": 1685,
+  "generated_at": "2026-12-15T08:05:27.868053+08:00",
+  "count": 1699,
   "sources": [
     {
       "name": "alpaca",
       "status": "ok",
-      "count": 6,
+      "count": 7,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:144230795",
+      "title": "UK CMA Orders Meta to Maintain WhatsApp Interoperability with Rival AI Agents",
+      "url": "https://www.marketscreener.com/news/meta-platforms-must-keep-whatsapp-open-to-rival-ai-agents-pending-uk-investigation-cma-says-ce7850dedd88f425",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "The UK's competition watchdog has mandated that Meta must allow rival AI agents to operate on WhatsApp while it conducts an ongoing investigation.",
+      "content": "The UK Competition and Markets Authority (CMA) has issued an order requiring Meta Platforms, Inc. to keep WhatsApp open to third-party AI agents during the course of a pending regulatory investigation. This mandate aims to ensure fair competition and prevent potential anti-competitive practices regarding AI integration on the messaging platform. The decision reflects the regulator's ongoing scrutiny of Meta's platform policies and their impact on the broader AI ecosystem.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:02:16+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:05:22.094333+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "META"
+        ]
+      }
+    },
     {
       "id": "alpaca:144230788",
       "title": "JPMorgan Global Head of M&A Shares Outlook on AI Infrastructure and Dealmaking",
@@ -135,6 +159,30 @@
       }
     },
     {
+      "id": "tradingview:coinmarketcal:19c858d57094b:0",
+      "title": "Injective: USDC.n winds down - 12 Jan 2027",
+      "url": "https://coinmarketcal.com/event/usdc-n-wind-down-53119344-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:01:30+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:05:22.213262+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:INJUSD"
+        ]
+      }
+    },
+    {
       "id": "alpaca:144230784",
       "title": "Johnson & Johnson Announces Phase 1 Data for JNJ-9968 in Essential Thrombocythemia",
       "url": "https://www.prnewswire.com/news-releases/johnson--johnson-reports-promising-first-data-for-novel-investigational-calrmutOcd3-t-cell-engaging-antibody-in-essential-thrombocythemia-302966988.html",
@@ -183,6 +231,263 @@
       }
     },
     {
+      "id": "tradingview:DJN_DN20261214008677:0",
+      "title": "Correction to Oracle Reports Surging 2Q Cloud Growth — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261214008677:0-correction-to-oracle-reports-surging-2q-cloud-growth-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:01:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:05:22.213262+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ORCL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261214007478:0",
+      "title": "Correction to Oracle Shares Move Higher After Progress Reported on Data-Center Buildout — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261214007478:0-correction-to-oracle-shares-move-higher-after-progress-reported-on-data-center-buildout-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:01:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:05:22.213262+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ORCL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261214008679_20261214008679:0",
+      "title": "Nikkei Stock Average Opens 0.55% Lower at 58363.00",
+      "url": "https://www.tradingview.com/news/DJN_DN20261214008679_20261214008679:0-nikkei-stock-average-opens-0-55-lower-at-58363-00/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:01:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:05:22.213262+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261214008682_20261214008682:0",
+      "title": "South Korea's Kospi Opens 0.5% Lower at 5105.12",
+      "url": "https://www.tradingview.com/news/DJN_DN20261214008682_20261214008682:0-south-korea-s-kospi-opens-0-5-lower-at-5105-12/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:01:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:05:22.213262+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:ed669f1a6094b:0",
+      "title": "Zano: Hard Fork 8 restores Gateway Addresses - Q1 2027",
+      "url": "https://coinmarketcal.com/event/hard-fork-8-57823815-6",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:00:53+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:05:22.213262+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:ZANOUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47P1B0:0",
+      "title": "IMF approves new $1.43 billion credit facility for Zambia",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47P1B0:0-imf-approves-new-1-43-billion-credit-facility-for-zambia/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:00:19+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:05:22.213262+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tmx_newsfile:ff14ef58f094b:0",
+      "title": "CCC News Release",
+      "url": "https://www.newsfilecorp.com/release/328684/CCC-News-Release",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:00:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:05:22.213262+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:CACR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:f5d78bbc93079:0",
+      "title": "The Canadian Chrome Company (CACR) Ends Proposed 25% Newcon Interest Acquisition",
+      "url": "https://www.tradingview.com/news/tradingview:f5d78bbc93079:0-the-canadian-chrome-company-cacr-ends-proposed-25-newcon-interest-acquisition/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:00:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:05:22.213262+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:CACR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261214008670:0",
+      "title": "The New Fast-Food War: McDonald's vs. Its Own Franchisees — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261214008670:0-the-new-fast-food-war-mcdonald-s-vs-its-own-franchisees-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:00:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:05:22.213262+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MCD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:the_block:44c7c0e15094b:0",
+      "title": "NYC Council threatens Polymarket with subpoena at heated prediction market hearing",
+      "url": "https://www.theblock.co/news/regulation/2026-12-14-nyc-council-threatens-polymarket-subpoena-heated-prediction-market-hearing-455371?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T07:59:32+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:05:22.213262+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:POLYMARKET",
+          "NASDAQ:KALSHI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261214008661:0",
+      "title": "Australian Consumer Sentiment Firmer On Hopes Rates Have Peaked",
+      "url": "https://www.tradingview.com/news/DJN_DN20261214008661:0-australian-consumer-sentiment-firmer-on-hopes-rates-have-peaked/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T07:58:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:05:22.213262+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261214008657:0",
       "title": "ResMed's New Bull Untroubled by Thought of Philips's Return — Market Talk",
       "url": "https://www.tradingview.com/news/DJN_DN20261214008657:0-resmed-s-new-bull-untroubled-by-thought-of-philips-s-return-market-talk/",
@@ -203,6 +508,30 @@
         "urgency": 2,
         "symbols": [
           "NYSE:RMD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:smallcaps:241a8660a094b:0",
+      "title": "Elevate Uranium Boosts Marenica MRE to 58.8Mlbs as Scoping Study Nears",
+      "url": "https://smallcaps.com.au/article/elevate-uranium-boosts-marenica-mre-to-588mlbs-as-scoping-study-nears",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Small Caps",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T07:54:49+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:05:22.213262+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:EL8"
         ]
       }
     },
