@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-15T08:17:32.956515+08:00",
-  "count": 1719,
+  "generated_at": "2026-12-15T08:20:20.681850+08:00",
+  "count": 1726,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,52 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261214008747:0",
+      "title": "Nikkei Falls 0.6%, Tracking Wall Street's Losses — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261214008747:0-nikkei-falls-0-6-tracking-wall-street-s-losses-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:17:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:20:14.385025+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:smallcaps:90e988823094b:0",
+      "title": "AFG Securities Mortgage Applications Fall 18% as Investor Lending Retreats",
+      "url": "https://smallcaps.com.au/article/afg-securities-mortgage-applications-fall-18-percent-as-b6687346",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Small Caps",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:15:52+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:20:14.385025+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:AFG"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261214008730:0",
       "title": "Cyber Concerns Magnify Huntington Bank's Worst Year Since 2009 — Barrons.com",
@@ -107,6 +153,102 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:STRIPE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:42d439d84094b:0",
+      "title": "Cloudflare Lands Record $8.6 Billion AI Deal With Mystery Customer",
+      "url": "https://www.marketbeat.com/instant-alerts/event-cloudflare-lands-record-86-billion-ai-deal-with-mystery-customer-2026-12-14/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:13:10+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:20:14.385025+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NET"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:98831005f094b:0",
+      "title": "RCI Hospitality Q4 Earnings Call Highlights",
+      "url": "https://www.marketbeat.com/instant-alerts/transcript-rci-hospitality-q4-earnings-call-highlights-2026-12-14/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:13:10+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:20:14.385025+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:RICK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:61f125afe094b:0",
+      "title": "Kestra Medical Technologies Q2 Earnings Call Highlights",
+      "url": "https://www.marketbeat.com/instant-alerts/transcript-kestra-medical-technologies-q2-earnings-call-highlights-2026-12-14/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:13:09+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:20:14.385025+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:KMTS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:a5e0a39c6094b:0",
+      "title": "What Dave & Buster's Entertainment (PLAY) Said on Its Q3 Earnings Call",
+      "url": "https://www.marketbeat.com/instant-alerts/transcript-what-dave-busters-entertainment-play-said-on-its-q3-earnings-call-2026-12-14/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:13:09+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:20:14.385025+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PLAY"
         ]
       }
     },
@@ -349,6 +491,25 @@
           "NYSE:ORCL"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/?.tsrc=rss",
+      "title": "Chamath Palihapitiya Warns the AI Data Center Boom Is Hitting a Funding Wall",
+      "url": "https://247wallst.com/investing/2026/12/14/chamath-palihapitiya-warns-the-ai-data-center-boom-is-hitting-a-funding-wall/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A multi-gigawatt data center for Anthropic just stopped mid-build because its developer couldn't raise the cash. If debt now funds the AI boom, your 401(k) index fund may be more exposed than you think.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:07:28+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T08:20:13.561559+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_SN20261214009343:0",
