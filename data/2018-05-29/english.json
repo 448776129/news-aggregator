@@ -1,0 +1,61 @@
+{
+  "date": "2018-05-29",
+  "category": "english",
+  "category_name": "英文新闻",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-15T22:05:40.795932+08:00",
+  "count": 1,
+  "sources": [
+    {
+      "name": "alpaca",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "finnhub",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "msn",
+      "status": "ok",
+      "count": 1,
+      "error": ""
+    },
+    {
+      "name": "tradingview",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "yahoo",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    }
+  ],
+  "items": [
+    {
+      "id": "msn:http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21492fdd0a4bdb8fc31a02cdb4b439&url=https%3a%2f%2fwww.cnbc.com%2fchina-economy%2f&c=16086277071209177195&mkt=en-us",
+      "title": "China Economy",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21492fdd0a4bdb8fc31a02cdb4b439&url=https%3a%2f%2fwww.cnbc.com%2fchina-economy%2f&c=16086277071209177195&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Got a confidential news tip? We want to hear from you. Sign up for free newsletters and get more CNBC delivered to your inbox Get this delivered to your inbox, and ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2018-05-29T16:31:00+08:00",
+      "published_date": "2018-05-29",
+      "fetched_at": "2026-12-15T22:05:36.955448+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    }
+  ]
+}
