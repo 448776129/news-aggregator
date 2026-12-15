@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T00:03:09.035516+08:00",
-  "count": 2981,
+  "generated_at": "2026-12-16T00:05:38.457414+08:00",
+  "count": 2982,
   "sources": [
     {
       "name": "cls",
@@ -15,17 +15,38 @@
     {
       "name": "jin10",
       "status": "ok",
-      "count": 50,
+      "count": 48,
       "error": ""
     },
     {
       "name": "sina",
       "status": "ok",
-      "count": 50,
+      "count": 49,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "jin10:20261215235635842800",
+      "title": "The Dow has fallen below its year-end closing level, turning negative for the ye",
+      "url": "https://www.jin10.com/#/flash/20261215235635842800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "The Dow has fallen below its year-end closing level, turning negative for the year.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T23:56:35+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-16T00:05:30.870813+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 1
+      }
+    },
     {
       "id": "jin10:20261215235631083800",
       "title": "道指跌破去年年底收盘位，年内表现转跌。",
