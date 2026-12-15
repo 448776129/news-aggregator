@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-15T17:17:32.155042+08:00",
-  "count": 3918,
+  "generated_at": "2026-12-15T17:20:51.301308+08:00",
+  "count": 3933,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
@@ -38,6 +38,127 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L5N47Q0LP:0",
+      "title": "Sleepily lower",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N47Q0LP:0-sleepily-lower/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T17:20:14+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T17:20:44.505445+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:SXXP",
+          "STOXX:SX8P",
+          "XETR:PUM",
+          "STOXX:SXXP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261215001328:0",
+      "title": "U.K. Jobs Market Unlikely to Raise Inflationary Concerns — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261215001328:0-u-k-jobs-market-unlikely-to-raise-inflationary-concerns-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T17:19:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T17:20:44.505445+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ECONOMICS:GBUR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L5N47Q0K2:0",
+      "title": "Polish inflation slows, outlook hinges on government price caps",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N47Q0K2:0-polish-inflation-slows-outlook-hinges-on-government-price-caps/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T17:17:28+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T17:20:44.505445+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-15:newsml_RSO3410Ha:0",
+      "title": "REG - EcofinGlobal U&I Tst - Appointment of New Director",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-15:newsml_RSO3410Ha:0-reg-ecofinglobal-u-i-tst-appointment-of-new-director/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T17:17:10+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T17:20:44.505445+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:EGL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:72af7e9df094b:0",
+      "title": "Form 8.5 (EPT/RI)-Pollen Street Group Limited",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421351/0/en/form-8-5-ept-ri-pollen-street-group-limited.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T17:17:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T17:20:44.505445+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:INVP"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47P204:0",
       "title": "Acciona Wins One Of The Biggest Transport Projects For Brisbane 2032 Olympics",
@@ -132,6 +253,28 @@
         "symbols": [
           "XETR:SMHN"
         ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:c3e02b5b5094b:0",
+      "title": "RESULT OF RIKSBANK CERTIFICATE SALE",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421350/0/en/result-of-riksbank-certificate-sale.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T17:15:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T17:20:44.505445+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -283,6 +426,30 @@
       }
     },
     {
+      "id": "tradingview:marketbeat:05d1dc2b7094b:0",
+      "title": "Invesco Eyes New Growth as November Inflows Hit $25 Billion",
+      "url": "https://www.marketbeat.com/instant-alerts/event-invesco-eyes-new-growth-as-november-inflows-hit-25-billion-2026-12-15/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T17:12:17+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T17:20:44.505445+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:IVZ"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-15:newsml_RSO3405Ha:0",
       "title": "REG - City of Lon Inv Grp - Holding(s) in Company",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-15:newsml_RSO3405Ha:0-reg-city-of-lon-inv-grp-holding-s-in-company/",
@@ -326,6 +493,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:ffbaab41d094b:0",
+      "title": "Financial Calendar 2027",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3421349/0/en/financial-calendar-2027.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T17:12:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T17:20:44.505445+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXCOP:NORTHM"
+        ]
       }
     },
     {
@@ -591,6 +782,28 @@
         "symbols": [
           "TVC:DXY"
         ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261215001226:0",
+      "title": "Energy Shock, Fed's Hawkish Policy Shift Fuel Dollar Strength — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261215001226:0-energy-shock-fed-s-hawkish-policy-shift-fuel-dollar-strength-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T17:09:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T17:20:44.505445+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -34301,6 +34514,25 @@
       "extra": {}
     },
     {
+      "id": "msn:ccd3421f5213297b7106d53d245a7bbe0d366de8",
+      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set to climb ahead of next round of inflation ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21066c85d545538fa8e78a812577a6&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-s-p-500-nasdaq-ppi-inflation-data-november&c=14121431822737821692&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow all the latest U.S. market action for Tuesday here as November's producer price index comes in.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:26:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T17:20:46.214544+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L2N47P14K:0",
       "title": "Reaction to the death of Brazilian Indigenous leader Raoni Metuktire",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47P14K:0-reaction-to-the-death-of-brazilian-indigenous-leader-raoni-metuktire/",
@@ -35093,6 +35325,25 @@
       "published_at": "2026-12-15T08:11:00+08:00",
       "published_date": "2026-12-15",
       "fetched_at": "2026-12-15T17:17:23.693706+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:99d3b406957b7482eae05b5cc07bc4fee6e97803",
+      "title": "OPC Energy (TASE:OPCE) Stock May Look Expensive Against Current Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21066cda474b8fb4b3b84dbffc62ec&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fopc-energy-tase-opce-stock-081252025.html&c=10252551329517824749&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "OPC Energy has delivered very strong share-price gains in recent years, so the key issue now is whether those levels can be supported by the earnings the business is generating. With the stock ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T08:11:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T17:20:46.214544+08:00",
       "crawl_date": "2026-12-15",
       "lang": "en",
       "category": "english",
@@ -38386,6 +38637,25 @@
       "published_at": "2026-12-15T07:10:00+08:00",
       "published_date": "2026-12-15",
       "fetched_at": "2026-12-15T17:17:23.693706+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:fd9e34469b75899673dbb87eb21e80f61970669e",
+      "title": "Can Wolters Kluwer (ENXTAM:WKL) Justify Its Price On Earnings?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21066cda474b8fb4b3b84dbffc62ec&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwolters-kluwer-enxtam-wkl-justify-071158067.html&c=4042436277938171450&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Wolters Kluwer has seen a mix of modest recent gains and a longer three year decline. This raises a straightforward question for anyone looking at the stock today: Do the company’s earnings justify ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T07:10:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T17:20:46.214544+08:00",
       "crawl_date": "2026-12-15",
       "lang": "en",
       "category": "english",
@@ -63330,6 +63600,25 @@
       "extra": {}
     },
     {
+      "id": "msn:8a1a5669f82b8345465760ac0f0550b6d5026d0a",
+      "title": "Japan’s Stock Market Could Be The World’s Best In 2027",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21066c85d545538fa8e78a812577a6&url=https%3a%2f%2fwww.forbes.com%2fsites%2frobertdaugherty%2f2026%2f12%2f14%2fjapans-stock-market-could-be-the-worlds-best-in-2027%2f&c=14246388749641840433&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Japan’s stock market outperformed major global markets in 2026. Discover why the Nikkei 225 could continue its rally and become a top-performing market in 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T02:35:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T17:20:46.214544+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:4ceae71d3f160:0",
       "title": "World Kinect Corporation (WKC) Declares $0.23 Quarterly Dividend",
       "url": "https://www.tradingview.com/news/tradingview:4ceae71d3f160:0-world-kinect-corporation-wkc-declares-0-23-quarterly-dividend/",
@@ -77856,6 +78145,25 @@
       "extra": {}
     },
     {
+      "id": "msn:6f5f351ad0cba14a413340f42de1ec4b37ea944f",
+      "title": "Stock Market News From Dec. 14, 2026: Today’s Sharp Market Reversal Has a Silver Lining",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21066c85d545538fa8e78a812577a6&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-121426&c=1049063196255783912&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq are falling to kick off the final full trading week of 2026 for the stock market.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T00:40:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T17:20:46.214544+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:c83f5e3f17303:0",
       "title": "Barclays maintains Brighthouse Finl at Equal-Weight, lowers price target to $25 from $65",
       "url": "https://www.tradingview.com/news/tradingview:c83f5e3f17303:0-barclays-maintains-brighthouse-finl-at-equal-weight-lowers-price-target-to-25-from-65/",
@@ -80781,6 +81089,25 @@
       "published_at": "2026-12-15T00:39:00+08:00",
       "published_date": "2026-12-15",
       "fetched_at": "2026-12-15T17:17:23.693706+08:00",
+      "crawl_date": "2026-12-15",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d7c7db86cc3b120a9a98d9b967c84a9729cd41a0",
+      "title": "Stock Market News, Dec. 14, 2026: Stocks Drop to Start the Week",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21066c85d545538fa8e78a812577a6&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-14-2026&c=2538661139996482676&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow along for the latest news and analysis on stocks, bonds, oil markets and indices. Get live updates on the S&P 500, Dow Jones and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-15T00:39:00+08:00",
+      "published_date": "2026-12-15",
+      "fetched_at": "2026-12-15T17:20:46.214544+08:00",
       "crawl_date": "2026-12-15",
       "lang": "en",
       "category": "english",
