@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T00:41:46.921482+08:00",
-  "count": 61,
+  "generated_at": "2026-12-16T00:44:33.957565+08:00",
+  "count": 62,
   "sources": [
     {
       "name": "cls",
@@ -21,11 +21,30 @@
     {
       "name": "sina",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxfe7256315.shtml",
+      "title": "OpenAI推出全新计算机交互产品，罗技股价下跌3%",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxfe7256315.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "周二，罗技（LOGI）股价下跌超 3%，诱因是 OpenAI 发布了名为 Skydive 的全新计算机交互产品，该产品依靠人工智能实现电脑自主操作。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:42:20+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T00:44:25.860099+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-16/doc-inkefxff9493359.shtml",
       "title": "道琼斯指数年内收益转负",
