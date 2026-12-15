@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T00:11:41.468304+08:00",
-  "count": 61,
+  "generated_at": "2026-12-16T00:14:47.320297+08:00",
+  "count": 63,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 0,
+      "count": 2,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/article/trump-and-xi-dine-tonight-trade-truce-rare-earth-exports-and-chip-regulations-may-not-be-on-the-menu-161144114.html?.tsrc=rss",
+      "title": "Trump and Xi dine tonight. Trade truce, rare earth exports, and chip regulations may not be on the menu",
+      "url": "https://finance.yahoo.com/markets/article/trump-and-xi-dine-tonight-trade-truce-rare-earth-exports-and-chip-regulations-may-not-be-on-the-menu-161144114.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A trade truce between the US and China is set to expire on Jan. 10, potentially reigniting tensions between the world's two largest economies.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:11:44+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T00:14:40.920505+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:DJN_DN20261215005179_20261215005193:0",
       "title": "Australian Oilseeds Holdings Announces Pricing of $1M Registered Direct Offering",
@@ -163,6 +182,25 @@
           "NYSE:VZ"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/small-business/articles/nonprofit-bbb-national-programs-board-160900250.html?.tsrc=rss",
+      "title": "Nonprofit BBB National Programs Board of Directors Elects Two New Board Members and Re-Elects Four Board Members",
+      "url": "https://finance.yahoo.com/small-business/articles/nonprofit-bbb-national-programs-board-160900250.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The Board of Directors of BBB National Programs, the nonprofit U.S. home of independent industry self-regulation, today announced the election of two new Board Members and the reelection of four Board Members for the 2027-2029 term. BBB National Programs operates more than 20 independent industry self-regulation programs that strengthen accountability and build consumer trust in the marketplace.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:09:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T00:14:40.920505+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47P25N:0",
