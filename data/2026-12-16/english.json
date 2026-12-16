@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T08:44:28.732790+08:00",
-  "count": 2054,
+  "generated_at": "2026-12-16T08:47:32.829798+08:00",
+  "count": 2057,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "error": ""
     },
     {
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47R00M:0",
+      "title": "Brent oil may fall toward $81.39",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R00M:0-brent-oil-may-fall-toward-81-39/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T08:45:43+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T08:47:25.580419+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEEUR:BRN1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L2N47R00S:0",
       "title": "Palm oil to test resistance at 4,453 ringgit",
@@ -4036,6 +4061,30 @@
           "TVC:DJI",
           "NASDAQ:IXIC"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8904824",
+      "title": "Starbucks CEO says the coffee giant's turnaround is gaining steam",
+      "url": "https://www.cnbc.com/2026/12/15/starbucks-ceo-says-the-coffee-giants-turnaround-is-gaining-steam.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Starbucks CEO Brian Niccol said his turnaround strategy is paying off.",
+      "content": "Starbucks CEO Brian Niccol said his turnaround strategy is paying off.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T07:30:07+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T08:47:25.664079+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108259666-1769793014617-gettyimages-2258480321-NICCOL_INTERVIEW.jpeg?v=1769793046&w=1920&h=1080"
       }
     },
     {
@@ -45206,6 +45255,25 @@
       "published_at": "2026-12-16T00:33:00+08:00",
       "published_date": "2026-12-16",
       "fetched_at": "2026-12-16T08:44:22.283965+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:b825989ef7d65d1f55fb85193ec08a9a01dc6707",
+      "title": "Sensex Today | Stock Market Live Updates: Nifty has factors in place for gains amidst US ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21df9d5d114c0abe2f262e64ebefa9&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-oil-us-fall-hdfc-bank-lt-sansera-maruti-groww-anand-rathi-share-price-liveblog-20055224.htm&c=9759251105964238264&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The Nifty 50 index has not gone anywhere in the last two sessions, stuck in the 25,800 - 26,050 range. However, the factors are falling in favour of the bulls, at least on the global front.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:33:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T08:47:28.047124+08:00",
       "crawl_date": "2026-12-16",
       "lang": "en",
       "category": "english",
