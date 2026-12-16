@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T21:32:32.034751+08:00",
-  "count": 5703,
+  "generated_at": "2026-12-16T21:35:36.502804+08:00",
+  "count": 5716,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 43,
+      "count": 46,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 5,
+      "count": 8,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:145480451",
+      "title": "Argus Initiates Arch Capital at Buy With $125 Price Target",
+      "url": "https://www.marketscreener.com/news/argus-initiates-arch-capital-at-buy-with-125-price-target-ce7850dcd98df62d",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Argus Research has initiated coverage of Arch Capital Group Ltd. with a 'Buy' rating and a price target of $125.",
+      "content": "Argus Research has initiated coverage on Arch Capital Group Ltd. with a 'Buy' rating. The firm set a price target of $125 for the company's shares. This action represents a new analyst assessment of the company's market position and outlook.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T21:32:14+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T21:35:26.987206+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "ACGL"
+        ]
+      }
+    },
     {
       "id": "tradingview:urn:live_audio:quartr.com:758059:0",
       "title": "Worthington Enterprises Q2 2027 Earnings Call Is Live",
@@ -9465,6 +9489,25 @@
           "NYSE:ABM"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/ef0a88fe-8afa-379b-b8d9-0089589fe39d/the-stock-market-faces-an.html?.tsrc=rss",
+      "title": "The Stock Market Faces an Uphill Battle to Save a Lost Year",
+      "url": "https://finance.yahoo.com/m/ef0a88fe-8afa-379b-b8d9-0089589fe39d/the-stock-market-faces-an.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The S&P 500 faces a battle to hold on to its 2026 gains after the Dow and Nasdaq’s were brutally wiped out in the previous session.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T20:41:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T21:35:26.718072+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L3N47R0U6:0",
@@ -23598,6 +23641,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8907189",
+      "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts Reuters",
+      "content": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T19:04:47+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T21:35:27.112933+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "tradingview:urn:summary_document_report:quartr.com:4447821:0",
@@ -58325,6 +58392,25 @@
       "extra": {}
     },
     {
+      "id": "msn:8563383b87ee7b629770aaaebe4cb476ca9b611b",
+      "title": "Stock Market Today: Futures Rise After Two Days of Steep Losses as Chip Stocks Jump; Dow ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22939ef7e24b2dbd2198191c03948d&url=https%3a%2f%2fwww.investopedia.com%2fstock-market-today-dow-jones-today-s-and-p-500-nasdaq-12162026-12383696&c=12088806158517458114&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Stock futures are pointing to a higher open Wednesday as the market looks to rebound from a slump that has wiped out the 2026 gains for major indexes.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T13:18:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T21:35:28.721790+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47R06Q:0",
       "title": "New York AG probes Nvidia board's knowledge of Huang affairs, customer dealings, WSJ reports",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47R06Q:0-new-york-ag-probes-nvidia-board-s-knowledge-of-huang-affairs-customer-dealings-wsj-reports/",
@@ -62084,6 +62170,25 @@
       "extra": {}
     },
     {
+      "id": "msn:40e1d8f2ed36243652b888567a47d690294d4f85",
+      "title": "Ahead Of Earnings, Accenture Remains One Of The Best AI Bets",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22939f639740509bf09fb7f8e2e4f1&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4978243-ahead-of-earnings-accenture-stock-remains-one-of-best-ai-bets&c=2743370557012286054&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The bull case for Accenture: its model-agnostic AI integration strategy positions it to benefit from adoption, at roughly 17x trailing earnings.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T12:15:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T21:35:28.721790+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47R066:0",
       "title": "Australia's Maas Group says CEO's near $900 million offer undervalues company",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47R066:0-australia-s-maas-group-says-ceo-s-near-900-million-offer-undervalues-company/",
@@ -62268,6 +62373,25 @@
       "published_at": "2026-12-16T12:10:00+08:00",
       "published_date": "2026-12-16",
       "fetched_at": "2026-12-16T20:56:17.611090+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:06e11f95b57905d03cfd31a89b6a1720279c9af7",
+      "title": "The 'godfather' of technical analysis expected a stock-market correction. What he sees now ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22939ef7e24b2dbd2198191c03948d&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthe-godfather-of-technical-analysis-expected-a-stock-market-correction-what-he-sees-now-is-worse%2far-AA2jGM2J&c=8067806921939257858&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "What Ralph Acampora needs to see before calling a bottom. Plus, Trump Media’s nuclear bet, how your net worth stacks up for your age and a cancer-screening blood test Medicare could soon cover.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T12:10:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T21:35:28.721790+08:00",
       "crawl_date": "2026-12-16",
       "lang": "en",
       "category": "english",
@@ -63027,6 +63151,25 @@
           "NASDAQ:ORKA"
         ]
       }
+    },
+    {
+      "id": "msn:bf28952e56d985767e12021ad120283a5f7deeab",
+      "title": "What Has The Market Missed In D-Wave Stock's Drop?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22939ef7e24b2dbd2198191c03948d&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fmarket-missed-d-wave-stocks-115759592.html&c=5791242821430489919&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "D-Wave Quantum stock has lost about two-thirds of its value over the past year. You may still think of D-Wave as a research lab that rents out time on experimental machines, but it now also sells ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T11:57:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T21:35:28.721790+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:moneycontrol:2c5ad3ed2094b:0",
@@ -65370,6 +65513,25 @@
       "extra": {}
     },
     {
+      "id": "msn:08567e40555f2523505d439c0a8f76ee0c4cbcf8",
+      "title": "What's Different About Oracle Stock After Earnings?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22939f639740509bf09fb7f8e2e4f1&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwhats-different-oracle-stock-earnings-110102032.html&c=4084973060832482354&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "If you own Oracle, or have been waiting to buy it, its latest report was hard to miss. The stock rose about 10% on Tuesday, December 15, the day after the report, while the S&P 500 fell 1.3%. Yet in ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T11:02:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T21:35:28.721790+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "alpaca:145358977",
       "title": "Marriott International Names New Course Enterprises 2026 Development Partner of the Year",
       "url": "https://www.businesswire.com/newsroom/industry/construction-property/residential-real-estate",
@@ -66268,6 +66430,25 @@
       "extra": {}
     },
     {
+      "id": "msn:cce534922f2a6db1d8014bb344d08efa86a0aa85",
+      "title": "Analysis-round-the-clock US stock trading starts slow, but American market rumbles across Asia",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22939ef7e24b2dbd2198191c03948d&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fanalysis-round-the-clock-us-stock-trading-starts-slow-but-american-market-rumbles-across-asia%2far-AA2jGrci&c=17618609152889696042&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "By Gregor Stuart Hunter and Anirban Sen SINGAPORE, Dec 16 (Reuters) - The all-night US stocks session is shaping up as the domain of small traders, a rival to bourses in Asia and a catalyst for a ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T10:41:23+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T21:35:28.721790+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261215009547_20261215009547:0",
       "title": "APA Target Price Raised 1.2% to A$8.60/Share by UBS>APA.AU",
       "url": "https://www.tradingview.com/news/DJN_DN20261215009547_20261215009547:0-apa-target-price-raised-1-2-to-a-8-60-share-by-ubs-apa-au/",
@@ -66708,6 +66889,25 @@
           "ASX:FFM"
         ]
       }
+    },
+    {
+      "id": "msn:b3383fac24fa91cdf1ab70a7be9ea336ff825e98",
+      "title": "3 Things Investors Should Know About MindWalk's Q2 Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22939f639740509bf09fb7f8e2e4f1&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2f3-things-investors-know-mindwalks-102836531.html&c=18064661076926916761&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Cash reserves fell to C$2.1 million, so the path to positive adjusted EBITDA now leans on recurring software fees.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T10:27:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T21:35:28.721790+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:beincrypto:ce1c3f986094b:0",
@@ -79812,6 +80012,30 @@
         "symbols": [
           "NASDAQ:TRMB"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8907191",
+      "title": "Michigan sues Meta over allegedly profiting from scam advertisements - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVFJjTFdyOWc2eVB1WWF6Vjk0MDU1TEg3ZTBKaTRaV3FDY1NFaEF6b0V5YjVhOHlWRTRqYmFZOGJBU3lJUmRDakM5T2U5QktBT0JZX0UtV01IMFpuX0otMHpPcjc4YUNJcEtyeVZ1RmJabm9UYVZfNVJSWkNQTzMxNUxzVGN2SkZ2eE1kc05QM09yd0d5ZDJQZzhjVnVTQ0RXTllVM0l1c2VOR3VQUUhhZXh2cFpyZmZfUW9lcDNVVQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Michigan sues Meta over allegedly profiting from scam advertisements Reuters",
+      "content": "Michigan sues Meta over allegedly profiting from scam advertisements Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T06:52:11+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T21:35:27.112933+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -98881,6 +99105,25 @@
       "extra": {}
     },
     {
+      "id": "msn:33c4cbb583a0eeeb38937dab409bb11162b92459",
+      "title": "UnitedHealth Group 2027 Revenue To Eclipse $457 Billion On 13% Earnings Growth",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b22939f639740509bf09fb7f8e2e4f1&url=https%3a%2f%2fwww.forbes.com%2fsites%2fbrucejapsen%2f2026%2f12%2f15%2funitedhealth-group-2027-revenue-to-eclipse-457-billion-on-13-earnings-growth%2f&c=16006758958847782669&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "UnitedHealth Group, parent of the nation’s largest health insurance company, expects adjusted earnings per share growth of 13% for 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T04:07:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T21:35:28.721790+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L2N47Q0T7:0",
       "title": "Soybeans fall 1%, corn sags; wheat bounces after 10-month low",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47Q0T7:0-soybeans-fall-1-corn-sags-wheat-bounces-after-10-month-low/",
@@ -111408,6 +111651,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8907190",
+      "title": "Surging US power demand bolsters gas-to-nuclear strategy - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYjhBN1pKVHBIUzYyQWprWWpLcElvT0hhdTRtWk1xeHNDNDJxR2t1eXNBZkJpYXRJRXR1cVl3RUVZMmlJeW5wS0lHUFhsZVZlTEVRb252dHlKaklkOC1LeXJ6MGRmd3NWbnM1aWVXUFlTSEJrYjNtcUx5LUNEdmM0amtJdWNqUXJJTVVNdzlEVV9NZ1VLME45SVJ1MEZOU0I3aDFrTi1BcEdpaEwxTjNsS3czMjU3QQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Surging US power demand bolsters gas-to-nuclear strategy Reuters",
+      "content": "Surging US power demand bolsters gas-to-nuclear strategy Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T01:31:10+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T21:35:27.112933+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "tradingview:tradingview:985a77bd13509:0",
