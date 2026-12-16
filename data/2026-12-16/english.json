@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T09:53:30.644408+08:00",
-  "count": 2233,
+  "generated_at": "2026-12-16T09:56:30.183229+08:00",
+  "count": 2236,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,39 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47R02N:0",
+      "title": "Japan's Nikkei falls as hawkish Fed outlook weighs on sentiment",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47R02N:0-japan-s-nikkei-falls-as-hawkish-fed-outlook-weighs-on-sentiment/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T09:50:55+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T09:56:21.911488+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:NI225",
+          "TSE:TOPIX",
+          "TVC:IXIC",
+          "NASDAQ:NVDA",
+          "TSE:4062",
+          "TSE:9766",
+          "TSE:3099",
+          "TSE:6753",
+          "TSE:9984",
+          "TSE:9202"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L3N47R045:0",
       "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
@@ -45290,6 +45323,25 @@
       "extra": {}
     },
     {
+      "id": "msn:57935a76d9c5209470416905ddb64864a3555f47",
+      "title": "Stock Market News, Dec. 15, 2026: Dow Drifts Into Red for Year; Oracle Shares Rally",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21efc647c4402aa0c312e6afe5bab9&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-15-2026&c=1053323423013898721&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow along for the latest news and analysis on stocks, bonds, oil markets and indices. Get live updates on the S&P 500, Dow Jones and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T01:05:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T09:56:23.800919+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-15:newsml_RSO4333Ha:0",
       "title": "REG - Amundi SA SEGRO PLC Prologis, Inc. - Form 8.3 - Prologis, Inc.",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-15:newsml_RSO4333Ha:0-reg-amundi-sa-segro-plc-prologis-inc-form-8-3-prologis-inc/",
@@ -48455,6 +48507,25 @@
       "published_at": "2026-12-16T00:40:00+08:00",
       "published_date": "2026-12-16",
       "fetched_at": "2026-12-16T09:53:24.365391+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:549b19a5d13bbcb25787438eeb2ed36c7ad6bff5",
+      "title": "Stock Market News From Dec. 15, 2026: Dow’s 2026 Gains Are Gone. Today’s Market Reeks ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21efc647c4402aa0c312e6afe5bab9&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-121526&c=16118887484316695351&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq were all set to open higher ahead of producer inflation data. Oracle earnings after the close appear to have eased artificial-intelligence jitters.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:40:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T09:56:23.800919+08:00",
       "crawl_date": "2026-12-16",
       "lang": "en",
       "category": "english",
