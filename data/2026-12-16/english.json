@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T17:35:36.286789+08:00",
-  "count": 4050,
+  "generated_at": "2026-12-16T17:38:41.201575+08:00",
+  "count": 4073,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,433 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-16:newsml_RSP5522Ha:0",
+      "title": "REG - Brewin Dolphin W.M. Irish Res Prop REIT - Form-8.3-Irish Residential Properties 16.12.26",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-16:newsml_RSP5522Ha:0-reg-brewin-dolphin-w-m-irish-res-prop-reit-form-8-3-irish-residential-properties-16-12-26/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:37:43+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:IRES"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261216001990:0",
+      "title": "Sterling, Gilt Yields Fall Sharply After Subdued U.K. Inflation Data",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216001990:0-sterling-gilt-yields-fall-sharply-after-subdued-u-k-inflation-data/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:37:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:786e287d577a6:0",
+      "title": "European Shares Inch Lower Ahead Of ECB, BoE Meetings",
+      "url": "https://www.tradingview.com/news/dpa_afx:786e287d577a6:0-european-shares-inch-lower-ahead-of-ecb-boe-meetings/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:36:51+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "STOXX:SXXP"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html?.tsrc=rss",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures drift higher, Nvidia stock rises",
+      "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A sell-off halted, Nvidia stock rose, and Wall Street sent mixed signals on the direction for stocks in 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:36:40+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.516907+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47R0CG:0",
+      "title": "Dollar scales fresh highs on Fed rate hike bets; Swedish crown slides",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47R0CG:0-dollar-scales-fresh-highs-on-fed-rate-hike-bets-swedish-crown-slides/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:36:33+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:DXY",
+          "FX_IDC:USDSEK",
+          "FX:EURSEK",
+          "FX:GBPUSD",
+          "FX:EURUSD",
+          "FX_IDC:USDJPY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-16:newsml_RSP5521Ha:0",
+      "title": "REG - Varenne Capital Ptrs Bodycote PLC - Form 8.3 BODYCOTE",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-16:newsml_RSP5521Ha:0-reg-varenne-capital-ptrs-bodycote-plc-form-8-3-bodycote/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:36:18+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:BOY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-16:newsml_RSP5516Ha:0",
+      "title": "REG - Brewin Dolphin W.M. DCC Energy PLC - Form 8.3 - DCC Energy plc 161226",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-16:newsml_RSP5516Ha:0-reg-brewin-dolphin-w-m-dcc-energy-plc-form-8-3-dcc-energy-plc-161226/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:35:51+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:DCC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:da50234eee27f:0",
+      "title": "easyJet plc (EZJ) Norges Bank Reports 1.66% Stake After Share Purchases",
+      "url": "https://www.tradingview.com/news/tradingview:da50234eee27f:0-easyjet-plc-ezj-norges-bank-reports-1-66-stake-after-share-purchases/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:35:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:EZJ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47R08Z:0",
+      "title": "Middle East Crude-Benchmarks' discounts widen ahead of SOMO tender",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R08Z:0-middle-east-crude-benchmarks-discounts-widen-ahead-of-somo-tender/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:34:47+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:VEA",
+          "LSE:BP."
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-16:newsml_RSP5514Ha:0",
+      "title": "REG - Regal Partners Hld Prologis, Inc. - Notice to Disregard Form 8.3 – Prologis, Inc.",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-16:newsml_RSP5514Ha:0-reg-regal-partners-hld-prologis-inc-notice-to-disregard-form-8-3-prologis-inc/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:34:20+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:PLD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:e386c804760b3:0",
+      "title": "Riksbank Holds Key Interest Rate Steady At 2%, Signals Hike Next Year",
+      "url": "https://www.tradingview.com/news/dpa_afx:e386c804760b3:0-riksbank-holds-key-interest-rate-steady-at-2-signals-hike-next-year/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:34:19+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47R01K:0",
+      "title": "Devyser Gets Feedback From MolDX On TransplantTrace CfDNA Kidney",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47R01K:0-devyser-gets-feedback-from-moldx-on-transplanttrace-cfdna-kidney/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:33:41+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:DVYSR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_slides:quartr.com:5528697:0",
+      "title": "Fortune Electric : Higher margins and exports underpin growth in transformers, grid technologies and charging infrastructure",
+      "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:5528697:0-fortune-electric-higher-margins-and-exports-underpin-growth-in-transformers-grid-technologies-and-charging-infrastructure/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:33:34+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:1519"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Q1O6:0",
+      "title": "Q-Interline Receives Order From Norwegian Customer",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Q1O6:0-q-interline-receives-order-from-norwegian-customer/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:33:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXCOP:QINTER"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261216001982:0",
+      "title": "Yen Weakens Further in Face of Relentless Dollar Strength — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216001982:0-yen-weakens-further-in-face-of-relentless-dollar-strength-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:33:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47R0JL:0",
+      "title": "Oppenheimer expands Swiss presence, choosing Zurich over London",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47R0JL:0-oppenheimer-expands-swiss-presence-choosing-zurich-over-london/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:32:57+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:OPY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47R0LT:0",
+      "title": "India's Tata Motors Passenger Vehicles to invest $435 million for new plant",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47R0LT:0-india-s-tata-motors-passenger-vehicles-to-invest-435-million-for-new-plant/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:32:53+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:TMPV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Q1MB:0",
+      "title": "Fastpartner To Divest Jordbromalm 5:1 In Haninge",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Q1MB:0-fastpartner-to-divest-jordbromalm-5-1-in-haninge/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:32:29+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:FPAR_A"
+        ]
+      }
+    },
     {
       "id": "alpaca:145394998",
       "title": "Rio Tinto Plans $64.1 Million Investment for Airport Terminal Upgrade in Western Australia",
@@ -697,6 +1124,30 @@
       }
     },
     {
+      "id": "tradingview:stocktwits:ab5785b08094b:0",
+      "title": "NEAR Co-Founder Illia Polosukhin Joins AI Leaders In Opposing TRACE Act: ‘Open Models Are Essential For Research’",
+      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/near-co-founder-illia-polosukhin-joins-ai-leaders-in-opposing-trace-act-open-models-research/cNdGP1JRaRv",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:27:47+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:NEARUSD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:cnbctv:9c42c6e57094b:0",
       "title": "Vinati Organics, Adani Enterprises, NSE: What should investors do with these stocks now?",
       "url": "https://www.tradingview.com/news/cnbctv:9c42c6e57094b:0/",
@@ -742,6 +1193,31 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:b7e13eee8094b:0",
+      "title": "STMicroelectronics Signs ‘Multi-Billion’ Lasers Deal With Amazon Web Services — Shares Rise",
+      "url": "https://stocktwits.com/news-articles/markets/equity/st-microelectronics-signs-multi-billion-lasers-deal-with-amazon-web-services-shares-rise/cNdGPKVRaRH",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:27:08+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:33.531887+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:STMPA",
+          "NASDAQ:AMZN"
         ]
       }
     },
@@ -81473,6 +81949,25 @@
       "extra": {}
     },
     {
+      "id": "msn:db9852b9cec6b4f893611a45ad6a2283eb94b2f8",
+      "title": "Stock Market News, Dec. 15, 2026: Dow Drifts Into Red for Year; Oracle Shares Rally",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b225c19bd9a4f0bb084be41bcfa3cf5&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-15-2026&c=1053323423013898721&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow along for the latest news and analysis on stocks, bonds, oil markets and indices. Get live updates on the S&P 500, Dow Jones and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T01:05:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:35.353330+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-15:newsml_RSO4333Ha:0",
       "title": "REG - Amundi SA SEGRO PLC Prologis, Inc. - Form 8.3 - Prologis, Inc.",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-15:newsml_RSO4333Ha:0-reg-amundi-sa-segro-plc-prologis-inc-form-8-3-prologis-inc/",
@@ -87607,6 +88102,25 @@
       "published_at": "2026-12-16T00:40:00+08:00",
       "published_date": "2026-12-16",
       "fetched_at": "2026-12-16T17:35:30.474307+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:fb10441162352a937f2f3e7d1941679828fa036d",
+      "title": "Stock Market News From Dec. 15, 2026: Dow’s 2026 Gains Are Gone. Today’s Market Reeks ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b225c19bd9a4f0bb084be41bcfa3cf5&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-121526&c=16118887484316695351&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq were all set to open higher ahead of producer inflation data. Oracle earnings after the close appear to have eased artificial-intelligence jitters.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:40:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:35.353330+08:00",
       "crawl_date": "2026-12-16",
       "lang": "en",
       "category": "english",
@@ -94517,6 +95031,25 @@
       "published_at": "2026-12-16T00:00:00+08:00",
       "published_date": "2026-12-16",
       "fetched_at": "2026-12-16T16:56:23.348299+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:ca135b46af1ebebfefcf5a82d69246175829eeac",
+      "title": "Taking stock of America’s economy",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b225c19a0b647d4997221fefc21b77e&url=https%3a%2f%2fwww.economist.com%2fthe-world-in-brief%2f2026%2f12%2f16%2fa0dea6f6-44d3-47ba-92cb-058794f7c088&c=7703135651711901465&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Fresh tariffs, an energy shock and higher interest rates have proven no match for America’s economy, which is ending the year in remarkably good shape. Thanks to an AI investment boom, GDP has grown ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:38:35.353330+08:00",
       "crawl_date": "2026-12-16",
       "lang": "en",
       "category": "english",
