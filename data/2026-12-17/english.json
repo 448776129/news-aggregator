@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T00:41:53.841413+08:00",
-  "count": 165,
+  "generated_at": "2026-12-17T00:45:06.792332+08:00",
+  "count": 167,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 9,
+      "count": 11,
       "error": ""
     }
   ],
@@ -52,6 +52,25 @@
       "published_at": "2026-12-17T00:36:00+08:00",
       "published_date": "2026-12-17",
       "fetched_at": "2026-12-17T00:41:44.832574+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/16/why-micron-stock-popped-again-today/?.tsrc=rss",
+      "title": "Why Micron Stock Popped Again Today",
+      "url": "https://www.fool.com/investing/2026/12/16/why-micron-stock-popped-again-today/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Apple just might be Micron's best customer ever.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:35:20+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T00:44:58.147685+08:00",
       "crawl_date": "2026-12-17",
       "lang": "en",
       "category": "english",
@@ -275,6 +294,25 @@
           "GPW:KTY"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/market-chatter-openai-apos-bid-163310815.html?.tsrc=rss",
+      "title": "Market Chatter: OpenAI's Bid for Additional Credit Faces Pushback From Banks",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-openai-apos-bid-163310815.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Microsoft-backed (MSFT) OpenAI is facing resistance from banks as it looks to expand its $5.2 billio",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:33:10+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T00:44:58.147685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUA4D1DHY:0",
