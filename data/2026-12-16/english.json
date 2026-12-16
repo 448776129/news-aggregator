@@ -3,25 +3,25 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T12:29:24.158431+08:00",
-  "count": 2607,
+  "generated_at": "2026-12-16T12:32:41.114895+08:00",
+  "count": 2612,
   "sources": [
     {
       "name": "alpaca",
       "status": "ok",
-      "count": 46,
+      "count": 47,
       "error": ""
     },
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 24,
+      "count": 26,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:145363118",
+      "title": "Air New Zealand Joins Partnership to Boost California-New Zealand Business and Tourism Links",
+      "url": "https://travelprnews.com/tag/nityanand-sonthalia/",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Air New Zealand has joined a seven-partner initiative aimed at strengthening business and tourism connections between New Zealand and California in preparation for the 2028 Los Angeles Olympics.",
+      "content": "Air New Zealand has become a partner in a new collaborative effort involving seven organizations to enhance business and tourism ties between New Zealand and California. This initiative is strategically timed to build momentum leading up to the 2028 Los Angeles Olympic Games. The partnership focuses on fostering deeper economic and cultural exchanges between the two regions. By participating, the airline aims to leverage its network to support increased travel and commercial engagement across the Pacific.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T12:31:44+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T12:32:33.987608+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "AIR"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L2N47R03U:0",
       "title": "Japan's November oil import price in yen hits record as Iran war drags on",
@@ -21516,6 +21540,30 @@
         "symbols": [
           "NASDAQ:TRIB"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8905538",
+      "title": "Saudi Arabia says it will host G20 in 2030 - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdUJJNDRKYVpicVRGaGJZUi1JbFlvRngzajJJYk5ZZzFDU0pVeFZ2MVhxdmdHLUNsdlNuekxkS3VGOWZSQ0tNM29zR2wyOVJfdURYamxKeGEzcFBreUpQRmNWM255QlZibXNLWVZJdlBYc1o4azlyZXZBeHZ2ZENwR1lWLVIyYzRWNnFaTXhuN09zaUtrUGhYMQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Saudi Arabia says it will host G20 in 2030 Reuters",
+      "content": "Saudi Arabia says it will host G20 in 2030 Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T06:05:53+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T12:32:34.131926+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -51872,6 +51920,25 @@
       "extra": {}
     },
     {
+      "id": "msn:5bcea454d4d26b1d2ccc47f4fa4e4e80f83e4fe0",
+      "title": "Stock Market News, Dec. 15, 2026: Dow Drifts Into Red for Year; Oracle Shares Rally",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2214622f3d4d58854bbfb31181da9d&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-15-2026&c=1053323423013898721&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow along for the latest news and analysis on stocks, bonds, oil markets and indices. Get live updates on the S&P 500, Dow Jones and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T01:05:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T12:32:35.863266+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-15:newsml_RSO4333Ha:0",
       "title": "REG - Amundi SA SEGRO PLC Prologis, Inc. - Form 8.3 - Prologis, Inc.",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-15:newsml_RSO4333Ha:0-reg-amundi-sa-segro-plc-prologis-inc-form-8-3-prologis-inc/",
@@ -51913,6 +51980,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8905537",
+      "title": "UK court rejects Mercuria lawsuit against Baltic Exchange freight benchmark - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSk5zWjVEcVA0RXd5dEZVOVlJdlhpSlJOMUI4eTJjLVR5OG5SbzloYkNpQnlsSVVORGJuZll5ZlRCMl85ZlVWY0w4OG4tcF9CdDVIT2h3X0VKQ3BhX2lBVmxDUGNDNzRKcGs0alRONmlzYUNDQUZlS3d3M0FDYndNNVlqRGR3R01aT3AxSENSUjVXVUc2Ung4TTItX3J5cXBiQVZsYmliTG1xeVU5UVVnS0thdmFyM3NldWFiRTJWRFc?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "UK court rejects Mercuria lawsuit against Baltic Exchange freight benchmark Reuters",
+      "content": "UK court rejects Mercuria lawsuit against Baltic Exchange freight benchmark Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T01:04:39+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T12:32:34.131926+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "tradingview:tradingview:69d3541ee606e:0",
@@ -56025,6 +56116,25 @@
       "published_at": "2026-12-16T00:40:00+08:00",
       "published_date": "2026-12-16",
       "fetched_at": "2026-12-16T12:29:19.299668+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:521bd1d77f8d771537d8fd5b5be2753b31187039",
+      "title": "Stock Market News From Dec. 15, 2026: Dow’s 2026 Gains Are Gone. Today’s Market Reeks ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2214622f3d4d58854bbfb31181da9d&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-121526&c=16118887484316695351&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq were all set to open higher ahead of producer inflation data. Oracle earnings after the close appear to have eased artificial-intelligence jitters.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:40:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T12:32:35.863266+08:00",
       "crawl_date": "2026-12-16",
       "lang": "en",
       "category": "english",
