@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T17:29:28.310665+08:00",
-  "count": 4007,
+  "generated_at": "2026-12-16T17:32:53.926364+08:00",
+  "count": 4044,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,714 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47R011:0",
+      "title": "Nightingale Health Says Blood Test Improves Disease Risk Prediction",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47R011:0-nightingale-health-says-blood-test-improves-disease-risk-prediction/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:32:10+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXHEX:HEALTH"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:145394726",
+      "title": "ASE Technology Subsidiary Acquires Assets from Advantest for NT$9.57 Billion",
+      "url": "https://www.marketscreener.com/news/ase-technology-unit-buys-assets-for-nt-9-57-billion-from-advantest-ce7850dfde8cf021",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "A subsidiary of ASE Technology has agreed to acquire assets from Advantest Corporation for NT$9.57 billion.",
+      "content": "A unit of ASE Technology Holding Co., Ltd. has entered into an agreement to acquire assets from Advantest Corporation. The transaction is valued at NT$9.57 billion. This acquisition is part of the company's ongoing investment in its operational infrastructure.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:31:54+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.415376+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "ASX"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:145394725",
+      "title": "Tesco Announces Drone Delivery Trial in Chorley with Wing",
+      "url": "https://www.retailtechinnovationhub.com/home/2026/12/16/tesco-preps-wing-powered-drone-grocery-delivery-trial-in-chorley-lancashire",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Tesco has launched a drone delivery trial in Chorley, Lancashire, in partnership with Wing to test the viability of delivering small grocery orders directly to customers.",
+      "content": "Tesco has announced a new drone delivery trial in Chorley, Lancashire, conducted in partnership with Wing. The initiative aims to explore the feasibility of using drone technology to deliver small grocery orders directly to customers' homes, providing an additional flexible shopping option. According to Tom Kemp, Head of Group Innovation at Tesco, the trial will help the company understand how the technology functions in a real-world environment. Wing, a drone delivery provider, noted that the partnership seeks to supplement traditional road-based grocery deliveries with electric drones to improve efficiency and reduce carbon emissions.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:31:51+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.415376+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "TSCO"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:145394724",
+      "title": "HSBC to Switch Bank of Communications Stake to Fair Value Accounting From 2027",
+      "url": "https://www.marketscreener.com/news/hsbc-to-switch-bank-of-communications-stake-to-fair-value-accounting-from-2027-ce7850dfde8ef022",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "HSBC Holdings plc announced a change in its accounting treatment for its stake in Bank of Communications, which is expected to result in an $8.5 billion reduction in equity.",
+      "content": "HSBC Holdings plc has announced that it will transition its accounting treatment for its investment in Bank of Communications (BoCom) to fair value accounting starting in 2027. This strategic accounting shift is projected to lead to an $8.5 billion reduction in the company's equity. The move reflects a change in how the bank reports the value of this significant stake on its balance sheet. The announcement was reported on December 16, 2026.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:31:48+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.415376+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "HSBC"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:145394723",
+      "title": "HashKey Cloud Partners with Crossgate Capital for Multi-Asset Staking",
+      "url": "https://www.einpresswire.com/article/962889217/hashkey-cloud-powers-eth-and-sol-staking-for-crossgate-capital",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "HashKey Cloud has entered a partnership with New Zealand-based Crossgate Capital to provide infrastructure support for staking Ethereum and Solana.",
+      "content": "HashKey Cloud, a division of HashKey Group, announced a partnership with Crossgate Capital to facilitate the staking of Ethereum (ETH) and Solana (SOL) assets. Under this agreement, HashKey Cloud will provide the necessary technical infrastructure, utilizing enterprise-grade validator nodes in conjunction with BitGo’s institutional storage solutions. This collaboration aims to enable Crossgate Capital to earn staking rewards while maintaining a separation between validator operations and asset storage. The initiative is intended to support Crossgate Capital's long-term capital growth objectives and demonstrates HashKey Cloud's focus on institutional-grade digital asset services.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:31:48+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.415376+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "3887"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:145394722",
+      "title": "iQIYI Announces Change to ADS-to-Share Ratio",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3422376/0/en/iqiyi-announces-plan-to-implement-ads-ratio-change.html",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "iQIYI, Inc. has announced a plan to change the ratio of its American depositary shares (ADSs) to its Class A ordinary shares.",
+      "content": "On December 16, 2026, iQIYI, Inc. announced a planned change to the ratio of its American depositary shares (ADSs) to its Class A ordinary shares. The company is transitioning from its current ratio of one ADS representing seven Class A ordinary shares to a new ratio. This announcement represents a formal corporate action regarding the company's equity structure.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:31:48+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.415376+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "IQ"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:145394721",
+      "title": "Fundo Releases 'Money Check-in 2027' Consumer Survey",
+      "url": "https://www.einpresswire.com/article/962644000/seven-in-ten-australians-expect-a-better-2027-with-a-savings-buffer-their-no-1-money-goal",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "FinVolution Group's Australian subsidiary, Fundo, published a survey of over 2,700 customers regarding their financial outlook and spending plans for 2027.",
+      "content": "Fundo, a subsidiary of FinVolution Group, released its 'Money Check-in 2027' report based on an online survey of 2,726 customers conducted in late November 2026. The survey indicates that two-thirds of respondents feel confident managing their finances, with many planning significant expenditures such as cars or overseas holidays in the coming year. Fundo CEO Allen Wei noted that the data suggests consumers are looking ahead and prioritizing savings and future goals. The report also highlights that unexpected bills remain the primary financial concern for respondents, particularly those aged 35 and older.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:31:43+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.415376+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "FINV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUC67KDPQ:0",
+      "title": "Ncc To Construct Apartments In Copenhagen",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC67KDPQ:0-ncc-to-construct-apartments-in-copenhagen/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:31:36+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:NCC_A"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:145394720",
+      "title": "Kerry Group Announces €300 Million Share Buyback Programme",
+      "url": "https://www.finanznachrichten.de/nachrichten-index/euronext-100.htm",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Kerry Group plc has announced the launch of a new share buyback programme valued at €300 million.",
+      "content": "Kerry Group plc has officially announced a new share buyback programme with a total value of €300 million. This capital allocation initiative represents a significant commitment to returning value to shareholders. The programme is part of the company's ongoing financial strategy to manage its capital structure effectively. Further details regarding the execution and timeline of the buyback are expected to follow standard corporate disclosure practices.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:31:29+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.415376+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "KRZ"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:145394719",
+      "title": "Valeura Energy Inc. Announces Successful Nong Yao Drilling From New Well Slots",
+      "url": "https://www.newswire.com/newsroom/en/oil-gas-and-energy/valeura-energy-inc.-announces-successful-nong-yao-drilling-from-new-well-slots-1554375",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Valeura Energy has completed a three-well drilling campaign at its Nong Yao field in the Gulf of Thailand, utilizing newly constructed well slots.",
+      "content": "Valeura Energy Inc. announced the completion of a three-well drilling campaign at its Nong Yao field in the offshore Gulf of Thailand. The company had previously completed the construction of four additional well slots on the Nong Yao-A platform in October 2026. Following this infrastructure expansion, the company immediately utilized three of the new slots for the drilling campaign. This development marks a continuation of the company's operational activities in the region.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:31:23+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.415376+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "VLE"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:145394718",
+      "title": "TSMC Selects Texas Site for $22.6 Billion Chipmaking Campus",
+      "url": "https://www.marketscreener.com/news/tsmc-selects-texas-site-for-22-6-billion-chipmaking-campus-ce7850dfde81f724",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "TSMC has announced the selection of Brazos County, Texas, for a new $22.6 billion semiconductor manufacturing campus, supported by $261 million in state grants.",
+      "content": "Taiwan Semiconductor Manufacturing Company (TSMC) has officially selected a site in Brazos County, Texas, for a new $22.6 billion semiconductor manufacturing campus. The project is expected to create 2,099 jobs during its initial phase. Texas Governor Greg Abbott confirmed that the state has awarded the company over $261 million in grants to support the development. TSMC Chairman C.C. Wei stated that the investment reflects strong market demand for advanced silicon and the trust of the company's customers. This expansion marks a significant addition to TSMC's U.S. manufacturing footprint, which already includes substantial operations in Arizona.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:31:15+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.415376+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "TSM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Q1O8:0",
+      "title": "Barrick Mining Says All Remaining People At Reko Diq Safely Evacuated, According to Memo Seen By Reuters",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Q1O8:0-barrick-mining-says-all-remaining-people-at-reko-diq-safely-evacuated-according-to-memo-seen-by-reuters/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:31:01+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:ABX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:41710cd926de0:0",
+      "title": "BMO Capital initiates coverage of Post Holdings at Market Perform, sets price target at $85",
+      "url": "https://www.tradingview.com/news/tradingview:41710cd926de0:0-bmo-capital-initiates-coverage-of-post-holdings-at-market-perform-sets-price-target-at-85/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:30:54+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:POST"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47R08F:0",
+      "title": "Diesel margins ease slightly; Jan refiner spot sales at discounts",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R08F:0-diesel-margins-ease-slightly-jan-refiner-spot-sales-at-discounts/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:30:35+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEEUR:ULS1!",
+          "NYMEX:AGE1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_ZRN00F0XE:0",
+      "title": "UK private-sector growth slows to a crawl in December, PMI shows",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_ZRN00F0XE:0-uk-private-sector-growth-slows-to-a-crawl-in-december-pmi-shows/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:30:35+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:0fe4870931ef9:0",
+      "title": "Devyser (DVYSR) Receives MolDX Request for Additional Test Information",
+      "url": "https://www.tradingview.com/news/tradingview:0fe4870931ef9:0-devyser-dvysr-receives-moldx-request-for-additional-test-information/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:30:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:DVYSR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:74674bc77433d:0",
+      "title": "Devyser receives feedback from MolDX on TransplantTrace cfDNA Kidney",
+      "url": "https://www.tradingview.com/news/modular_finance:74674bc77433d:0-devyser-receives-feedback-from-moldx-on-transplanttrace-cfdna-kidney/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:30:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:DVYSR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-16:newsml_RSP5308Ha:0",
+      "title": "REG - Orbit Capital plc - Half-year Financial Report",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-16:newsml_RSP5308Ha:0-reg-orbit-capital-plc-half-year-financial-report/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:30:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-16:newsml_RSP5513Ha:0",
+      "title": "REG - SW (Finance) I PLC - Tender Offer Indicative Results Announcement",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-16:newsml_RSP5513Ha:0-reg-sw-finance-i-plc-tender-offer-indicative-results-announcement/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:29:49+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:d88412970adef:0",
+      "title": "BMO Capital initiates coverage of BellRing Brands at Underperform, sets price target at $10",
+      "url": "https://www.tradingview.com/news/tradingview:d88412970adef:0-bmo-capital-initiates-coverage-of-bellring-brands-at-underperform-sets-price-target-at-10/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:29:20+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BRBR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:e008044b9311e:0",
+      "title": "Needham maintains Veradermics at Buy, raises price target to $182 from $172",
+      "url": "https://www.tradingview.com/news/tradingview:e008044b9311e:0-needham-maintains-veradermics-at-buy-raises-price-target-to-182-from-172/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:29:09+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MANE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:dd894d4568781:0",
+      "title": "French Private Sector Contracts At Fastest Pace In 7 Months",
+      "url": "https://www.tradingview.com/news/dpa_afx:dd894d4568781:0-french-private-sector-contracts-at-fastest-pace-in-7-months/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:29:06+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261216001766:0",
+      "title": "Europe Falters as Asia Prospers, Business Surveys Show",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216001766:0-europe-falters-as-asia-prospers-business-surveys-show/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:28:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:9c42c6e57094b:0",
+      "title": "Vinati Organics, Adani Enterprises, NSE: What should investors do with these stocks now?",
+      "url": "https://www.tradingview.com/news/cnbctv:9c42c6e57094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:27:46+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:VINATIORGA",
+          "NSE:ADANIENT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47R07Y:0",
+      "title": "EU has right to vet small deals, but was too late in Nvidia case, court says",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R07Y:0-eu-has-right-to-vet-small-deals-but-was-too-late-in-nvidia-case-court-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:27:35+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-16:newsml_ACN112332:0",
+      "title": "3DG Holdings Wins Multiple Honours at HKRMA Service Talent Award 2026",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-16:newsml_ACN112332:0-3dg-holdings-wins-multiple-honours-at-hkrma-service-talent-award-2026/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Asian Corporate Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:27:03+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:2882"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261216001922_20261216001926:0",
+      "title": "Repsol: Collaboration Boosts Decarbonization of Air Freight Transport in Spain",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216001922_20261216001926:0-repsol-collaboration-boosts-decarbonization-of-air-freight-transport-in-spain/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:27:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:REP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261216001928:0",
+      "title": "U.S. Futures Rebound as Investor Sentiment Remains Mixed",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216001928:0-u-s-futures-rebound-as-investor-sentiment-remains-mixed/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:27:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Q1M8:0",
+      "title": "Kye-Ryong Construction Industrial Wins 321 Billion Won Order",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Q1M8:0-kye-ryong-construction-industrial-wins-321-billion-won-order/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:26:49+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:013580"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:6e173daec7f7a:0",
+      "title": "R.Power energises 150-MW/300-MWh Jedwabno BESS in Poland",
+      "url": "https://www.tradingview.com/news/moodys:6e173daec7f7a:0-r-power-energises-150-mw-300-mwh-jedwabno-bess-in-poland/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "SeeNews Renewables",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:26:18+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261216001922_20261216001922:0",
       "title": "Repsol, DHL Express Agree Vitoria Airport Sustainable Aviation Fuel Supply",
@@ -59,6 +767,78 @@
         "urgency": 2,
         "symbols": [
           "BME:REP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261216001922_20261216001925:0",
+      "title": "Repsol: Agreement Includes Supply of About 6M Liters of Sustainable Aviation Fuel Produced From Waste",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216001922_20261216001925:0-repsol-agreement-includes-supply-of-about-6m-liters-of-sustainable-aviation-fuel-produced-from-waste/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:26:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:REP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261216001924:0",
+      "title": "Sweden's Riksbank Holds Key Rate, Keeps 2027 Hike in Play — Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216001924:0-sweden-s-riksbank-holds-key-rate-keeps-2027-hike-in-play-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:26:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ECONOMICS:SELR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:091a2e27e094b:0",
+      "title": "GAIL announces Rs 5 interim dividend, check record date",
+      "url": "https://www.tradingview.com/news/moneycontrol:091a2e27e094b:0-gail-announces-rs-5-interim-dividend-check-record-date/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:25:30+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:GAIL"
         ]
       }
     },
@@ -363,6 +1143,30 @@
       }
     },
     {
+      "id": "tradingview:cnbctv:2986daba9094b:0",
+      "title": "Fragrances emerge as Nykaa's next big bet as it eyes ₹5,500 crore beauty portfolio",
+      "url": "https://www.tradingview.com/news/cnbctv:2986daba9094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:22:10+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:NYKAA"
+        ]
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261216001910_20261216001910:0",
       "title": "Grammer Cuts 2026 Operating EBIT to Around EUR55M From Around EUR70M",
       "url": "https://www.tradingview.com/news/DJN_DN20261216001910_20261216001910:0-grammer-cuts-2026-operating-ebit-to-around-eur55m-from-around-eur70m/",
@@ -536,6 +1340,30 @@
         "urgency": 2,
         "symbols": [
           "ICEENDEX:ECF1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:443d94d8f094b:0",
+      "title": "Tata Power shares can rise 27% - JM Financial positive on Bhivpuri Project commissioning schedule",
+      "url": "https://www.tradingview.com/news/cnbctv:443d94d8f094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:20:12+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:45.341462+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:TATAPOWER"
         ]
       }
     },
@@ -80511,6 +81339,25 @@
       "extra": {}
     },
     {
+      "id": "msn:529da8543c5b2b149b46d602817b07e0c561ccdd",
+      "title": "Stock Market News, Dec. 15, 2026: Dow Drifts Into Red for Year; Oracle Shares Rally",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b225abd4dd7406d9ab80eff063c03aa&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-15-2026&c=1053323423013898721&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow along for the latest news and analysis on stocks, bonds, oil markets and indices. Get live updates on the S&P 500, Dow Jones and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T01:05:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:46.927003+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-15:newsml_RSO4333Ha:0",
       "title": "REG - Amundi SA SEGRO PLC Prologis, Inc. - Form 8.3 - Prologis, Inc.",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-15:newsml_RSO4333Ha:0-reg-amundi-sa-segro-plc-prologis-inc-form-8-3-prologis-inc/",
@@ -86607,6 +87454,25 @@
       "published_at": "2026-12-16T00:40:00+08:00",
       "published_date": "2026-12-16",
       "fetched_at": "2026-12-16T17:29:19.327378+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:97735c6cc7b4540ab77b40cd8550b87defaefda1",
+      "title": "Stock Market News From Dec. 15, 2026: Dow’s 2026 Gains Are Gone. Today’s Market Reeks ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b225abd4dd7406d9ab80eff063c03aa&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-121526&c=16118887484316695351&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq were all set to open higher ahead of producer inflation data. Oracle earnings after the close appear to have eased artificial-intelligence jitters.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:40:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:32:46.927003+08:00",
       "crawl_date": "2026-12-16",
       "lang": "en",
       "category": "english",
