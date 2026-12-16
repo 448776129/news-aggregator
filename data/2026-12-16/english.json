@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T17:32:53.926364+08:00",
-  "count": 4044,
+  "generated_at": "2026-12-16T17:35:36.286789+08:00",
+  "count": 4050,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:145394998",
+      "title": "Rio Tinto Plans $64.1 Million Investment for Airport Terminal Upgrade in Western Australia",
+      "url": "https://www.marketscreener.com/news/rio-tinto-plans-64-1-million-investment-for-airport-terminal-upgrade-in-western-australia-ce7850dfde8ff225",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Rio Tinto has announced a $64.1 million investment to upgrade the airport terminal at Paraburdoo in Western Australia.",
+      "content": "Rio Tinto is set to invest over $64 million to modernize the airport terminal at its Paraburdoo operations in Western Australia. This infrastructure project is intended to improve facilities at the site. The investment reflects the company's ongoing commitment to its regional operational assets.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:32:15+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:35:28.950743+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "RIO"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47R011:0",
       "title": "Nightingale Health Says Blood Test Improves Disease Risk Prediction",
@@ -59,6 +83,78 @@
         "urgency": 2,
         "symbols": [
           "OMXHEX:HEALTH"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:145394997",
+      "title": "Barclays Downgrades European Industrial Sector Stocks",
+      "url": "https://www.avanza.se/nyheter.html?a=%2Ftelegram%2Favanza%2F8_42d32d71-31fe-4561-b1a8-ba70cec763fe",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Barclays has lowered its sector outlook for European industrial companies, resulting in downgrades for nine individual stocks.",
+      "content": "Barclays has revised its sector view on European industrial companies, leading to a downgrade of nine stocks within the sector. This action reflects a shift in the bank's assessment of the industrial landscape in Europe. The move is part of the bank's ongoing research and strategy updates for the region.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:32:07+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:35:28.950743+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "BCS"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:145394996",
+      "title": "Accenture Completes Tender Offer for Japanese Cybersecurity Firm GSX",
+      "url": "https://www.marketscreener.com/news/accenture-completes-tender-offer-for-japanese-cybersecurity-firm-gsx-ce7850dfde81f221",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Accenture has finalized its tender offer to acquire the Japanese cybersecurity company Global Security Experts (GSX).",
+      "content": "Accenture has successfully completed its tender offer for Global Security Experts (GSX), a Japanese cybersecurity firm. The transaction is valued at approximately 108.1 billion yen, or roughly $667 million, with Accenture acquiring shares at a price of 8,500 yen per share in cash. This acquisition is part of Accenture's ongoing strategy to expand its cybersecurity capabilities and footprint in the Japanese market.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:32:06+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:35:28.950743+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "ACN"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:145394995",
+      "title": "Ascentage Pharma Presents Updated Clinical Data for Olverembatinib Combinations at ASH 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/15/3422259/0/en/ash2026-ascentage-pharma-reports-rapid-deep-and-durable-responses-with-olverembatinib-combination-regimen-in-advanced-ph-bcp-all-and-cml-lbp.html",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Ascentage Pharma presented updated clinical results for olverembatinib in combination with blinatumomab for advanced Ph+ BCP ALL and CML-LBP, as well as data from a pediatric study, at the 68th American Society of Hematology (ASH) Annual Meeting.",
+      "content": "At the 68th American Society of Hematology (ASH) Annual Meeting, Ascentage Pharma reported updated clinical data for its olverembatinib combination regimen. In a study of patients with advanced Philadelphia chromosome-positive B-cell precursor acute lymphoblastic leukemia (Ph+ BCP ALL) and chronic myeloid leukemia in lymphoid blast phase (CML-LBP), the combination with blinatumomab demonstrated a complete remission rate of 84.6% and a measurable residual disease (MRD) negativity rate of 83.3%. Additionally, the company provided updates on a pediatric study for newly diagnosed Ph+ ALL, where the regimen showed a 100% complete remission rate at days 19, 48, and 90. The company characterized the safety profile as manageable across these patient populations and noted that follow-up is ongoing to assess long-term survival and remission durability.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:32:01+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:35:28.950743+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "AAPG"
         ]
       }
     },
@@ -396,6 +492,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/16/should-you-buy-ai-stocks-for-2027-1-reason-for-and-1-reason-against/?.tsrc=rss",
+      "title": "Should You Buy AI Stocks for 2027? 1 Reason For and 1 Reason Against",
+      "url": "https://www.fool.com/investing/2026/12/16/should-you-buy-ai-stocks-for-2027-1-reason-for-and-1-reason-against/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "AI stocks have weighed on the S&P 500 recently.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T17:30:02+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:35:28.800191+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:0fe4870931ef9:0",
@@ -87473,6 +87588,25 @@
       "published_at": "2026-12-16T00:40:00+08:00",
       "published_date": "2026-12-16",
       "fetched_at": "2026-12-16T17:32:46.927003+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:37fdb2d134ddecea72b849ae039de5cacc7e0b98",
+      "title": "Stock Market News From Dec. 15, 2026: Dow’s 2026 Gains Are Gone. Today’s Market Reeks ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b225b607b9949a3b63dabdfb91cde30&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-121526&c=16118887484316695351&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq were all set to open higher ahead of producer inflation data. Oracle earnings after the close appear to have eased artificial-intelligence jitters.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:40:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T17:35:30.474307+08:00",
       "crawl_date": "2026-12-16",
       "lang": "en",
       "category": "english",
