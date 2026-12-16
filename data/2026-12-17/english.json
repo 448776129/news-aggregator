@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T05:02:39.291555+08:00",
-  "count": 1120,
+  "generated_at": "2026-12-17T05:05:29.092039+08:00",
+  "count": 1124,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 28,
+      "count": 32,
       "error": ""
     },
     {
@@ -749,6 +749,30 @@
         "symbols": [
           "ASX:ALD"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8908875",
+      "title": "Disney’s ABC renews ‘Jimmy Kimmel Live!’ for one year",
+      "url": "https://www.cnbc.com/2026/12/16/abc-jimmy-kimmel-contract-renewal.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "\"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.",
+      "content": "\"Jimmy Kimmel Live!\" has been at the center of heightened political scrutiny.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T04:55:35+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T05:05:20.654188+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108203207-1758714033845-gettyimages-2236595247-179178_0765.jpeg?v=1797454404&w=1920&h=1080"
       }
     },
     {
@@ -3751,6 +3775,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8908775",
+      "title": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRzFmcW5ReEdUZGVLa0lmQ2M3VkdBNVNMbWRFbElVdU5kSVlJODcwbjdEUElyWm9QT3FkUktsQ0JGUXl1UTVfaGdtVEY1Z3JfbXVhVm9lQWhTVTVGdm9zYlFLUjJuWjRGRTBUQllzSEFUbm5fN0hMNHk1cmRtX1dnNVdyX1QzYUw3UW11elRILUkxS3hlX21V?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks Reuters",
+      "content": "Oil settles 3% higher on surprise US crude draw, Middle East tanker attacks Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T04:15:54+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T05:05:20.654188+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "yahoo:https://uk.finance.yahoo.com/news/energy-watchdog-ofgem-targeted-cyber-201540161.html?.tsrc=rss",
@@ -11360,6 +11408,30 @@
       }
     },
     {
+      "id": "finnhub:8908772",
+      "title": "Pope Leo tells Israeli president of his concern for Gaza and West Bank - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOTXR1cDctMFVOX2REYW43Ukh2R1I4RnNfZ0Q1djZBOExPaWduWEM3dHd1QW9xVDFiTDVmNXp6aUQ0dEN6QkhIVlRVN3UwWTRfeWVjNHlkcHktZ0dZMjNfUk42N2hNM1BFSDJRWDZVdERidHd3Y1FkTU55YVlmYjN6MENNcjVKWWpPRnBCZk1uMGZkZjZidlZDQS1Idjc0dGtfQ3Jlb0Nsb0hzTm5BYlc5bEFJVQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Pope Leo tells Israeli president of his concern for Gaza and West Bank Reuters",
+      "content": "Pope Leo tells Israeli president of his concern for Gaza and West Bank Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T02:12:26+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T05:05:20.654188+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:the_block:4a515f96b094b:0",
       "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
       "url": "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839?utm_source=tradingview&utm_medium=rss",
@@ -13466,6 +13538,30 @@
           "NYSE:HUBS",
           "NYSE:FIG"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8908773",
+      "title": "Carlsberg's India unit draws SBI, Blackrock as investors in $119.7 million IPO anchor book - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOdHRmWjZ2NmVySm9HazNTWWdqdXJoWlVzb3RHR0hTYWlJOFRMSzE2UmxwSXhVOUdndW9kOE5jLTV6MDhTSjBNUGJDVjZrUVRQR2ltTHRPQklBVk5QUHZ6SG84OXdWQXNVSXFqUjVQaEZfWnVxSmxvU2VEOWtWOURzRE96S0d2d1doeTNKdGlDdU1uS0dQV2JjT3QycFdmenZOT3EyeGNGR2tkMktXNzhZRnBUOHJqUUJCQm9GdDVqUVRsZEZHdUpV?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Carlsberg's India unit draws SBI, Blackrock as investors in $119.7 million IPO anchor book Reuters",
+      "content": "Carlsberg's India unit draws SBI, Blackrock as investors in $119.7 million IPO anchor book Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:50:25+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T05:05:20.654188+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
