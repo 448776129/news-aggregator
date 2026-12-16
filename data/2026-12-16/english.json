@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T19:17:25.403453+08:00",
-  "count": 4599,
+  "generated_at": "2026-12-16T19:20:32.144994+08:00",
+  "count": 4604,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 32,
+      "count": 33,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 4,
       "error": ""
     },
     {
@@ -1931,6 +1931,30 @@
         "symbols": [
           "CSE:CGII"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8906776",
+      "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+      "url": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
+      "content": "As President Donald Trump champions crypto, his family's World Liberty Financial faces growing pressure from lower token prices and reduced stablecoin reserves.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T19:00:02+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T19:20:24.932121+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108024190-17243328402024-07-27t212827z_30372993_rc2w39aghly4_rtrmadp_0_usa-election-cryptocurrency-trump.jpeg?v=1731967662&w=1920&h=1080"
       }
     },
     {
@@ -80229,6 +80253,25 @@
       "extra": {}
     },
     {
+      "id": "msn:18cb4401bed9dad4091d7b99c17ee68c91570b65",
+      "title": "The water tap and the bucket: How decisions in 3 countries affect Dhaka's stock market",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2273f8e9804a8a851ae7744dc27414&url=https%3a%2f%2fwww.tbsnews.net%2fthoughts%2fwater-tap-and-bucket-how-decisions-3-countries-affect-dhakas-stock-market-1635041&c=12133414343733006102&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Most of what happens to share prices in the DSE next year will depend on the domestic interest rate and the US Fed’s policy rate ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T02:37:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T19:20:26.443700+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:macenews:56afc42bb094b:0",
       "title": "NYFED'S WILLIAMS Q&A/GIC: VERY POSITIVE ON THE BASELINE OUTLOOK WITH A.I. A BIG DRIVER OF THAT GROWTH; ALL A.I.-RELATED 'INHERENTLY UNCERTAIN'",
       "url": "https://www.tradingview.com/news/macenews:56afc42bb094b:0-nyfed-s-williams-q-a-gic-very-positive-on-the-baseline-outlook-with-a-i-a-big-driver-of-that-growth-all-a-i-related-inherently-uncertain/",
@@ -93104,6 +93147,25 @@
       "extra": {}
     },
     {
+      "id": "msn:d14c7eeb8f4d976aab35e5d1075f35b36aba1dc1",
+      "title": "Stock Market News, Dec. 15, 2026: Dow Drifts Into Red for Year; Oracle Shares Rally",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2273f8e9804a8a851ae7744dc27414&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-15-2026&c=1053323423013898721&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow along for the latest news and analysis on stocks, bonds, oil markets and indices. Get live updates on the S&P 500, Dow Jones and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T01:05:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T19:20:26.443700+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-15:newsml_RSO4333Ha:0",
       "title": "REG - Amundi SA SEGRO PLC Prologis, Inc. - Form 8.3 - Prologis, Inc.",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-15:newsml_RSO4333Ha:0-reg-amundi-sa-segro-plc-prologis-inc-form-8-3-prologis-inc/",
@@ -99884,6 +99946,25 @@
       "published_at": "2026-12-16T00:40:00+08:00",
       "published_date": "2026-12-16",
       "fetched_at": "2026-12-16T19:17:20.936535+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:2c0280dd5ba29303835c272da7e3099ad196810e",
+      "title": "Stock Market News From Dec. 15, 2026: Dow’s 2026 Gains Are Gone. Today’s Market Reeks ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2273f8e9804a8a851ae7744dc27414&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-121526&c=16118887484316695351&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq were all set to open higher ahead of producer inflation data. Oracle earnings after the close appear to have eased artificial-intelligence jitters.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:40:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T19:20:26.443700+08:00",
       "crawl_date": "2026-12-16",
       "lang": "en",
       "category": "english",
@@ -107155,6 +107236,25 @@
       "published_at": "2026-12-16T00:00:00+08:00",
       "published_date": "2026-12-16",
       "fetched_at": "2026-12-16T18:50:25.512131+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e2f0c774c89be6049d8e1273932c8d9f2a62eb21",
+      "title": "Taking stock of America’s economy",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2273f8f274485194dd7749254206d1&url=https%3a%2f%2fwww.economist.com%2fthe-world-in-brief%2f2026%2f12%2f16%2fa0dea6f6-44d3-47ba-92cb-058794f7c088&c=7703135651711901465&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Fresh tariffs, an energy shock and higher interest rates have proven no match for America’s economy, which is ending the year in remarkably good shape. Thanks to an AI investment boom, GDP has grown ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:00:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T19:20:26.443700+08:00",
       "crawl_date": "2026-12-16",
       "lang": "en",
       "category": "english",
