@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T03:24:05.257973+08:00",
-  "count": 827,
+  "generated_at": "2026-12-17T03:26:28.744587+08:00",
+  "count": 829,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 12,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,52 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261216006865:0",
+      "title": "Former American Airlines Exec to Oversee United Loyalty Program — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216006865:0-former-american-airlines-exec-to-oversee-united-loyalty-program-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T03:25:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T03:26:21.581794+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:UAL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47R15P:0",
+      "title": "Argentina economy shrinks 1.3% in third quarter",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47R15P:0-argentina-economy-shrinks-1-3-in-third-quarter/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T03:24:31+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T03:26:21.581794+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47R0LS:0",
       "title": "Perplexity Releases Perplexity Guardian 1 Decider, A Decision Model For Cybersecurity",
