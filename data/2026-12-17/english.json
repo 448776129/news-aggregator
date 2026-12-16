@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T02:02:35.020732+08:00",
-  "count": 554,
+  "generated_at": "2026-12-17T02:05:31.815166+08:00",
+  "count": 585,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 6,
+      "count": 7,
       "error": ""
     },
     {
@@ -33,11 +33,616 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 37,
+      "count": 38,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261216006517:0",
+      "title": "Kwality Wall's (India) Limited signs definitive agreements to acquire Go Zero in India",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216006517:0-kwality-wall-s-india-limited-signs-definitive-agreements-to-acquire-go-zero-in-india/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T02:04:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:MICC",
+          "NYSE:MICC",
+          "LSE:MICC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:2713099e52752:0",
+      "title": "Leerink Partners maintains Ardent Health at Outperform, raises price target to $21 from $17",
+      "url": "https://www.tradingview.com/news/tradingview:2713099e52752:0-leerink-partners-maintains-ardent-health-at-outperform-raises-price-target-to-21-from-17/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T02:03:15+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ARDT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261216006512:0",
+      "title": "Direct-Lending Funds Draw Bulk of Private-Debt Capital — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216006512:0-direct-lending-funds-draw-bulk-of-private-debt-capital-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T02:03:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:146e6dc8b094b:0",
+      "title": "Nvidia and AMD Stocks Rise as Trump-Xi Talks Raise China Chip Hopes",
+      "url": "https://www.gurufocus.com/news/9259643/nvidia-and-amd-stocks-rise-as-trumpxi-talks-raise-china-chip-hopes",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T02:01:31+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:ba829168806a4:0",
+      "title": "Barclays maintains Onterris at Equal-Weight, raises price target to $23 from $19",
+      "url": "https://www.tradingview.com/news/tradingview:ba829168806a4:0-barclays-maintains-onterris-at-equal-weight-raises-price-target-to-23-from-19/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T02:00:58+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ONT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:6d818d985094b:0",
+      "title": "Space and Time: Quantum-Safe SQL Prover enables quantum-resistant query verification - By 31 Dec 2027",
+      "url": "https://coinmarketcal.com/event/quantum-safe-sql-prover-16996879-6",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T02:00:58+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:SXTUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:51e972c6a094b:0",
+      "title": "Space and Time: Mainnet validators begin quantum-safe signing - By 31 Dec 2027",
+      "url": "https://coinmarketcal.com/event/quantum-safe-mainnet-signing-16996879-5",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T02:00:29+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:SXTUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47R10Y:0",
+      "title": "European shares slide as soft euro zone PMI data adds to growth fears",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47R10Y:0-european-shares-slide-as-soft-euro-zone-pmi-data-adds-to-growth-fears/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T02:00:22+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:SXXP",
+          "EURONEXT:KER",
+          "LSE:BRBY",
+          "MIL:BC",
+          "STOXX:ZZ37",
+          "XETR:TKMS",
+          "STOXX:SXAP",
+          "MIL:STLAM",
+          "STOXX:SXMP",
+          "EURONEXT:PUB",
+          "LSE:WPP",
+          "OMXCOP:VWS",
+          "EURONEXT:STMPA",
+          "STOXX:SXXP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:899c09741094b:0",
+      "title": "Flare: Confidential Compute goes live on mainnet - 16 Dec 2026",
+      "url": "https://coinmarketcal.com/event/confidential-compute-launch-09019760-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T02:00:15+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:FLRUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261216006472:0",
+      "title": "Combined Shareholders' Meeting of December 16, 2026",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216006472:0-combined-shareholders-meeting-of-december-16-2026/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T02:00:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:SW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:cd27b0650094b:0",
+      "title": "Combined Shareholders’ Meeting of December 16, 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423018/0/en/combined-shareholders-meeting-of-december-16-2026.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T02:00:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:SW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261216006474:0",
+      "title": "FTC Release: FTC Will Require Google to Pay Record $1 Billion to Settle Charges it Violated Children's Privacy Law by Turning its Gemini Service on by Default for Children",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216006474:0-ftc-release-ftc-will-require-google-to-pay-record-1-billion-to-settle-charges-it-violated-children-s-privacy-law-by-turning-its-gemini-service-on-by-default-for-children/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T02:00:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:57759da70cdda:0",
+      "title": "Sodexo (SW) Names Nathalie Bellon-Szabo Board Chair; Approves €1.74 Dividend",
+      "url": "https://www.tradingview.com/news/tradingview:57759da70cdda:0-sodexo-sw-names-nathalie-bellon-szabo-board-chair-approves-1-74-dividend/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T02:00:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:SW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261216006473_20261216006484:0",
+      "title": "Sodexo: All AGM Resolutions Were Adopted",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216006473_20261216006484:0-sodexo-all-agm-resolutions-were-adopted/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T02:00:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:SW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261216006469:0",
+      "title": "Adobe Launches Tools To Help Retailers Engage AI Shopping Agents",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216006469:0-adobe-launches-tools-to-help-retailers-engage-ai-shopping-agents/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:59:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ADBE"
+        ]
+      }
+    },
+    {
+      "id": "finnhub:8908234",
+      "title": "We're buying more of this high-quality stock as its sell-off continues",
+      "url": "https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "In effect, we're getting that quarter's good news for free with today's purchase.",
+      "content": "In effect, we're getting that quarter's good news for free with today's purchase.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:58:53+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:24.125998+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108571093-1797356418611-gettyimages-2309277510-US_STOCKS.jpeg?v=1797356555&w=1920&h=1080"
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:2a5d14e9b094b:0",
+      "title": "STMicroelectronics Stock Jumps on New Multibillion-Dollar AWS Deal",
+      "url": "https://www.gurufocus.com/news/9259660/stmicroelectronics-stock-jumps-on-new-multibilliondollar-aws-deal",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:58:42+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:STM",
+          "EURONEXT:STMPA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:5f2f9e905ef06:0",
+      "title": "Barclays maintains GFL Environmental at Overweight, lowers price target to $53 from $59",
+      "url": "https://www.tradingview.com/news/tradingview:5f2f9e905ef06:0-barclays-maintains-gfl-environmental-at-overweight-lowers-price-target-to-53-from-59/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:58:10+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:GFL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:b1ae39f0848f0:0",
+      "title": "Barclays maintains GFL Environmental at Overweight, lowers price target to $76 from $83",
+      "url": "https://www.tradingview.com/news/tradingview:b1ae39f0848f0:0-barclays-maintains-gfl-environmental-at-overweight-lowers-price-target-to-76-from-83/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:57:06+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:GFL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:e664dcbe22270:0",
+      "title": "NEC Corporation Integrates Driver ID Feature, Targets Early 2027 U.S. Launch",
+      "url": "https://www.tradingview.com/news/tradingview:e664dcbe22270:0-nec-corporation-integrates-driver-id-feature-targets-early-2027-u-s-launch/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:56:51+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:6701"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-16:newsml_JCN112353:0",
+      "title": "NEC and MOTER Technologies Integrate Face Recognition-Based Driver Identification Feature into Risk Analytics Platform, Targeting U.S. Commercial Launch in Early 2027",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-16:newsml_JCN112353:0-nec-and-moter-technologies-integrate-face-recognition-based-driver-identification-feature-into-risk-analytics-platform-targeting-u-s-commercial-launch-in-early-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Japan Corporate News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:56:51+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:6701"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5548866:0",
+      "title": "HEI: Record Q4 results and broad FY27 growth prospects, tempered by supply-chain and quarterly mix volatility",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5548866:0-hei-record-q4-results-and-broad-fy27-growth-prospects-tempered-by-supply-chain-and-quarterly-mix-volatility/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:56:40+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:HEI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261216006447:0",
+      "title": "Justice Department Sues the City of Houston for Refusing to Notify Federal Immigration Enforcement About Illegal Aliens",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216006447:0-justice-department-sues-the-city-of-houston-for-refusing-to-notify-federal-immigration-enforcement-about-illegal-aliens/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:56:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47R130:0",
+      "title": "Democrat Warner says he will investigate counterintelligence threats tied to Kushner, Witkoff",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47R130:0-democrat-warner-says-he-will-investigate-counterintelligence-threats-tied-to-kushner-witkoff/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:55:34+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "yahoo:https://app.moby.co/home/research/tools/earningsCalendar/earnings-abm-industries-incorporated-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "title": "ABM Industries Incorporated Q4 2026 Earnings Call Summary",
+      "url": "https://app.moby.co/home/research/tools/earningsCalendar/earnings-abm-industries-incorporated-q4-2026-earnings-call-summary?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Moby summary of ABM Industries Incorporated's Q4 2026 earnings call",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:55:17+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.387413+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tradingview:427b57944c6c3:0",
       "title": "Barclays maintains Casella Waste Systems at Overweight, raises price target to $118 from $109",
@@ -132,6 +737,78 @@
       }
     },
     {
+      "id": "tradingview:tradingview:84a1c7e6a1baa:0",
+      "title": "Portsmouth Square, Inc. (PRSI) Pays $6.9M Toward Mezzanine Debt",
+      "url": "https://www.tradingview.com/news/tradingview:84a1c7e6a1baa:0-portsmouth-square-inc-prsi-pays-6-9m-toward-mezzanine-debt/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:55:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:PRSI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:10c3a1b71094b:0",
+      "title": "Portsmouth Square, Inc. Announces Financial Milestone at Hilton San Francisco Financial District",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423011/0/en/portsmouth-square-inc-announces-financial-milestone-at-hilton-san-francisco-financial-district.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:55:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:PRSI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:a2dee6160094b:0",
+      "title": "Weekly share repurchase program transaction details",
+      "url": "https://www.globenewswire.com/news-release/2026/12/16/3423012/0/en/weekly-share-repurchase-program-transaction-details.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:55:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:SBMO"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tradingview:fdc384c77b27e:0",
       "title": "Goldman Sachs maintains Gartner at Neutral, lowers price target to $185 from $207",
       "url": "https://www.tradingview.com/news/tradingview:fdc384c77b27e:0-goldman-sachs-maintains-gartner-at-neutral-lowers-price-target-to-185-from-207/",
@@ -200,6 +877,30 @@
         "urgency": 2,
         "symbols": [
           "NYSE:CMC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:3e92abfd5094b:0",
+      "title": "APAR Industries to acquire joint control of Belgian firm Lessius for EUR 60 million",
+      "url": "https://www.tradingview.com/news/cnbctv:3e92abfd5094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:52:55+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.456270+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:APARINDS"
         ]
       }
     },
@@ -534,6 +1235,25 @@
           "NASDAQ:NVDA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://stocktwits.com/news-articles/markets/equity/anthropic-reportedly-seeks-first-17-b-slice-of-nvidia-s-500-b-financing-framework/cNdGivfRaTt?.tsrc=rss",
+      "title": "Anthropic Reportedly Seeks First $17B Slice Of Nvidia’s $500B Financing Framework",
+      "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-reportedly-seeks-first-17-b-slice-of-nvidia-s-500-b-financing-framework/cNdGivfRaTt?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Goldman Sachs Group Inc., Apollo Global Management, and Blackstone Inc. are among the institutions involved in arranging the potential financing, Bloomberg reported.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:49:02+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.387413+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:e0d3ba06495b1:0",
@@ -10920,6 +11640,25 @@
           "TSXV:PSVA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://app.moby.co/home/news/news-apple-writes-micron-an-85-billion-check-after-a-summer-of-lobbying-against-it?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "title": "Apple Writes Micron An $8.5 Billion Check After A Summer Of Lobbying Against It",
+      "url": "https://app.moby.co/home/news/news-apple-writes-micron-an-85-billion-check-after-a-summer-of-lobbying-against-it?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "After a summer spent lobbying to buy Chinese memory over Micron’s objections, Apple is funding American chips with its tariff refund, and the goodwill arrives years before the memory does",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:19:26+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T02:05:23.387413+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://finance.yahoo.com/video/nvidia-plunges-50-high-huang-161902810.html?.tsrc=rss",
