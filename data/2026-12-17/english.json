@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T00:23:26.790860+08:00",
-  "count": 103,
+  "generated_at": "2026-12-17T00:26:25.596515+08:00",
+  "count": 112,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,133 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 2,
+      "count": 4,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tradingview:ff7bf199e1cbd:0",
+      "title": "Susquehanna initiates coverage of Ciena at Positive, sets price target at $350",
+      "url": "https://www.tradingview.com/news/tradingview:ff7bf199e1cbd:0-susquehanna-initiates-coverage-of-ciena-at-positive-sets-price-target-at-350/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:24:46+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T00:26:18.665723+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CIEN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:630b9dfa299d5:0",
+      "title": "Wells Fargo maintains Core Scientific at Overweight, lowers price target to $17 from $28",
+      "url": "https://www.tradingview.com/news/tradingview:630b9dfa299d5:0-wells-fargo-maintains-core-scientific-at-overweight-lowers-price-target-to-17-from-28/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:24:11+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T00:26:18.665723+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CORZ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261216005608:0",
+      "title": "U.S. Crude Oil Stockpiles Post Weekly Decline",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216005608:0-u-s-crude-oil-stockpiles-post-weekly-decline/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:24:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T00:26:18.665723+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!",
+          "NYMEX:RB1!",
+          "NYMEX:HO1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:dd9fe4067f2c8:0",
+      "title": "Wells Fargo maintains Cipher Digital at Overweight, lowers price target to $10 from $15",
+      "url": "https://www.tradingview.com/news/tradingview:dd9fe4067f2c8:0-wells-fargo-maintains-cipher-digital-at-overweight-lowers-price-target-to-10-from-15/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:23:20+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T00:26:18.665723+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CIFR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:a4c4b5d6cd325:0",
+      "title": "C & F Financial Authorizes 2027 Share Repurchase Program of Up to $10 Million",
+      "url": "https://www.tradingview.com/news/tradingview:a4c4b5d6cd325:0-c-f-financial-authorizes-2027-share-repurchase-program-of-up-to-10-million/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:23:01+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T00:26:18.665723+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CFFI"
+        ]
+      }
+    },
     {
       "id": "tradingview:dpa_afx:3b0048e247bd5:0",
       "title": "U.S. Homebuilder Confidence Unexpectedly Dips To Nearly 15-Year Low In December",
@@ -663,6 +785,28 @@
       }
     },
     {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47R10D:0",
+      "title": "Cyber incidents reported to UK watchdog hit record high",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47R10D:0-cyber-incidents-reported-to-uk-watchdog-hit-record-high/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:14:43+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T00:26:18.665723+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
       "id": "tradingview:seekingalpha:d58a71c5a094b:0",
       "title": "BMO picks out winners and losers in the packaged food sector",
       "url": "https://seekingalpha.com/news/4683423-bmo-picks-out-winners-and-losers-in-the-packaged-food-sector?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -893,6 +1037,28 @@
       }
     },
     {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47R0LD:0",
+      "title": "Ukraine seeks to replace central bank's Nikolaichuk, Bloomberg News reports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47R0LD:0-ukraine-seeks-to-replace-central-bank-s-nikolaichuk-bloomberg-news-reports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:12:40+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T00:26:18.665723+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5546707:0",
       "title": "HIK: A larger, more complex injectable pipeline is positioned to support sustainable growth",
       "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5546707:0-hik-a-larger-more-complex-injectable-pipeline-is-positioned-to-support-sustainable-growth/",
@@ -1033,6 +1199,25 @@
           "NYSE:ROL"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.trefis.com/stock/nvda/articles/635129/nvidia-stock-is-down-43-since-the-fed-s-first-hike-tech-spending-survived-the-last-six/2026-12-16?.tsrc=rss",
+      "title": "Nvidia Stock Is Down 43% Since The Fed's First Hike. Tech Spending Survived The Last Six",
+      "url": "https://www.trefis.com/stock/nvda/articles/635129/nvidia-stock-is-down-43-since-the-fed-s-first-hike-tech-spending-survived-the-last-six/2026-12-16?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Today's big story: 3 Things To Watch This Week: Oracle's $1.61, Micron's 57% And The Yen At 160.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:10:52+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T00:26:18.479507+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L5N47R1QM:0",
@@ -2001,6 +2186,25 @@
           "NASDAQ:LMAT"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.trefis.com/stock/tsla/articles/635127/tesla-won-europe-s-vote-a-million-subscribers-could-lift-free-cash-by-a-third-buy-at-366/2026-12-16?.tsrc=rss",
+      "title": "Tesla Won Europe's Vote. A Million Subscribers Could Lift Free Cash By A Third. Buy At $366?",
+      "url": "https://www.trefis.com/stock/tsla/articles/635127/tesla-won-europe-s-vote-a-million-subscribers-could-lift-free-cash-by-a-third-buy-at-366/2026-12-16?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Today's big story: 3 Things To Watch This Week: Oracle's $1.61, Micron's 57% And The Yen At 160.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:03:11+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T00:26:18.479507+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUCCGPMCF:0",
