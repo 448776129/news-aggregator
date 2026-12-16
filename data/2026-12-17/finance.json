@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T00:56:37.923572+08:00",
-  "count": 100,
+  "generated_at": "2026-12-17T00:59:43.281045+08:00",
+  "count": 103,
   "sources": [
     {
       "name": "cls",
@@ -21,11 +21,30 @@
     {
       "name": "sina",
       "status": "ok",
-      "count": 11,
+      "count": 12,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhmz1694208.shtml",
+      "title": "OpenAI最早或于明年2月公开IPO文件 春季可能上市",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhmz1694208.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "OpenAI部分高管已讨论最早明年2月下旬公开首次公开募股（IPO）文件，为可能的春季上市铺路。 相关计划仍存在变数，OpenAI正在研究不同的上市方案和时间安排。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:58:52+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T00:59:37.767157+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnh1094729.shtml",
       "title": "考克斯预测2027年销量缓慢增长，通用、福特美国市场份额下滑",
@@ -65,6 +84,27 @@
       "extra": {}
     },
     {
+      "id": "jin10:20261217005434313800",
+      "title": "据日经新闻：摩根大通(JPM.N)、美国银行(BAC.N)将为纽约州获日本支持的210亿美元芯片工厂提供融资。",
+      "url": "https://www.jin10.com/#/flash/20261217005434313800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "据日经新闻：摩根大通(JPM.N)、美国银行(BAC.N)将为纽约州获日本支持的210亿美元芯片工厂提供融资。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:54:34+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T00:59:35.347385+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnn0937179.shtml",
       "title": "谷歌发布最强网络安全AI模型，竞品实验室权衡黑客风险",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-17/doc-inkekhnn0937179.shtml",
@@ -82,6 +122,27 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261217005254084800",
+      "title": "金十快讯",
+      "url": "https://www.jin10.com/#/flash/20261217005254084800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:52:54+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T00:59:35.347385+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
     },
     {
       "id": "jin10:20261217005217106800",
