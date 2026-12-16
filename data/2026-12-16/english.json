@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T10:17:25.823637+08:00",
-  "count": 2293,
+  "generated_at": "2026-12-16T10:20:44.007132+08:00",
+  "count": 2301,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,79 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:cnbctv:158035671094b:0",
+      "title": "Gold Price Fall: JPMorgan downgrades Manappuram, prefers fellow financiers beyond near-term headwinds",
+      "url": "https://www.tradingview.com/news/cnbctv:158035671094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T10:18:10+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T10:20:34.813506+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:MANAPPURAM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261215009489:0",
+      "title": "Japan Exports Slow But Grow for 15th Straight Month on AI Boost — Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261215009489:0-japan-exports-slow-but-grow-for-15th-straight-month-on-ai-boost-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T10:17:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T10:20:34.813506+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ECONOMICS:JPBOT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:3de55a13f094b:0",
+      "title": "Gold, silver prices steady: How US inflation is shaping bullion prices",
+      "url": "https://www.tradingview.com/news/cnbctv:3de55a13f094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T10:15:52+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T10:20:34.813506+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OANDA:XAUUSD",
+          "COMEX:SI1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261215009482:0",
       "title": "Singapore's Export Growth Likely Eased in November, WSJ Poll Shows — Market Talk",
@@ -89,6 +162,32 @@
       }
     },
     {
+      "id": "tradingview:stocktwits:14d7ae6b9094b:0",
+      "title": "Why Did NVDA, STLA, USAR Stocks Plunge To 52-Week Lows Today?",
+      "url": "https://stocktwits.com/news-articles/markets/equity/why-did-nvda-stla-usar-stocks-plunge-to-52-week-lows-today/cN56txpRaR2",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T10:13:52+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T10:20:34.813506+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA",
+          "MIL:STLAM",
+          "NASDAQ:USAR"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L2N47R01W:0",
       "title": "South Korean won tumbles over 1%, other Asian currencies muted",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R01W:0-south-korean-won-tumbles-over-1-other-asian-currencies-muted/",
@@ -120,6 +219,56 @@
           "MYX:BURSA",
           "PSE:PSEI",
           "TVC:STI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:06e277a49094b:0",
+      "title": "DigitalOcean Targets 60% Growth as AI Business Surges, CFO Says",
+      "url": "https://www.marketbeat.com/instant-alerts/event-digitalocean-targets-60-growth-as-ai-business-surges-cfo-says-2026-12-15/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T10:12:17+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T10:20:34.813506+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:DOCN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:d81bf1114094b:0",
+      "title": "Commodity Corner: Oil near four-month low, gold steady",
+      "url": "https://www.tradingview.com/news/moneycontrol:d81bf1114094b:0-commodity-corner-oil-near-four-month-low-gold-steady/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T10:11:59+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T10:20:34.813506+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:UKOIL",
+          "NYMEX:CL1!",
+          "OANDA:XAUUSD"
         ]
       }
     },
@@ -824,6 +973,31 @@
       "published_at": "2026-12-16T10:00:00+08:00",
       "published_date": "2026-12-16",
       "fetched_at": "2026-12-16T10:14:23.550217+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:RY",
+          "NYSE:RY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:283eda8650818:0",
+      "title": "Royal Bank of Canada completes acquisition of Yarra Capital Management",
+      "url": "https://www.tradingview.com/news/prnewswire:283eda8650818:0-royal-bank-of-canada-completes-acquisition-of-yarra-capital-management/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T10:00:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T10:20:34.813506+08:00",
       "crawl_date": "2026-12-16",
       "lang": "en",
       "category": "english",
@@ -49768,6 +49942,25 @@
       "published_at": "2026-12-16T00:40:00+08:00",
       "published_date": "2026-12-16",
       "fetched_at": "2026-12-16T10:17:21.555241+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:18497cb4acf9eaa578c5b18ab0019b6423924101",
+      "title": "Stock Market News From Dec. 15, 2026: Dow’s 2026 Gains Are Gone. Today’s Market Reeks ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21f57244b649b2b86053f6cd62bb4d&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-121526&c=16118887484316695351&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq were all set to open higher ahead of producer inflation data. Oracle earnings after the close appear to have eased artificial-intelligence jitters.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:40:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T10:20:36.673011+08:00",
       "crawl_date": "2026-12-16",
       "lang": "en",
       "category": "english",
