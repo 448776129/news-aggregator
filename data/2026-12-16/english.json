@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-16T09:47:49.095648+08:00",
-  "count": 2221,
+  "generated_at": "2026-12-16T09:50:30.813465+08:00",
+  "count": 2230,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,78 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47R045:0",
+      "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47R045:0-nvidia-ceo-huang-acknowledged-more-affairs-with-foreigners-sources-say/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T09:46:37+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T09:50:23.753823+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:smallcaps:0ceccf1e0094b:0",
+      "title": "Centaurus Metals Defers Jaguar Funding Completion, First Production Now Expected in 2030",
+      "url": "https://smallcaps.com.au/article/centaurus-metals-defers-jaguar-funding-completion-first-production-now-expected-in-2030",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Small Caps",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T09:45:24+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T09:50:23.753823+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:CTM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:c03b94e00094b:0",
+      "title": "Saatvik Green Energy shares in focus as subsidiary bags 100 MW solar EPC order",
+      "url": "https://www.tradingview.com/news/moneycontrol:c03b94e00094b:0-saatvik-green-energy-shares-in-focus-as-subsidiary-bags-100-mw-solar-epc-order/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T09:43:53+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T09:50:23.753823+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:SAATVIKGL"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L3N47Q1Y4:0",
       "title": "Australia, NZ dollars suffer alongside risk assets, commodities",
@@ -65,6 +137,56 @@
           "FX:AUDJPY",
           "FX:AUDNZD",
           "FX:EURAUD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:ef449e25d094b:0",
+      "title": "First Tick: Top global cues to watch in today's trade",
+      "url": "https://www.tradingview.com/news/moneycontrol:ef449e25d094b:0-first-tick-top-global-cues-to-watch-in-today-s-trade/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T09:43:17+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T09:50:23.753823+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BSE:SENSEX",
+          "NSE:NIFTY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:e7bf8c9ce094b:0",
+      "title": "Asian markets slide as US inflation fuels Fed rate hike bets",
+      "url": "https://www.tradingview.com/news/cnbctv:e7bf8c9ce094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T09:42:53+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T09:50:23.753823+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:KOSPI",
+          "TVC:NI225"
         ]
       }
     },
@@ -138,6 +260,30 @@
         "urgency": 2,
         "symbols": [
           "HKEX:7682"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:5b15a9c59094b:0",
+      "title": "SOFI Stock Dips Overnight: Insiders Disclose Proposed Share Sales Worth About $1.55M",
+      "url": "https://stocktwits.com/news-articles/markets/equity/sofi-stock-dips-overnight-insiders-disclose-proposed-share-sales-worth-about-1-55-m/cN56r6RRaRT",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T09:39:32+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T09:50:23.753823+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SOFI"
         ]
       }
     },
@@ -45106,6 +45252,25 @@
       "extra": {}
     },
     {
+      "id": "msn:33f981728c2b0ffbc3a69055250315a0a682ea57",
+      "title": "Stock Market News, Dec. 15, 2026: Dow Drifts Into Red for Year; Oracle Shares Rally",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21ee5f1d204cf4a0e0fd86d632d202&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-15-2026&c=1053323423013898721&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow along for the latest news and analysis on stocks, bonds, oil markets and indices. Get live updates on the S&P 500, Dow Jones and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T01:05:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T09:50:25.897241+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-15:newsml_RSO4333Ha:0",
       "title": "REG - Amundi SA SEGRO PLC Prologis, Inc. - Form 8.3 - Prologis, Inc.",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-15:newsml_RSO4333Ha:0-reg-amundi-sa-segro-plc-prologis-inc-form-8-3-prologis-inc/",
@@ -48239,6 +48404,25 @@
       "extra": {}
     },
     {
+      "id": "msn:4039380c6c1e0475763060c366a46b2e2e46ca0f",
+      "title": "Stock Market News From Dec. 15, 2026: Dow’s 2026 Gains Are Gone. Today’s Market Reeks ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21ee5f1d204cf4a0e0fd86d632d202&url=https%3a%2f%2fwww.barrons.com%2flivecoverage%2fstock-market-news-today-121526&c=16118887484316695351&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500, Dow, and Nasdaq were all set to open higher ahead of producer inflation data. Oracle earnings after the close appear to have eased artificial-intelligence jitters.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:40:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T09:50:25.897241+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:the_block:a73518c95094b:0",
       "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
       "url": "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628?utm_source=tradingview&utm_medium=rss",
@@ -48994,6 +49178,25 @@
       "published_at": "2026-12-16T00:33:00+08:00",
       "published_date": "2026-12-16",
       "fetched_at": "2026-12-16T09:41:21.920674+08:00",
+      "crawl_date": "2026-12-16",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:f7d945bb3d968656cb38e521c75509f5e390fdc7",
+      "title": "Sensex Today | Stock Market Live Updates: GIFT Nifty signals a 150-points gap-down start as ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b21ee5f1d204cf4a0e0fd86d632d202&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-oil-us-fall-hdfc-bank-lt-sansera-maruti-groww-anand-rathi-share-price-liveblog-20055224.htm&c=9759251105964238264&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The Nifty 50 index has not gone anywhere in the last two sessions, stuck in the 25,800 - 26,050 range. However, the factors are falling in favour of the bulls, at least on the global front.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-16T00:33:00+08:00",
+      "published_date": "2026-12-16",
+      "fetched_at": "2026-12-16T09:50:25.897241+08:00",
       "crawl_date": "2026-12-16",
       "lang": "en",
       "category": "english",
