@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T00:11:37.066719+08:00",
-  "count": 46,
+  "generated_at": "2026-12-17T00:17:52.556878+08:00",
+  "count": 48,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 2,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 34,
+      "count": 45,
       "error": ""
     },
     {
@@ -238,6 +238,30 @@
         "symbols": [
           "LSE:IMB"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8907814",
+      "title": "No boom, no bust: GM, Ford lose U.S. share as Cox forecasts slow sales growth in 2027",
+      "url": "https://www.cnbc.com/2026/12/16/gm-ford-lose-us-share-as-cox-forecasts-slow-sales-growth-in-2027.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Cox Automotive forecasts 16.2 million U.S. new-vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.",
+      "content": "Cox Automotive forecasts 16.2 million U.S. new-vehicle sales in 2027, up slightly from an estimated 16.08 million in 2026.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:05:33+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T00:17:46.773876+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "business",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108287670-1775515626092-NYIAS_04022026_DeVries-238.jpg?v=1775515991&w=1920&h=1080"
       }
     },
     {
@@ -550,6 +574,30 @@
         "symbols": [
           "NYMEX:CU1!"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8907816",
+      "title": "Universal is bringing a Sphere venue to its Orlando Epic Universe park",
+      "url": "https://www.cnbc.com/2026/12/16/universal-sphere-orlando-epic.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.",
+      "content": "The 18,000-seat venue will sit next to Universal's newest theme park, Epic Universe, in Orlando.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:03:55+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T00:17:46.773876+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "business",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/107309566-1696077660700-gettyimages-1697874426-AA_30092023_1360176.jpeg?v=1753733720&w=1920&h=1080"
       }
     },
     {
