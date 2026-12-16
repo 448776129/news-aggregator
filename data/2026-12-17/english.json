@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T07:23:30.078476+08:00",
-  "count": 1772,
+  "generated_at": "2026-12-17T07:26:26.771543+08:00",
+  "count": 1774,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,56 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47R16E:0",
+      "title": "US, Colombia tie up trade deal easing tariffs on key exports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R16E:0-us-colombia-tie-up-trade-deal-easing-tariffs-on-key-exports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T07:23:32+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T07:26:19.214222+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47R16O:0",
+      "title": "Wheat, corn fall to contract lows as dollar extends climb",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47R16O:0-wheat-corn-fall-to-contract-lows-as-dollar-extends-climb/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T07:23:19+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T07:26:19.214222+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!",
+          "CBOT:ZL1!",
+          "CBOT:ZW1!",
+          "CBOT:ZC1!",
+          "CBOT:ZS1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L2N47R0TG:0",
       "title": "US Senate confirms two more Trump judges as Republican control nears end",
