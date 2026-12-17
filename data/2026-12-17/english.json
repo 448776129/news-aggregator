@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T16:44:36.490208+08:00",
-  "count": 3807,
+  "generated_at": "2026-12-17T16:47:49.783305+08:00",
+  "count": 3816,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 5,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,126 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47R1L2:0",
+      "title": "Fitch Downgrades China Vanke To 'RD'",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47R1L2:0-fitch-downgrades-china-vanke-to-rd/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T16:46:34+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T16:47:41.877001+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SZSE:000002"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217001415_20261217001415:0",
+      "title": "DS Smith Started at Buy by Deutsche Bank",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217001415_20261217001415:0-ds-smith-started-at-buy-by-deutsche-bank/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T16:46:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T16:47:41.877001+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:SMDS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217001415_20261217001416:0",
+      "title": "DS Smith Target Started at 225.00p by Deutsche Bank",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217001415_20261217001416:0-ds-smith-target-started-at-225-00p-by-deutsche-bank/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T16:46:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T16:47:41.877001+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:SMDS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-17:newsml_RSQ7239Ha:0",
+      "title": "REG - Rotork PLC - Holding(s) in Company",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-17:newsml_RSQ7239Ha:0-reg-rotork-plc-holding-s-in-company/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T16:45:34+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T16:47:41.877001+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:ROR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-17:newsml_RSQ7238Ha:0",
+      "title": "REG - Wessex Water Svc.Fin - Wessex Publication of Admission Particulars",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-17:newsml_RSQ7238Ha:0-reg-wessex-water-svc-fin-wessex-publication-of-admission-particulars/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T16:44:46+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T16:47:41.877001+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MYX:YTL"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:6be5c6daebbe3:0",
       "title": "Volkswagen Sets February Deadline For Employees To Claim Maximum Exit Bonus",
@@ -254,6 +374,54 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:PLTR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:76151a9f500ab:0",
+      "title": "Grit Real Estate Income Group Limited (GR1T) Agrees Two Property Disposals",
+      "url": "https://www.tradingview.com/news/tradingview:76151a9f500ab:0-grit-real-estate-income-group-limited-gr1t-agrees-two-property-disposals/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T16:36:34+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T16:47:41.877001+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:GR1T"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:d7c33c46a094b:0",
+      "title": "VOLUNTARY ANNOUNCEMENT: FURTHER ASSET DISPOSALS",
+      "url": "https://www.eqs-news.com/news/uk-ireland-reg-news/voluntary-announcement-further-asset-disposals/5f036ac7-a7b3-4efd-86cf-0284cd4730bd_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T16:36:34+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T16:47:41.877001+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:GR1T"
         ]
       }
     },
@@ -82957,6 +83125,25 @@
       "extra": {}
     },
     {
+      "id": "msn:a2a55d865366be58b5a3b6ccb7aec77e01210b40",
+      "title": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23a1ae4f7340928117866ed7379327&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmicron-reports-earnings-thursday-afternoon-3-things-that-could-send-the-stock-soaring%2far-AA2jIO9G&c=10646902469891822143&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron's earnings report on Thursday could be a market mover.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:33:11+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T16:47:43.418961+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/market-chatter-openai-apos-bid-163310815.html?.tsrc=rss",
       "title": "Market Chatter: OpenAI's Bid for Additional Credit Faces Pushback From Banks",
       "url": "https://finance.yahoo.com/markets/stocks/articles/market-chatter-openai-apos-bid-163310815.html?.tsrc=rss",
@@ -88254,6 +88441,25 @@
       "published_at": "2026-12-17T00:00:02+08:00",
       "published_date": "2026-12-17",
       "fetched_at": "2026-12-17T16:44:28.539031+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e680b31e0cc297d894bf3996ca211e011bee0f88",
+      "title": "The Stock Market Is Sending a Warning Seen Only 2 Times in 155 Years. History Is Clear About Where the S&P 500 Could Be Headed in 2027.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23a1adfc3a491480826754024ed2cf&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthe-stock-market-is-sending-a-warning-seen-only-2-times-in-155-years-history-is-clear-about-where-the-s-p-500-could-be-headed-in-2027%2far-AA2jJ7H9&c=2222094133362580334&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The stock market has reached a rare valuation milestone witnessed only twice in 155 years.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:00:02+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T16:47:43.418961+08:00",
       "crawl_date": "2026-12-17",
       "lang": "en",
       "category": "english",
