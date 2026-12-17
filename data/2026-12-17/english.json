@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T18:02:33.840145+08:00",
-  "count": 4271,
+  "generated_at": "2026-12-17T18:05:41.887586+08:00",
+  "count": 4315,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 5,
+      "count": 4,
       "error": ""
     },
     {
@@ -38,6 +38,154 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47S0NZ:0",
+      "title": "Indian rupee edges down, volatility expectations dampen",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47S0NZ:0-indian-rupee-edges-down-volatility-expectations-dampen/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:04:52+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX_IDC:USDINR",
+          "TVC:DXY",
+          "B2PRIME:USDINR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:f648a2eb58320:0",
+      "title": "Emerson, SOCAR Sign MoU To Expand Cooperation On Automation And Digitalization",
+      "url": "https://www.tradingview.com/news/dpa_afx:f648a2eb58320:0-emerson-socar-sign-mou-to-expand-cooperation-on-automation-and-digitalization/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:04:24+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:EMR",
+          "KRX:403550"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47S0M6:0",
+      "title": "Singapore oil products stocks fall slightly, levels still near six-month high",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47S0M6:0-singapore-oil-products-stocks-fall-slightly-levels-still-near-six-month-high/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:03:53+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217001909:0",
+      "title": "Pernod Ricard Can Boost Investor Mood Through Deleveraging, Sales Improvement — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217001909:0-pernod-ricard-can-boost-investor-mood-through-deleveraging-sales-improvement-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:03:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:RI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47S0MI:0",
+      "title": "Sterling nudges up versus dollar as Bank of England decision looms",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47S0MI:0-sterling-nudges-up-versus-dollar-as-bank-of-england-decision-looms/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:02:34+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX:GBPUSD",
+          "FX:EURGBP",
+          "ACTIVTRADESEB:EURGBP",
+          "ACTIVTRADES:GBPUSD"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:146308073",
+      "title": "Hitachi-Toshiba Consortium Secures Additional 124 Billion Yen Train Order in Taiwan",
+      "url": "https://www.marketscreener.com/news/hitachi-toshiba-supreme-consortium-secures-additional-124-billion-yen-train-order-in-taiwan-ce7850dcd089f024",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "A consortium led by Hitachi and Toshiba has been awarded a new contract valued at 124 billion yen to supply railway systems in Taiwan.",
+      "content": "The Hitachi-Toshiba consortium has secured an additional order for railway infrastructure in Taiwan, valued at 124 billion yen. This contract represents a significant expansion of the consortium's existing involvement in the region's transportation sector. The project underscores Hitachi's ongoing focus on its Green Energy & Mobility business sector, which provides advanced infrastructure solutions globally. The announcement was reported on December 17, 2026.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:02:04+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:34.219055+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "6501"
+        ]
+      }
+    },
     {
       "id": "alpaca:146307689",
       "title": "TotalEnergies Participates in Final Investment Decision for Papua LNG Project",
@@ -131,6 +279,30 @@
         "source": "fiscal.ai",
         "symbols": [
           "XPEV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47S0PX:0",
+      "title": "Indian rice export curbs fears push prices to near 2-year high; Thai rates jump",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47S0PX:0-indian-rice-export-curbs-fears-push-prices-to-near-2-year-high-thai-rates-jump/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:01:44+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZR1!"
         ]
       }
     },
@@ -255,6 +427,765 @@
       }
     },
     {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47S0AI:0",
+      "title": "January spot sales still brisk; diesel margins bounce back",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S0AI:0-january-spot-sales-still-brisk-diesel-margins-bounce-back/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:01:18+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEEUR:ULS1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47S0RC:0",
+      "title": "NABARD to issue over 3-year bonds, bankers say",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47S0RC:0-nabard-to-issue-over-3-year-bonds-bankers-say/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:01:04+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217001894:0",
+      "title": "BOE Expected to Raise Rates in Tight Vote — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217001894:0-boe-expected-to-raise-rates-in-tight-vote-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:01:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217001892_20261217001898:0",
+      "title": "Rightmove: David Thomas Will Replace Tilbian as Chair of Remuneration Committee in February",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217001892_20261217001898:0-rightmove-david-thomas-will-replace-tilbian-as-chair-of-remuneration-committee-in-february/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:01:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:RMV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217001892_20261217001892:0",
+      "title": "Rightmove: Lorna Tilbian Will Retire as an Independent Non-Executive Director at End-January",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217001892_20261217001892:0-rightmove-lorna-tilbian-will-retire-as-an-independent-non-executive-director-at-end-january/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:01:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:RMV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47S09Q:0",
+      "title": "Global LNG market to tighten this winter, Japan gas industry head says",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S09Q:0-global-lng-market-to-tighten-this-winter-japan-gas-industry-head-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:00:43+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:9531"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-17:newsml_RSQ7395Ha:0",
+      "title": "REG - Zenith Energy Ltd - Entry into Solar Carport and EV Charging Market",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-17:newsml_RSQ7395Ha:0-reg-zenith-energy-ltd-entry-into-solar-carport-and-ev-charging-market/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:00:04+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:ZEN",
+          "OSL:ZENA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217001873:0",
+      "title": "Gold Is Headed for Its Weakest Year Since 2013. Here's What Could Turn It Around - Analysis",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217001873:0-gold-on-track-for-worst-annual-performance-since-2013-market-data-show/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:00:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tmx_newsfile:b8d448f9e094b:0",
+      "title": "Kingfisher Intersects 406.0 m of 0.50% CuEq at the Hank Porphyry Target, HWY 37 Project, Golden Triangle",
+      "url": "https://www.newsfilecorp.com/release/329088/Kingfisher-Intersects-406.0-m-of-0.50-CuEq-at-the-Hank-Porphyry-Target-HWY-37-Project-Golden-Triangle",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:00:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:KFR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:c7ffc551f3ee3:0",
+      "title": "Last day of trading in unit rights in JonDeTech",
+      "url": "https://www.tradingview.com/news/modular_finance:c7ffc551f3ee3:0-last-day-of-trading-in-unit-rights-in-jondetech/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:00:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NGM:JDT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-17:newsml_RSQ7394Ha:0",
+      "title": "REG - Pantheon Intl PLC - Holding(s) in Company",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-17:newsml_RSQ7394Ha:0-reg-pantheon-intl-plc-holding-s-in-company/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:00:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:PIN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:74576ec8f1f5d:0",
+      "title": "Rightmove plc (RMV) Names David Thomas Remuneration Committee Chair",
+      "url": "https://www.tradingview.com/news/tradingview:74576ec8f1f5d:0-rightmove-plc-rmv-names-david-thomas-remuneration-committee-chair/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:00:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:RMV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217001852:0",
+      "title": "Rubio's National Security Council Wrote Memo to Crack Down on Chip Smuggling — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217001852:0-rubio-s-national-security-council-wrote-memo-to-crack-down-on-chip-smuggling-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:00:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c44a701729793:0",
+      "title": "Yuanbao Inc. (YB) Q3 Revenue Rises 24.0% to RMB1,435.9M",
+      "url": "https://www.tradingview.com/news/tradingview:c44a701729793:0-yuanbao-inc-yb-q3-revenue-rises-24-0-to-rmb1-435-9m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:00:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:YB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:ff842758a094b:0",
+      "title": "Yuanbao Inc. Announces Third Quarter 2026 Unaudited Financial Results",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423301/0/en/yuanbao-inc-announces-third-quarter-2026-unaudited-financial-results.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:00:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:YB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:business_wire:4a71b9cca7a23:0",
+      "title": "dynaCERT Expands Pilot Base in Vietnam – Market Entry as a Blueprint for Emerging Economies",
+      "url": "https://www.tradingview.com/news/business_wire:4a71b9cca7a23:0-dynacert-expands-pilot-base-in-vietnam-market-entry-as-a-blueprint-for-emerging-economies/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BusinessWire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:00:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:DYA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:0a7fa61e486bc:0",
+      "title": "dynaCERT Inc. (DYA) Has Five Vietnam Pilots and 10 More in Preparation",
+      "url": "https://www.tradingview.com/news/tradingview:0a7fa61e486bc:0-dynacert-inc-dya-has-five-vietnam-pilots-and-10-more-in-preparation/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T18:00:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:DYA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:f29686da9f34b:0",
+      "title": "Helios explores capital hike to fund 1-GWp hybrid project in Malaysia",
+      "url": "https://www.tradingview.com/news/moodys:f29686da9f34b:0-helios-explores-capital-hike-to-fund-1-gwp-hybrid-project-in-malaysia/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "SeeNews Renewables",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T17:58:25+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:HE8"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:3c5189fb4c7a9:0",
+      "title": "Keybanc downgrades Akamai Technologies to Sector Weight from Overweight",
+      "url": "https://www.tradingview.com/news/tradingview:3c5189fb4c7a9:0-keybanc-downgrades-akamai-technologies-to-sector-weight-from-overweight/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T17:58:05+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AKAM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217001844:0",
+      "title": "Potential BOE Rate Hike Could Provide Limited Support to Sterling — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217001844:0-potential-boe-rate-hike-could-provide-limited-support-to-sterling-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T17:58:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_S8N422009:0",
+      "title": "Moldova central bank leaves key rate unchanged at 11%",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_S8N422009:0-moldova-central-bank-leaves-key-rate-unchanged-at-11/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T17:57:52+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:urn:live_audio:quartr.com:696652:0",
+      "title": "Grupa Kety Q4 2026 Earnings Call Is Live",
+      "url": "https://www.tradingview.com/news/urn:live_audio:quartr.com:696652:0-grupa-kety-q4-2026-earnings-call-is-live/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T17:57:04+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "GPW:KTY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:live_audio:quartr.com:838123:0",
+      "title": "Grupa Kety Q4 2026 Earnings Call Is Live",
+      "url": "https://www.tradingview.com/news/urn:live_audio:quartr.com:838123:0-grupa-kety-q4-2026-earnings-call-is-live/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T17:57:04+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "GPW:KTY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217001839:0",
+      "title": "Dollar Falls But Stays Near Recent Highs — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217001839:0-dollar-falls-but-stays-near-recent-highs-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T17:57:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:DXY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217001834_20261217001836:0",
+      "title": "Global M&A Activity Led by Tech Sector, Mergermarket Says",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217001834_20261217001836:0-global-m-a-activity-led-by-tech-sector-mergermarket-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T17:57:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217001834_20261217001835:0",
+      "title": "Global M&A Deal Count Fell by 5% in 2026, Mergermarket Says",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217001834_20261217001835:0-global-m-a-deal-count-fell-by-5-in-2026-mergermarket-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T17:57:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217001834_20261217001834:0",
+      "title": "Global M&A Deal Value Rose to $5.61 Trillion in 2026, Mergermarket Says",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217001834_20261217001834:0-global-m-a-deal-value-rose-to-5-61-trillion-in-2026-mergermarket-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T17:57:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217001821_20261217001843:0",
+      "title": "Heartland Has Been a Klarna Shareholder Since 2017 >KLAR",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217001821_20261217001843:0-heartland-has-been-a-klarna-shareholder-since-2017-klar/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T17:57:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:KLAR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217001821_20261217001838:0",
+      "title": "Klarna Investor Heartland Acquires 9.2M Shares for $128M >KLAR",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217001821_20261217001838:0-klarna-investor-heartland-acquires-9-2m-shares-for-128m-klar/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T17:57:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:KLAR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217001842:0",
+      "title": "Why Nvidia Stock Is Rising Ahead of Lutnick's Senate Grilling — Barrons.com",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217001842:0-why-nvidia-stock-is-rising-ahead-of-lutnick-s-senate-grilling-barrons-com/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T17:57:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMD",
+          "NASDAQ:ANT",
+          "NASDAQ:AVGO",
+          "NASDAQ:NVDA",
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:f2b2da6271ee6:0",
+      "title": "Keybanc downgrades Fastly to Sector Weight from Overweight",
+      "url": "https://www.tradingview.com/news/tradingview:f2b2da6271ee6:0-keybanc-downgrades-fastly-to-sector-weight-from-overweight/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T17:56:51+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:FSLY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:the_block:95b76434d094b:0",
+      "title": "Kraken parent Payward tokenizes 88 Hong Kong-listed equities via xStocks, eyes South Korea next",
+      "url": "https://www.theblock.co/news/web3/2026-12-17-kraken-payward-hong-kong-equities-xstocks-455896?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T17:56:37+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:KRAKEN"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-17:newsml_RSQ7387Ha:0",
       "title": "REG - Skipton Bldg.Soc. - Directorate change",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-17:newsml_RSQ7387Ha:0-reg-skipton-bldg-soc-directorate-change/",
@@ -321,6 +1252,30 @@
         "urgency": 2,
         "symbols": [
           "SIX:KNIN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217001829:0",
+      "title": "Norway's Central Bank Holds Key Interest Rate, Keeps Options Open for Further Hikes — Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217001829:0-norway-s-central-bank-holds-key-interest-rate-keeps-options-open-for-further-hikes-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T17:55:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:33.916685+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ECONOMICS:NOLR"
         ]
       }
     },
@@ -38332,6 +39287,25 @@
       }
     },
     {
+      "id": "msn:c79c0d938f67bcd148e75ad87194814274ee97ad",
+      "title": "The AI Stock Selloff Is Here and the Market Is Just Fine",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23b3eec4b245c99465da57e36c2844&url=https%3a%2f%2fwww.bloomberg.com%2fopinion%2farticles%2f2026-12-17%2fthe-ai-stock-selloff-is-here-and-the-market-is-just-fine&c=15047273740060864525&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "A common view of the US stock market is that artificial intelligence is a bubble, that the S&P 500 Index is dangerously concentrated in AI-related stocks and that when that bubble bursts, the falling ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T10:00:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:35.688958+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:stocktwits:231c53f54094b:0",
       "title": "Jim Cramer Says ‘Get Out Of Nvidia, Get Out Of Micron’ — Picks Elon Musk’s SpaceX As Stock To Own For The Next 10 Years",
       "url": "https://stocktwits.com/news-articles/markets/equity/jim-cramer-get-out-nvidia-micron-picks-elon-musk-spacex-own-next-10-years/cNdTCNfRace",
@@ -38803,6 +39777,25 @@
       "published_at": "2026-12-17T09:40:00+08:00",
       "published_date": "2026-12-17",
       "fetched_at": "2026-12-17T17:47:35.796532+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:05b110586cd6f6a4593d2ce80b8e1e1bb78d5401",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq rise for second day with Lutnick hearing, Micron ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23b3eec4b245c99465da57e36c2844&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2flive%2fstock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html&c=13016638498304646808&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Futures on the Dow Jones Industrial Average ( YM=F) gained 0.3%, while those on the S&P 500 ( ES=F) added 0.9%. Contracts for the Nasdaq-100 ( NQ=F) rose 1.4% as tech stocks continued to lead a ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T09:40:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:35.688958+08:00",
       "crawl_date": "2026-12-17",
       "lang": "en",
       "category": "english",
@@ -40377,6 +41370,25 @@
       "published_at": "2026-12-17T09:17:01+08:00",
       "published_date": "2026-12-17",
       "fetched_at": "2026-12-17T17:47:35.796532+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:a89d8d0ef309aa22eb2708889297a8d72ca73f5d",
+      "title": "Nervous About the Stock Market? History Has Reassuring News for Investors.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23b3eec4b245c99465da57e36c2844&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fnervous-about-the-stock-market-history-has-reassuring-news-for-investors%2far-AA2jLryg&c=11556300547928890772&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The market quickly fell into correction territory a few weeks ago. Since then, investors have been on edge.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T09:17:01+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:35.688958+08:00",
       "crawl_date": "2026-12-17",
       "lang": "en",
       "category": "english",
@@ -93234,6 +94246,25 @@
       "published_at": "2026-12-17T00:33:11+08:00",
       "published_date": "2026-12-17",
       "fetched_at": "2026-12-17T18:02:24.849492+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:7a2411a559a79da54ea8f1649bfa1f9fa04ec9df",
+      "title": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23b3ee4b9a46aab8023d040c217fe8&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmicron-reports-earnings-thursday-afternoon-3-things-that-could-send-the-stock-soaring%2far-AA2jIO9G&c=10646902469891822143&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron's earnings report on Thursday could be a market mover.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:33:11+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T18:05:35.688958+08:00",
       "crawl_date": "2026-12-17",
       "lang": "en",
       "category": "english",
