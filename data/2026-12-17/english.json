@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T08:53:36.812061+08:00",
-  "count": 1932,
+  "generated_at": "2026-12-17T08:56:27.638126+08:00",
+  "count": 1934,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,55 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47R1JY:0",
+      "title": "Entergy Says Meta Data Center To Bring $4 Billion In Customer Benefits, Save Entergy Louisiana Customers $100 Annually",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47R1JY:0-entergy-says-meta-data-center-to-bring-4-billion-in-customer-benefits-save-entergy-louisiana-customers-100-annually/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T08:54:24+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T08:56:18.793809+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ETR",
+          "NASDAQ:META"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47R1JX:0",
+      "title": "HKEX Says Trading In In Construction Shares Halted On Dec 17, 2026",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47R1JX:0-hkex-says-trading-in-in-construction-shares-halted-on-dec-17-2026/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T08:53:29+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T08:56:18.793809+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:388"
+        ]
+      }
+    },
     {
       "id": "tradingview:tradingview:4e569ee3b5ff7:0",
       "title": "Replenish Nutrients Holding Corp. (ERTH) Fifth Settlement Totals $96,434",
