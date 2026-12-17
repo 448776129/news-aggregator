@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T11:29:26.508614+08:00",
-  "count": 2385,
+  "generated_at": "2026-12-17T11:32:49.835797+08:00",
+  "count": 2390,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 45,
+      "count": 46,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:146246464",
+      "title": "Yatra Online, Inc. Announces Plan to Delist from Nasdaq and Sell Controlling Stake in Indian Business",
+      "url": "https://htsyndication.com/inc-42/article/yatra-to-delist-from-nasdaq-after-ixigo-acquisition/107093545",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Yatra Online, Inc. has announced a strategic plan to sell a controlling stake in its Indian business to ixigo, alongside a proposal to delist from the Nasdaq and deregister its ordinary shares.",
+      "content": "Yatra Online, Inc. has entered into an agreement to sell a controlling stake in its Indian operations to ixigo. Concurrently, the company's board has approved a plan to delist its ordinary shares from the Nasdaq and deregister them in the United States. The company also intends to wind down its operations and those of certain subsidiaries, with net proceeds from the liquidation to be distributed to shareholders. The proposal remains subject to approval by the parent entity's shareholders at an extraordinary general meeting, though shareholders representing at least 50.1% of voting shares have reportedly indicated support.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T11:31:31+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T11:32:35.385510+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "YTRA"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L2N47S038:0",
       "title": "CBOT corn may retest support at $4.37-1/4",
@@ -5339,6 +5363,30 @@
         "symbols": [
           "HKEX:6929"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8909918",
+      "title": "Oil prices rise as Middle East tanker attacks revive supply concerns - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Oil prices rise as Middle East tanker attacks revive supply concerns Reuters",
+      "content": "Oil prices rise as Middle East tanker attacks revive supply concerns Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T09:28:18+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T11:32:35.874727+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -44478,6 +44526,25 @@
       "extra": {}
     },
     {
+      "id": "msn:2fdafa3e65f1031acc23b5f6b52f3ff3bc254949",
+      "title": "Stock Market News, Dec. 16, 2026: Stocks Bounce Back After Two-Day Decline",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2357d3e1e54a11b2b8fc33b51bd5f8&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-16-2026&c=3567208076992563226&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow along for the latest news and analysis on stocks, bonds, oil markets and indices. Get live updates on the S&P 500, Dow Jones and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:16:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T11:32:36.821889+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-16:newsml_RSP6186Ha:0",
       "title": "REG - YouGov PLC - Grant of awards under LTIP 2023",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-16:newsml_RSP6186Ha:0-reg-yougov-plc-grant-of-awards-under-ltip-2023/",
@@ -47441,6 +47508,25 @@
       "published_at": "2026-12-17T01:00:02+08:00",
       "published_date": "2026-12-17",
       "fetched_at": "2026-12-17T11:29:19.556726+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:882a20d196491cc59505140cf17cb4ccb223ec4f",
+      "title": "The Stock Market Is Doing Something for Only the 3rd Time in 155 Years, and History Says It's Clear What Comes Next for Stocks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2357d3e1e54a11b2b8fc33b51bd5f8&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthe-stock-market-is-doing-something-for-only-the-3rd-time-in-155-years-and-history-says-its-clear-what-comes-next-for-stocks%2far-AA2jJ8ab&c=7207751661182867755&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Pricey stocks and sticky inflation don't bode well for the market.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:00:02+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T11:32:36.821889+08:00",
       "crawl_date": "2026-12-17",
       "lang": "en",
       "category": "english",
@@ -51829,6 +51915,25 @@
       "published_at": "2026-12-17T00:33:11+08:00",
       "published_date": "2026-12-17",
       "fetched_at": "2026-12-17T11:29:19.556726+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:793e2b41f7225a611d7f1e7a8b964dec668da844",
+      "title": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2357d3cec44b3695e5150f49c4bc2e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmicron-reports-earnings-thursday-afternoon-3-things-that-could-send-the-stock-soaring%2far-AA2jIO9G&c=10646902469891822143&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron's earnings report on Thursday could be a market mover.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:33:11+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T11:32:36.821889+08:00",
       "crawl_date": "2026-12-17",
       "lang": "en",
       "category": "english",
