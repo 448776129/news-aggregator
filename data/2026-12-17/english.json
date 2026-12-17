@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T10:53:32.174415+08:00",
-  "count": 2290,
+  "generated_at": "2026-12-17T10:56:31.824301+08:00",
+  "count": 2292,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,32 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47S02I:0",
+      "title": "Wheat steadies near 10-month lows amid pressure from US dollar rally",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47S02I:0-wheat-steadies-near-10-month-lows-amid-pressure-from-us-dollar-rally/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T10:55:30+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T10:56:23.687056+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZW1!",
+          "CBOT:ZC1!",
+          "CBOT:ZS1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47S06J:0",
       "title": "India's Sagar Defence seeks $2.4 billion valuation in IPO",
@@ -42718,6 +42744,25 @@
       "published_at": "2026-12-17T01:16:00+08:00",
       "published_date": "2026-12-17",
       "fetched_at": "2026-12-17T10:53:26.879456+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e7f38b006ba521c9eaad80856d3a18f26f15eb56",
+      "title": "Stock Market News, Dec. 16, 2026: Stocks Bounce Back After Two-Day Decline",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b234f577e934828bef79e5444e5c902&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-16-2026&c=3567208076992563226&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow along for the latest news and analysis on stocks, bonds, oil markets and indices. Get live updates on the S&P 500, Dow Jones and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:16:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T10:56:25.595589+08:00",
       "crawl_date": "2026-12-17",
       "lang": "en",
       "category": "english",
