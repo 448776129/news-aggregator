@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-18T02:32:32.462977+08:00",
-  "count": 712,
+  "generated_at": "2026-12-18T02:35:32.236466+08:00",
+  "count": 714,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 8,
+      "count": 9,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 38,
+      "count": 39,
       "error": ""
     }
   ],
@@ -1452,6 +1452,25 @@
           "NYSE:WFC"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/jim-cramer-sk-hynixs-rally-will-gun-the-microns-korea-just-handed-micron-a-running-start?ref=yahoofinance&tlnk=yf-261217-qqv8x7q4&.tsrc=rss",
+      "title": "Jim Cramer: SK Hynix’s Rally “Will Gun the Microns.” Korea Just Handed Micron a Running Start",
+      "url": "https://www.tikr.com/blog/jim-cramer-sk-hynixs-rally-will-gun-the-microns-korea-just-handed-micron-a-running-start?ref=yahoofinance&tlnk=yf-261217-qqv8x7q4&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysSK hynix (SKHY) jumped 9. 3% in U.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T02:06:31+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T02:35:24.470091+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:f993ff6d8b987:0",
@@ -5762,6 +5781,30 @@
         "symbols": [
           "NYSE:ONTO"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8911278",
+      "title": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPbGE5aVp0RGdLZXpOTmdXSE1yWTlzVnFYY3RLOVZkUWVxSU81T1NWWE4xZjQzdEUxVTRWUkRLMk9XUjlRSlpYWEg1ZkpsRktVQVBLMGY1Tk5jZUN1Z0h2cUd6cDNZdlQ2cEtMd1U2T2FrWGVNWmNMZ05MdExCVHFvMTdPSHBQMGt4MVE4Wmg5dzVzc3l4Z3FEc1BxOER5a3JHWHFZWHpWSlc0TXBPTHFQMnFaQ3ZqRVZueVNnRnpxVVJnTHh5aVE?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm Reuters",
+      "content": "Trump gambles on Saudi nuclear deal to win Israel recognition, Riyadh holds firm Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T01:25:18+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T02:35:25.024648+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
