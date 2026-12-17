@@ -3,19 +3,19 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T08:02:36.898006+08:00",
-  "count": 1840,
+  "generated_at": "2026-12-17T08:05:25.585274+08:00",
+  "count": 1848,
   "sources": [
     {
       "name": "alpaca",
       "status": "ok",
-      "count": 6,
+      "count": 9,
       "error": ""
     },
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 40,
+      "count": 44,
       "error": ""
     },
     {
@@ -38,6 +38,78 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:146238810",
+      "title": "Altria Maintains Quarterly Dividend at $1.11 per Share",
+      "url": "https://www.marketscreener.com/news/altria-keeps-quarterly-dividend-at-1-11-per-share-payable-jan-11-2027-to-shareholders-of-record-ce7850dcdd8afe20",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Altria Group, Inc. has declared a quarterly dividend of $1.11 per share, payable on January 11, 2027, to shareholders of record as of December 28, 2026.",
+      "content": "Altria Group, Inc. announced that its board of directors has maintained the company's quarterly dividend at $1.11 per share. The dividend is scheduled to be paid on January 11, 2027. Shareholders of record as of the close of business on December 28, 2026, will be eligible to receive the payment.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T08:02:31+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T08:05:20.107071+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "MO"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:146238809",
+      "title": "Intuitive Surgical Insider Sold Shares Worth $2,365,881",
+      "url": "https://www.marketscreener.com/news/intuitive-surgical-insider-sold-shares-worth-2-365-881-according-to-a-recent-sec-filing-ce7850dcdc8eff2c",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "An insider at Intuitive Surgical, Inc. sold company shares valued at approximately $2.37 million, according to a recent SEC filing.",
+      "content": "A regulatory filing with the U.S. Securities and Exchange Commission (SEC) disclosed that an insider at Intuitive Surgical, Inc. executed a sale of company shares. The transaction, reported on December 16, 2026, involved shares totaling $2,365,881 in value. This disclosure provides information regarding recent executive or insider equity activity within the company.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T08:02:22+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T08:05:20.107071+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "ISRG"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:146238808",
+      "title": "Goldman Sachs Adjusts Price Target on Pfizer",
+      "url": "https://www.marketscreener.com/news/goldman-sachs-adjusts-price-target-on-pfizer-to-24-from-28-ce7850dfd08df620",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Goldman Sachs research analysts updated their price target for Pfizer Inc. on December 16, 2026.",
+      "content": "On December 16, 2026, Goldman Sachs adjusted its price target for Pfizer Inc. from $28 to $24. This action reflects the firm's ongoing equity research coverage and analysis of the pharmaceutical sector. The adjustment is part of the bank's routine analyst activities and does not represent a structural change to Goldman Sachs' own business operations.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T08:02:19+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T08:05:20.107071+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "GS"
+        ]
+      }
+    },
     {
       "id": "alpaca:146238801",
       "title": "Tokyo Lifestyle Co., Ltd. Announces Date for First Half Fiscal Year 2027 Financial Results",
@@ -537,6 +609,30 @@
       }
     },
     {
+      "id": "finnhub:8909396",
+      "title": "Senate passes bill banning Chinese automakers in U.S.",
+      "url": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+      "content": "The Senate passed a bill restricting connected vehicles and technology tied to China and other foreign adversaries.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T07:54:43+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T08:05:20.250071+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "business",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108189500-1755857653308-gettyimages-2211696271-cfoto-bydvehic250427_npQQ6.jpeg?v=1776312379&w=1920&h=1080"
+      }
+    },
+    {
       "id": "tradingview:urn:summary_document_report:quartr.com:4041022:0",
       "title": "SDCH: Higher gross margin and cost cuts offset revenue pressure, but liquidity and going-concern risks remain",
       "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4041022:0-sdch-higher-gross-margin-and-cost-cuts-offset-revenue-pressure-but-liquidity-and-going-concern-risks-remain/",
@@ -738,6 +834,25 @@
           "CBOT:KE1!"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://nypost.com/2026/12/16/business/anthropic-in-talks-to-raise-17b-to-buy-nvidia-chips/?.tsrc=rss",
+      "title": "Anthropic in talks to raise $17B in debt financing to buy Nvidia chips in wake of Jensen Huang scandal: report",
+      "url": "https://nypost.com/2026/12/16/business/anthropic-in-talks-to-raise-17b-to-buy-nvidia-chips/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "It would be the first deal as part of a $500 billion financing agreement that Nvidia CEO Jensen Huang announced earlier this year.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T07:50:05+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T08:05:19.910755+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026-12-16:newsml_AZN4U0N51:0",
@@ -3714,6 +3829,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8909296",
+      "title": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY194WGZXYklnU2dUekwzNWZhSHc2RlN5cFdHbXYxOTcwMFNJR0RDbnBSSkd0dXpmdnIyZWcza1A4MEFSRmxjdHFqNWItSFhMQ2phZFNKNXg3ZGhKZTlSeGRVN2tYT3REU3JtUUJMUFVzVDk0Zy16WU8yUHJ3ZElPQkM2Y01sQXp6RnhlWVVObzR3eWpGYkR3Y2NNLWQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain Reuters",
+      "content": "Trump tells Reuters he is open to AI safeguards if China agrees; trade truce uncertain Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T06:56:01+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T08:05:20.250071+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUA81DZQQ:0",
@@ -10927,6 +11066,30 @@
           "NASDAQ:ICFI",
           "NASDAQ:ANT"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8908774",
+      "title": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNNzFNX2g0Njg0SXpnS1dQVno0ZU5uSmZfeHdLRDhCZ09KOE1QNlRWcXZaWVNONHptRG5GcUxHV29haWxyVnRFMHBvSGg5RUFUZkNldzFSUkdTdG5OTkhSbWhMODEtTlh2RjhKWUJlV2hwTVZqQmxQUVJ0OV9nOHNMY2xDa2ZEemxjb2U0NFpyVk9scjlnYzNueHNHa21KdVhwRE1BY18yai01bkNqSmlYVDdIbHlVZ1BOUWdJcGtPLXpWamdNR2t5elRR?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month Reuters",
+      "content": "Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T05:37:43+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T08:05:20.250071+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -26872,6 +27035,30 @@
           "BVC:ECOPETROL",
           "TSX:CCO"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8909297",
+      "title": "US seeks to revive Syria-Israel talks after change of Israeli government - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQXzFZWGJHZkxHdHloRmFxbGZFMF9DaDdxU1lvVGJ1RHJPbFR3SXduRlRRR2N3cTJFRHh0VER5NkdEVmFSaEJRdy1pX25hMG1COXZORktWMlkxUmJDUzl5RWFISG9fTko3YjNoNTI3Wk1McXdUUEdBT1hVZHhzMTNDWlNYVy1XV0x6YXp6d2pzaU5ILTBwVndDY25YYjdUYXNKeXIzNXlTMEw4M0hnY0tILUZYRTBsMEREZkZZTg?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "US seeks to revive Syria-Israel talks after change of Israeli government Reuters",
+      "content": "US seeks to revive Syria-Israel talks after change of Israeli government Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T02:35:51+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T08:05:20.250071+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
