@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T11:08:36.588861+08:00",
-  "count": 2340,
+  "generated_at": "2026-12-17T11:11:31.328196+08:00",
+  "count": 2346,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,52 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47S01Y:0",
+      "title": "Palm rises over 2% as rally stretches to seventh session",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47S01Y:0-palm-rises-over-2-as-rally-stretches-to-seventh-session/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T11:10:04+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T11:11:23.707718+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MYX:FCPO1!",
+          "CME:CPO1!",
+          "CBOT:ZL1!",
+          "FX_IDC:USDMYR"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/16/apple-just-picked-micron-to-make-memory-chips-in-virginia-here-s-what-the-deal-is-actually-worth-to-micron-stock/?.tsrc=rss",
+      "title": "Apple Just Picked Micron to Make Memory Chips in Virginia. Here's What the Deal Is Actually Worth to Micron Stock.",
+      "url": "https://www.fool.com/investing/2026/12/16/apple-just-picked-micron-to-make-memory-chips-in-virginia-here-s-what-the-deal-is-actually-worth-to-micron-stock/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The iPhone maker's $8.5 billion commitment equals less than two weeks of sales for the memory chipmaker.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T11:03:02+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T11:11:23.555001+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:DJN_DN20261216009862_20261216009863:0",
       "title": "Seatrium, Singapore Banks Lead Losses on FTSE Straits Times Index",
@@ -942,6 +988,30 @@
           "CBOT:ZW1!",
           "CBOT:ZC1!",
           "CBOT:ZS1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_transcript:quartr.com:5603139:0",
+      "title": "DNL: Record FY26 results complete the transformation; focus now shifts to disciplined, high-return growth",
+      "url": "https://www.tradingview.com/news/urn:summary_document_transcript:quartr.com:5603139:0-dnl-record-fy26-results-complete-the-transformation-focus-now-shifts-to-disciplined-high-return-growth/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T10:55:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T11:11:23.707718+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:DNL"
         ]
       }
     },
@@ -43770,6 +43840,25 @@
       "extra": {}
     },
     {
+      "id": "msn:1ab5feb1ec4529cb2cec1f4980023afcc11577c4",
+      "title": "Stock Market News, Dec. 16, 2026: Stocks Bounce Back After Two-Day Decline",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2352db94b342bca513191fc3db2550&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-16-2026&c=3567208076992563226&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow along for the latest news and analysis on stocks, bonds, oil markets and indices. Get live updates on the S&P 500, Dow Jones and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:16:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T11:11:25.397512+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-16:newsml_RSP6186Ha:0",
       "title": "REG - YouGov PLC - Grant of awards under LTIP 2023",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-16:newsml_RSP6186Ha:0-reg-yougov-plc-grant-of-awards-under-ltip-2023/",
@@ -46600,6 +46689,25 @@
       "published_at": "2026-12-17T01:00:02+08:00",
       "published_date": "2026-12-17",
       "fetched_at": "2026-12-17T11:05:24.967274+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:8bed1314951b1f21d1628cf1f12c12ca08a8e51e",
+      "title": "The Stock Market Is Doing Something for Only the 3rd Time in 155 Years, and History Says It's Clear What Comes Next for Stocks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2352db94b342bca513191fc3db2550&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthe-stock-market-is-doing-something-for-only-the-3rd-time-in-155-years-and-history-says-its-clear-what-comes-next-for-stocks%2far-AA2jJ8ab&c=7207751661182867755&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Pricey stocks and sticky inflation don't bode well for the market.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:00:02+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T11:11:25.397512+08:00",
       "crawl_date": "2026-12-17",
       "lang": "en",
       "category": "english",
@@ -50855,6 +50963,25 @@
       "published_at": "2026-12-17T00:33:11+08:00",
       "published_date": "2026-12-17",
       "fetched_at": "2026-12-17T11:05:24.967274+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:904119b5f6f50de27a8931bb94053db9830def13",
+      "title": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2352dcb3294b71b2d4fa0f35aafa0f&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmicron-reports-earnings-thursday-afternoon-3-things-that-could-send-the-stock-soaring%2far-AA2jIO9G&c=10646902469891822143&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron's earnings report on Thursday could be a market mover.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:33:11+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T11:11:25.397512+08:00",
       "crawl_date": "2026-12-17",
       "lang": "en",
       "category": "english",
