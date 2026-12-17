@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-18T04:14:59.231443+08:00",
-  "count": 1016,
+  "generated_at": "2026-12-18T04:17:43.223395+08:00",
+  "count": 1021,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,76 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 48,
+      "count": 47,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-soars.html?.tsrc=rss",
+      "title": "Stock Market Today: Dow Soars 900 Points; Micron, Moderna Lead Strong Gainers (Live Coverage)",
+      "url": "https://finance.yahoo.com/m/42b5844c-8c09-33c6-9ecc-52d91fe158f8/stock-market-today%3A-dow-soars.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The Dow Jones index gains Thursday as Howard Lutnick testifies in front of Congress. Micron earnings are due late.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T04:15:14+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T04:17:33.545309+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tradingview:0b08bacc41452:0",
+      "title": "Citigroup maintains Arthur J. Gallagher at Neutral, raises price target to $305 from $300",
+      "url": "https://www.tradingview.com/news/tradingview:0b08bacc41452:0-citigroup-maintains-arthur-j-gallagher-at-neutral-raises-price-target-to-305-from-300/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T04:15:10+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T04:17:33.685025+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:AJG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:business_wire:0dcdf9034cad7:0",
+      "title": "Broadspire Names Amy Kelly Senior Vice President of Disability and Leave",
+      "url": "https://www.tradingview.com/news/business_wire:0dcdf9034cad7:0-broadspire-names-amy-kelly-senior-vice-president-of-disability-and-leave/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BusinessWire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T04:14:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T04:17:33.685025+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261217007789:0",
       "title": "Soybean Futures Move Higher as U.S. Dollar Eases — Daily Grain Highlights",
@@ -201,6 +266,44 @@
           "NASDAQ:NVDA"
         ]
       }
+    },
+    {
+      "id": "yahoo:b527948be03ffc6bacf003df05098ebd57cabb1b",
+      "title": "Alphabet Soars 5% in AI Rally as Its TPU Delivers “Up to 3.24x” the Tokens per Dollar of Nvidia’s GB300",
+      "url": "https://www.tikr.com/blog/alphabet-soars-5-in-ai-rally-as-its-tpu-delivers-up-to-3-24x-the-tokens-per-dollar-of-nvidias-gb300?ref=yahoofinance&tlnk=yf-261217-g49w673j&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysAlphabet shares rose 5% today as AI and chip stocks rallied again, with SiTime, Arm and Monolithic Power Systems up even more. SemiAnalysis found Google’s TPU7x delivers up to 3.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T04:09:23+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T04:17:33.545309+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/oracle-soars-7-as-chip-export-relief-revives-ai-trade-and-stargate-pipeline-wins-approval?ref=yahoofinance&tlnk=yf-261217-c28rjv6p&.tsrc=rss",
+      "title": "Oracle Soars 7% as Chip Export Relief Revives AI Trade and Stargate Pipeline Wins Approval",
+      "url": "https://www.tikr.com/blog/oracle-soars-7-as-chip-export-relief-revives-ai-trade-and-stargate-pipeline-wins-approval?ref=yahoofinance&tlnk=yf-261217-c28rjv6p&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysOracle stock jumped 7% today in an Nvidia-led rally that also lifted Arm Holdings, Applied Digital, Vertiv and Sandisk. Federal regulators approved a gas pipeline for Oracle’s Project Jupiter campus in New Mexico, which clears one hurdle for its OpenAI build.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T04:08:30+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T04:17:33.545309+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:prnewswire:4c73f7ce2735b:0",
