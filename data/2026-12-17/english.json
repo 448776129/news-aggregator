@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T10:23:48.394331+08:00",
-  "count": 2203,
+  "generated_at": "2026-12-17T10:26:31.255071+08:00",
+  "count": 2210,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -38,6 +38,60 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47S05Q:0",
+      "title": "Indian shares poised for quiet start; rising oil overshadows EU trade pact",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47S05Q:0-indian-shares-poised-for-quiet-start-rising-oil-overshadows-eu-trade-pact/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T10:25:08+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T10:26:21.165699+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSEIX:NIFTY1!",
+          "NSE:NIFTY",
+          "ICEEUR:BRN1!",
+          "NSE:RELIANCE1!",
+          "BME:REP",
+          "NSE:KWIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261216009789_20261216009790:0",
+      "title": "MiniMax, GDS Lead Gains on Hang Seng Tech Index",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216009789_20261216009790:0-minimax-gds-lead-gains-on-hang-seng-tech-index/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T10:23:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T10:26:21.165699+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:100",
+          "HKEX:9698"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261216009789_20261216009789:0",
       "title": "Hang Seng Tech Index Reverses Losses; Last 0.7% Higher at 3582.18",
@@ -111,6 +165,25 @@
           "ECONOMICS:MYIRYY"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.thestreet.com/investing/stocks/nvidias-secret-weapon-asml-is-suddenly-in-trouble?.tsrc=rss",
+      "title": "Nvidia's secret weapon, ASML, is suddenly in trouble",
+      "url": "https://www.thestreet.com/investing/stocks/nvidias-secret-weapon-asml-is-suddenly-in-trouble?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A scandal at Nvidia could now hurt the company that helps make its chips.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T10:17:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T10:26:21.746287+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261216009769_20261216009781:0",
@@ -41183,6 +41256,25 @@
       "extra": {}
     },
     {
+      "id": "msn:194e61239dfab8c30edf1ae63bb51f5af931a7f9",
+      "title": "Stock Market News, Dec. 16, 2026: Stocks Bounce Back After Two-Day Decline",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23484dc00845b0ab6d6ecf0d25fdf4&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-16-2026&c=3567208076992563226&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow along for the latest news and analysis on stocks, bonds, oil markets and indices. Get live updates on the S&P 500, Dow Jones and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:16:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T10:26:23.110672+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-16:newsml_RSP6186Ha:0",
       "title": "REG - YouGov PLC - Grant of awards under LTIP 2023",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-16:newsml_RSP6186Ha:0-reg-yougov-plc-grant-of-awards-under-ltip-2023/",
@@ -43804,6 +43896,25 @@
       "published_at": "2026-12-17T01:00:02+08:00",
       "published_date": "2026-12-17",
       "fetched_at": "2026-12-17T10:23:41.438354+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d62c3685a60c8affb3a3ef9a2159f1a12f8cc0b7",
+      "title": "The Stock Market Is Doing Something for Only the 3rd Time in 155 Years, and History Says It's Clear What Comes Next for Stocks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23484dc00845b0ab6d6ecf0d25fdf4&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthe-stock-market-is-doing-something-for-only-the-3rd-time-in-155-years-and-history-says-its-clear-what-comes-next-for-stocks%2far-AA2jJ8ab&c=7207751661182867755&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Pricey stocks and sticky inflation don't bode well for the market.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T01:00:02+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T10:26:23.110672+08:00",
       "crawl_date": "2026-12-17",
       "lang": "en",
       "category": "english",
@@ -47850,6 +47961,25 @@
       "published_at": "2026-12-17T00:33:11+08:00",
       "published_date": "2026-12-17",
       "fetched_at": "2026-12-17T10:23:41.438354+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:fe1f287ea9fa7223f5b60ff827a23a31149725a1",
+      "title": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23484da01c414d81c2374feb32678e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmicron-reports-earnings-thursday-afternoon-3-things-that-could-send-the-stock-soaring%2far-AA2jIO9G&c=10646902469891822143&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron's earnings report on Thursday could be a market mover.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:33:11+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T10:26:23.110672+08:00",
       "crawl_date": "2026-12-17",
       "lang": "en",
       "category": "english",
@@ -51975,6 +52105,25 @@
       "published_at": "2026-12-17T00:00:02+08:00",
       "published_date": "2026-12-17",
       "fetched_at": "2026-12-17T10:23:41.438354+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:fd73d8be100105188d8edc4d33ba7d5be71ae80d",
+      "title": "The Stock Market Is Sending a Warning Seen Only 2 Times in 155 Years. History Is Clear About Where the S&P 500 Could Be Headed in 2027.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23484dc00845b0ab6d6ecf0d25fdf4&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthe-stock-market-is-sending-a-warning-seen-only-2-times-in-155-years-history-is-clear-about-where-the-s-p-500-could-be-headed-in-2027%2far-AA2jJ7H9&c=2222094133362580334&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The stock market has reached a rare valuation milestone witnessed only twice in 155 years.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:00:02+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T10:26:23.110672+08:00",
       "crawl_date": "2026-12-17",
       "lang": "en",
       "category": "english",
