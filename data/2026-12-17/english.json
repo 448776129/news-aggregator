@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-17T08:41:27.910075+08:00",
-  "count": 1914,
+  "generated_at": "2026-12-17T08:44:27.722471+08:00",
+  "count": 1918,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,55 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_AZN4U0OHY:0",
+      "title": "Australia employment bounces in November, jobless rate dips to 4.8%",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AZN4U0OHY:0-australia-employment-bounces-in-november-jobless-rate-dips-to-4-8/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T08:41:59+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T08:44:18.769695+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ECONOMICS:AULFPR",
+          "ECONOMICS:AUUR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261216009494:0",
+      "title": "Singapore's Export Growth Slowed in November",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216009494:0-singapore-s-export-growth-slowed-in-november/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T08:41:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T08:44:18.769695+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 1,
+        "symbols": [
+          "ECONOMICS:SGBOT"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L3N47R20X:0",
       "title": "Gold holds steady as markets assess Fed rate outlook",
@@ -614,6 +663,31 @@
       "published_at": "2026-12-17T08:30:00+08:00",
       "published_date": "2026-12-17",
       "fetched_at": "2026-12-17T08:41:20.923256+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ECONOMICS:AUEMR",
+          "ECONOMICS:AUUR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261216009505_20261216009509:0",
+      "title": "Australia Nov Participation Rate 66.5%",
+      "url": "https://www.tradingview.com/news/DJN_DN20261216009505_20261216009509:0-australia-nov-participation-rate-66-5/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T08:30:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T08:44:18.769695+08:00",
       "crawl_date": "2026-12-17",
       "lang": "en",
       "category": "english",
@@ -41681,6 +41755,25 @@
       "published_at": "2026-12-17T00:33:11+08:00",
       "published_date": "2026-12-17",
       "fetched_at": "2026-12-17T08:41:22.988713+08:00",
+      "crawl_date": "2026-12-17",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:b63bf663f210543d48b290aea8f4d45766284318",
+      "title": "Micron Reports Earnings Thursday Afternoon. 3 Things That Could Send the Stock Soaring.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b233063f9dc4bfba734c50f9eb12e65&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmicron-reports-earnings-thursday-afternoon-3-things-that-could-send-the-stock-soaring%2far-AA2jIO9G&c=10646902469891822143&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron's earnings report on Thursday could be a market mover.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T00:33:11+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-17T08:44:20.758067+08:00",
       "crawl_date": "2026-12-17",
       "lang": "en",
       "category": "english",
