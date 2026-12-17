@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-18T01:44:38.986017+08:00",
-  "count": 526,
+  "generated_at": "2026-12-18T01:47:37.809571+08:00",
+  "count": 527,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 6,
+      "count": 7,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "finnhub:8912457",
+      "title": "Micron reports after the closing bell. What Jim Cramer sees happening with the stock",
+      "url": "https://www.cnbc.com/investingclub/2026/12/17/micron-reports-after-the-closing-bell-what-jim-cramer-sees-happening-with-the-stock.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "content": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T01:44:46+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T01:47:26.980432+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108285632-1774986309800-cnbc_versant_share.png?v=1774986411&w=1920&h=1080"
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-17:newsml_RSQ8212Ha:0",
       "title": "REG - T.H.F.C. Sust.Fin(3) - Pricing Supplement - £2,000,000,000 Secured Notes",
