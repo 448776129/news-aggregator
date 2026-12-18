@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-18T13:38:23.824843+08:00",
-  "count": 2981,
+  "generated_at": "2026-12-18T13:41:41.397511+08:00",
+  "count": 2989,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 6,
+      "count": 5,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261218000044:0",
+      "title": "BOJ's Accommodative View Points to Neutral Rate Above 1.75% — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218000044:0-boj-s-accommodative-view-points-to-neutral-rate-above-1-75-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T13:40:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:41:35.387685+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:8301"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47S18D:0",
       "title": "Sanofi India Says Tax Demand Of 164 Million Rupees Dropped On December 17",
@@ -84,6 +108,31 @@
         "symbols": [
           "COMEX:GC1!",
           "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:ff9e885a3094b:0",
+      "title": "Renesas Electronics to acquire PLM software firm Aras for $2.25B in cash",
+      "url": "https://seekingalpha.com/news/4684199-renesas-electronics-to-acquire-plm-software-firm-aras-for-225b-in-cash?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T13:35:04+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:41:35.387685+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:RNECY",
+          "TSE:6723"
         ]
       }
     },
@@ -1968,6 +2017,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/options/articles/nvidia-options-went-wild-during-043546698.html?.tsrc=rss",
+      "title": "Nvidia Options Went Wild During Howard Lutnick’s Senate Grilling and One Seller Collected $13 Million: Report",
+      "url": "https://finance.yahoo.com/markets/options/articles/nvidia-options-went-wild-during-043546698.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia Corp. (NASDAQ:NVDA) options volume reportedly jumped during Commerce Secretary Howard Lutnick‘s Senate testimony on Thursday, well above the subdued session when CEO Jensen Huang testified. A Tale of Two Hearings About 3.5 million Nvidia options traded during Lutnick’s testimony, compared with about 2 million during Huang’s, CNBC reported, citing Cboe data. Nvidia options volume was 50% above its 30-day average, while the stock climbed nearly 12% in regular trading. No single trade topped",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T12:35:46+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:41:35.264529+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:marketindex:f219528df094b:0",
@@ -30723,6 +30791,25 @@
       }
     },
     {
+      "id": "msn:6b1e9967fed840216efb5dfee612e29a90d72706",
+      "title": "Micron Is Down on Earnings. Should You Buy the Dip?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24c78f0a6e462b80fc708510f78d71&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmicron-is-down-on-earnings-should-you-buy-the-dip%2far-AA2jPrwG&c=37039042758808766&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The memory chip company delivered blowout numbers, but investors are wary of the cycle turning.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T05:18:55+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:41:37.337361+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47S1CA:0",
       "title": "Payments firm Block agrees to $964 million US settlement over Cash App",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47S1CA:0-payments-firm-block-agrees-to-964-million-us-settlement-over-cash-app/",
@@ -54815,6 +54902,25 @@
       "extra": {}
     },
     {
+      "id": "msn:a1f136632d30c965852817d66c861a5cd45a88c6",
+      "title": "Nike Inc. Q2 2027 Earnings: Live Updates of $NKE Earnings Call, Stock Forecast",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24c78f0a6e462b80fc708510f78d71&url=https%3a%2f%2fwww.thestreet.com%2flatest-news%2fnike-nke-q2-2027-earnings-call-stock-updates&c=8585662458133894889&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Nike's five-year turnaround plan prioritizes shoring up profitability. Can its Q2 earnings report give investors more confidence in its ability to get there?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T01:08:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:41:37.337361+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:aa69a866e094b:0",
       "title": "Novartis eyeing Rhapsido label expansion in chronic hives after late-stage trial win",
       "url": "https://seekingalpha.com/news/4683994-novartis-eyeing-rhapsido-label-expansion-chronic-hives?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -56241,6 +56347,25 @@
       "published_at": "2026-12-18T01:07:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T13:38:19.202624+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:083490e8eef53fae92c8d0487045a2021812127b",
+      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24c78f0a6e462b80fc708510f78d71&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmicron-s-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure%2far-AA2jOYsJ&c=5985341106091187906&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T01:07:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:41:37.337361+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
@@ -63627,6 +63752,25 @@
       "extra": {}
     },
     {
+      "id": "msn:a07343b56a12baf059c3a1cdbf864975407e4e69",
+      "title": "Micron Earnings: Nice Beat, But Mind The Next Cyclical Downturn",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24c78f0a6e462b80fc708510f78d71&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4978815-micron-earnings-nice-beat-but-mind-the-next-cyclical-downturn&c=11161609761309268245&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron Technology beat fiscal Q1 revenue and EPS estimates; Q2 guidance of $68B is 1% above estimates, while customer debt burdens could trigger stress.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T00:20:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:41:37.337361+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L5N47S1NI:0",
       "title": "Airbus receives satellite contract from German armed forces",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N47S1NI:0-airbus-receives-satellite-contract-from-german-armed-forces/",
@@ -69153,6 +69297,25 @@
       "published_at": "2026-12-18T00:00:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T13:38:19.202624+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4395add5a4032e99c70e7c49e7fdcde7e8e09fd2",
+      "title": "Stock Market News, Dec. 17, 2026: Nasdaq Jumps 4% on Tech Optimism",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24c78f9c4c4a0e86ab4254d3180f85&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-17-2026&c=10852921028483104172&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:41:37.337361+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
