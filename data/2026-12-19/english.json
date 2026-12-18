@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T01:17:48.343045+08:00",
-  "count": 324,
+  "generated_at": "2026-12-19T01:20:40.066422+08:00",
+  "count": 329,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 1,
+      "count": 3,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 15,
+      "count": 17,
       "error": ""
     }
   ],
@@ -303,6 +303,30 @@
         "symbols": [
           "LSE:AURR"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8916929",
+      "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
+      "url": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+      "content": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T01:09:50+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T01:20:31.914630+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108573189-1797517402833-gettyimages-2310358544-1r5_9380_akedogny.jpeg?v=1797517423&w=1920&h=1080"
       }
     },
     {
@@ -665,6 +689,25 @@
       }
     },
     {
+      "id": "yahoo:0d5abe921cdf5ae41b677a6170fbca36a98b2124",
+      "title": "“The Fastest Ramp in the History of Capitalism”: AI Revenue Could Reach $400 Billion. Nvidia’s Customers Can Pay",
+      "url": "https://www.tikr.com/blog/the-fastest-ramp-in-the-history-of-capitalism-ai-revenue-could-reach-400-billion-nvidias-customers-can-pay?ref=yahoofinance&tlnk=yf-261218-4hcp86j3&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysSemiAnalysis’s Doug O’Laughlin put AI’s annualized revenue at about $150 billion as this year ends and said it could reach $400 billion next year. Nvidia’s biggest customers can keep buying chips out of their own cash flow, whether or not that forecast comes true.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T01:08:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T01:20:31.451547+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47T16Y:0",
       "title": "Amazon Signs Agreement With Zipline For 30-Minute Drone Delivery Starting In 2027",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T16Y:0-amazon-signs-agreement-with-zipline-for-30-minute-drone-delivery-starting-in-2027/",
@@ -891,6 +934,25 @@
       }
     },
     {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/18/costco-just-paid-its-biggest-special-dividend-ever-history-says-what-the-stock-did-after-the-last-3/?.tsrc=rss",
+      "title": "Costco Just Paid Its Biggest Special Dividend Ever. History Says What the Stock Did After the Last 3.",
+      "url": "https://www.fool.com/investing/2026/12/18/costco-just-paid-its-biggest-special-dividend-ever-history-says-what-the-stock-did-after-the-last-3/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A record cash payout might look like a peak, but this retailer's underlying growth suggests otherwise.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T01:05:13+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T01:20:31.451547+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:cnbctv:fc5dd382c094b:0",
       "title": "RITES emerges lowest bidder for ₹31.66 crore railway contract at THDC's Khurja power plant",
       "url": "https://www.tradingview.com/news/cnbctv:fc5dd382c094b:0/",
@@ -1009,6 +1071,25 @@
           "NYSE:SYK"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/18/4-letters-destroy-nvidia-hint-not-about-jensen-huang-asic/?.tsrc=rss",
+      "title": "Could These 4 Letters Destroy Nvidia? Hint: They're Not About Jensen Huang.",
+      "url": "https://www.fool.com/investing/2026/12/18/4-letters-destroy-nvidia-hint-not-about-jensen-huang-asic/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The AI chip race may be shifting away from speed and power.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T01:04:02+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T01:20:31.451547+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:607a3c161a1ff:0",
@@ -1761,6 +1842,30 @@
         "symbols": [
           "LSE:UTL"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8916930",
+      "title": "We're buying again in a market still oversold even after Thursday's incredible rally",
+      "url": "https://www.cnbc.com/investingclub/2026/12/18/were-buying-again-in-a-market-still-oversold-after-thursdays-big-rally.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "We first started putting money to work when the market tipped into oversold on Tuesday.",
+      "content": "We first started putting money to work when the market tipped into oversold on Tuesday.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T00:59:15+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T01:20:31.914630+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108356338-1788181104655-gettyimages-667735328-_mg_5102.jpeg?v=1788181165&w=1920&h=1080"
       }
     },
     {
