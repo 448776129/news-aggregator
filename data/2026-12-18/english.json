@@ -3,13 +3,13 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-18T09:02:32.098117+08:00",
-  "count": 2190,
+  "generated_at": "2026-12-18T09:05:33.954889+08:00",
+  "count": 2218,
   "sources": [
     {
       "name": "alpaca",
       "status": "ok",
-      "count": 19,
+      "count": 31,
       "error": ""
     },
     {
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,318 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47T00L:0",
+      "title": "US oil may retest resistance at $82.29",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T00L:0-us-oil-may-retest-resistance-at-82-29/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:04:37+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.104320+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUAFGJR2:0",
+      "title": "Translational Development Acquisition Corp Proposes Reducing Prologium Valuation From $3.80 Billion To About $2.50 Billion",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUAFGJR2:0-translational-development-acquisition-corp-proposes-reducing-prologium-valuation-from-3-80-billion-to-about-2-50-billion/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:03:25+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.104320+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TDAC"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147329831",
+      "title": "Foxconn Dismisses Personnel Over Alleged Theft of Nvidia Chips",
+      "url": "https://www.marketscreener.com/news/foxconn-dismisses-personnel-over-alleged-theft-of-nearly-100-nvidia-chips-ce7850ddd88af52c",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Foxconn has terminated employees following an internal investigation into the alleged theft of nearly 100 Nvidia graphics processing units (GPUs).",
+      "content": "Foxconn has taken disciplinary action by dismissing employees involved in the alleged theft of approximately 100 Nvidia chips. The company initiated an internal investigation after discovering the unauthorized removal of the high-end hardware. Following the findings, the company confirmed the termination of the responsible personnel. The incident highlights the company's ongoing efforts to secure its supply chain and protect sensitive technology components.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:02:34+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.456849+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "2354"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147329830",
+      "title": "Qualcomm Insider Sold Shares Worth $2.57 Million",
+      "url": "https://www.marketscreener.com/news/qualcomm-insider-sold-shares-worth-2-572-505-according-to-a-recent-sec-filing-ce7850dddd80f724",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "A Qualcomm insider executed a sale of company shares valued at approximately $2.57 million, as disclosed in a recent SEC filing.",
+      "content": "According to a recent SEC filing, a Qualcomm insider sold shares of the company's stock worth $2,572,505. This transaction was reported on December 17, 2026. The filing provides transparency regarding executive or insider equity activity within the corporation.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:02:23+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.456849+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "QCOM"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147329829",
+      "title": "Analysts Adjust UnitedHealth Group Price Targets Following Enterprise Summit",
+      "url": "https://www.marketscreener.com/news/unitedhealth-s-earnings-growth-set-to-accelerate-in-2028-rbc-says-ce7850ddda8ff424",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Following UnitedHealth Group's 2026 Enterprise Summit, several financial institutions updated their price targets and outlooks for the company.",
+      "content": "Following UnitedHealth Group's 2026 Enterprise Summit, multiple analysts issued updated price targets and commentary on the company's future performance. RBC Capital Markets noted that management expects earnings per share growth to potentially exceed its long-term target of 13% to 16%, identifying 2028 as a turning point for accelerated growth driven by AI-related savings and improved Optum Health margins. Other firms, including Deutsche Bank, Piper Sandler, UBS, Jefferies, and Barclays, also adjusted their price targets for the company. These updates reflect analyst reactions to the strategic insights and financial outlook provided by management during the summit.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:02:17+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.456849+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "UNH"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147329828",
+      "title": "Sealand Capital Galaxy Shareholders Approve Share Consolidation and Name Change",
+      "url": "https://www.investegate.co.uk/announcement/rns/sealand-capital-galaxy-limited-di---scgl/result-extraordinary-gm-name-change-share-conso-/9931991",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Shareholders of Sealand Capital Galaxy Limited approved all resolutions at the extraordinary general meeting, including a 100-for-1 share consolidation and a corporate name change to Brilliant Galaxy X Group Limited.",
+      "content": "At the extraordinary general meeting held on 17 December 2026, shareholders of Sealand Capital Galaxy Limited approved all six proposed resolutions with overwhelming support, ranging from 99.92% to 99.98%. The approved measures include a 100-for-1 share consolidation, which was set to take effect at 6:00 p.m. on 17 December 2026, reducing the total issued shares to 82,235,096. Trading of the consolidated shares was scheduled to commence on 18 December 2026 under the existing ticker 'SCGL' before a planned transition to the new ticker 'BRX'. Additionally, shareholders authorized a change of the company's name to Brilliant Galaxy X Group Limited, which is expected to become effective in the coming weeks pending regulatory finalization.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:02:14+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.456849+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "SCGL"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147329827",
+      "title": "Meta Plans Enterprise Version of Muse AI Assistant for 2027",
+      "url": "https://www.marketscreener.com/news/meta-platforms-to-launch-enterprise-version-of-muse-assistant-in-h1-2027-ce7850dddd8cf020",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Meta Platforms intends to launch an enterprise-focused version of its Muse AI assistant in the first half of 2027.",
+      "content": "Meta Platforms is developing an enterprise version of its Muse AI assistant, with a planned release scheduled for the first half of 2027. This move signals the company's intent to expand its AI offerings into the business-to-business sector. The development was reported following recent internal updates regarding the company's broader AI strategy.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:02:11+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.456849+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "META"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147329826",
+      "title": "Helport AI Deploys Over 300 Autonomous AI Workforce Units for Southeast Asian Fintech Customer",
+      "url": "https://www.morningstar.com/news/globe-newswire/9898549/helport-ai-deploys-over-300-autonomous-ai-workforce-units-for-southeast-asian-fintech-customer",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Helport AI Limited announced the successful deployment of over 300 autonomous AI Workforce units for a Southeast Asian fintech client, meeting its previously stated target.",
+      "content": "Helport AI Limited has successfully deployed over 300 autonomous AI Workforce units for an existing Southeast Asian fintech customer, fulfilling a deployment target originally announced on November 3, 2026. The company reported that revenue from this engagement reached over $250,000 in November, representing a 25% increase over the previously disclosed monthly level of approximately $200,000. Additionally, performance data from early December indicated that Helport AI ranked first among six collection vendors in both collection goal attainment and collection rate for specific account portfolios. The company plans to leverage this performance to secure further portfolio allocations and intends to expand its technology into new markets, including Mexico, with localized language and policy adaptations.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:02:08+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.456849+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "HPAI"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147329825",
+      "title": "51Talk Continues Partnership with Taiwan Science and Art Education Association to Support Rural English Education",
+      "url": "https://life.tw/article/51talk%E6%94%9C%E6%89%8B%E7%A7%91%E8%97%9D%E6%96%87%E6%95%99%E5%8D%94%E6%9C%83%E6%94%AF%E6%8C%81%E5%81%8F%E9%84%89%E8%8B%B1%E8%AA%9E%E6%95%99%E8%82%B2-%E8%AE%93%E5%AD%A9%E5%AD%90%E6%93%81%E6%9C%89%E4%BF%A1%E5%BF%83-3267683",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "51Talk has extended its collaboration with the Taiwan Science and Art Education Association through 2027, having provided over 5,000 online 1-on-1 English lessons to students in rural areas since 2024.",
+      "content": "51Talk has reaffirmed its commitment to supporting English education in rural Taiwan by extending its partnership with the Taiwan Science and Art Education Association through 2027. Since the collaboration began in 2024, 51Talk has provided more than 5,000 online 1-on-1 English lessons to students in underserved regions. The program aims to bridge the gap in educational resources by providing students with access to international teachers, helping them build confidence in speaking English. A company representative noted that the initiative focuses on integrating these resources into the daily school curriculum to ensure meaningful support for students' learning journeys.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:02:07+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.456849+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "COE"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147329824",
+      "title": "Primech Holdings Secures US$6.71 Million in Cleaning Contracts",
+      "url": "https://www.morningstar.com/news/globe-newswire/9897970/primech-holdings-nasdaq-pmec-secures-approximately-us671-million-in-cleaning-contracts-across-singapores-public-dining-and-hospitality-sectors",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Primech Holdings Ltd. announced that its subsidiary, Primech A & P Pte. Ltd., has secured two cleaning services contracts in Singapore with a combined estimated value of approximately US$6.71 million.",
+      "content": "Primech Holdings Ltd. (Nasdaq: PMEC) announced that its subsidiary, Primech A & P Pte. Ltd., has been awarded two cleaning services contracts in Singapore, covering the public dining and hospitality sectors. The contracts have a combined estimated value of approximately US$6.71 million and are scheduled to commence in December 2026. The public dining contract, valued at approximately US$5.71 million, spans a one-year term through 2027, while the hospitality contract, valued at approximately US$1 million, covers a two-year period through 2028. Management stated that these awards strengthen the company's facilities services portfolio and provide a foundation for workforce deployment and operational planning. The company intends to leverage these contracts to support recurring service revenue and further its long-term customer relationships.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:02:06+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.456849+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "PMEC"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147329823",
+      "title": "Nano Labs Announces Results of 2026 Annual General Meeting",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423322/0/en/nano-labs-announces-results-of-2026-annual-general-meeting-of-shareholders.html",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Nano Labs Ltd shareholders approved all proposals at the 2026 annual general meeting, including conditional share consolidation and sub-division measures and the appointment of a new auditor.",
+      "content": "At the 2026 annual general meeting held on December 17, 2026, Nano Labs Ltd shareholders approved all submitted proposals. Key approvals include a conditional 1-for-10 share consolidation, which would be triggered if the company's share price remains below US$1.00 for 30 consecutive trading days, and a conditional 10-for-1 share sub-division, which would be triggered if the share price exceeds US$100.00 for 30 consecutive trading days. The board has the authority to implement these changes within one year of the resolution if the respective conditions are met. Additionally, shareholders approved the appointment of MaloneBailey, LLP as the company's independent registered public accounting firm for the fiscal year ending December 31, 2026.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:02:02+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.456849+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "NA"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147329822",
+      "title": "WiMi Hologram Cloud Announces Development of Quantum i Theory",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261217cn23208/wimi-announces-development-of-quantum-i-theory-to-advance-commercial-research-into-quantum-and-consciousness-science",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "WiMi Hologram Cloud Inc. announced the development of 'Quantum i Theory,' a new theoretical framework proposed by its founder and Chairman, Zhao Jie, to advance commercial research into quantum mechanics and consciousness science.",
+      "content": "WiMi Hologram Cloud Inc. has announced the development of 'Quantum i Theory,' a comprehensive research framework authored by its founder and Chairman, Zhao Jie. The theory, derived from over five million words of original writing, aims to serve as a foundational framework for the study of quantum mechanics and consciousness science. Building upon this theory, the company has also developed conceptual engineering approaches for related quantum and consciousness science devices. While the company notes that these conceptual devices are currently distant from practical implementation, it intends to use the theory to position itself as a frontier commercial enterprise in these scientific fields.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:02:02+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.456849+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "WIMI"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147329821",
+      "title": "Aurora Mobile Hosts AI in Action User Day and Signs Strategic AI MOU in Malaysia",
+      "url": "https://www.globenewswire.com/news-release/2026/12/17/3423398/0/en/aurora-mobile-brings-ai-in-action-to-malaysia-signs-tripartite-ai-mou-with-ip-core-and-1cloudstar.html",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Aurora Mobile Limited hosted an 'AI in Action User Day' in Kuala Lumpur and entered into a tripartite strategic AI collaboration memorandum of understanding with IP Core and 1CloudStar.",
+      "content": "On December 17, 2026, Aurora Mobile Limited announced that it hosted an 'AI in Action User Day' in Kuala Lumpur, Malaysia, on December 15, 2026. The event, themed 'From AI Strategy to Business Impact,' was co-hosted with IP Core, 1CloudStar, and Tencent Cloud to discuss enterprise AI. During the event, Aurora Mobile signed a strategic AI collaboration memorandum of understanding (MOU) with IP Core and 1CloudStar. The partnership aims to support enterprise AI deployment in Malaysia and other ASEAN markets by combining Aurora Mobile's AI platforms—including EngageLab and GPTBots GWork—with IP Core's connectivity and infrastructure services and 1CloudStar's cloud and digital transformation capabilities.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:02:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.456849+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "JG"
+        ]
+      }
+    },
     {
       "id": "alpaca:147329800",
       "title": "Alps Group Inc. Identifies Candidate Neoantigens Using AI-Powered ALPSeq Platform",
@@ -83,6 +395,30 @@
         "source": "fiscal.ai",
         "symbols": [
           "FVN"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147329819",
+      "title": "ERCOT Confirms Inclusion of Canaan's 1 GW Duval County Power Project in Batch Zero",
+      "url": "https://www.morningstar.com/news/pr-newswire/20261217cn23304/ercot-confirms-inclusion-of-canaans-1-gw-duval-county-power-project-in-batch-zero",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Canaan Inc. announced that its 1 GW Duval County power project has been included in ERCOT's Batch Zero under the 'Studied Load – Firm' eligibility path.",
+      "content": "Canaan Inc. received written confirmation from AEP Texas that the Electric Reliability Council of Texas (ERCOT) has completed its eligibility review for the company's 1 GW Duval County power project. The project has been officially included in 'Batch Zero' under the 'Studied Load – Firm' eligibility path. This milestone follows a previous disclosure by the company on November 10, 2026, regarding the project's classification. Canaan intends to continue working with AEP Texas through the allocation and approval process, while final interconnection approval remains pending. The company is also evaluating potential development partnerships for the 537-acre site as part of its broader strategy to expand its compute and energy infrastructure business.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:01:59+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.456849+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "CAN"
         ]
       }
     },
@@ -279,6 +615,273 @@
       }
     },
     {
+      "id": "tradingview:DJN_DN20261217010617:0",
+      "title": "Japan Inflation Expected to Accelerate Through Mid-2027 — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217010617:0-japan-inflation-expected-to-accelerate-through-mid-2027-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:01:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.104320+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ECONOMICS:JPIRYY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47S1IE:0",
+      "title": "Cattle futures bounce from 6-week low ahead of monthly USDA feedlot report",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47S1IE:0-cattle-futures-bounce-from-6-week-low-ahead-of-monthly-usda-feedlot-report/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:00:40+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.104320+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CME:LE1!",
+          "CME:GF1!",
+          "CME:HE1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217010614_20261217010614:0",
+      "title": "FTSE Bursa Malaysia KLCI Index Opens 0.1% Higher at 1513.82",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217010614_20261217010614:0-ftse-bursa-malaysia-klci-index-opens-0-1-higher-at-1513-82/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.104320+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217010613_20261217010613:0",
+      "title": "FTSE Straits Times Index Opens 0.6% Higher at 4715.95",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217010613_20261217010613:0-ftse-straits-times-index-opens-0-6-higher-at-4715-95/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.104320+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:business_wire:a30822ffbcce6:0",
+      "title": "Firms in Asia Pacific Increase Demands on Google Cloud",
+      "url": "https://www.tradingview.com/news/business_wire:a30822ffbcce6:0-firms-in-asia-pacific-increase-demands-on-google-cloud/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BusinessWire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.104320+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:III",
+          "NASDAQ:GOOG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217010607:0",
+      "title": "How a Top CNBC Anchor Wound Up in Warren Buffett's Will — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217010607:0-how-a-top-cnbc-anchor-wound-up-in-warren-buffett-s-will-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.104320+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BRK.A",
+          "NASDAQ:VSNT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47R069:0",
+      "title": "Japan takes brewing to the stars with 'space beer​‌'",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47R069:0-japan-takes-brewing-to-the-stars-with-space-beer/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.104320+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:939661e9012b0:0",
+      "title": "Key facts: TSMC commits to Texas fab; sets Q4 revenue guidance; expects 2026 capital spending",
+      "url": "https://www.tradingview.com/news/tradingview:939661e9012b0:0-key-facts-tsmc-commits-to-texas-fab-sets-q4-revenue-guidance-expects-2026-capital-spending/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.104320+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TWSE:2330"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:edf8d4f66e7b6:0",
+      "title": "Key facts: Tencent explored AI rentals; WeChat flaw fixed; reportedly seeks memory cuts",
+      "url": "https://www.tradingview.com/news/tradingview:edf8d4f66e7b6:0-key-facts-tencent-explored-ai-rentals-wechat-flaw-fixed-reportedly-seeks-memory-cuts/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.104320+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:700"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:a07c70bc3094b:0",
+      "title": "Oil extends biggest two-day rally in three months as fresh West Asia attacks raise supply concerns",
+      "url": "https://www.tradingview.com/news/cnbctv:a07c70bc3094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T08:59:57+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.104320+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:UKOIL",
+          "NYMEX:CL1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47S24I:0",
+      "title": "Gold poised for second weekly fall as Fed rate concerns loom",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47S24I:0-gold-poised-for-second-weekly-fall-as-fed-rate-concerns-loom/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T08:59:42+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.104320+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COMEX:GC1!",
+          "COMEX:SI1!",
+          "NYMEX:PL1!",
+          "NYMEX:PA1!",
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L2N47T00J:0",
       "title": "Palm oil to rise further to 4,664 ringgit",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T00J:0-palm-oil-to-rise-further-to-4-664-ringgit/",
@@ -336,6 +939,30 @@
           "ACTIVTRADES:GBPUSD",
           "FX:USDCAD",
           "FX:USDJPY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:8e85e7f65094b:0",
+      "title": "BSE share price can go up to ₹5,100 after latest price revision, Motilal Oswal says",
+      "url": "https://www.tradingview.com/news/cnbctv:8e85e7f65094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T08:55:03+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.104320+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:BSE"
         ]
       }
     },
@@ -12090,6 +12717,30 @@
         "symbols": [
           "ASX:STO"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8913730",
+      "title": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQWVFBZzU3dFRrS1VKaFFsal81U3FyTUphMEJSYzF1SEIxNzllWFNOa3VjWEx1ZTJlQ1VyNEQwZ3d0RTc5Q1RLZ190SEJZR1pkY0w3NjhFMFUyMWlqXzlZRklrTnVVMlBWYU1xdVRfb0Y5V3BrYlpCVXNtNXZKQmtCVjBiU2NlWlZsVmxJQXE3ZGJDTXYyejZmZEZJNjdQLUpwT3FQeWRlWjB6U280QmgtRVJycDZidDBMendocA?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say Reuters",
+      "content": "EXCLUSIVE: Trump envoy Witkoff stalls wrongful detention designations for Americans in Russia, sources say Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T06:09:33+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:26.454750+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -51864,6 +52515,25 @@
       "published_at": "2026-12-18T00:00:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T09:02:27.740653+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:438934c3028e5acc0f2b0e9d9e25be4ba6413af9",
+      "title": "Stock Market News, Dec. 17, 2026: Nasdaq Jumps 4% on Tech Optimism",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2486d6d4894fd5b88e0b0f11335415&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-17-2026&c=10852921028483104172&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:05:28.063556+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
