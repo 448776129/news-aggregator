@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-18T10:32:36.074579+08:00",
-  "count": 2415,
+  "generated_at": "2026-12-18T10:35:38.337727+08:00",
+  "count": 2423,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,112 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47T03P:0",
+      "title": "Indian shares likely to open higher; elevated crude prices to weigh",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47T03P:0-indian-shares-likely-to-open-higher-elevated-crude-prices-to-weigh/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T10:31:19+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T10:35:31.612221+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSEIX:NIFTY1!",
+          "NSE:NIFTY",
+          "BSE:SENSEX",
+          "ICEEUR:BRN1!",
+          "NSE:SHRIRAMFIN",
+          "NSE:TRENT",
+          "NSE:INDIGO",
+          "NSE:BSE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217010851:0",
+      "title": "Singapore Dollar Edges Higher Amid Risk-On Sentiment — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217010851:0-singapore-dollar-edges-higher-amid-risk-on-sentiment-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T10:31:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T10:35:31.612221+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261217010845:0",
+      "title": "Cosel Co 1H Net Y2.51B Vs Loss Y6.00M",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217010845:0-cosel-co-1h-net-y2-51b-vs-loss-y6-00m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T10:30:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T10:35:31.612221+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:6905"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47T01C:0",
+      "title": "Iron ore heads for second weekly loss as hot metal output hits nine-month low",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47T01C:0-iron-ore-heads-for-second-weekly-loss-as-hot-metal-output-hits-nine-month-low/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T10:30:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T10:35:31.612221+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COMEX:TIO1!",
+          "SGX:FEF1!",
+          "SGX:ACF1!",
+          "SGX:RBF1!",
+          "COMEX:EHR1!",
+          "COMEX:HRC1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:2cfebe25425c8:0",
       "title": "Prasanth Nair Joins Butterfly Appliances Board",
@@ -107,6 +213,30 @@
         "urgency": 2,
         "symbols": [
           "NSE:M&M"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:smallcaps:2881a21db094b:0",
+      "title": "Killi Resources Extends Magnetite Mineralisation North of Lodestone Resource",
+      "url": "https://smallcaps.com.au/article/killi-resources-extends-magnetite-mineralisation-north-of-lodestone-resource",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Small Caps",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T10:27:57+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T10:35:31.612221+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:KLI"
         ]
       }
     },
@@ -36653,6 +36783,30 @@
       }
     },
     {
+      "id": "finnhub:8914040",
+      "title": "Two Iranians jailed for spying on journalists in UK - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQak9DeUlYcjJMd3lONzVvSWQ2N3NpWkQtT0FWMWUyTUJhRVNrLVhYVVFSVXdJaFBVaE5PN1lLZ05YdUtZbkxGdUw4Zm12UG05WGNCeUVNWFRqMHctNjZnbExFR3BDdnQ2NldZWDQwYzRIX1IxOWhZU1NEajV3d0RYTVRqWTEyZmt3ZkgyZEJLYlJ3RmE2QXBNOS1TZHJiaHEwa1E?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Two Iranians jailed for spying on journalists in UK Reuters",
+      "content": "Two Iranians jailed for spying on journalists in UK Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T02:52:06+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T10:35:32.147506+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/wells-fargo-cuts-micron-target-185141206.html?.tsrc=rss",
       "title": "Wells Fargo Cuts Micron Target 39% Hours Before Earnings",
       "url": "https://finance.yahoo.com/markets/stocks/articles/wells-fargo-cuts-micron-target-185141206.html?.tsrc=rss",
@@ -46421,6 +46575,25 @@
       "published_at": "2026-12-18T01:08:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T10:32:30.531017+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4fbef6eb23f574d659d9a22806768cfc80b720c0",
+      "title": "Nike Inc. Q2 2027 Earnings: Live Updates of $NKE Earnings Call, Stock Forecast",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b249bf47c6445a282c4a098472bcf42&url=https%3a%2f%2fwww.thestreet.com%2flatest-news%2fnike-nke-q2-2027-earnings-call-stock-updates&c=8585662458133894889&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Nike's five-year turnaround plan prioritizes shoring up profitability. Can its Q2 earnings report give investors more confidence in its ability to get there?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T01:08:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T10:35:33.509164+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
@@ -56908,6 +57081,25 @@
       "published_at": "2026-12-18T00:00:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T10:32:30.531017+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d6286fc094b7289b0cbdb50da9665f757b9e7673",
+      "title": "Stock Market News, Dec. 17, 2026: Nasdaq Jumps 4% on Tech Optimism",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b249bf3cf8b47148bd570a78a5f6815&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-17-2026&c=10852921028483104172&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T10:35:33.509164+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
