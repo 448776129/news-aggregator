@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T00:02:38.011782+08:00",
-  "count": 9,
+  "generated_at": "2026-12-19T00:05:55.244230+08:00",
+  "count": 15,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,130 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 9,
+      "count": 14,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261218003076:0",
+      "title": "GM to Make Tomahawk Missile Parts in Latest Defense Expansion — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218003076:0-gm-to-make-tomahawk-missile-parts-in-latest-defense-expansion-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T00:04:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T00:05:48.805782+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47T1HJ:0",
+      "title": "Grupa Azoty Supervisory Board Allows Vote Against Share Capital Increase At Police EGM",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T1HJ:0-grupa-azoty-supervisory-board-allows-vote-against-share-capital-increase-at-police-egm/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T00:02:35+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T00:05:48.805782+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "GPW:ATT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:6d1a16ebf094b:0",
+      "title": "Bitcoin's NUPL falls to its lowest level in nearly four years",
+      "url": "https://cryptobriefing.com/bitcoin-nupl-lowest-level-nearly-four-years/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T00:02:12+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T00:05:48.805782+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.thestreet.com/investing/top-strategist-picks-amazon-over-nvidia-for-2027?.tsrc=rss",
+      "title": "Top strategist picks Amazon over Nvidia for 2027",
+      "url": "https://www.thestreet.com/investing/top-strategist-picks-amazon-over-nvidia-for-2027?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A Wall Street strategist reveals his favorite AI stocks for 2027 as the industry shifts from building infrastructure to putting the technology to work.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T00:02:01+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T00:05:48.582560+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tradingview:063d9d73662fe:0",
+      "title": "Seaport Global maintains Tesla at Buy, raises price target to $483 from $475",
+      "url": "https://www.tradingview.com/news/tradingview:063d9d73662fe:0-seaport-global-maintains-tesla-at-buy-raises-price-target-to-483-from-475/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T00:01:30+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T00:05:48.805782+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47T0WO:0",
       "title": "French social democrat Glucksmann wins former PM's support as presidential election dynamics shift",
@@ -248,6 +361,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:b2d7dc4a4094b:0",
+      "title": "Total number of shares and voting rights in Zealand Pharma as of December 18, 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424549/0/en/total-number-of-shares-and-voting-rights-in-zealand-pharma-as-of-december-18-2026.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T00:00:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T00:05:48.805782+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXCOP:ZEAL"
+        ]
       }
     }
   ]
