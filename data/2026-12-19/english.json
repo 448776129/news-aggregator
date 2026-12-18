@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T03:44:49.087254+08:00",
-  "count": 716,
+  "generated_at": "2026-12-19T03:47:30.454301+08:00",
+  "count": 718,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 11,
+      "count": 12,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tradingview:f9f832732b449:0",
+      "title": "Charles T. Cassel III and Jonathan Binder Disclose 36.48% Stake in Fusemachines",
+      "url": "https://www.tradingview.com/news/tradingview:f9f832732b449:0-charles-t-cassel-iii-and-jonathan-binder-disclose-36-48-stake-in-fusemachines/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T03:41:10+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T03:47:24.828788+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:FUSE"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47K177:0",
       "title": "US retailers must identify origins of some beef under farm bill",
@@ -150,6 +174,30 @@
         "symbols": [
           "AMEX:SCCR"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8917457",
+      "title": "Another hot IPO is fast-tracked into the Nasdaq 100 — plus, Micron moves up the AI food chain",
+      "url": "https://www.cnbc.com/investingclub/2026/12/18/another-hot-ipo-fast-tracked-into-the-ndx-micron-moves-up-ai-food-chain.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "content": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T03:31:31+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T03:47:25.143574+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108556066-1795129874503-108556066-1795129228984-gettyimages-2305354070-ANTHROPIC_IPO.jpeg?v=1795144010&w=1920&h=1080"
       }
     },
     {
