@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-18T13:20:26.743389+08:00",
-  "count": 2922,
+  "generated_at": "2026-12-18T13:23:28.347060+08:00",
+  "count": 2933,
   "sources": [
     {
       "name": "alpaca",
@@ -39,6 +39,125 @@
   ],
   "items": [
     {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47T098:0",
+      "title": "China's November refined fuel exports rise 12% as diesel shipments surge",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47T098:0-china-s-november-refined-fuel-exports-rise-12-as-diesel-shipments-surge/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T13:21:42+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:23:21.888131+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218000026:0",
+      "title": "BOJ Watchers Eye Ueda Remarks for Hints on Further Tightening — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218000026:0-boj-watchers-eye-ueda-remarks-for-hints-on-further-tightening-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T13:20:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:23:21.888131+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:8301"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47S18C:0",
+      "title": "Kye-Ryong Construction Industrial Wins 96 Billion Won Order",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47S18C:0-kye-ryong-construction-industrial-wins-96-billion-won-order/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T13:19:28+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:23:21.888131+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:013580"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47T0BO:0",
+      "title": "Carlsberg's India unit IPO fully subscribed on second day of bidding",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T0BO:0-carlsberg-s-india-unit-ipo-fully-subscribed-on-second-day-of-bidding/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T13:19:22+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:23:21.888131+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:UBL",
+          "OMXCOP:CARL_A"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:0321f6099094b:0",
+      "title": "Zydus Lifesciences share price: Nomura sees further upside after USFDA, Canada regulatory updates",
+      "url": "https://www.tradingview.com/news/cnbctv:0321f6099094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T13:18:04+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:23:21.888131+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:ZYDUSLIFE"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L3N47S101:0",
       "title": "China seen holding lending rates for 19th month as Fed tightening looms",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47S101:0-china-seen-holding-lending-rates-for-19th-month-as-fed-tightening-looms/",
@@ -60,6 +179,30 @@
         "symbols": [
           "TVC:CN10Y",
           "TVC:US10Y"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:cb147121b094b:0",
+      "title": "Here are three concerns that led to Interglobe Aviation shares falling 4% on Friday",
+      "url": "https://www.tradingview.com/news/cnbctv:cb147121b094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T13:14:38+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:23:21.888131+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:INDIGO"
         ]
       }
     },
@@ -132,6 +275,30 @@
         "urgency": 2,
         "symbols": [
           "SET:IVL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:82e503d80094b:0",
+      "title": "Global Medical REIT: Chiron’s $1.2 Billion Sale Fuels Senior Housing Shift",
+      "url": "https://www.marketbeat.com/instant-alerts/event-global-medical-reit-chirons-12-billion-sale-fuels-senior-housing-shift-2026-12-17/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T13:12:19+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:23:21.888131+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:XRN"
         ]
       }
     },
@@ -54076,6 +54243,25 @@
       "extra": {}
     },
     {
+      "id": "msn:35f0d37e8058a930a29dc8bd062b339db9bfa177",
+      "title": "Nike Inc. Q2 2027 Earnings: Live Updates of $NKE Earnings Call, Stock Forecast",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24c34ae8644fe289e36373f3411a06&url=https%3a%2f%2fwww.thestreet.com%2flatest-news%2fnike-nke-q2-2027-earnings-call-stock-updates&c=8585662458133894889&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Nike's five-year turnaround plan prioritizes shoring up profitability. Can its Q2 earnings report give investors more confidence in its ability to get there?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T01:08:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:23:23.732149+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:aa69a866e094b:0",
       "title": "Novartis eyeing Rhapsido label expansion in chronic hives after late-stage trial win",
       "url": "https://seekingalpha.com/news/4683994-novartis-eyeing-rhapsido-label-expansion-chronic-hives?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -55388,6 +55574,25 @@
       "published_at": "2026-12-18T01:07:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T13:20:22.542915+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:5da756eff12f97eb118e0eee05ad2a24b1244803",
+      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24c34ae8644fe289e36373f3411a06&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmicron-s-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure%2far-AA2jOYsJ&c=5985341106091187906&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T01:07:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:23:23.732149+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
@@ -67901,6 +68106,44 @@
       "published_at": "2026-12-18T00:00:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T13:20:22.542915+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:0d6c0974d6af9186e6b7be5739a60f8b2bd70986",
+      "title": "Stock Market News, Dec. 17, 2026: Nasdaq Jumps 4% on Tech Optimism",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24c34a20ed4a8597bee028a91ca2ba&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-17-2026&c=10852921028483104172&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:23:23.732149+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:a639c81b228714ecdaac6b129840f68b0b41c35a",
+      "title": "Micron Is Down on Earnings. Should You Buy the Dip?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24c34ae8644fe289e36373f3411a06&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fmicron-down-earnings-buy-dip-043855035.html&c=2294125979420221228&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron (NASDAQ:MU) delivered its first-quarter earnings report Thursday evening, and the results weren't quite strong enough to please investors. The stock fell by 7% in after-hours trading.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T13:23:23.732149+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
