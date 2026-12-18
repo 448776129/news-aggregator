@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T00:14:37.911922+08:00",
-  "count": 48,
+  "generated_at": "2026-12-19T00:20:43.065035+08:00",
+  "count": 49,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -722,6 +722,30 @@
         "symbols": [
           "CRYPTO:BTCUSD"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8916728",
+      "title": "Google launches Gemini Helium AI model that can cut coding costs",
+      "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+      "content": "Google's Gemini Helium can cut the cost of some coding tasks by up to 30%, the company said.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T00:02:11+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T00:20:34.098887+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108570301-1797268432376-gettyimages-2303932643-TFSPI_09112026-7907.jpeg?v=1797268495&w=1920&h=1080"
       }
     },
     {
