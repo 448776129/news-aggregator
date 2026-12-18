@@ -3,13 +3,13 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-18T08:02:36.536950+08:00",
-  "count": 2077,
+  "generated_at": "2026-12-18T08:05:38.933737+08:00",
+  "count": 2078,
   "sources": [
     {
       "name": "alpaca",
       "status": "ok",
-      "count": 8,
+      "count": 9,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:147329259",
+      "title": "TD Bank Announces Redemption of 3.06% Medium Term Notes Due 2032",
+      "url": "https://www.newswire.ca/news-releases/td-bank-to-redeem-3-06-medium-term-notes-due-january-26-2032-non-viability-contingent-capital-nvcc-subordinated-indebtedness--843336581.html",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "The Toronto-Dominion Bank announced it will redeem all of its outstanding 3.06% Medium Term Notes (Non-Viability Contingent Capital) due January 26, 2032.",
+      "content": "The Toronto-Dominion Bank has issued a notice to redeem its 3.06% Medium Term Notes (Non-Viability Contingent Capital) due January 26, 2032. The redemption will be executed in accordance with the terms of the notes. This action is part of the bank's ongoing capital management strategy. The notes are classified as subordinated indebtedness of the bank.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T08:02:10+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T08:05:32.039434+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "TD"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261217010438_20261217010438:0",
       "title": "Kospi Stock Index Opens 0.2% Lower at 5145.57",
