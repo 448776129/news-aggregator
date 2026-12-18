@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-18T14:56:36.695645+08:00",
-  "count": 3282,
+  "generated_at": "2026-12-18T14:59:45.773656+08:00",
+  "count": 3305,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 5,
+      "count": 4,
       "error": ""
     },
     {
@@ -38,6 +38,356 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261218000892:0",
+      "title": "U.S. Treasury Yields Little Changed as Investors Look Toward 2027",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218000892:0-u-s-treasury-yields-little-changed-as-investors-look-toward-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:58:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47T04S:0",
+      "title": "Yen firms as BOJ delivers expected hike, dollar eyes best run since 2023",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T04S:0-yen-firms-as-boj-delivers-expected-hike-dollar-eyes-best-run-since-2023/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:56:27+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX_IDC:USDJPY",
+          "FX:EURUSD",
+          "FX:GBPUSD",
+          "TVC:DXY",
+          "FX:AUDUSD",
+          "FX:NZDUSD",
+          "CRYPTO:BTCUSD",
+          "CRYPTO:ETHUSD",
+          "ACTIVTRADESEB:AUDUSD",
+          "ACTIVTRADESEB:EURJPY",
+          "ACTIVTRADESEB:EURUSD",
+          "ACTIVTRADES:GBPUSD",
+          "FX:USDCAD",
+          "FX:USDJPY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47T069:0",
+      "title": "South Korean shares end flat, log weekly gain on tech deals",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T069:0-south-korean-shares-end-flat-log-weekly-gain-on-tech-deals/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:55:41+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:KOSPI",
+          "KRX:005930",
+          "KRX:000660",
+          "NASDAQ:MU",
+          "KRX:373220",
+          "KRX:005380",
+          "KRX:000270",
+          "KRX:005490",
+          "KRX:207940",
+          "FX_IDC:USDKRW",
+          "TVC:KR03Y",
+          "TVC:KR10"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47T0B2:0",
+      "title": "Asian stocks rise but AI worries linger, yen firms after BOJ hike",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T0B2:0-asian-stocks-rise-but-ai-worries-linger-yen-firms-after-boj-hike/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:53:16+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MU",
+          "CME_MINI:NQ1!",
+          "TVC:IXIC",
+          "NASDAQ:INTC",
+          "NASDAQ:AMD",
+          "EUREX:FESX1!",
+          "KRX:KOSPI",
+          "TVC:NI225",
+          "FX_IDC:USDJPY",
+          "FX:EURUSD",
+          "FX:GBPUSD",
+          "TVC:US10Y",
+          "ICEEUR:BRN1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218000863:0",
+      "title": "GI Partners to Sell Aras to Japan's Renesas for $2.25 Bln — Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218000863:0-gi-partners-to-sell-aras-to-japan-s-renesas-for-2-25-bln-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:52:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:6723"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218000874:0",
+      "title": "Kao's Medium-Term Plan Targets Look Achievable via More Price Increases — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218000874:0-kao-s-medium-term-plan-targets-look-achievable-via-more-price-increases-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:52:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:4452"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:7420ebeac094b:0",
+      "title": "SBI could receive inflows of up to $2 billion in case FII limit raised to 49%, IIFL projects",
+      "url": "https://www.tradingview.com/news/cnbctv:7420ebeac094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:51:35+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:SBIN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:aa4b67e8b094b:0",
+      "title": "RiverFront Dynamic US Dividend Advantage ETF declares monthly distribution of $0.3137",
+      "url": "https://seekingalpha.com/news/4684214-riverfront-dynamic-us-dividend-advantage-etf-declares-monthly-distribution-of-03137?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:51:10+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:RFDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:e32b0bb88094b:0",
+      "title": "RiverFront Dynamic Core Income ETF declares monthly distribution of $0.0939",
+      "url": "https://seekingalpha.com/news/4684213-riverfront-dynamic-core-income-etf-declares-monthly-distribution-of-00939?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:50:23+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:RFCI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47S15M:0",
+      "title": "Nexans Revised Financing Structure For Viakable Acquisition, Xignux To Become A Shareholder In Nexans",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47S15M:0-nexans-revised-financing-structure-for-viakable-acquisition-xignux-to-become-a-shareholder-in-nexans/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:49:57+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:NEX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47T0FQ:0",
+      "title": "Japan futures rise to fresh 15-year high, on track for fourth weekly gain",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47T0FQ:0-japan-futures-rise-to-fresh-15-year-high-on-track-for-fourth-weekly-gain/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:49:15+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TOCOM:TRB1!",
+          "SHFE:RU1!",
+          "TVC:NI225",
+          "FX_IDC:USDJPY",
+          "SGX:TF1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47S15N:0",
+      "title": "Scor Completion, Closing Of Reinsurance Transactions Relating To \"Postal Life Insurance Policies\"",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47S15N:0-scor-completion-closing-of-reinsurance-transactions-relating-to-postal-life-insurance-policies/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:48:20+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:SCR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47T063:0",
+      "title": "Bank of Japan Governor Ueda's comments at news conference",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T063:0-bank-of-japan-governor-ueda-s-comments-at-news-conference/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:47:22+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:8301"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L5N47T08U:0",
       "title": "Pepco FY Net Profit At €295.9 Mln, In Line With Estimates",
@@ -82,6 +432,54 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:1cfda0420094b:0",
+      "title": "Completion and Closing of the Reinsurance Transactions Relating to “Postal Life Insurance Policies” and of the Investment in a Reinsurance Vehicle Established by SCOR",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424180/0/en/completion-and-closing-of-the-reinsurance-transactions-relating-to-postal-life-insurance-policies-and-of-the-investment-in-a-reinsurance-vehicle-established-by-scor.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:46:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:SCR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:43698301b09bd:0",
+      "title": "SCOR SE (SCR) Closes Japan Post Insurance Reinsurance Deal",
+      "url": "https://www.tradingview.com/news/tradingview:43698301b09bd:0-scor-se-scr-closes-japan-post-insurance-reinsurance-deal/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:46:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:SCR"
+        ]
       }
     },
     {
@@ -284,6 +682,30 @@
       }
     },
     {
+      "id": "tradingview:moneycontrol:1078fde18094b:0",
+      "title": "Buy BSE; target of Rs 5100: Motilal Oswal",
+      "url": "https://www.tradingview.com/news/moneycontrol:1078fde18094b:0-buy-bse-target-of-rs-5100-motilal-oswal/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:41:06+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:BSE"
+        ]
+      }
+    },
+    {
       "id": "tradingview:moodys:03b33aa8c1595:0",
       "title": "Rajesh V Menon exits Diageo after 19 years, continues as RCB CEO",
       "url": "https://www.tradingview.com/news/moodys:03b33aa8c1595:0-rajesh-v-menon-exits-diageo-after-19-years-continues-as-rcb-ceo/",
@@ -345,6 +767,28 @@
       "published_at": "2026-12-18T14:39:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T14:44:27.881452+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218000829:0",
+      "title": "Intermediate-Maturity Treasurys Could Offer Good Entry Points After 1Q — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218000829:0-intermediate-maturity-treasurys-could-offer-good-entry-points-after-1q-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:39:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
@@ -849,6 +1293,54 @@
         "urgency": 2,
         "symbols": [
           "TSE:4544"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:d40c25f683571:0",
+      "title": "Nexum Group AG (NXM) Acquires Munich Site With Approximately €30M Investment",
+      "url": "https://www.tradingview.com/news/tradingview:d40c25f683571:0-nexum-group-ag-nxm-acquires-munich-site-with-approximately-30m-investment/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:30:23+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:NXM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:f132126bb094b:0",
+      "title": "Nexum Group acquires second real estate project in central Munich",
+      "url": "https://www.eqs-news.com/news/corporate-news/nexum-group-acquires-second-real-estate-project-in-central-munich/028e9807-b093-40f3-85b2-76c81e1b8b96_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:30:23+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:38.365164+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:NXM"
         ]
       }
     },
@@ -59864,6 +60356,25 @@
       "extra": {}
     },
     {
+      "id": "msn:851bc7b315e28d4bb2db4351a15ecc0207ec16c5",
+      "title": "Nike Inc. Q2 2027 Earnings: Live Updates of $NKE Earnings Call, Stock Forecast",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24d9da60864a69bc1574bf5563770a&url=https%3a%2f%2fwww.thestreet.com%2flatest-news%2fnike-nke-q2-2027-earnings-call-stock-updates&c=8585662458133894889&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Nike's five-year turnaround plan prioritizes shoring up profitability. Can its Q2 earnings report give investors more confidence in its ability to get there?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T01:08:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:40.139588+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:aa69a866e094b:0",
       "title": "Novartis eyeing Rhapsido label expansion in chronic hives after late-stage trial win",
       "url": "https://seekingalpha.com/news/4683994-novartis-eyeing-rhapsido-label-expansion-chronic-hives?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -61746,6 +62257,25 @@
       "published_at": "2026-12-18T01:07:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T14:56:32.248859+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:5f0fb846e6c8c8b81f8b225eaeecdcb195cbef20",
+      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24d9da60864a69bc1574bf5563770a&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmicron-s-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure%2far-AA2jOYsJ&c=5985341106091187906&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T01:07:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:40.139588+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
@@ -75722,6 +76252,44 @@
       "published_at": "2026-12-18T00:00:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T14:56:32.248859+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:1f0cbb33c34c5cfbb9ebf05bffe9ac3e503a90b5",
+      "title": "Stock Market News, Dec. 17, 2026: Nasdaq Jumps 4% on Tech Optimism",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24d9da2ff94bb2a61f374f735d6ce8&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-17-2026&c=10852921028483104172&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:40.139588+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:c7f8e991345462aa8aa9267adb097094ad73a3ef",
+      "title": "Micron Is Down on Earnings. Should You Buy the Dip?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24d9da60864a69bc1574bf5563770a&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fmicron-down-earnings-buy-dip-043855035.html&c=2294125979420221228&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron (NASDAQ:MU) delivered its first-quarter earnings report Thursday evening, and the results weren't quite strong enough to please investors. The stock fell by 7% in after-hours trading.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T14:59:40.139588+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
