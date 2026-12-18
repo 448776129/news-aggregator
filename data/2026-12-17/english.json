@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T00:29:35.238069+08:00",
-  "count": 11926,
+  "generated_at": "2026-12-19T00:33:13.339758+08:00",
+  "count": 11928,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -104189,6 +104189,25 @@
       "extra": {}
     },
     {
+      "id": "msn:c6f442a8ae5ad617655f8af753ea2188063b1b92",
+      "title": "Earnings News",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2560425a58440fba873d3b55bfaeeb&url=https%3a%2f%2fwww.businesswire.com%2fnewsroom%2fsubject%2fearnings&c=3176924675371399073&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Discover the latest earnings news. Stay informed about quarterly and annual earnings reports, financial performance, and market reactions. Get insights into company profitability and financial health ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T16:15:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-19T00:33:07.996646+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:urn:summary_document_slides:quartr.com:5638465:0",
       "title": "Sercomm: Q1-Q3 sales rose 54.2% YoY as operating profit increased 64.1%",
       "url": "https://www.tradingview.com/news/urn:summary_document_slides:quartr.com:5638465:0-sercomm-q1-q3-sales-rose-54-2-yoy-as-operating-profit-increased-64-1/",
@@ -108292,6 +108311,25 @@
       "published_date": "2026-12-17",
       "fetched_at": "2026-12-18T23:24:12.629655+08:00",
       "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:b94e56d6d1ba40acaeabc11b73b694c1f62e6499",
+      "title": "AVGO",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2560425a58440fba873d3b55bfaeeb&url=https%3a%2f%2fseekingalpha.com%2fsymbol%2fAVGO%2fearnings&c=12471304456382336712&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "* EPS estimates are Normalized unless otherwise noted.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-17T16:00:00+08:00",
+      "published_date": "2026-12-17",
+      "fetched_at": "2026-12-19T00:33:07.996646+08:00",
+      "crawl_date": "2026-12-19",
       "lang": "en",
       "category": "english",
       "extra": {}
