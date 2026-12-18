@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T03:47:30.454301+08:00",
-  "count": 718,
+  "generated_at": "2026-12-19T03:50:36.916074+08:00",
+  "count": 725,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,153 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 32,
+      "count": 33,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47T1HX:0",
+      "title": "Goldman Sachs Sees Brent Oil Prices Falling To High $70s/Bbl By End-2027",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T1HX:0-goldman-sachs-sees-brent-oil-prices-falling-to-high-70s-bbl-by-end-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T03:49:27+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T03:50:29.416728+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:GS",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47T0TL:0",
+      "title": "Hundreds attend funeral for Chinese immigrant killed on New York subway",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T0TL:0-hundreds-attend-funeral-for-chinese-immigrant-killed-on-new-york-subway/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T03:48:32+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T03:50:29.416728+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:03d2ea97a094b:0",
+      "title": "Crescent Energy raised, Murphy Oil cut to Sell equivalent at Mizuho",
+      "url": "https://seekingalpha.com/news/4684656-crescent-energy-raised-murphy-oil-cut-to-sell-equivalent-at-mizuho?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T03:46:11+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T03:50:29.416728+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:CRGY",
+          "NYSE:MUR",
+          "NYSE:CRC",
+          "NYSE:MGY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:11a9142a4094b:0",
+      "title": "Perella Weinberg shares sink as senior healthcare rainmakers reportedly mull leaving for rival",
+      "url": "https://seekingalpha.com/news/4684658-perella-weinberg-shares-sink-as-senior-healthcare-rainmakers-reportedly-mull-leaving-for-rival?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T03:43:50+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T03:50:29.416728+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PWP",
+          "NYSE:EVR",
+          "NYSE:JPM",
+          "NYSE:PIPR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:ddbc38aa2094b:0",
+      "title": "Bespoke's screen of AI cost-cutting candidates",
+      "url": "https://seekingalpha.com/news/4684676-bespokes-screen-of-ai-cost-cutting-candidates?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T03:43:31+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T03:50:29.416728+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:IWB",
+          "NYSE:TRV",
+          "NYSE:ALL",
+          "NYSE:PGR",
+          "NASDAQ:WTW",
+          "NYSE:UNH",
+          "NYSE:UWMC",
+          "NYSE:HRB",
+          "NYSE:FAF",
+          "NYSE:DGX",
+          "NASDAQ:CHTR",
+          "NYSE:AJG",
+          "NYSE:MRSH",
+          "NYSE:LH",
+          "NYSE:ELV",
+          "NASDAQ:ADP",
+          "NYSE:AON",
+          "NYSE:FIS"
+        ]
+      }
+    },
     {
       "id": "tradingview:tradingview:f9f832732b449:0",
       "title": "Charles T. Cassel III and Jonathan Binder Disclose 36.48% Stake in Fusemachines",
@@ -83,6 +225,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/?.tsrc=rss",
+      "title": "Why Anthropic Stock Is Up Again",
+      "url": "https://www.fool.com/investing/2026/12/18/why-anthropic-stock-is-up-again/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Index funds are buying.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T03:37:02+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T03:50:29.190406+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:0909b14366fd4403076d5104644dbe35f2d47fd4",
@@ -151,6 +312,25 @@
           "NYSE:SKYD"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://247wallst.com/investing/etf/2026/12/18/why-250000-arriving-all-at-once-at-67-needs-a-different-plan-than-a-paycheck-and-the-3-etfs-that-fit-it/?.tsrc=rss",
+      "title": "Why $250,000 Arriving All at Once at 67 Needs a Different Plan Than a Paycheck, and the 3 ETFs That Fit It",
+      "url": "https://247wallst.com/investing/etf/2026/12/18/why-250000-arriving-all-at-once-at-67-needs-a-different-plan-than-a-paycheck-and-the-3-etfs-that-fit-it/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A lump sum pushes you to act fast, invites sales pitches, and forces three decisions no paycheck ever did. Before you move a dollar of that windfall at 67, find out which split protects you now and still pays you for decades.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T03:33:31+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T03:50:29.190406+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:97baeb5c8094b:0",
