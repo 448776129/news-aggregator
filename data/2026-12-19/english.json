@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T00:08:46.274823+08:00",
-  "count": 15,
+  "generated_at": "2026-12-19T00:11:39.571480+08:00",
+  "count": 16,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     }
   ],
@@ -59,6 +59,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://app.moby.co/home/news/news-nike-just-didnt-do-it-in-latest-earnings?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "title": "Nike Just Didn’t Do It in Latest Earnings",
+      "url": "https://app.moby.co/home/news/news-nike-just-didnt-do-it-in-latest-earnings?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nike’s comeback plan won’t land until FY29.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T00:03:52+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T00:11:33.701067+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47T1HJ:0",
