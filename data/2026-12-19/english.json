@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T03:11:46.416169+08:00",
-  "count": 649,
+  "generated_at": "2026-12-19T03:14:37.444971+08:00",
+  "count": 650,
   "sources": [
     {
       "name": "alpaca",
@@ -106,6 +106,33 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47T0SU:0",
+      "title": "US EPA finalizes rules easing Biden-era heavy-truck requirements",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T0SU:0-us-epa-finalizes-rules-easing-biden-era-heavy-truck-requirements/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T03:08:16+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T03:14:31.590266+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PCAR",
+          "NYSE:CMI",
+          "NYSE:PAG",
+          "XETR:DTG"
+        ]
       }
     },
     {
