@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-18T09:41:42.773335+08:00",
-  "count": 2301,
+  "generated_at": "2026-12-18T09:44:27.265811+08:00",
+  "count": 2307,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,53 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47T03K:0",
+      "title": "Vietnam dong, gold rates - December 18",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T03K:0-vietnam-dong-gold-rates-december-18/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:43:19+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:44:20.850361+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX_IDC:USDVND",
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:9296e3844d69b:0",
+      "title": "CHINA PBOC CONDUCTS CNY246.5 BLN VIA O/N REVERSE REPO FRI",
+      "url": "https://www.tradingview.com/news/dpa_afx:9296e3844d69b:0-china-pboc-conducts-cny246-5-bln-via-o-n-reverse-repo-fri/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:41:57+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:44:20.850361+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261217010726:0",
       "title": "BOJ Could Hike Again by March Amid Yen Weakness — Market Talk",
@@ -82,6 +129,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:192012244094b:0",
+      "title": "Charles Schwab Investigates Suspicious Activity As Thinkorswim Desktop Outage Enters Second Day: Retail Traders Report Mixed Results",
+      "url": "https://stocktwits.com/news-articles/markets/equity/charles-schwab-investigates-suspicious-activity-as-thinkorswim-desktop-outage-enters-second-day-retail-traders-report-mixed-results/cNddEe6RaPb",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:37:39+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:44:20.850361+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SCHW"
+        ]
       }
     },
     {
@@ -44517,6 +44588,25 @@
       "extra": {}
     },
     {
+      "id": "msn:82a8265fc1e63eb6767aa7027b99833241d44068",
+      "title": "Nike Inc. Q2 2027 Earnings: Live Updates of $NKE Earnings Call, Stock Forecast",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b248ff56bc04286b729983d4a6d4f38&url=https%3a%2f%2fwww.thestreet.com%2flatest-news%2fnike-nke-q2-2027-earnings-call-stock-updates&c=8585662458133894889&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Nike's five-year turnaround plan prioritizes shoring up profitability. Can its Q2 earnings report give investors more confidence in its ability to get there?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T01:08:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:44:22.935307+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:aa69a866e094b:0",
       "title": "Novartis eyeing Rhapsido label expansion in chronic hives after late-stage trial win",
       "url": "https://seekingalpha.com/news/4683994-novartis-eyeing-rhapsido-label-expansion-chronic-hives?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -47853,6 +47943,25 @@
       "published_at": "2026-12-18T00:44:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T09:17:44.967125+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:bad2ecb8a42ed16aea655f7473d35165b23e9df6",
+      "title": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty hints at a positive start for indices ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b248ff47bd448a08ea281def17e9f08&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-bse-infosys-tcs-it-indigo-adani-ent-atomberg-oyo-banks-share-price-liveblog-20056749.htm&c=16806728261755598018&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Nifty bulls face pressure from rising crude prices, with 25,500 emerging as a key support level and 25,750-25,800 as resistance. Follow live updates on Sensex, Nifty, Bank Nifty, IT stocks, IPOs and ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T00:44:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:44:22.935307+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
@@ -54409,6 +54518,25 @@
       "published_at": "2026-12-18T00:00:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T09:41:38.654944+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:aed8fbb4281b1aa84ea4fb8feaf51438c102d560",
+      "title": "Stock Market News, Dec. 17, 2026: Nasdaq Jumps 4% on Tech Optimism",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b248ff47bd448a08ea281def17e9f08&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-17-2026&c=10852921028483104172&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T09:44:22.935307+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
