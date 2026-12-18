@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T03:32:37.963841+08:00",
-  "count": 708,
+  "generated_at": "2026-12-19T03:35:36.248134+08:00",
+  "count": 710,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47T0RW:0",
+      "title": "US making 'significant oversight changes' after aviation telecom outage",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T0RW:0-us-making-significant-oversight-changes-after-aviation-telecom-outage/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T03:34:35+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T03:35:28.805287+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LHX",
+          "NYSE:HPE"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:2a7b75f66094b:0",
       "title": "Schwab Mortgage-Backed Securities ETF declares monthly distribution of $0.1039",
@@ -515,6 +540,30 @@
           "NASDAQ:PFG",
           "NYSE:RJF",
           "NYSE:SCHW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218006098:0",
+      "title": "Most Bank Stock Valuations Make Them 'Cheap Again,' Oppenheimer Says — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218006098:0-most-bank-stock-valuations-make-them-cheap-again-oppenheimer-says-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T03:21:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T03:35:28.805287+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NKE"
         ]
       }
     },
