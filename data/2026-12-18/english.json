@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-18T11:50:36.955680+08:00",
-  "count": 2663,
+  "generated_at": "2026-12-18T11:53:49.304291+08:00",
+  "count": 2670,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 24,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,80 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUA2VF3YT:0",
+      "title": "Prelude Therapeutics Announces Pricing Of $35.0 Million Public Offering",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA2VF3YT:0-prelude-therapeutics-announces-pricing-of-35-0-million-public-offering/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T11:52:39+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T11:53:44.390142+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PRLD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_report:quartr.com:5691570:0",
+      "title": "ENGH: Recurring revenue cushioned a 6.9% FY26 sales decline as cost actions held margins steady",
+      "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:5691570:0-engh-recurring-revenue-cushioned-a-6-9-fy26-sales-decline-as-cost-actions-held-margins-steady/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T11:52:12+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T11:53:44.390142+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:ENGH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47T03O:0",
+      "title": "South Korea plans to double hacking prison terms as data breaches surge",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47T03O:0-south-korea-plans-to-double-hacking-prison-terms-as-data-breaches-surge/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T11:48:17+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T11:53:44.390142+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:017670",
+          "NYSE:CPNG",
+          "KRX:373220"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.thestreet.com/technology/businesses-have-a-costly-reason-to-take-ai-automation-seriously?.tsrc=rss",
       "title": "Businesses have a costly reason to take AI automation seriously",
@@ -50435,6 +50509,25 @@
       "extra": {}
     },
     {
+      "id": "msn:8a40768d613f42dfe3d1227f779f79de0b554454",
+      "title": "Nike Inc. Q2 2027 Earnings: Live Updates of $NKE Earnings Call, Stock Forecast",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24ae480aa344729af0e3f60510a0bf&url=https%3a%2f%2fwww.thestreet.com%2flatest-news%2fnike-nke-q2-2027-earnings-call-stock-updates&c=8585662458133894889&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Nike's five-year turnaround plan prioritizes shoring up profitability. Can its Q2 earnings report give investors more confidence in its ability to get there?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T01:08:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T11:53:46.133715+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:aa69a866e094b:0",
       "title": "Novartis eyeing Rhapsido label expansion in chronic hives after late-stage trial win",
       "url": "https://seekingalpha.com/news/4683994-novartis-eyeing-rhapsido-label-expansion-chronic-hives?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -51177,6 +51270,25 @@
       "published_at": "2026-12-18T01:07:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T11:50:32.679874+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:7976bf8e248c3997c1460d38ad152306f60eb725",
+      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24ae480aa344729af0e3f60510a0bf&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmicron-s-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure%2far-AA2jOYsJ&c=5985341106091187906&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T01:07:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T11:53:46.133715+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
@@ -57727,6 +57839,25 @@
       "extra": {}
     },
     {
+      "id": "msn:75927d7bfeef85176dd18173c1b4fdeaef362fe7",
+      "title": "Micron Earnings: Nice Beat, But Mind The Next Cyclical Downturn",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24ae480aa344729af0e3f60510a0bf&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4978815-micron-earnings-nice-beat-but-mind-the-next-cyclical-downturn&c=11161609761309268245&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron Technology beat fiscal Q1 revenue and EPS estimates; Q2 guidance of $68B is 1% above estimates, while customer debt burdens could trigger stress.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T00:20:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T11:53:46.133715+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L5N47S1NI:0",
       "title": "Airbus receives satellite contract from German armed forces",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N47S1NI:0-airbus-receives-satellite-contract-from-german-armed-forces/",
@@ -62341,6 +62472,25 @@
       "published_at": "2026-12-18T00:00:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T11:50:32.679874+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:7a4e7778f0fbc796a2adab49d32aa89fdfd5d5c2",
+      "title": "Stock Market News, Dec. 17, 2026: Nasdaq Jumps 4% on Tech Optimism",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24ae48175a446aa843445eb7c3138d&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-17-2026&c=10852921028483104172&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T11:53:46.133715+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
