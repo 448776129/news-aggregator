@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T04:44:36.121779+08:00",
-  "count": 823,
+  "generated_at": "2026-12-19T04:47:39.023846+08:00",
+  "count": 843,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,458 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 35,
+      "count": 36,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-18:newsml_Tnwc23WtY:0",
+      "title": "Baru Gold Announces Shares For Debt Transaction",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-18:newsml_Tnwc23WtY:0-baru-gold-announces-shares-for-debt-transaction/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TheNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:45:06+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:BARU"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:e3bdf4f4d4664:0",
+      "title": "Baru Gold Corp. (BARU) to Settle $298.9K Debt With 5.978M Shares",
+      "url": "https://www.tradingview.com/news/tradingview:e3bdf4f4d4664:0-baru-gold-corp-baru-to-settle-298-9k-debt-with-5-978m-shares/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:45:06+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:BARU"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218006570:0",
+      "title": "CFTC Commitments: NYMEX Platinum/Palladium Futures/Options - Dec 18",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218006570:0-cftc-commitments-nymex-platinum-palladium-futures-options-dec-18/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:44:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218006573:0",
+      "title": "CFTC Commitments: Nymex Harbor RBOB Gasoline Futures/Options - Dec 18",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218006573:0-cftc-commitments-nymex-harbor-rbob-gasoline-futures-options-dec-18/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:44:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:RB1!",
+          "TOCOM:THU1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218006569:0",
+      "title": "CFTC Commitments: NYMEX Crude Oil Futures/Options - Dec 18",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218006569:0-cftc-commitments-nymex-crude-oil-futures-options-dec-18/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:43:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218006567:0",
+      "title": "CFTC Commitments: Nymex Ethanol Futures/Options - Dec 18",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218006567:0-cftc-commitments-nymex-ethanol-futures-options-dec-18/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:43:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CU1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218006562:0",
+      "title": "CFTC Commitments: Nymex Harbor ULSD Futures/Options - Dec 18",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218006562:0-cftc-commitments-nymex-harbor-ulsd-futures-options-dec-18/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:43:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:HO1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218006564:0",
+      "title": "CFTC Commitments: Nymex Natural Gas Futures/Options - Dec 18",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218006564:0-cftc-commitments-nymex-natural-gas-futures-options-dec-18/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:43:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218006568:0",
+      "title": "CFTC Commitments: Nymex Propane Futures/Options - Dec 18",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218006568:0-cftc-commitments-nymex-propane-futures-options-dec-18/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:43:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218006556:0",
+      "title": "CFTC Commitments: NYMEX Crude Oil Futures - Dec 18",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218006556:0-cftc-commitments-nymex-crude-oil-futures-dec-18/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:42:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218006559:0",
+      "title": "CFTC Commitments: NYMEX Platinum/Palladium Futures - Dec 18",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218006559:0-cftc-commitments-nymex-platinum-palladium-futures-dec-18/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:42:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:PA1!",
+          "NYMEX:PL1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218006560:0",
+      "title": "CFTC Commitments: Nymex Harbor RBOB Gasoline Futures - Dec 18",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218006560:0-cftc-commitments-nymex-harbor-rbob-gasoline-futures-dec-18/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:42:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:RB1!"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/18/why-vita-coco-stock-rallied-today/?.tsrc=rss",
+      "title": "Why Vita Coco Stock Rallied Today",
+      "url": "https://www.fool.com/investing/2026/12/18/why-vita-coco-stock-rallied-today/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A new bullish call from Wall Street is reminding investors that this beaten-down beverage leader still dominates its category.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:41:50+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.514931+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47T0V2:0",
+      "title": "DOJ tried to question Commerce official on role in Nvidia chip smuggling probe",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T0V2:0-doj-tried-to-question-commerce-official-on-role-in-nvidia-chip-smuggling-probe/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:41:29+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218006551:0",
+      "title": "CFTC Commitments: Nymex Ethanol Futures - Dec 18",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218006551:0-cftc-commitments-nymex-ethanol-futures-dec-18/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:41:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CU1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218006548:0",
+      "title": "CFTC Commitments: Nymex Harbor ULSD Futures - Dec 18",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218006548:0-cftc-commitments-nymex-harbor-ulsd-futures-dec-18/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:41:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:HO1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218006549:0",
+      "title": "CFTC Commitments: Nymex Natural Gas Futures - Dec 18",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218006549:0-cftc-commitments-nymex-natural-gas-futures-dec-18/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:41:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:NG1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218006552:0",
+      "title": "CFTC Commitments: Nymex Propane Futures - Dec 18",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218006552:0-cftc-commitments-nymex-propane-futures-dec-18/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:41:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:B01!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218006546:0",
+      "title": "Oil Futures End Week Higher on Stepped-Up Middle East Tensions — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218006546:0-oil-futures-end-week-higher-on-stepped-up-middle-east-tensions-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:41:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47T1N8:0",
       "title": "Fitch Affirms Pennsylvania's IDR At 'AA' Outlook Stable",
@@ -103,6 +550,30 @@
         "urgency": 2,
         "symbols": [
           "ICEUS:RS1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cryptobriefing:692663732094b:0",
+      "title": "Galaxy Research says 1.24M Bitcoin moved by custodians overstated sell-offs and losses",
+      "url": "https://cryptobriefing.com/galaxy-research-bitcoin-custodial-migrations-overstated-losses/?utm_source=tickers&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Crypto Briefing",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T04:38:45+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T04:47:31.735397+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
         ]
       }
     },
