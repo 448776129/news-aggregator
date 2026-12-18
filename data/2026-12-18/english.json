@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-18T10:05:28.008281+08:00",
-  "count": 2360,
+  "generated_at": "2026-12-18T10:08:35.145395+08:00",
+  "count": 2368,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,89 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261217010802:0",
+      "title": "How Cantor Fitzgerald Went From Midmarket Bond Shop to Trump 2.0 Power Broker — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261217010802:0-how-cantor-fitzgerald-went-from-midmarket-bond-shop-to-trump-2-0-power-broker-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T10:08:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T10:08:28.008626+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:USAR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47T04Z:0",
+      "title": "Thai baht/US dollar steady on Friday",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T04Z:0-thai-baht-us-dollar-steady-on-friday/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T10:06:35+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T10:08:28.008626+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX_IDC:USDTHB",
+          "COMEX:GC1!",
+          "B2PRIME:USDTHB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47T016:0",
+      "title": "Malaysian ringgit gains among Asian currencies",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T016:0-malaysian-ringgit-gains-among-asian-currencies/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T10:05:30+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T10:08:28.008626+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "B2PRIME:USDKRW",
+          "FX_IDC:USDMYR",
+          "FX_IDC:USDPHP",
+          "ACTIVTRADESEB:USDSGD",
+          "B2PRIME:USDTHB",
+          "IDX:COMPOSITE",
+          "MYX:BURSA",
+          "PSE:PSEI",
+          "TVC:MY10Y",
+          "TVC:STI"
+        ]
+      }
+    },
     {
       "id": "tradingview:prnewswire:e257f5a2cd812:0",
       "title": "Agoda: Semarang, Indonesia, is the Most Affordable Year-End Holiday Destination in Asia",
@@ -83,6 +166,30 @@
         "urgency": 2,
         "symbols": [
           "HKEX:1929"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_P8N47F00L:0",
+      "title": "Eneos Xplora Made Final Investment Decision For The Papua LNG Project In Papua New Guinea",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47F00L:0-eneos-xplora-made-final-investment-decision-for-the-papua-lng-project-in-papua-new-guinea/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T10:03:29+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T10:08:28.008626+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:5020"
         ]
       }
     },
@@ -879,6 +986,32 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47T024:0",
+      "title": "Rayson jumps 44% in Hong Kong debut after $128 million IPO",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47T024:0-rayson-jumps-44-in-hong-kong-debut-after-128-million-ipo/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:41:47+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T10:08:28.008626+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:6800",
+          "HSI:HSI",
+          "HSI:HSTECH"
+        ]
       }
     },
     {
@@ -45579,6 +45712,25 @@
       "extra": {}
     },
     {
+      "id": "msn:a36d8e93283891f160eac6de3f28bd82593dfc21",
+      "title": "Nike Inc. Q2 2027 Earnings: Live Updates of $NKE Earnings Call, Stock Forecast",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24959c80174aa6aa401ce3d1f52342&url=https%3a%2f%2fwww.thestreet.com%2flatest-news%2fnike-nke-q2-2027-earnings-call-stock-updates&c=8585662458133894889&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Nike's five-year turnaround plan prioritizes shoring up profitability. Can its Q2 earnings report give investors more confidence in its ability to get there?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T01:08:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T10:08:29.741471+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:aa69a866e094b:0",
       "title": "Novartis eyeing Rhapsido label expansion in chronic hives after late-stage trial win",
       "url": "https://seekingalpha.com/news/4683994-novartis-eyeing-rhapsido-label-expansion-chronic-hives?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -48991,6 +49143,25 @@
       "published_at": "2026-12-18T00:44:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T10:02:37.955161+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4d465f13db7f120db543d595f603af9856bf5e85",
+      "title": "Sensex Today | Stock Market LIVE Updates: GIFT Nifty hints at a positive start for indices ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24959c763041b9af65846423eb441e&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-bse-infosys-tcs-it-indigo-adani-ent-atomberg-oyo-banks-share-price-liveblog-20056749.htm&c=16806728261755598018&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Nifty bulls face pressure from rising crude prices, with 25,500 emerging as a key support level and 25,750-25,800 as resistance. Follow live updates on Sensex, Nifty, Bank Nifty, IT stocks, IPOs and ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T00:44:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T10:08:29.741471+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
@@ -55718,6 +55889,25 @@
       "published_at": "2026-12-18T00:00:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T10:05:21.658437+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:a84e09c1cfd19a50b01c3b946a028906377fd107",
+      "title": "Stock Market News, Dec. 17, 2026: Nasdaq Jumps 4% on Tech Optimism",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24959c763041b9af65846423eb441e&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-17-2026&c=10852921028483104172&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T10:08:29.741471+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
