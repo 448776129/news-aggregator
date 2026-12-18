@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T02:08:47.637099+08:00",
-  "count": 500,
+  "generated_at": "2026-12-19T02:11:40.191206+08:00",
+  "count": 502,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 26,
+      "count": 27,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/citi-cuts-microsoft-stock-target-180901143.html?.tsrc=rss",
+      "title": "Citi Cuts Microsoft Stock Target to $650 but Remains Bullish",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/citi-cuts-microsoft-stock-target-180901143.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The investment bank expects some near-term weakness but sees opportunities in cloud computing and cybersecurity.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T02:09:01+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T02:11:31.854219+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:urn:summary_document_transcript:quartr.com:5709994:0",
       "title": "CCL: Record results and bookings underpin FY2027 growth, cash returns and debt reduction",
@@ -61,6 +80,25 @@
           "NYSE:CCL"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/18/should-you-buy-rivian-stock-before-its-next-autonomy-push-here-s-the-price-where-i-d-start-a-position/?.tsrc=rss",
+      "title": "Should You Buy Rivian Stock Before Its Next Autonomy Push? Here's the Price Where I'd Start a Position.",
+      "url": "https://www.fool.com/investing/2026/12/18/should-you-buy-rivian-stock-before-its-next-autonomy-push-here-s-the-price-where-i-d-start-a-position/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Rivian’s second Autonomy & AI Day showed real progress. But a few deadlines slipped. Here’s what a conservative valuation says about where to buy.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T02:05:01+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T02:11:31.854219+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261218005828:0",
