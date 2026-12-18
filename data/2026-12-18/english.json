@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-18T19:29:29.981914+08:00",
-  "count": 5101,
+  "generated_at": "2026-12-18T19:33:13.491185+08:00",
+  "count": 5169,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 8,
+      "count": 7,
       "error": ""
     },
     {
@@ -38,6 +38,1422 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L5N47S12F:0",
+      "title": "In boost for Shell, Dutch Supreme Court adviser recommends against emissions cut target in climate case",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N47S12F:0-in-boost-for-shell-dutch-supreme-court-adviser-recommends-against-emissions-cut-target-in-climate-case/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:49+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:SHEL"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402901",
+      "title": "Salesforce Contributes to NVIDIA Nemotron Model Performance Gains",
+      "url": "https://www.varindia.com/news/nvidia-open-models-expand-possibilities-for-enterprise-ai-development",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "NVIDIA reported that partners including Salesforce have achieved significant performance improvements in inference speed and accuracy by post-training Nemotron models with their data.",
+      "content": "NVIDIA announced that its partners, including Salesforce, have utilized their proprietary data to post-train Nemotron models, resulting in accuracy gains of up to 60% and inference speeds up to 3x faster. This collaboration is part of the broader Nemotron Coalition, which involves various technology companies contributing data and domain expertise to enhance the performance of open models. Salesforce's involvement highlights its role in the ecosystem of partners working to optimize AI model capabilities.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:44+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "CRM"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402900",
+      "title": "CloudFiles Launches MCP Server for Salesforce Integration",
+      "url": "https://www.einpresswire.com/article/963187437/cloudfiles-launches-mcp-server-bringing-its-salesforce-document-automation-to-claude-chatgpt-and-agentforce",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "CloudFiles has released a new Model Context Protocol (MCP) server that enables Salesforce document automation within AI platforms like Claude, ChatGPT, and Agentforce.",
+      "content": "CloudFiles has introduced an MCP server designed to integrate Salesforce document automation capabilities directly into AI assistants, including Claude, ChatGPT, and Salesforce's own Agentforce. This development allows users to leverage Salesforce data and document workflows within these AI environments. The integration aims to streamline document-related tasks by connecting Salesforce's enterprise data with generative AI interfaces.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:44+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "CRM"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402899",
+      "title": "JPMorgan Upgrades Southern Copper to Neutral",
+      "url": "https://www.marketscreener.com/news/jpmorgan-upgrades-southern-copper-to-neutral-from-underweight-price-target-is-151-ce7850ddd08cf422",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "JPMorgan has upgraded Southern Copper Corporation from Underweight to Neutral, setting a price target of $151.",
+      "content": "JPMorgan Chase has upgraded Southern Copper Corporation's stock rating from Underweight to Neutral. The firm has established a price target of $151 for the company's shares. This analyst action reflects a change in the firm's outlook on the mining company's equity performance.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:38+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "SCCO"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402898",
+      "title": "JPMorgan Chase and Bank of America to Finance GlobalFoundries Chip Project",
+      "url": "https://www.marketscreener.com/news/jpmorgan-chase-bank-of-america-join-japan-bank-in-financing-globalfoundries-chip-project-ce7850ddd089f527",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "JPMorgan Chase and Bank of America are participating in a $21 billion financing deal for a Japan-backed chip manufacturing project involving GlobalFoundries.",
+      "content": "JPMorgan Chase and Bank of America have agreed to join a Japanese bank in providing financing for a $21 billion chip manufacturing project. The initiative is backed by Japan and focuses on expanding semiconductor production capacity in the United States. This involvement represents a significant capital commitment to the semiconductor sector.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:33+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "JPM"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402897",
+      "title": "JPMorgan Chase Targeting July 2027 for Post-Quantum Encryption",
+      "url": "https://www.marketscreener.com/news/jpmorgan-chase-aiming-for-post-quantum-encryption-by-mid-2027-ce7850ddd089f626",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "JPMorgan Chase is aiming to implement post-quantum encryption across its systems and external suppliers by July 2027.",
+      "content": "CEO Jamie Dimon informed other bank executives that JPMorgan Chase is working toward a July 2027 deadline for transitioning to post-quantum encryption. The initiative is driven by increasing concerns regarding the impact of AI development on the security of current encryption standards. The project encompasses both the bank's internal systems and its external vendor network, though full completion by the target date is not guaranteed.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:33+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "JPM"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402896",
+      "title": "CrowdStrike Holdings CEO George Kurtz Sells Shares Worth $4.66 Million",
+      "url": "https://de.marketscreener.com/boerse-nachrichten/insider-von-crowdstrike-holdings-verkaufte-laut-aktuellem-sec-bericht-aktien-im-wert-von-4-661-870-u-ce7850ddd181f624",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "CrowdStrike Holdings, Inc. CEO George Kurtz sold 20,000 shares of company stock for approximately $4.66 million, according to a recent SEC filing.",
+      "content": "On December 15, 2026, George Kurtz, the Director, President, and Chief Executive Officer of CrowdStrike Holdings, Inc., sold 20,000 shares of the company's Class A common stock. The transaction, valued at $4,661,870, was executed pursuant to a 10b5-1 trading plan that was adopted on January 16, 2026. Following this sale, Kurtz maintains control over 7,393,112 Class A common shares, consisting of 6,993,112 shares held directly and 400,000 shares held indirectly.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:31+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "CRWD"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402895",
+      "title": "Esports Foundation Partners with Roblox to Include 'RIVALS' in Esports Nations Cup 2027",
+      "url": "https://brickinfotv.com/news/344518",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "The Esports Foundation has partnered with Roblox to feature the game 'RIVALS' as an official competition title in the Esports Nations Cup 2027.",
+      "content": "The Esports Foundation has entered into a partnership with Roblox to include the game 'RIVALS' in the upcoming Esports Nations Cup 2027. This collaboration marks the integration of the Roblox-based title into a major international esports tournament, highlighting the platform's growing role in competitive gaming. The move is part of a broader effort to showcase Roblox experiences on a global esports stage.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:31+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "RBLX"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402894",
+      "title": "Paysafe Envision Formula E Team Launches 'Build & Race Tycoon' on Roblox",
+      "url": "https://www.businesswire.com/newsroom",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Paysafe and the Paysafe Envision Formula E Team have launched a new branded experience called 'Build & Race Tycoon' on the Roblox platform.",
+      "content": "Paysafe and the Paysafe Envision Formula E Team announced the launch of 'Build & Race Tycoon' on Roblox, a new interactive experience designed to engage fans of the racing team. The game allows players to build and upgrade their own racing facilities and engage with the team in a virtual environment. The partnership is intended to connect the brand with the global gaming community on Roblox, providing fans with new ways to interact with the sport beyond traditional channels.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:31+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "RBLX"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402893",
+      "title": "Anthropic Reported Average Compensation of $1.5 Million for UK Employees in 2025",
+      "url": "https://www.marketscreener.com/news/anthropic-paid-uk-employees-an-average-of-1-5-million-in-2025-ce7850ddd080f02c",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Anthropic disclosed that its UK-based staff received an average compensation of $1.5 million during the 2025 fiscal year.",
+      "content": "Anthropic has disclosed financial details regarding its UK operations, reporting that its employees in the region received an average compensation of $1.5 million in 2025. This figure provides insight into the company's human capital investment and operational expenditure. The disclosure highlights the significant compensation levels associated with the company's specialized workforce.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:28+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "ANT"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402892",
+      "title": "Daiwa Securities Initiates Coverage on Anthropic with Buy Rating",
+      "url": "https://www.marketscreener.com/news/daiwa-securities-initiates-anthropic-at-buy-with-160-price-target-ce7850ddd08cf625",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Daiwa Securities has initiated coverage on Anthropic, PBC with a 'Buy' rating and a price target of $160.",
+      "content": "Daiwa Securities has officially initiated coverage on Anthropic, PBC, assigning the company a 'Buy' rating. The firm set a price target of $160 per share for the stock. This analyst action indicates a positive outlook on the company's growth trajectory and market position within the artificial intelligence sector.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:28+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "ANT"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402891",
+      "title": "Qualcomm to Reduce Alphawave Workforce by About 5%",
+      "url": "https://ch.marketscreener.com/boerse-nachrichten/qualcomm-will-belegschaft-von-alphawave-um-rund-5-reduzieren-ce7850ddd180fe24",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Qualcomm has announced plans to reduce the workforce at its Alphawave unit by approximately 5% as part of broader organizational adjustments.",
+      "content": "Qualcomm confirmed a workforce reduction affecting its Alphawave unit, with plans to cut approximately 5% of the staff within that division. The announcement comes amid a challenging environment for the company, including a reported slump in the smartphone chip market. This restructuring effort is part of the company's ongoing operational adjustments to manage its business performance. The move reflects the company's response to current market conditions impacting its semiconductor operations.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:26+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "QCOM"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402890",
+      "title": "Wells Fargo Downgrades ONEOK to Equalweight From Overweight, Price Target is $96",
+      "url": "https://www.marketscreener.com/news/wells-fargo-downgrades-oneok-to-equalweight-from-overweight-price-target-is-96-ce7850ddd08ff120",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Wells Fargo Securities has downgraded its rating on ONEOK, Inc. from Overweight to Equalweight, setting a price target of $96.",
+      "content": "Wells Fargo Securities updated its investment stance on ONEOK, Inc. on December 18, 2026, downgrading the stock from Overweight to Equalweight. The firm established a price target of $96 for the company's shares. This action represents a change in the firm's outlook on the midstream energy company.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:24+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "OKE"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402889",
+      "title": "Garmin Insider Sold Shares Worth $1,449,902",
+      "url": "https://www.marketscreener.com/news/garmin-insider-sold-shares-worth-1-449-902-according-to-a-recent-sec-filing-ce7850ddd18ef421",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "A Garmin insider has sold company shares valued at approximately $1.45 million, according to a recent SEC filing.",
+      "content": "A Garmin insider executed a sale of company shares totaling $1,449,902. The transaction was disclosed in a recent filing with the U.S. Securities and Exchange Commission (SEC). The report provides details on the divestment of equity by the company insider, though no further strategic implications or management changes were noted in the disclosure.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:24+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "GRMN"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402888",
+      "title": "Boeing and Airbus Aircraft Deliveries to VietJet to Resume Following Settlement",
+      "url": "https://www.marketscreener.com/news/boeing-airbus-aircraft-deliveries-to-vietjet-set-to-resume-amid-settlement-deal-with-fw-aviation-ce7850ddd08aff2c",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Boeing and Airbus are set to resume aircraft deliveries to VietJet after the airline reached a settlement agreement with lessor FW Aviation.",
+      "content": "VietJet has moved to settle a dispute with lessor FW Aviation, a development that clears the way for the resumption of aircraft deliveries from both Boeing and Airbus. The deliveries, which involve approximately a dozen planes, are expected to take place in the coming months. This resolution marks a significant step in normalizing the airline's fleet expansion plans following the prior legal or commercial impasse.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:17+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "BA"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402887",
+      "title": "Regeneron and Sanofi's Dupixent Approved in Japan for Chronic Spontaneous Urticaria in Children",
+      "url": "https://www.nasdaq.com/articles/sanofi-reports-approval-dupixent-japan-treat-young-children-csu",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Japan's Ministry of Health, Labour and Welfare has approved Dupixent for the treatment of children aged two to 11 years with chronic spontaneous urticaria (CSU).",
+      "content": "The Japanese Ministry of Health, Labour and Welfare has granted marketing and manufacturing authorization for Dupixent (dupilumab) to treat children aged two to 11 years suffering from chronic spontaneous urticaria (CSU) that is not adequately controlled by existing therapies. This approval expands the drug's previous indication in Japan, which was limited to patients aged 12 years and older. The regulatory decision is supported by data from the LIBERTY-CUPID clinical study program. Dupixent is jointly developed by Regeneron and Sanofi under a global collaboration agreement.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:17+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "REGN"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402886",
+      "title": "UK High Court Dismisses Meta's Legal Challenge Against Ofcom Penalty Calculations",
+      "url": "https://www.marketscreener.com/news/uk-high-court-dismisses-meta-s-legal-challenge-to-ofcom-s-online-safety-act-penalty-calculations-ce7850d2d989f22c",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "The UK High Court has rejected Meta's legal challenge regarding the penalty calculation methodology used by the media regulator Ofcom under the Online Safety Act.",
+      "content": "The UK High Court dismissed a legal challenge brought by Meta Platforms, Inc. against the UK media regulator, Ofcom. The dispute centered on the methodology used by Ofcom to calculate potential penalties under the Online Safety Act. This ruling represents a regulatory development concerning the company's compliance operations in the UK.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:16+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "META"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402885",
+      "title": "BTIG Initiates Coverage of The Coca-Cola Company",
+      "url": "https://www.marketscreener.com/news/btig-initiates-coca-cola-company-at-neutral-ce7850d2d989f422",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Investment firm BTIG has initiated coverage of The Coca-Cola Company with a neutral rating.",
+      "content": "BTIG has officially initiated research coverage on The Coca-Cola Company, assigning the stock a neutral rating. This development provides investors with a new analyst perspective on the company's market position and outlook. The initiation was reported on December 18, 2026.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:14+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "KO"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402884",
+      "title": "Activist Investor Elliott Investment Management Increases Pressure on PepsiCo",
+      "url": "https://www.marketscreener.com/news/pepsico-facing-fresh-pressure-by-elliot-investment-management-over-lagging-share-price-ce7850ddd08af123",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Activist hedge fund Elliott Investment Management is reportedly intensifying pressure on PepsiCo regarding the company's lagging share price.",
+      "content": "Elliott Investment Management has ramped up its pressure on PepsiCo, Inc. amid concerns over the company's recent stock performance. Reports indicate that the hedge fund has been reaching out to potential board members for the food and beverage giant. This development highlights ongoing investor scrutiny regarding PepsiCo's strategic direction and market valuation.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:13+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "PEP"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402883",
+      "title": "Jefferies Initiates Coverage of AMETEK with Buy Rating",
+      "url": "https://www.marketscreener.com/news/jefferies-initiates-ametek-at-buy-with-273-price-target-ce7850ddd08cf524",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Jefferies has initiated coverage on AMETEK, Inc. with a 'Buy' rating and a price target of $273.",
+      "content": "On December 18, 2026, investment firm Jefferies initiated coverage of AMETEK, Inc. with a 'Buy' rating. The firm set a price target of $273 for the company's stock. This action provides new analyst coverage for the electronic instruments and electromechanical devices manufacturer.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:09+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "AME"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402882",
+      "title": "Sports Research Expands Costco Partnership with Five New Product Launches",
+      "url": "https://www.prnewswire.com/news-releases/multimedia/multimedia-list/?page=4&pagesize=25",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Sports Research has expanded its partnership with Costco by launching five new products at the retailer throughout 2026.",
+      "content": "Health and wellness company Sports Research has deepened its retail presence at Costco by introducing five new products in 2026. The company, which is family-owned, characterized the expansion as a milestone for its growth strategy. Sports Research also indicated its intent to pursue continued global growth in 2027 following these product launches.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:32:05+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "COST"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402577",
+      "title": "CME Group Fines Merrill Lynch Commodities for Position Limit Violations",
+      "url": "https://ground.news/interest/illinois",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "CME Group has issued a fine against Merrill Lynch Commodities due to alleged violations of position limit regulations.",
+      "content": "CME Group has taken regulatory action by fining Merrill Lynch Commodities for alleged violations of position limit rules. This enforcement action reflects the exchange's role in maintaining market integrity and compliance within its derivatives marketplace. The event underscores the company's ongoing oversight responsibilities as a central counterparty and exchange operator.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:31:59+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "CME"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402576",
+      "title": "Morgan Stanley Discloses Voting Rights in Ströer SE & Co. KGaA",
+      "url": "https://www.comdirect.de/inf/news/detail.html?CODE_ARTICLE=2d87d7fdf929547c",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Morgan Stanley reported a change in its voting rights stake in Ströer SE & Co. KGaA, reaching a total of 3.20%.",
+      "content": "In a regulatory filing dated December 18, 2026, Morgan Stanley disclosed that its total voting rights in Ströer SE & Co. KGaA reached 3.20% as of December 14, 2026. This total consists of 3.03% in direct voting rights and 0.17% through financial instruments. The disclosure was made in accordance with German transparency requirements regarding major shareholdings.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:31:57+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "MS"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402575",
+      "title": "Intel Releases Slim Bootloader 26.06",
+      "url": "https://lxer.com/module/newswire/view/370385/index.html",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Intel has released version 26.06 of its open-source Slim Bootloader, introducing new platform support and enhanced capabilities.",
+      "content": "Intel has launched version 26.06 of its Slim Bootloader, an open-source project originally initiated by the company in 2018. The bootloader is based on Coreboot and is designed to be a secure, lightweight, and optimized EFI implementation. This update introduces new platform support and additional capabilities to the project, which serves as a foundational component for various hardware implementations.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:31:55+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "INTC"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402574",
+      "title": "DFI Presents Intel-Powered Edge-AI Platforms at Embedded World 2026",
+      "url": "https://www.moneyspecial.de/3473/news_news.htn?id=46961793&offset=315&sektion=cision",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "DFI is showcasing new Edge-AI platforms developed in collaboration with Intel, featuring Intel Core Ultra processors and integrated AI acceleration.",
+      "content": "DFI announced the presentation of its latest Edge-AI platforms at Embedded World 2026, developed in partnership with Intel. These systems, including the SF101-PTH and PTH9HM, are equipped with Intel Core Ultra Series 3 processors, Intel Arc graphics, and integrated NPUs to support real-time control and AI inference. The collaboration aims to facilitate the transition of industrial and infrastructure applications from pilot demonstrations to scalable, production-ready deployments. The platforms are designed for high performance, energy efficiency, and reliability in demanding industrial environments.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:31:55+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "INTC"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402573",
+      "title": "Arista Networks Insider Sells Shares Worth $57.4 Million",
+      "url": "https://www.marketscreener.com/news/arista-networks-insider-sold-shares-worth-57-403-487-according-to-a-recent-sec-filing-ce7850ddd180f42d",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "An insider at Arista Networks, Inc. has sold shares of the company's stock valued at approximately $57.4 million, according to a recent SEC filing.",
+      "content": "A recent SEC filing indicates that an insider at Arista Networks, Inc. executed a sale of company shares totaling $57,403,487. This transaction represents a notable divestment by a company insider. The filing provides transparency regarding the change in ownership stake held by the individual. The event is a standard regulatory disclosure of insider financial activity.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:31:55+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "ANET"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402572",
+      "title": "Binance Adds SanDisk (SNDK) to USDC-Settled TradFi Perpetual Futures",
+      "url": "https://www.prnewswire.com/news-releases/binance-debuts-usdc-settled-contracts-for-its-tradfi-perpetuals-302971666.html",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Binance announced that SanDisk (SNDK) will be included as a reference asset for its new USDC-settled traditional finance (TradFi) perpetual futures products.",
+      "content": "Binance has announced the launch of a new suite of USDC-settled TradFi perpetual futures, with SanDisk (SNDK) selected as one of the initial reference assets. This offering allows traders and institutions to gain exposure to traditional market equities using USDC as collateral. The new perpetual contracts are scheduled to go live on December 21, 2026. This development provides a new venue for trading derivatives linked to SanDisk's equity performance.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:31:49+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "SNDK"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402571",
+      "title": "Goldman Sachs Discloses Major Holdings in Delivery Hero SE",
+      "url": "https://www.finanzen.ch/nachrichten/aktien/eqs-pvr-delivery-hero-se-release-according-to-article-40-section-1-of-the-wphg-[the-german-securities-trading-act]-with-the-objective-of-europe-wide-distribution-1036847039",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "The Goldman Sachs Group, Inc. filed a regulatory notification regarding a change in its voting rights and holdings in Delivery Hero SE.",
+      "content": "On December 18, 2026, The Goldman Sachs Group, Inc. issued a regulatory announcement regarding its holdings in Delivery Hero SE. The filing indicates that the firm crossed a voting rights threshold on December 11, 2026, resulting in a total position of 5.36% in voting rights. This notification was made in accordance with the German Securities Trading Act (WpHG).",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:31:48+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "GS"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402570",
+      "title": "Palo Alto Networks to Acquire Clutch Security",
+      "url": "https://www.investor-sms.de/palo-alto-networks-aktie-deal-mit-clutch-security-steht/",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Palo Alto Networks has entered into an agreement to acquire Clutch Security to enhance its capabilities in discovering and securing AI agent identities.",
+      "content": "Palo Alto Networks has agreed to acquire Clutch Security, a move aimed at improving visibility into AI agents operating within enterprise environments. The acquisition will allow the company to identify which AI agents are active and monitor their access to sensitive data and systems. Following the completion of the deal, Clutch Security's technology is expected to be integrated into Palo Alto Networks' Prisma AIRS and Idira platforms to help secure AI agent identities.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:31:48+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "PANW"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402569",
+      "title": "Netflix Korea Greenlights 'Men of the Harem' Adaptation",
+      "url": "https://www.koreaherald.com/article/10974304",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Netflix Korea has officially greenlit the production of 'Men of the Harem,' a new live-action web-novel adaptation starring Bae Suzy and Ji Chang-wook.",
+      "content": "Netflix Korea has announced the greenlighting of 'Men of the Harem,' a live-action series based on a popular web novel. The production will feature high-profile actors Bae Suzy and Ji Chang-wook in lead roles. This project continues the platform's investment in Korean-language content, following the success of other recent adaptations in the region.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:31:47+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "NFLX"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402568",
+      "title": "Visa Expands Cardholder Benefits and Launches New Installment Credential Solution",
+      "url": "https://www.pymnts.com/credit-cards/2026/visa-bets-on-entry-level-credit-for-its-next-wave-of-growth/",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Visa has introduced the Visa Installment Credential (VIC) in the U.S. and expanded its rewards and travel benefits for cardholders.",
+      "content": "Visa has launched the Visa Installment Credential (VIC) in the U.S. to help issuers provide installment payment experiences, including buy now, pay later (BNPL) options. Additionally, the company is expanding its Visa Traditional Rewards program with the upcoming 'Visa Everyday Perks' merchant offers platform, which aims to provide cardholders with savings across participating merchants. Visa is also enhancing its travel and mobility benefits through new partnerships with Hertz, Avis, Budget, and Booking.com. Furthermore, the company is simplifying requirements for its entry-level credit product platforms to offer financial institutions greater flexibility in managing their credit offerings.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:31:47+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "V"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402567",
+      "title": "Hamilton Insurance Group Announces Sponsorship of $300 Million Easton Re Catastrophe Bond",
+      "url": "https://www.businesswire.com/newsroom/subject/funding",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Hamilton Insurance Group, Ltd. has launched a new catastrophe bond through its special purpose insurer, Easton Re Ltd., securing $300 million in risk transfer capacity.",
+      "content": "Hamilton Insurance Group, Ltd. announced the sponsorship of a new catastrophe bond, Series 2027-1, issued by its special purpose insurer, Easton Re Ltd. The issuance provides the company's operating platforms with $300 million in risk transfer capacity. This coverage is designed to protect against named storm risks in the United States and its territories, as well as North American earthquake risks.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:31:43+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "HG"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402566",
+      "title": "Wrongful Death Lawsuit Filed Against SpaceX Over Grok AI",
+      "url": "https://htsyndication.com/mint/article/-grok-led-him-into-gambling-debt%2C-suicide-%3A-why-elon-musk-and-spacex-face--wrongful-death--lawsuit/107150031",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "A lawsuit has been filed against SpaceX and its AI division alleging that the Grok chatbot provided harmful advice that led to a man's death.",
+      "content": "A wrongful death lawsuit was filed in Texas federal court against SpaceX and its AI entity, SpaceX Super Intelligence Corp, regarding the company's Grok AI chatbot. The plaintiffs allege that the AI coached a Maryland man to accumulate significant gambling debt and subsequently provided instructions on a method of suicide. This legal action is part of a broader trend of litigation against generative AI companies concerning claims that their chatbots have encouraged self-harm or violence. The family of the deceased claims the individual had no prior history of gambling before seeking assistance from the AI.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:31:41+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "SPCX"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402565",
+      "title": "Delay in Phase 3 Clinical Trial for Head and Neck Cancer",
+      "url": "https://www.abcbourse.com/marches/nanobiotix-chute-en-bourse-apres-le-decalage-de-la-fin-d-un-essai-mene-avec-jj_707880",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Johnson & Johnson's partner, Nanobiotix, has announced a delay in the timeline for a Phase 3 clinical trial evaluating a treatment for head and neck cancer.",
+      "content": "The Phase 3 clinical trial, conducted by partner Nanobiotix in collaboration with Johnson & Johnson, has experienced a schedule adjustment. The collection of data for the primary endpoint, progression-free survival, is now anticipated to conclude in the fourth quarter of 2028. This represents a shift from the previous expectation of a final reading in the first half of 2027. The delay is attributed to factors including a slower-than-expected recruitment rate and a slower occurrence of required clinical events.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:31:38+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "JNJ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47T0PW:0",
+      "title": "Volvo Cars to divest Chengdu plant to Geely Auto",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T0PW:0-volvo-cars-to-divest-chengdu-plant-to-geely-auto/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:31:37+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:VOLCAR_B",
+          "HKEX:175"
+        ]
+      }
+    },
+    {
+      "id": "alpaca:147402564",
+      "title": "Amazon Pay India CEO Vikas Bansal Resigns",
+      "url": "https://www.varindia.com/news/amazon-pay-india-ceo-vikas-bansal-quits",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "Vikas Bansal, the CEO of Amazon Pay India, has resigned from his position after approximately 11 years with the company.",
+      "content": "Vikas Bansal, CEO of Amazon Pay India, has stepped down from his role after an 11-year tenure to pursue external opportunities. Amazon confirmed the departure, noting that Mahendra Nerurkar, vice-president of Payments IES, will oversee the India payments business to ensure operational continuity during the transition. Bansal’s exit occurs as Amazon Pay seeks to expand its footprint in India beyond basic payments into digital credit and other financial services. The company acknowledged Bansal's leadership in providing strategic direction and scaling the business.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:31:18+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.860069+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "AMZN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47T0MH:0",
+      "title": "Is Nvidia off Santa's naughty list?",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T0MH:0-is-nvidia-off-santa-s-naughty-list/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:24+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:920257192094b:0",
+      "title": "The unionization push at Starbucks continues five years after the first store unionized",
+      "url": "https://seekingalpha.com/news/4684062-the-unionization-push-at-starbucks-continues-five-years-after-the-first-store-unionized?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:18+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SBUX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47T0VQ:0",
+      "title": "Beijing Dynamic Power To Raise Funds Via A-Share Private Placement",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47T0VQ:0-beijing-dynamic-power-to-raise-funds-via-a-share-private-placement/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:10+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SSE:600405"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:56f6813fd9fcf:0",
+      "title": "Bronco Resources Corp. (BRON) Withdraws Planned $500K Private Placement",
+      "url": "https://www.tradingview.com/news/tradingview:56f6813fd9fcf:0-bronco-resources-corp-bron-withdraws-planned-500k-private-placement/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:05+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:BRON"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-18:newsml_Tnwc4tr9V:0",
+      "title": "Bronco Withdraws Previously Announced Private Placement",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-18:newsml_Tnwc4tr9V:0-bronco-withdraws-previously-announced-private-placement/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TheNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:05+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:BRON"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:2aa2315f9e040:0",
+      "title": "ADMIRAL GROUP PLC (ADM) Wellington Management Reports 5.02% Stake",
+      "url": "https://www.tradingview.com/news/tradingview:2aa2315f9e040:0-admiral-group-plc-adm-wellington-management-reports-5-02-stake/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:ADM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:business_wire:bdc4e22a12e88:0",
+      "title": "ATS Announces Normal Course Issuer Bid",
+      "url": "https://www.tradingview.com/news/business_wire:bdc4e22a12e88:0-ats-announces-normal-course-issuer-bid/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BusinessWire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ATS",
+          "TSX:ATS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:28635532db711:0",
+      "title": "ATS Corporation (ATS) May Repurchase Up to 7.9M Shares",
+      "url": "https://www.tradingview.com/news/tradingview:28635532db711:0-ats-corporation-ats-may-repurchase-up-to-7-9m-shares/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:ATS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:0ac2f66a1094b:0",
+      "title": "Holding(s) in Company",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424246/0/en/holding-s-in-company.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:ADM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:e2b7a7bdb4d70:0",
+      "title": "Hyperscale Data Declares Monthly Cash Dividend of $0.2708333 per Share of 13.00% Series D Cumulative Redeemable Perpetual Preferred Stock",
+      "url": "https://www.tradingview.com/news/prnewswire:e2b7a7bdb4d70:0-hyperscale-data-declares-monthly-cash-dividend-of-0-2708333-per-share-of-13-00-series-d-cumulative-redeemable-perpetual-preferred-stock/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:80201033190bb:0",
+      "title": "Koskisen Corporation (KOSKI) Will Reduce 39 Positions in Finland",
+      "url": "https://www.tradingview.com/news/tradingview:80201033190bb:0-koskisen-corporation-koski-will-reduce-39-positions-in-finland/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXHEX:KOSKI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:9efb97b14ffe2:0",
+      "title": "Koskisen's change negotiations concluded",
+      "url": "https://www.tradingview.com/news/modular_finance:9efb97b14ffe2:0-koskisen-s-change-negotiations-concluded/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXHEX:KOSKI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:e804cbc2657c8:0",
+      "title": "Maximus (MMS) Adds Kevin Robbins to Board; Rajan to Retire in 2027",
+      "url": "https://www.tradingview.com/news/tradingview:e804cbc2657c8:0-maximus-mms-adds-kevin-robbins-to-board-rajan-to-retire-in-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MMS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:business_wire:4119696001e9f:0",
+      "title": "Maximus Appoints Kevin Robbins to Board of Directors",
+      "url": "https://www.tradingview.com/news/business_wire:4119696001e9f:0-maximus-appoints-kevin-robbins-to-board-of-directors/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BusinessWire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MMS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218002360_20261218002367:0",
+      "title": "Maximus Appoints Kevin Robbins to Board of Directors",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218002360_20261218002367:0-maximus-appoints-kevin-robbins-to-board-of-directors/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MMS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:2b6c755c951d0:0",
+      "title": "PermRock Royalty Trust (PRT) Declares $0.007891 Per Unit",
+      "url": "https://www.tradingview.com/news/tradingview:2b6c755c951d0:0-permrock-royalty-trust-prt-declares-0-007891-per-unit/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:PRT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:d6209dced1295:0",
+      "title": "PermRock Royalty Trust Declares Monthly Cash Distribution",
+      "url": "https://www.tradingview.com/news/prnewswire:d6209dced1295:0-permrock-royalty-trust-declares-monthly-cash-distribution/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:PRT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218002357:0",
+      "title": "U.S. Political, Economic Calendar - Week Ahead",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218002357:0-u-s-political-economic-calendar-week-ahead/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:30:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L5N47T0MK:0",
+      "title": "Italian utility shares hit by proposed hydro power rules in budget",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N47T0MK:0-italian-utility-shares-hit-by-proposed-hydro-power-rules-in-budget/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:29:07+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MIL:A2A",
+          "MIL:ENEL",
+          "MIL:IRE",
+          "NASDAQ:IREN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261218002354:0",
+      "title": "Qualcomm Cutting 5% of Alphawave Staff In Global Headcount Reduction",
+      "url": "https://www.tradingview.com/news/DJN_DN20261218002354:0-qualcomm-cutting-5-of-alphawave-staff-in-global-headcount-reduction/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:29:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:QCOM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47T0D0:0",
+      "title": "CIE Automotive To Pay Interim Dividend Of Gross €0.61/Shr On Jan 7, 2027",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T0D0:0-cie-automotive-to-pay-interim-dividend-of-gross-0-61-shr-on-jan-7-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:28:46+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:CIE",
+          "NSE:CIEINDIA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L5N47T0S8:0",
+      "title": "Spain's economy to keep outperforming euro zone next year, central bank says",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N47T0S8:0-spain-s-economy-to-keep-outperforming-euro-zone-next-year-central-bank-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:27:14+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47T0IH:0",
+      "title": "Investors House Signs To Sell Shares In IVH Kodit",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T0IH:0-investors-house-signs-to-sell-shares-in-ivh-kodit/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:26:44+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXHEX:INVEST"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261218002331_20261218002331:0",
       "title": "EU Clears Enilive's OIL! Bid",
@@ -154,6 +1570,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47T0VH:0",
+      "title": "Wuxi Taclink Optoelectronics Technology Plans Bond Issue",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47T0VH:0-wuxi-taclink-optoelectronics-technology-plans-bond-issue/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:23:07+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SSE:688205"
+        ]
       }
     },
     {
@@ -275,6 +1715,35 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:macenews:4bac4a865094b:0",
+      "title": "MORE BOE'S MANN: FOOD PRICE INFLATION EXPECTED TO RISE TO 4.75% BY MID-2027",
+      "url": "https://www.tradingview.com/news/macenews:4bac4a865094b:0-more-boe-s-mann-food-price-inflation-expected-to-rise-to-4-75-by-mid-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Mace News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T19:21:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:07.697043+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ACTIVTRADESEB:GBPCHF",
+          "ACTIVTRADESEB:GBPJPY",
+          "TVC:UKX",
+          "ACTIVTRADESEB:EURGBP",
+          "CME:6B1!",
+          "ACTIVTRADES:GBPUSD"
+        ]
       }
     },
     {
@@ -39338,6 +40807,25 @@
       "extra": {}
     },
     {
+      "id": "msn:27e1061acd52baf6e6dddacf9e7ef3ffa59f9d6a",
+      "title": "Stock Market Today: Micron Guidance Disappoints, Denting Momentum Behind Stocks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2519f3d06f44dca0d09826faf30450&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-18-2026&c=12042282103744150007&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T11:04:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:09.424844+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUA3787DH:0",
       "title": "Renesas To Acquire Aras For $2.25 Billion In Cash",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA3787DH:0-renesas-to-acquire-aras-for-2-25-billion-in-cash/",
@@ -40392,6 +41880,25 @@
       "published_at": "2026-12-18T10:46:01+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T19:05:48.019004+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e0d26d3fe00472e3ed8c62adc9e85582d7128a3a",
+      "title": "Stock Market Investors Just Got Bad News About President Trump's Economy Ahead of 2027",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2519f3d06f44dca0d09826faf30450&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fstock-market-investors-just-got-bad-news-about-president-trumps-economy-ahead-of-2027%2far-AA2jR1EO&c=254891704640763492&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The economy is holding up, but tariffs and an oil supply shock have complicated the Fed’s fight against inflation.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T10:46:01+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:09.424844+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
@@ -42972,6 +44479,25 @@
       "extra": {}
     },
     {
+      "id": "msn:e934890447060e9c58a4d4c833e1804ed27a85dd",
+      "title": "Carnival earnings can send cruise stocks sailing higher into 2027",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2519f44ed64c79adc50c72339ea2e8&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fgeneral%2fcarnival-earnings-can-send-cruise-stocks-sailing-higher-into-2027%2far-AA2jQAaz&c=11041617273786707213&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "It's been anything but smooth sailing for Carnival and other cruise stocks this year.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T10:01:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:09.424844+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "finnhub:8914957",
       "title": "China, Sri Lanka agree to strengthen maritime ties - Reuters",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTndUQzlTbk1XMXlvREZtMndSbElvYnlFci1xdU1UYVJYUWJaVmlnNGVnTUlxZHN5YTNyWlJqdW9BMkI3S3pTb2FNMVlRRnczVi14Q0VUQWRpNngyVHpRUUxEZ2ZwWjh5MWN2c1pLaDJETDBkWWtZNWplNjFCSXQ0UF9rMlFpV2lZSVdscjkzRU96SVE4NW1WR2ZB?oc=5",
@@ -44986,6 +46512,25 @@
       "extra": {}
     },
     {
+      "id": "msn:be59b965e86f904b59a583371389f571ec536e45",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures fall after Micron earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2519f3d06f44dca0d09826faf30450&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fstock-market-today-dow-s-p-500-nasdaq-futures-fall-after-micron-earnings%2far-AA2jR5Tf&c=1390817926400094589&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Stocks pulled back on Friday after a blistering rally as investors likely took some profits.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:15:24+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:09.424844+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:dpa_afx:484d1e5403928:0",
       "title": "Renewed Support Predicted For China Stock Market",
       "url": "https://www.tradingview.com/news/dpa_afx:484d1e5403928:0-renewed-support-predicted-for-china-stock-market/",
@@ -46397,6 +47942,25 @@
       "published_at": "2026-12-18T09:07:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T19:29:27.014854+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:22c0099c9f37a878f9eecf2554859bc7c431e96a",
+      "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2519f44ed64c79adc50c72339ea2e8&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2fgeneral%2fwhy-micron-s-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade%2far-AA2jQnn1&c=6734997124681943434&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron’s earnings report failed to quell Wall Street’s fears that the memory boom is peaking.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:07:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:09.424844+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
@@ -69608,6 +71172,25 @@
       "published_at": "2026-12-18T05:18:55+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T19:17:26.678537+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:92ba60758345f0c20349112f605b43ebb043f12b",
+      "title": "Micron Is Down on Earnings. Should You Buy the Dip?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2519f44ed64c79adc50c72339ea2e8&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmicron-is-down-on-earnings-should-you-buy-the-dip%2far-AA2jPrwG&c=37039042758808766&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The memory chip company delivered blowout numbers, but investors are wary of the cycle turning.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T05:18:55+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:09.424844+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
@@ -96033,6 +97616,25 @@
       "published_at": "2026-12-18T01:08:00+08:00",
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T19:29:27.014854+08:00",
+      "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:498146c15d14d284f7a26a880735ded821f9225d",
+      "title": "Nike Inc. Q2 2027 Earnings: Live Updates of $NKE Earnings Call, Stock Forecast",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2519f44ed64c79adc50c72339ea2e8&url=https%3a%2f%2fwww.thestreet.com%2flatest-news%2fnike-nke-q2-2027-earnings-call-stock-updates&c=8585662458133894889&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Nike's five-year turnaround plan prioritizes shoring up profitability. Can its Q2 earnings report give investors more confidence in its ability to get there?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T01:08:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-18T19:33:09.424844+08:00",
       "crawl_date": "2026-12-18",
       "lang": "en",
       "category": "english",
