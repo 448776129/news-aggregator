@@ -3,13 +3,13 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-18T23:59:58.921930+08:00",
-  "count": 7897,
+  "generated_at": "2026-12-19T00:02:37.882764+08:00",
+  "count": 7915,
   "sources": [
     {
       "name": "alpaca",
       "status": "ok",
-      "count": 50,
+      "count": 0,
       "error": ""
     },
     {
@@ -21,13 +21,13 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 8,
+      "count": 11,
       "error": ""
     },
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 50,
+      "count": 41,
       "error": ""
     },
     {
@@ -38,6 +38,37 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:80553dd2f094b:0",
+      "title": "FAA stoppage spread through airline industry but impacted carriers uniquely",
+      "url": "https://seekingalpha.com/news/4684476-faa-stoppage-spread-through-airline-industry-but-impacted-carriers-uniquely?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T23:59:08+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:32.866391+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AAL",
+          "NYSE:ALK",
+          "NASDAQ:ALGT",
+          "NASDAQ:SKYW",
+          "NYSE:DAL",
+          "NYSE:LUV",
+          "NASDAQ:JBLU",
+          "NASDAQ:ULCC"
+        ]
+      }
+    },
     {
       "id": "tradingview:tradingview:3aa3ae93ef560:0",
       "title": "Wells Fargo maintains Tyler Technologies at Overweight, raises price target to $500 from $430",
@@ -131,6 +162,36 @@
         "urgency": 2,
         "symbols": [
           "BME:AZK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:63be4e9be094b:0",
+      "title": "Thursday’s rally was not a follow-through day as volume was lower in the exchanges – analyst",
+      "url": "https://seekingalpha.com/news/4684520-thursday-s-rally-was-not-a-follow-through-day-as-volume-was-lower-in-the-exchanges-analyst?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T23:58:11+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:32.866391+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:COMP",
+          "TVC:DJI",
+          "TVC:US10Y",
+          "NASDAQ:NVDA",
+          "NASDAQ:MU",
+          "SP:SPX",
+          "NASDAQ:IXIC"
         ]
       }
     },
@@ -540,6 +601,25 @@
       }
     },
     {
+      "id": "yahoo:650f5d0a4b0cadc55f334efd1569c856536fcf11",
+      "title": "Short Covering, Year-End Positioning May Be Amplifying Chip Stock Rally, Says UBS — Urges Caution On Rebound",
+      "url": "https://stocktwits.com/news-articles/markets/equity/short-covering-year-end-positioning-may-be-amplifying-chip-stock-rally-says-ubs-urges-caution-on-rebound/cNddrc4Ra5h?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Investors may increasingly temper their expectations for 2028 earnings, potentially weighing on valuation multiples for technology stocks, according to UBS.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T23:53:59+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:32.738002+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47T0WQ:0",
       "title": "Atlanta Fed candidate withdraws, Bloomberg News reports",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T0WQ:0-atlanta-fed-candidate-withdraws-bloomberg-news-reports/",
@@ -559,6 +639,78 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:160e56d63dc92:0",
+      "title": "Elevra Lithium (ELV) Expects Moblan Study in Q1 CY2027",
+      "url": "https://www.tradingview.com/news/tradingview:160e56d63dc92:0-elevra-lithium-elv-expects-moblan-study-in-q1-cy2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T23:53:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:32.866391+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:ELV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:392fb32a8094b:0",
+      "title": "Elevra Lithium Provides Moblan Scoping Study Update",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424547/0/en/elevra-lithium-provides-moblan-scoping-study-update.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T23:53:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:32.866391+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:ELV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:80b68f3d5094b:0",
+      "title": "Toll Brothers Announces Model Homes for Sale at Seven Shores Community in Naples, Florida",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424546/1924/en/toll-brothers-announces-model-homes-for-sale-at-seven-shores-community-in-naples-florida.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T23:53:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:32.866391+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:TOL"
+        ]
       }
     },
     {
@@ -796,6 +948,32 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:714d44d81094b:0",
+      "title": "Eli Lilly and Novo Nordisk Stock Fans Have a Major Development to Watch",
+      "url": "https://www.gurufocus.com/news/9264056/eli-lilly-and-novo-nordisk-stock-fans-have-a-major-development-to-watch",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T23:48:16+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:32.866391+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LLY",
+          "NYSE:NVO",
+          "OMXCOP:NOVO_B"
+        ]
       }
     },
     {
@@ -69614,6 +69792,25 @@
       }
     },
     {
+      "id": "msn:7e510d704c1f3c1e85abcbbb86d5c79f6d70e68c",
+      "title": "Stock Market Today: Major Indexes Extend Gains Even as Micron Shares Slide",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2559183f2642d4b61bba71986262c3&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-18-2026&c=12042282103744150007&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T15:44:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:34.876153+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47T0BN:0",
       "title": "Parin Enterprises Gets Order Worth 15.7 Million Rupees",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T0BN:0-parin-enterprises-gets-order-worth-15-7-million-rupees/",
@@ -70073,6 +70270,25 @@
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T23:59:52.583812+08:00",
       "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:9c55af88e789d728edde5a8117c06721247094e9",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq rise after Micron earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2559183f2642d4b61bba71986262c3&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2flive%2fstock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html&c=7834495447480113177&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Agreement establishes a contracted entry point into California's workers' compensation market while supporting Rocket Doctor's strategy to expand reimbursed care across the United States.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T15:38:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:34.876153+08:00",
+      "crawl_date": "2026-12-19",
       "lang": "en",
       "category": "english",
       "extra": {}
@@ -72647,6 +72863,25 @@
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T23:56:25.597038+08:00",
       "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:7fd058a2eee815deb4ff479a78305ba4cffaae50",
+      "title": "Stock Market Today: Major Indexes Rise in Early Trading, on Pace to Post Weekly Gains; Chip ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2559183f2642d4b61bba71986262c3&url=https%3a%2f%2fwww.investopedia.com%2fstock-market-today-dow-jones-s-and-p-500-nasdaq-12182026-12392245&c=15892516244665203983&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "AI stocks are losing ground Friday morning after two days of massive gains that erased the big losses posted earlier in the week.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T15:16:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:34.876153+08:00",
+      "crawl_date": "2026-12-19",
       "lang": "en",
       "category": "english",
       "extra": {}
@@ -77400,6 +77635,25 @@
       "extra": {}
     },
     {
+      "id": "msn:cdddcf6e4ff334784a3e36a2f64541780fb29a25",
+      "title": "Carnival stock jumps after earnings even as guidance disappoints",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b255919c5c24685a5785f008cbdcd92&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fcarnival-earnings-can-send-cruise-stocks-sailing-higher-into-2027%2far-AA2jQAaz&c=11470517504998844406&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "It's been anything but smooth sailing for Carnival and other cruise stocks this year.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:41:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:34.876153+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:moodys:03b33aa8c1595:0",
       "title": "Rajesh V Menon exits Diageo after 19 years, continues as RCB CEO",
       "url": "https://www.tradingview.com/news/moodys:03b33aa8c1595:0-rajesh-v-menon-exits-diageo-after-19-years-continues-as-rcb-ceo/",
@@ -78133,6 +78387,25 @@
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T23:59:52.583812+08:00",
       "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:cb8ab1aac3109963bf78a826243f0e4b4ee8a1ea",
+      "title": "Micron’s days of blowout earnings forecasts may be in the past, and its stock is feeling ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b255919c5c24685a5785f008cbdcd92&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmicron-s-days-of-blowout-earnings-forecasts-may-be-in-the-past-and-its-stock-is-feeling-the-pressure%2far-AA2jOYsJ&c=5985341106091187906&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Micron’s outlook topped expectations by a narrow margin on Thursday, and this chart shows how the element of surprise has faded for the memory-chip-giant.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T14:32:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:34.876153+08:00",
+      "crawl_date": "2026-12-19",
       "lang": "en",
       "category": "english",
       "extra": {}
@@ -87296,6 +87569,25 @@
       "extra": {}
     },
     {
+      "id": "msn:4b283f836d1b6ec4f6be7b60a16f8b182e9c4b05",
+      "title": "Micron Tumbles Despite Record Earnings and Strong AI Demand as Long-Term Fears Remain",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b255919c5c24685a5785f008cbdcd92&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmicron-tumbles-despite-record-earnings-and-strong-ai-demand-as-long-term-fears-remain%2far-AA2jQSOd&c=2317661615140946960&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The memory-chip maker expects $68 billion in fiscal second-quarter revenue as investors weigh AI demand against the risk of future oversupply.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T12:10:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:34.876153+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261217011048:0",
       "title": "Bank of Japan Raises Rates to Highest Since 1995 — Update",
       "url": "https://www.tradingview.com/news/DJN_DN20261217011048:0-bank-of-japan-raises-rates-to-highest-since-1995-update/",
@@ -87722,6 +88014,25 @@
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T23:53:30.369701+08:00",
       "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:297dcf3c1bb3fa3d07b722ec59c0ca0b401aef92",
+      "title": "If I Could Tell Every Investor 1 Thing About Stock Market Corrections, It's This",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2559183f2642d4b61bba71986262c3&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fif-i-could-tell-every-investor-1-thing-about-stock-market-corrections-it-s-this%2far-AA2jROfH&c=9810989941544711769&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500 has always bounced back. The gains can be faster (and larger) than the losses.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T12:06:01+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:34.876153+08:00",
+      "crawl_date": "2026-12-19",
       "lang": "en",
       "category": "english",
       "extra": {}
@@ -89870,6 +90181,25 @@
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T23:59:52.583812+08:00",
       "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e0950a4096ec089c1e9a6a70821405f5a8428a0e",
+      "title": "This week’s sharp stock-market rally was right on schedule. Here’s why it might not ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2559183f2642d4b61bba71986262c3&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fthis-week-s-sharp-stock-market-rally-was-right-on-schedule-here-s-why-it-might-not-last-according-to-these-strategists%2far-AA2jQXAz&c=17438339508209651157&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Equities became very oversold say Bank of America, just as a seasonal support marker kicked in. But the bounce may not be durable, strategists warn.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T12:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:34.876153+08:00",
+      "crawl_date": "2026-12-19",
       "lang": "en",
       "category": "english",
       "extra": {}
@@ -101835,6 +102165,25 @@
       "extra": {}
     },
     {
+      "id": "msn:84da03d989f692426ab31466b9ec056773f31d95",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2559183f2642d4b61bba71986262c3&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fstock-market-today-dow-s-p-500-nasdaq-futures-fall-after-micron-earnings%2far-AA2jR5Tf&c=11235622567689334329&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Stocks pulled back on Friday after a blistering rally as investors likely took some profits.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T09:15:24+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:34.876153+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:dpa_afx:484d1e5403928:0",
       "title": "Renewed Support Predicted For China Stock Market",
       "url": "https://www.tradingview.com/news/dpa_afx:484d1e5403928:0-renewed-support-predicted-for-china-stock-market/",
@@ -108285,6 +108634,25 @@
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T23:56:25.597038+08:00",
       "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:2e8832f86531f7a46c7f8899cef7dd7d50b52c9b",
+      "title": "Stock Market Today: Dow, S&P 500 climb as Micron weighs on Nasdaq; $9 trillion 'triple ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2559183f2642d4b61bba71986262c3&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-s-p-500-nasdaq-micron-results-record-9-trillion-contracts&c=5131566715927131220&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Follow all the latest U.S. market action for Friday here on a key technical day for traders as options contracts expire.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T08:40:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:34.876153+08:00",
+      "crawl_date": "2026-12-19",
       "lang": "en",
       "category": "english",
       "extra": {}
@@ -179083,6 +179451,25 @@
       "published_date": "2026-12-18",
       "fetched_at": "2026-12-18T23:56:25.597038+08:00",
       "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e555af622b4d1aee84c9fe09e12e123b7ea9087d",
+      "title": "Stock Market News, Dec. 17, 2026: Nasdaq Jumps 4% on Tech Optimism",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2559183f2642d4b61bba71986262c3&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-17-2026&c=10852921028483104172&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-18T00:00:00+08:00",
+      "published_date": "2026-12-18",
+      "fetched_at": "2026-12-19T00:02:34.876153+08:00",
+      "crawl_date": "2026-12-19",
       "lang": "en",
       "category": "english",
       "extra": {}
