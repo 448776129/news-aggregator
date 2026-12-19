@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T16:11:30.417116+08:00",
-  "count": 1990,
+  "generated_at": "2026-12-19T16:14:36.083840+08:00",
+  "count": 1991,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -2843,6 +2843,30 @@
         "urgency": 2,
         "symbols": [
           "NYSE:DG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:de7e3cbe30fc9:0",
+      "title": "Key facts: CarMax beats Q3 estimates, lifts outlook; JPMorgan, UBS upgrade; targets $50-$71",
+      "url": "https://www.tradingview.com/news/tradingview:de7e3cbe30fc9:0-key-facts-carmax-beats-q3-estimates-lifts-outlook-jpmorgan-ubs-upgrade-targets-50-71/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T16:00:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T16:14:27.834955+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:KMX"
         ]
       }
     },
