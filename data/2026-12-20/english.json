@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T02:23:52.146276+08:00",
-  "count": 25,
+  "generated_at": "2026-12-20T02:32:37.614407+08:00",
+  "count": 26,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "finnhub:8921508",
+      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+      "content": "Last week's volatility reinforced the value of maintaining ample cash and having the discipline to deploy it when others are selling.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T02:19:58+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T02:32:32.266208+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108567410-17968362202026-12-09t170649z_1235528312_rc2d4pa4ecpt_rtrmadp_0_usa-stocks.jpeg?v=1796836295&w=1920&h=1080"
+      }
+    },
     {
       "id": "yahoo:https://www.tikr.com/blog/cerebras-just-gained-51-in-a-month-can-it-really-triple-revenue-in-2027?ref=yahoofinance&tlnk=yf-261219-mppqc779&.tsrc=rss",
       "title": "Cerebras Just Gained 51% in a Month. Can It Really “Triple Revenue in 2027”?",
