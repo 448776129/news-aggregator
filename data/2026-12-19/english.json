@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T14:17:45.854766+08:00",
-  "count": 1762,
+  "generated_at": "2026-12-19T14:20:34.718611+08:00",
+  "count": 1764,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:marketbeat:e42e74356094b:0",
+      "title": "National Vision Speeds Up Store Growth, Targets 55 Openings in 2027",
+      "url": "https://www.marketbeat.com/instant-alerts/event-national-vision-speeds-up-store-growth-targets-55-openings-in-2027-2026-12-19/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T14:12:10+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T14:20:27.069372+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:EYE"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L2N47U00Q:0",
       "title": "Hopes for India coal-mine blast survivors fade as flooding hampers rescue",
@@ -41325,6 +41349,25 @@
       "published_at": "2026-12-19T00:00:00+08:00",
       "published_date": "2026-12-19",
       "fetched_at": "2026-12-19T14:17:38.911360+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:bf9a5172df719210870b020cf0c2b7541427e4f4",
+      "title": "Stock Market News, Dec. 18, 2026: Dow, S&P 500 Extend Gains",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26222b4dc642a09ede648f556f51a5&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-18-2026&c=12042282103744150007&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T00:00:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T14:20:28.882478+08:00",
       "crawl_date": "2026-12-19",
       "lang": "en",
       "category": "english",
