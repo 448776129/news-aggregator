@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T08:29:39.323361+08:00",
-  "count": 1446,
+  "generated_at": "2026-12-19T08:32:35.572538+08:00",
+  "count": 1450,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 16,
+      "count": 17,
       "error": ""
     },
     {
@@ -38,6 +38,28 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47T0Z6:0",
+      "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T0Z6:0-trump-says-bessent-lutnick-straightened-out-china-chip-export-dispute/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T08:29:42+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T08:32:27.175181+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tmx_newsfile:1cedb6275094b:0",
       "title": "Enablence Technologies Announces Uplisting to Toronto Stock Exchange",
@@ -154,6 +176,54 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:393bb75b9094b:0",
+      "title": "Bahia Metals Announces Appointment of Director",
+      "url": "https://www.globenewswire.com/news-release/2026/12/19/3424758/0/en/bahia-metals-announces-appointment-of-director.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T08:25:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T08:32:27.175181+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:BMT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:400c6c376a33e:0",
+      "title": "Bahia Metals Corp. (BMT) Appoints Jürgen Uhlmann as Director",
+      "url": "https://www.tradingview.com/news/tradingview:400c6c376a33e:0-bahia-metals-corp-bmt-appoints-j-rgen-uhlmann-as-director/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T08:25:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T08:32:27.175181+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:BMT"
+        ]
       }
     },
     {
@@ -9224,6 +9294,30 @@
         "symbols": [
           "TSXV:RDG"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8918282",
+      "title": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUW5wRElJS0ZhZ2RVMjVEdThDZVhKY2JybUxoTjBnRUZXcVFYYWRsSlB2YTZCay10TW0zaVZHN08zUlZxcDYzRVdoYnpRNGRzR3RxT2dFaFJnRlpKc1A5ZjdjLU9xZWRBNXo0alUxNll1MjRmZVRkaVVDV1lkTjlkcjVIcjFwcVdzcWtpb1hvcVZjZGJJSWJmOHZhNDlhSkxqRndfVXZ6Y2pPSlJ1aE43OS1WT0xnbVVxVUswOUc4c0Nudw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia Reuters",
+      "content": "Yemen's Houthis say they targeted energy facilities across Saudi Arabia Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T05:33:27+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T08:32:27.533551+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
