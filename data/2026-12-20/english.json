@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T01:59:56.534251+08:00",
-  "count": 21,
+  "generated_at": "2026-12-20T02:05:29.710061+08:00",
+  "count": 23,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 16,
+      "count": 18,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47U04W:0",
+      "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47U04W:0-chile-orders-suspension-of-anglo-american-s-los-bronces-copper-mine-over-environmental-damage/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T02:00:34+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T02:05:23.717260+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:AAL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:65f86d566094b:0",
+      "title": "Dash: Yappr plans full launch with public posting - By 26 Dec 2026",
+      "url": "https://coinmarketcal.com/event/yappr-full-launch-02328077-3",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T02:00:10+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T02:05:23.717260+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:DASHUSD"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/19/is-nvidia-stock-a-steal-at-usd137-before-2027-here-s-what-the-valuation-says/?.tsrc=rss",
       "title": "Is Nvidia Stock a Steal at $137 Before 2027? Here's What the Valuation Says.",
