@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T00:08:38.422998+08:00",
-  "count": 3,
+  "generated_at": "2026-12-20T00:11:59.025598+08:00",
+  "count": 5,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 2,
+      "count": 4,
       "error": ""
     },
     {
@@ -38,6 +38,63 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:bab7b751a094b:0",
+      "title": "Hims & Hers adds Novo's Glemway as new weight loss option",
+      "url": "https://seekingalpha.com/news/4684847-hims-and-hers-adds-novo-glemway-new-weight-loss-option?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T00:07:54+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T00:11:50.867336+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NVO",
+          "NYSE:HIMS",
+          "OMXCOP:NOVO_B"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:5c3088d78094b:0",
+      "title": "Insider trades: Walt Disney, Adobe, Costco among notable names",
+      "url": "https://seekingalpha.com/news/4684659-insider-trades-walt-disney-adobe-costco-among-notable-names?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T00:03:08+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T00:11:50.867336+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:DIS",
+          "NASDAQ:COST",
+          "NASDAQ:ADBE",
+          "NYSE:MDT",
+          "NYSE:U",
+          "NASDAQ:PLUG",
+          "NYSE:CLF",
+          "NASDAQ:HOOD"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:31a417808b7b5:0",
       "title": "IPOs in 2026: Bonanza, but for whom?",
