@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T22:59:38.998632+08:00",
-  "count": 2444,
+  "generated_at": "2026-12-19T23:02:44.939319+08:00",
+  "count": 2453,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 5,
+      "count": 4,
       "error": ""
     },
     {
@@ -38,6 +38,92 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:34412c2ee094b:0",
+      "title": "Largecap banks, Robinhood, Principal Financial lead gainers: week's financials wrap",
+      "url": "https://seekingalpha.com/news/4684734-largecap-banks-robinhood-principal-financial-lead-gainers-weeks-financials-wrap?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T23:00:13+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T23:02:36.749651+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:XLF",
+          "NYSE:GS",
+          "NYSE:MS",
+          "NYSE:WFC",
+          "NYSE:HSBC",
+          "NYSE:GL",
+          "NASDAQ:HOOD",
+          "NYSE:PS",
+          "NASDAQ:PFG",
+          "NASDAQ:WULF",
+          "NASDAQ:BANF",
+          "NASDAQ:AIFU",
+          "NASDAQ:TOP",
+          "NASDAQ:PWP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:29ba78638094b:0",
+      "title": "Casper Network: 3.0 Mainnet Upgrade Adds EVM Compatibility and Quantum Safety - By 31 Mar 2027",
+      "url": "https://coinmarketcal.com/event/3-0-mainnet-upgrade-29728730-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T23:00:08+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T23:02:36.749651+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:CSPRUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261219000888:0",
+      "title": "We're Finally Seeing a Desire for National AI Regulation — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261219000888:0-we-re-finally-seeing-a-desire-for-national-ai-regulation-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T23:00:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T23:02:36.749651+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:OPENAI",
+          "NASDAQ:ANT"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47U00Y:0",
       "title": "Colombia's Congress passes watered-down tax reform bill",
@@ -59,6 +145,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/19/nvidia-is-having-its-worst-year-since-2022-history-says-this-is-what-happens-next/?.tsrc=rss",
+      "title": "Nvidia Is Having Its Worst Year Since 2022. History Says This Is What Happens Next.",
+      "url": "https://www.fool.com/investing/2026/12/19/nvidia-is-having-its-worst-year-since-2022-history-says-this-is-what-happens-next/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia rebounded incredibly the last time it finished a year in the red.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T22:50:02+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T23:02:36.551371+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:moodys:4b4d4367c0f58:0",
@@ -151,6 +256,34 @@
         "urgency": 2,
         "symbols": [
           "NSE:SBIN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:470807d59094b:0",
+      "title": "Google CEO Sundar Pichai Once Made a Surprising Prediction About Elon Musk — Here’s What He Said",
+      "url": "https://www.tradingview.com/news/benzinga:470807d59094b:0-google-ceo-sundar-pichai-once-made-a-surprising-prediction-about-elon-musk-here-s-what-he-said/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T22:00:07+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T23:02:36.749651+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOGL",
+          "NASDAQ:GOOG",
+          "NASDAQ:TSLA",
+          "OTC:GELYF",
+          "OTC:GELHY"
         ]
       }
     },
@@ -9970,6 +10103,25 @@
       "extra": {}
     },
     {
+      "id": "msn:49583ce43f58cc88657e00c165f93038fbd75ded",
+      "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b269c8cf75f4b23aefba2a62bf09fe5&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2feconomy%2fwhy-this-bond-market-indicator-suggests-the-stock-market-s-selloff-has-further-to-go%2far-AA2jW5JB&c=8060100040192954629&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T13:31:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T23:02:38.541975+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:cnbctv:41b68afdb094b:0",
       "title": "Markets Espresso: How about an IPL-like auction for the markets!",
       "url": "https://www.tradingview.com/news/cnbctv:41b68afdb094b:0/",
@@ -10550,6 +10702,25 @@
       "published_at": "2026-12-19T13:00:02+08:00",
       "published_date": "2026-12-19",
       "fetched_at": "2026-12-19T22:59:32.202518+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:8436090a0d9af2b559b7a60ab915a9a331e64945",
+      "title": "Is 2027 Really the Stock Market's Best Year of the Presidential Cycle? Here's What History Says.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b269c8cf75f4b23aefba2a62bf09fe5&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fis-2027-really-the-stock-markets-best-year-of-the-presidential-cycle-heres-what-history-says%2far-AA2jVTiH&c=2770296720808843882&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Year three of a presidential cycle has the highest average returns, but inflation could spoil historical precedent.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T13:00:02+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T23:02:38.541975+08:00",
       "crawl_date": "2026-12-19",
       "lang": "en",
       "category": "english",
@@ -12398,6 +12569,25 @@
       "published_at": "2026-12-19T10:50:02+08:00",
       "published_date": "2026-12-19",
       "fetched_at": "2026-12-19T22:59:32.202518+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:2c6bbf2dc1108612d21f9343fd306b2c97a8e3a0",
+      "title": "The Stock Market Is Doing Something Only Witnessed 2 Times in 155 Years. History Suggests This Could Come Next.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b269c8cf75f4b23aefba2a62bf09fe5&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fthe-stock-market-is-doing-something-only-witnessed-2-times-in-155-years-history-suggests-this-could-come-next%2far-AA2jURV5&c=17789504963428978434&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500 is entering a very uncertain period.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T10:50:02+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T23:02:38.541975+08:00",
       "crawl_date": "2026-12-19",
       "lang": "en",
       "category": "english",
@@ -56038,6 +56228,25 @@
       "published_at": "2026-12-19T00:00:00+08:00",
       "published_date": "2026-12-19",
       "fetched_at": "2026-12-19T22:59:32.202518+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d76879a2a0cb2d30af366e48655c02674310c2d1",
+      "title": "Stock Market News, Dec. 18, 2026: Dow, S&P 500 Extend Gains",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b269c8cf75f4b23aefba2a62bf09fe5&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-18-2026&c=12042282103744150007&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T00:00:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T23:02:38.541975+08:00",
       "crawl_date": "2026-12-19",
       "lang": "en",
       "category": "english",
