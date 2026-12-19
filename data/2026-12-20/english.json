@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T04:11:57.068186+08:00",
-  "count": 43,
+  "generated_at": "2026-12-20T04:20:32.880229+08:00",
+  "count": 45,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 24,
+      "count": 26,
       "error": ""
     },
     {
@@ -38,6 +38,56 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47U068:0",
+      "title": "Brazil’s Raizen to tap Moelis, Citigroup to run sale of fuel distribution unit, sources say",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47U068:0-brazil-s-raizen-to-tap-moelis-citigroup-to-run-sale-of-fuel-distribution-unit-sources-say/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T04:14:59+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T04:20:26.586880+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MC",
+          "NYSE:C",
+          "BMFBOVESPA:CSAN3"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:285b2e4c1094b:0",
+      "title": "Ivanhoe Electric Makes Arizona Copper Discovery Its 2027 Exploration Focus",
+      "url": "https://www.marketbeat.com/instant-alerts/event-ivanhoe-electric-makes-arizona-copper-discovery-its-2027-exploration-focus-2026-12-19/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T04:12:05+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T04:20:26.586880+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:IE"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47U026:0",
       "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
