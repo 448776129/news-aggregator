@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T07:11:30.123720+08:00",
-  "count": 75,
+  "generated_at": "2026-12-20T07:32:55.544271+08:00",
+  "count": 78,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 42,
+      "count": 43,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:fea3b1c4780d6:0",
+      "title": "₹92 crore allegedly siphoned from Bank of Maharashtra; BCCI account loses ₹3.5 crore",
+      "url": "https://www.tradingview.com/news/moodys:fea3b1c4780d6:0-92-crore-allegedly-siphoned-from-bank-of-maharashtra-bcci-account-loses-3-5-crore/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T07:30:53+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T07:32:49.111717+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:MAHABANK"
+        ]
+      }
+    },
     {
       "id": "tradingview:the_block:ccd3bcf86094b:0",
       "title": "Canton Network activates post-quantum signatures 11 days after fast-tracking rollout",
