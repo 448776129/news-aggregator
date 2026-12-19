@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T05:45:07.489054+08:00",
-  "count": 62,
+  "generated_at": "2026-12-20T05:47:36.639677+08:00",
+  "count": 64,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,58 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 32,
+      "count": 33,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 24,
+      "count": 25,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47U034:0",
+      "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47U034:0-vance-pitches-populist-message-to-divided-young-conservatives-as-2028-race-heats-up/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T05:45:27+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T05:47:29.609374+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "yahoo:6bb46c8081aecb5d3dc6e2ad770d4a2456239ae0",
+      "title": "Elon Musk Predicts SpaceX Could Have up to $1 Trillion in Annual Recurring Revenue in 2027. Here’s What That Would Mean for Investors.",
+      "url": "https://www.fool.com/investing/2026/12/19/elon-musk-predicts-spacex-could-have-up-to-usd1-trillion-in-annual-recurring-revenue-in-2027-here-s-what-that-would-mean-for-investors/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Elon Musk's calls rarely pan out on time.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T05:35:02+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T05:47:29.494730+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "yahoo:https://www.thestreet.com/video/the-big-drawdown-may-be-coming-gareth-soloway-on-what-to-do-now?.tsrc=rss",
       "title": "“The big drawdown is coming” — Gareth Soloway on what to do now",
