@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T02:32:37.614407+08:00",
-  "count": 26,
+  "generated_at": "2026-12-20T02:38:52.674281+08:00",
+  "count": 27,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 18,
+      "count": 19,
       "error": ""
     },
     {
@@ -302,6 +302,30 @@
         "symbols": [
           "LSE:AAL",
           "COMEX:HG1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:financemagnates:0942496e8094b:0",
+      "title": "SEC Plan Would Leave Bitcoin at U.S. Brokers Outside Investor Protection Law",
+      "url": "https://www.financemagnates.com/cryptocurrency/regulation/sec-plan-would-leave-bitcoin-at-us-brokers-outside-investor-protection-law/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Finance Magnates",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T01:26:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T02:38:44.697708+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
         ]
       }
     },
