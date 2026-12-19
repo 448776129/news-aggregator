@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T21:17:41.139067+08:00",
-  "count": 2322,
+  "generated_at": "2026-12-19T21:20:49.567889+08:00",
+  "count": 2324,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 29,
+      "count": 30,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 1,
       "error": ""
     },
     {
@@ -131,6 +131,30 @@
         "symbols": [
           "NSE:COALINDIA"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8920697",
+      "title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
+      "url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
+      "content": "Katrina Richardson works as a USPS mail carrier and makes money creating content on the side.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T21:00:01+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T21:20:42.507154+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108574947-1797626616711-2612018_mi_04_mm_richardson_waldorf_fine_v100_00_12_15Still002.jpg?v=1797626720&w=1920&h=1080"
       }
     },
     {
@@ -53649,6 +53673,25 @@
       "published_at": "2026-12-19T00:00:00+08:00",
       "published_date": "2026-12-19",
       "fetched_at": "2026-12-19T21:17:37.059537+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:40df5dfcdcca6d3ef4c31a5dd57623106441ab42",
+      "title": "Stock Market News, Dec. 18, 2026: Dow, S&P 500 Extend Gains",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2684aa99e746888d0268cd2161b1c6&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-18-2026&c=12042282103744150007&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T00:00:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T21:20:44.006251+08:00",
       "crawl_date": "2026-12-19",
       "lang": "en",
       "category": "english",
