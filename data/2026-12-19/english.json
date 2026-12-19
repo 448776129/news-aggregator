@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T17:29:34.181717+08:00",
-  "count": 2063,
+  "generated_at": "2026-12-19T17:32:45.292734+08:00",
+  "count": 2064,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 19,
+      "count": 20,
       "error": ""
     },
     {
@@ -2445,6 +2445,30 @@
         "source": "fiscal.ai",
         "symbols": [
           "ENVI.B"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinpedia:3b322bc57094b:0",
+      "title": "XRP Rich List: How Much XRP Do You Need to Join the Top 1%?",
+      "url": "https://coinpedia.org/research-report/xrp-rich-list-crosses-8-million-accounts-how-much-xrp-is-needed-for-the-top-1-5-10/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Coinpedia",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T16:03:20+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T17:32:40.059116+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:XRPUSD"
         ]
       }
     },
