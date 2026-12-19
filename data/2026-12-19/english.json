@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T18:38:35.308767+08:00",
-  "count": 2123,
+  "generated_at": "2026-12-19T18:41:34.885000+08:00",
+  "count": 2126,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,25 @@
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/19/nvidia-stock-worth-this-much-by-year-end-2027-wall-street/?.tsrc=rss",
+      "title": "Nvidia Stock: $10,000 Invested Today Will Be Worth This Much by Year-End 2027, According to Wall Street",
+      "url": "https://www.fool.com/investing/2026/12/19/nvidia-stock-worth-this-much-by-year-end-2027-wall-street/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Wall Street's median target price implies substantial upside for Nvidia shareholders.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T18:32:01+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T18:41:27.936185+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:DJN_DN20261219000815:0",
       "title": "The Real Quantum Physics Behind Hollywood's Multiverse Obsession — WSJ",
@@ -1521,6 +1540,30 @@
         "source": "fiscal.ai",
         "symbols": [
           "TPK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:u_today:8be2f6dcf094b:0",
+      "title": "Coinbase Dismisses Hack Rumors as Vendor Breach Leaves Funds Unaffected",
+      "url": "https://u.today/coinbase-dismisses-hack-rumors-as-vendor-breach-leaves-funds-unaffected",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T17:00:58+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T18:41:28.056097+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:COIN"
         ]
       }
     },
@@ -49494,6 +49537,25 @@
       "published_at": "2026-12-19T00:00:00+08:00",
       "published_date": "2026-12-19",
       "fetched_at": "2026-12-19T18:38:29.824073+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:90217a2c80e8dfe66348a65838574788579c3e60",
+      "title": "Stock Market News, Dec. 18, 2026: Dow, S&P 500 Extend Gains",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b265f58c504487eaf3565835e22caab&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-18-2026&c=12042282103744150007&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T00:00:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T18:41:29.813527+08:00",
       "crawl_date": "2026-12-19",
       "lang": "en",
       "category": "english",
