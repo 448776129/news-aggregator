@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T13:59:49.914348+08:00",
-  "count": 1741,
+  "generated_at": "2026-12-19T14:02:33.396036+08:00",
+  "count": 1744,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "alpaca:148178993",
+      "title": "Hepsiburada Announces Intent to Delist American Depositary Shares from NASDAQ and Deregister with the SEC",
+      "url": "https://www.globenewswire.com/news-release/2026/12/18/3424738/0/en/hepsiburada-announces-intent-to-delist-american-depositary-shares-from-nasdaq-and-deregister-with-the-sec.html",
+      "source": "alpaca",
+      "source_name": "Alpaca News",
+      "author": "",
+      "summary": "D-MARKET Electronic Services & Trading (Hepsiburada) has announced its board's approval to voluntarily delist its American Depositary Shares (ADSs) from the NASDAQ and deregister with the U.S. Securities and Exchange Commission.",
+      "content": "The company intends to file a Form 25 with the SEC on or around December 28, 2026, to initiate the voluntary delisting of its ADSs from the NASDAQ Global Select Market. The delisting is expected to become effective approximately 10 days after the filing, around January 7, 2027, at which point the company's reporting obligations under Section 13(a) of the Exchange Act are expected to be suspended. Following the delisting, the company's ADSs and ordinary shares will no longer be listed on any securities exchange. The withdrawal of registration under Section 12(b) of the Exchange Act is anticipated to become effective 90 days after the Form 25 filing, on or around March 28, 2027.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T14:01:33+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T14:02:25.656560+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "fiscal.ai",
+        "symbols": [
+          "HEPS"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:18a262c7621b5:0",
       "title": "Aurobindo Pharma buys 70% stake in US-based Lightning Intermediate for $115 mn",
@@ -30528,6 +30552,25 @@
       "extra": {}
     },
     {
+      "id": "msn:8ff8d9ba224de479f34d4d0f9006f364f4d73452",
+      "title": "Earnings Report",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b261df216fb4683828649815b4cce82&url=https%3a%2f%2fwww.foxbusiness.com%2fcategory%2fearnings&c=9767696701855075328&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Discover the latest earnings reports, financial news, and insights on company performance. Stay informed with Fox Business for quarterly and annual earnings updates and market trends.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T01:17:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T14:02:27.396439+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:c6a89fb95094b:0",
       "title": "U.S. indexes on track for a green week despite tech trade turmoil",
       "url": "https://seekingalpha.com/news/4684435-us-indexes-on-track-for-a-green-week-despite-tech-trade-turmoil?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -40847,6 +40890,25 @@
       "published_at": "2026-12-19T00:00:00+08:00",
       "published_date": "2026-12-19",
       "fetched_at": "2026-12-19T13:59:44.623477+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:75d8e0eb9c37138e14405f0658372c220c38d03d",
+      "title": "Stock Market News, Dec. 18, 2026: Dow, S&P 500 Extend Gains",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b261df162f144369fda800c822a74a0&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-18-2026&c=12042282103744150007&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T00:00:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T14:02:27.396439+08:00",
       "crawl_date": "2026-12-19",
       "lang": "en",
       "category": "english",
