@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T05:26:39.966136+08:00",
-  "count": 59,
+  "generated_at": "2026-12-20T05:35:39.953098+08:00",
+  "count": 61,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 30,
+      "count": 32,
       "error": ""
     },
     {
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:marketindex:cb4ca8a19094b:0",
+      "title": "Weekend Wrap: Why there's no need to chase the bounce",
+      "url": "https://www.marketindex.com.au/news/weekend-wrap-why-there-s-no-need-to-chase-the-bounce",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Market Index",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T05:30:06+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T05:35:32.412787+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:IXIC",
+          "ASX:WOW"
+        ]
+      }
+    },
     {
       "id": "tradingview:tmx_newsfile:b6de2a0b2094b:0",
       "title": "Allegiance Resources Closes Non-Brokered Private Placement of C$250,000",
@@ -186,6 +211,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:beincrypto:e2c8d4196094b:0",
+      "title": "XRP ETFs Record Their Worst Month. Will Price Drop Lower?",
+      "url": "https://beincrypto.com/xrp-etf-outflows-price-rebound/?utm_source=tv-coins&utm_medium=syndication",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Beincrypto",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T04:44:56+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T05:35:32.412787+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:XRPUSD"
+        ]
+      }
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/19/is-taiwan-semiconductor-stock-a-buy-after-it-picked-texas-for-a-new-chip-plant/?.tsrc=rss",
