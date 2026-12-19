@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T01:11:49.063480+08:00",
-  "count": 11,
+  "generated_at": "2026-12-20T01:35:32.993642+08:00",
+  "count": 15,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,58 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 9,
+      "count": 12,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47U00O:0",
+      "title": "Ohio Supreme Court upholds ban on gender-transition drugs for minors",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47U00O:0-ohio-supreme-court-upholds-ban-on-gender-transition-drugs-for-minors/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T01:33:53+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T01:35:26.026901+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/19/2026-is-drawing-to-a-close-3-things-tesla-investors-should-know-before-2027/?.tsrc=rss",
+      "title": "2026 Is Drawing to a Close. 3 Things Tesla Investors Should Know Before 2027.",
+      "url": "https://www.fool.com/investing/2026/12/19/2026-is-drawing-to-a-close-3-things-tesla-investors-should-know-before-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "2026 is almost over, but Tesla's biggest transformation still lies ahead.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T01:20:02+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T01:35:25.907468+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47U00L:0",
       "title": "India coal mine disaster prompts review of private mining contract, safety audits",
@@ -173,6 +214,30 @@
       }
     },
     {
+      "id": "tradingview:u_today:44b34065c094b:0",
+      "title": "Solana President Refutes 'Blockchain Dying', Says Tech Is Evolving",
+      "url": "https://u.today/solana-president-refutes-blockchain-dying-says-tech-is-evolving",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T00:15:02+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T01:35:26.026901+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:SOLUSD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:marketbeat:81a5176c7094b:0",
       "title": "Graham Sees $680 Million Purdue Global Exit Payment as Kaplan Plans Transition",
       "url": "https://www.marketbeat.com/instant-alerts/event-graham-sees-680-million-purdue-global-exit-payment-as-kaplan-plans-transition-2026-12-19/",
@@ -193,6 +258,30 @@
         "urgency": 2,
         "symbols": [
           "NYSE:GHC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:u_today:aea4abdae094b:0",
+      "title": "XRP Ledger Going Post-Quantum Might Be Biggest Catalyst for XRP in 2027",
+      "url": "https://u.today/xrp-ledger-going-post-quantum-might-be-biggest-catalyst-for-xrp-in-2027",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T00:08:03+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T01:35:26.026901+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:XRPUSD"
         ]
       }
     },
