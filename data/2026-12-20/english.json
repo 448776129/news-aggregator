@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T05:08:39.836032+08:00",
-  "count": 54,
+  "generated_at": "2026-12-20T05:23:44.745368+08:00",
+  "count": 58,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,106 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 27,
+      "count": 30,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 21,
+      "count": 22,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tmx_newsfile:b6de2a0b2094b:0",
+      "title": "Allegiance Resources Closes Non-Brokered Private Placement of C$250,000",
+      "url": "https://www.newsfilecorp.com/release/329491/Allegiance-Resources-Closes-NonBrokered-Private-Placement-of-C250000",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T05:21:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T05:23:41.117407+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:ALLG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c5dad08636eb7:0",
+      "title": "Allegiance Resources Corp. (ALLG) Closes $250K Private Placement",
+      "url": "https://www.tradingview.com/news/tradingview:c5dad08636eb7:0-allegiance-resources-corp-allg-closes-250k-private-placement/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T05:21:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T05:23:41.117407+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:ALLG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_P8N47600F:0",
+      "title": "North Korean leader Kim makes 'important speech' at plenary meeting, KCNA reports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47600F:0-north-korean-leader-kim-makes-important-speech-at-plenary-meeting-kcna-reports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T05:09:21+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T05:23:41.117407+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-leads-search-us-210812004.html?.tsrc=rss",
+      "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
+      "url": "https://finance.yahoo.com/technology/ai/articles/qualcomm-stock-leads-search-us-210812004.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury’s Exchange Stabilization Fund as a backstop for select equities. That possibility can fuel fear of missing out as some investors chase anything seen as protected on the downside, while others worry about policy risk. This article unpacks that story and explores three U.S. semiconductor stocks that are directly exposed to this debate. The...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T05:08:12+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T05:23:41.047455+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47U0B5:0",
       "title": "Trump says he wants group probing alleged China interference to work longer",
