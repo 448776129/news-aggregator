@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T23:59:35.284876+08:00",
-  "count": 2528,
+  "generated_at": "2026-12-20T00:02:53.729443+08:00",
+  "count": 2536,
   "sources": [
     {
       "name": "alpaca",
@@ -15,19 +15,19 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 34,
+      "count": 35,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 3,
       "error": ""
     },
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 50,
+      "count": 48,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:bb4d26465094b:0",
+      "title": "Anthropic boosting safeguards for using Claude in AI research",
+      "url": "https://seekingalpha.com/news/4684845-anthropic-boosting-safeguards-using-claude-ai-research?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T23:53:29+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-20T00:02:47.218390+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:ad891d93b094b:0",
       "title": "Battle of the bots: SpaceX's Grok Bot wins early AI agent ranking over Meta's Muse",
@@ -443,6 +467,30 @@
       }
     },
     {
+      "id": "tradingview:benzinga:9a807bb67094b:0",
+      "title": "Dormant Bitcoin Whales Are on the Move: Is That Signal or Noise?",
+      "url": "https://www.tradingview.com/news/benzinga:9a807bb67094b:0-dormant-bitcoin-whales-are-on-the-move-is-that-signal-or-noise/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T23:00:05+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-20T00:02:47.218390+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261219000888:0",
       "title": "We're Finally Seeing a Desire for National AI Regulation — WSJ",
       "url": "https://www.tradingview.com/news/DJN_DN20261219000888:0-we-re-finally-seeing-a-desire-for-national-ai-regulation-wsj/",
@@ -487,6 +535,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:u_today:709879afb094b:0",
+      "title": "Solana Flips Ethereum and BNB Chain in Tokenized Stock Wallet Growth",
+      "url": "https://u.today/solana-flips-ethereum-and-bnb-chain-in-tokenized-stock-wallet-growth",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T22:53:23+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-20T00:02:47.218390+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:SOLUSD"
+        ]
       }
     },
     {
@@ -662,6 +734,30 @@
         "symbols": [
           "NSE:SBIN"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8920907",
+      "title": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQmdDTllhcWMwanVZY2xmUlF1OC1Nbm41WS05QTc3NVIzOTBXam5WbzNpanBwbElScHpySXZDNFB5R243QnduNTRXUzVBUm5DWUhLRjIwYTVwUXFZNy1TZS1POU43Y0Rfd1FoSjQzUmFUUjlZN3piU0dmY0JUYi1IWUZjdlVyWjV0d3NHWVQ2eUN6a3VfTHhxNUU4bTFNbFN2VTVqUjBJMk5aZkdCRENtVzdhdGRvUThfTFY4RE9saVh6VTFIZFBUSldtZ3o?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region Reuters",
+      "content": "Yemen's Houthis say they hit power stations in Saudi Arabia's Jazan region Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T22:17:35+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-20T00:02:49.025662+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -10949,6 +11045,25 @@
       "published_date": "2026-12-19",
       "fetched_at": "2026-12-19T23:59:29.652196+08:00",
       "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:f61d9ed8e6e66b881db0a45193cec58cadd07965",
+      "title": "Why this bond-market indicator suggests the stock market’s selloff has further to go",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26aaa7a0b04a4db69a4a0d96a7642c&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2feconomy%2fwhy-this-bond-market-indicator-suggests-the-stock-market-s-selloff-has-further-to-go%2far-AA2jW5JB&c=8060100040192954629&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Credit spreads aren’t nearly as tight as they need to be — and that’s bad news for the S&P 500 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T13:31:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-20T00:02:48.944032+08:00",
+      "crawl_date": "2026-12-20",
       "lang": "en",
       "category": "english",
       "extra": {}
@@ -35077,6 +35192,30 @@
       }
     },
     {
+      "id": "finnhub:8920909",
+      "title": "Power cuts hit Russian-annexed Crimea, Russian-held Kherson, Zaporizhzhia, officials say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONDhrelhVM0UyUzZFbU9mcUNHazhqUDdJNzV5dXdRbThPTU1CclpqV3FxcHBwcjlJdE90OE9mQU9WZWV3ZUpXN1VobHRiWV92cDNrZkRNRndUdXdLbVRSWHp3U2dIUU1JTm4tZGpYaHdMVkh5anE5OXBxY3UtOGRkNnUxSTdSQnpnWkNBNUpOaDJPeE9IaU1kTE1iTHR3Q0VNWGtJMGxNZDVkaG1aMWhjdUEzYw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Power cuts hit Russian-annexed Crimea, Russian-held Kherson, Zaporizhzhia, officials say Reuters",
+      "content": "Power cuts hit Russian-annexed Crimea, Russian-held Kherson, Zaporizhzhia, officials say Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T03:28:26+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-20T00:02:49.025662+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47T1HW:0",
       "title": "Paris department store BHV Marais enters liquidation process",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47T1HW:0-paris-department-store-bhv-marais-enters-liquidation-process/",
@@ -57726,6 +57865,44 @@
       "published_date": "2026-12-19",
       "fetched_at": "2026-12-19T23:53:37.063588+08:00",
       "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:057d5bcc6ff1888fb133a5672bc7e56c33b08822",
+      "title": "Stock Market News, Dec. 18, 2026: Dow, S&P 500 Extend Gains",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26aaa7a0b04a4db69a4a0d96a7642c&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-18-2026&c=12042282103744150007&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T00:00:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-20T00:02:48.944032+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d104bc4548f9ef3d7addf204f372bef511136945",
+      "title": "Hong Kong economy",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b26aaa76d3843cebce7abd1155cdbde&url=https%3a%2f%2fwww.scmp.com%2ftopics%2fhong-kong-economy&c=613419626563043198&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Government to fund HK$1.4 billion in roadworks for project’s first phase in Hung Shui Kiu/Ha Tsuen New Development Area.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T00:00:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-20T00:02:48.944032+08:00",
+      "crawl_date": "2026-12-20",
       "lang": "en",
       "category": "english",
       "extra": {}
