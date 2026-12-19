@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T19:32:46.096958+08:00",
-  "count": 2154,
+  "generated_at": "2026-12-19T19:35:51.235148+08:00",
+  "count": 2160,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 19,
+      "count": 21,
       "error": ""
     },
     {
@@ -38,6 +38,49 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:a3a3f4dd0417a:0",
+      "title": "Essar Ports wins ₹8,000 cr bid for 769-acre logistics hub in Greater Noida",
+      "url": "https://www.tradingview.com/news/moodys:a3a3f4dd0417a:0-essar-ports-wins-8-000-cr-bid-for-769-acre-logistics-hub-in-greater-noida/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T19:30:58+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T19:35:43.599754+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:ESSARSHPNG"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/19/should-you-buy-tesla-stock-before-its-first-delivery-report-of-2027/?.tsrc=rss",
+      "title": "Should You Buy Tesla Stock Before Its First Delivery Report of 2027?",
+      "url": "https://www.fool.com/investing/2026/12/19/should-you-buy-tesla-stock-before-its-first-delivery-report-of-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Tesla is in good shape as it enters 2027, with Wall Street expecting growth in electric vehicle deliveries and its robotaxi rollout set to ramp up significantly.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T19:20:02+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T19:35:43.619724+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUC2JCB4R:0",
       "title": "Wetzikon Hospital Infracore Stands By Its Offer Of CHF 70 Million And Signs A Agreement To Conntinue Operations",
@@ -148,6 +191,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:398892fe905d68b391e057993afc6703534435ec",
+      "title": "Nvidia Could Cover Up to 25% of Losses on Anthropic’s $17 Billion Chip Loan. Its Financing Role Isn’t Over",
+      "url": "https://www.tikr.com/blog/nvidia-could-cover-up-to-25-of-losses-on-anthropics-17-billion-chip-loan-its-financing-role-isnt-over?ref=yahoofinance&tlnk=yf-261219-5rxqwgvw&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysAnthropic is in talks to borrow about $17 billion for Nvidia chips. Apollo and Goldman Sachs are reportedly structuring the deal, and Nvidia could backstop up to 25% of losses.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T18:50:46+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T19:35:43.619724+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:cnbctv:5bf02cac3094b:0",
@@ -443,6 +505,30 @@
         "symbols": [
           "NYSE:BRK.A",
           "NYSE:DAL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinpedia:24417af3e094b:0",
+      "title": "Solana Price Rebounds as Deravatives Improve—Is Recovery Finally Taking Shape?",
+      "url": "https://coinpedia.org/price-analysis/solana-price-rebounds-as-deravatives-improve-is-recovery-finally-taking-shape/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Coinpedia",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T18:05:48+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T19:35:43.599754+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:SOLUSD"
         ]
       }
     },
@@ -2121,6 +2207,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8920294",
+      "title": "India watchdog proposes social media curbs, not ban, for children - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOVhjdWJKaUJ1SEJhcmhtd3hya2xFU0NkZ2RCVTU2bnBKY1lkM1l0akVWejJyRGExdGtoekowWFVMbXFldGRqc0h4cEd0SkUtMV9OTGZoM2ZtVDEydUE3b1hEd2hETzBISUowcXdTRlJ6cUhSVlFFcWdxODlFMXZ6T3gzTE5Bc0ktd0Z1V1l6V3hqRjFlSTd1RWNPNldxR2RDbE1seGdxWkNSOEE?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "India watchdog proposes social media curbs, not ban, for children Reuters",
+      "content": "India watchdog proposes social media curbs, not ban, for children Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T16:27:52+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T19:35:43.966630+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -38630,6 +38740,25 @@
       "published_at": "2026-12-19T01:17:00+08:00",
       "published_date": "2026-12-19",
       "fetched_at": "2026-12-19T19:29:30.959936+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:a0c00b1ede6770bcfa6130c5714bec13d4b9915d",
+      "title": "Earnings Report",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b266c10b9224aed8cca38725de06043&url=https%3a%2f%2fwww.foxbusiness.com%2fcategory%2fearnings&c=9767696701855075328&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Discover the latest earnings reports, financial news, and insights on company performance. Stay informed with Fox Business for quarterly and annual earnings updates and market trends.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T01:17:00+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T19:35:45.609172+08:00",
       "crawl_date": "2026-12-19",
       "lang": "en",
       "category": "english",
