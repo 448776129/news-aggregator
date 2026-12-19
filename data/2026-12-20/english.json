@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T03:59:38.982779+08:00",
-  "count": 39,
+  "generated_at": "2026-12-20T04:05:36.488246+08:00",
+  "count": 41,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,39 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 23,
+      "count": 24,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 14,
+      "count": 15,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47U026:0",
+      "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47U026:0-melania-trump-accuses-republican-lawmaker-of-baseless-lies-about-epstein-files/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T03:59:23+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T04:05:30.157647+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "yahoo:caf8a81cc73710469169feb4f5752f53ac8d2f7a",
       "title": "Musk: Used Model S or X With AI4 Will “Ultimately Exceed Their Original Price.” Tesla’s Falling Deliveries Need That",
@@ -152,6 +174,25 @@
       "published_at": "2026-12-20T03:06:36+08:00",
       "published_date": "2026-12-20",
       "fetched_at": "2026-12-20T03:26:39.198780+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html?.tsrc=rss",
+      "title": "Cathie Wood Keeps Selling Nvidia, Ark Also Cuts Meta, Palantir, Amazon Stakes",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-keeps-selling-nvidia-190007139.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Quick Read Cathie Wood’s ARK Invest continued trimming Nvidia, selling another $1.4 million in shares Wednesday after unloading roughly $42.2 million the previous session. ARK also reduced positions in Meta, Palantir and Amazon, raising questions about how the high-profile fund...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T03:00:07+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T04:05:30.075010+08:00",
       "crawl_date": "2026-12-20",
       "lang": "en",
       "category": "english",
