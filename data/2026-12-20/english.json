@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T00:59:40.241322+08:00",
-  "count": 8,
+  "generated_at": "2026-12-20T01:02:41.596751+08:00",
+  "count": 10,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 7,
+      "count": 9,
       "error": ""
     },
     {
@@ -38,6 +38,71 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47U00L:0",
+      "title": "India coal mine disaster prompts review of private mining contract, safety audits",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47U00L:0-india-coal-mine-disaster-prompts-review-of-private-mining-contract-safety-audits/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T01:01:55+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T01:02:33.073687+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:COALINDIA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:37c5d7049094b:0",
+      "title": "Real estate stocks rise alongside broader markets; 2027 may hold positive surprises",
+      "url": "https://seekingalpha.com/news/4684761-real-estate-stocks-rise-alongside-broader-markets-2027-may-hold-positive-surprises?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T01:00:32+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T01:02:33.073687+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:XLRE",
+          "NYSE:IRM",
+          "NASDAQ:EQIX",
+          "NYSE:DLR",
+          "NASDAQ:CSGP",
+          "NYSE:LEN",
+          "NYSE:RHP",
+          "NYSE:MRP",
+          "NYSE:IRT",
+          "NYSE:MPT",
+          "NASDAQ:ILPT",
+          "NASDAQ:OPEN",
+          "NYSE:CLDT",
+          "NYSE:ARL",
+          "NASDAQ:SRET",
+          "NASDAQ:KBWY",
+          "NASDAQ:DTCR",
+          "NASDAQ:REIT"
+        ]
+      }
+    },
     {
       "id": "tradingview:acceswire:f561378a3094b:0",
       "title": "New to The Street Show #785 Premieres Tonight on Bloomberg Television with Roadzen, The Metals Company, T-REX Acquisition Corp. and SyncMeon",
