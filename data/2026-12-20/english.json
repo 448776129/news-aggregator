@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T04:41:35.904435+08:00",
-  "count": 51,
+  "generated_at": "2026-12-20T05:02:49.642314+08:00",
+  "count": 53,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/19/cathie-wood-s-ark-invest-predicts-tesla-stock-will-soar-1-031-by-2031-time-to-buy/?.tsrc=rss",
+      "title": "Cathie Wood’s Ark Invest Predicts Tesla Stock Will Soar 1,031% by 2031. Time to Buy?",
+      "url": "https://www.fool.com/investing/2026/12/19/cathie-wood-s-ark-invest-predicts-tesla-stock-will-soar-1-031-by-2031-time-to-buy/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Even most avid Tesla bulls probably aren’t this optimistic.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T04:50:02+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T05:02:41.525269+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/19/is-taiwan-semiconductor-stock-a-buy-after-it-picked-texas-for-a-new-chip-plant/?.tsrc=rss",
       "title": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant?",
@@ -210,6 +229,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8921909",
+      "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Yemen's Houthis threaten Saudi ports after Ras Isa operation Reuters",
+      "content": "Yemen's Houthis threaten Saudi ports after Ras Isa operation Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T03:47:32+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T05:02:41.708587+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
