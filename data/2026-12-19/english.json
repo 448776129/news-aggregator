@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T14:08:42.645790+08:00",
-  "count": 1758,
+  "generated_at": "2026-12-19T14:11:57.343995+08:00",
+  "count": 1759,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -1792,6 +1792,39 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:bloomingbit:800c1b872094b:0",
+      "title": "DeFi Tokens Lead Altcoin Rebound, but Fresh Inflow Signals Remain Elusive [Kang Min-seung’s Altcoin Now]",
+      "url": "https://en.bloomingbit.io/feed/news/126930",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Bloomingbit",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T10:03:35+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T14:11:51.842571+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:LIT",
+          "NASDAQ:LINK",
+          "CRYPTO:ZECUSD",
+          "CRYPTO:ENAUSD",
+          "CRYPTO:HYPEHUSD",
+          "CRYPTO:UNIUSD",
+          "CRYPTO:LINKUSD",
+          "CRYPTO:EGLDUSD",
+          "CRYPTO:PIEVERSEUSD",
+          "CRYPTOCAP:TOTAL"
+        ]
       }
     },
     {
