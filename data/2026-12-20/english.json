@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T03:05:46.531485+08:00",
-  "count": 33,
+  "generated_at": "2026-12-20T03:26:45.729702+08:00",
+  "count": 36,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,79 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 22,
+      "count": 23,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 9,
+      "count": 11,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:marketbeat:4611bba3b094b:0",
+      "title": "TuHURA Biosciences Reports Early Cancer Responses, Sets Sights on 2027 Data",
+      "url": "https://www.marketbeat.com/instant-alerts/event-tuhura-biosciences-reports-early-cancer-responses-sets-sights-on-2027-data-2026-12-19/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T03:12:18+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T03:26:39.287057+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:HURA"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/atea-ob-atea-holders-saw-190711229.html?.tsrc=rss",
+      "title": "What Atea (OB:ATEA) Holders Saw Early",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/atea-ob-atea-holders-saw-190711229.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Atea’s recent headlines talk about double digit profit growth and awards from Microsoft, yet the more surprising story sits in what owning the stock actually delivered. For Atea shareholders, the return from the start of the year was 26.5%, including dividends. If you had been weighing those 2025 frame agreements against worries about cloud pressure and vendor incentives back on 2026-01-01, what really tipped the scales in deciding whether to commit fresh capital? Atea is not the only name...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T03:07:11+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T03:26:39.198780+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/blackrock-blk-ai-lending-risk-190636445.html?.tsrc=rss",
+      "title": "BlackRock (BLK) Has A New AI Lending Risk Investors May Not Ignore",
+      "url": "https://finance.yahoo.com/technology/ai/articles/blackrock-blk-ai-lending-risk-190636445.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "BlackRock (NYSE:BLK) faces fresh scrutiny as AI infrastructure lender exposure comes into focus following concerns around CoreWeave's financial health. CoreWeave, a major Nvidia customer and AI data center operator, is reported to be at risk of a potential loan default. Analysts are highlighting circular financing links between CoreWeave and large tech partners such as Nvidia as a possible source of systemic stress. The emerging CoreWeave default risk sits against wider AI infrastructure...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T03:06:36+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T03:26:39.198780+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:acceswire:1798c1c99094b:0",
       "title": "FLY REBEL FLY - GAME DAY ALERT: Ask for American Rebel Light Beer at Today's Eagles-Seahawks Game",
