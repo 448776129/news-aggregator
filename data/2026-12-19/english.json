@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-19T15:56:33.285964+08:00",
-  "count": 1869,
+  "generated_at": "2026-12-19T15:59:49.903283+08:00",
+  "count": 1870,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:stocktwits:cadfedaaf094b:0",
+      "title": "MU, SNDK, Other Memory Stocks Under Pressure? Dan Ives Warns Memory Names Face ‘Guilty Until Proven Innocent’ Test",
+      "url": "https://stocktwits.com/news-articles/markets/equity/mu-sndk-memory-stocks-under-pressure-dan-ives/cNdIVf6RadR",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-19T15:51:17+08:00",
+      "published_date": "2026-12-19",
+      "fetched_at": "2026-12-19T15:59:44.304345+08:00",
+      "crawl_date": "2026-12-19",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MU",
+          "NASDAQ:SNDK"
+        ]
+      }
+    },
     {
       "id": "tradingview:globenewswire:51f5dc852094b:0",
       "title": "Acquisition of SFR: Bouygues Telecom, Free-iliad Group and Orange sign a binding agreement with Altice France and a collective agreement with trade unions",
