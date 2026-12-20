@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T10:35:44.207823+08:00",
-  "count": 120,
+  "generated_at": "2026-12-20T10:38:41.866101+08:00",
+  "count": 121,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -214,6 +214,25 @@
           "NSE:KFINTECH"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/blind-jim-cramer-remembers-dinner-013004598.html?.tsrc=rss",
+      "title": "‘I Was Blind’: Jim Cramer Remembers a Dinner Incident With Nvidia CEO Jensen Huang and Advice to ‘Distance Yourself’",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/blind-jim-cramer-remembers-dinner-013004598.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Quick Read Jim Cramer says he was caught off guard when Nvidia CEO Jensen Huang’s executive team reportedly urged the company to distance itself from the CNBC host. The episode highlights the growing tension between Nvidia’s public-facing leadership and influential...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T09:30:04+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T10:38:34.652051+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47U04M:0",
