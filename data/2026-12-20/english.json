@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T14:29:40.065164+08:00",
-  "count": 215,
+  "generated_at": "2026-12-20T14:33:05.931144+08:00",
+  "count": 217,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -105,6 +105,30 @@
         "urgency": 2,
         "symbols": [
           "TADAWUL:2081"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47U0B8:0",
+      "title": "Senate confirms Trump's CFPB choice Johnson and other nominees",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47U0B8:0-senate-confirms-trump-s-cfpb-choice-johnson-and-other-nominees/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T14:15:33+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T14:32:58.301736+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:COF"
         ]
       }
     },
@@ -4693,6 +4717,25 @@
       "published_at": "2026-12-20T00:00:00+08:00",
       "published_date": "2026-12-20",
       "fetched_at": "2026-12-20T14:26:58.023169+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:719da25b1fb207bd1b943e091c594bd920f512c8",
+      "title": "Worried About a Market Crash in 2027? These Dynamics Could Be Crucial to Your Stock ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27769a383144ab92b997e9f1f6935e&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fworried-market-crash-2027-dynamics-012002733.html&c=11631341002319771117&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Investors are facing a volatile end to the year, and some big questions remain about what the stock market has in store for 2027. While corporate earnings have generally remained strong and some ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T00:00:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T14:33:00.490667+08:00",
       "crawl_date": "2026-12-20",
       "lang": "en",
       "category": "english",
