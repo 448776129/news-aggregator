@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T12:29:45.100753+08:00",
-  "count": 159,
+  "generated_at": "2026-12-20T12:32:34.666026+08:00",
+  "count": 160,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -128,6 +128,32 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:benzinga:ec6d8fecb094b:0",
+      "title": "Ro Khanna Announces January Rallies For 'America's Next New Deal' As He Weighs White House Bid",
+      "url": "https://www.tradingview.com/news/benzinga:ec6d8fecb094b:0-ro-khanna-announces-january-rallies-for-america-s-next-new-deal-as-he-weighs-white-house-bid/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T11:23:40+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T12:32:28.880507+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMZN",
+          "NASDAQ:TSLA",
+          "NYSE:UNH"
+        ]
+      }
     },
     {
       "id": "tradingview:stocktwits:226ddfaba094b:0",
