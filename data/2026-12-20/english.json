@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T09:35:33.913458+08:00",
-  "count": 99,
+  "generated_at": "2026-12-20T09:38:31.886135+08:00",
+  "count": 104,
   "sources": [
     {
       "name": "alpaca",
@@ -21,13 +21,13 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 47,
+      "count": 49,
       "error": ""
     },
     {
@@ -38,6 +38,95 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:216dd82e4d4ca:0",
+      "title": "Technical Call: KFin Technologies",
+      "url": "https://www.tradingview.com/news/moodys:216dd82e4d4ca:0-technical-call-kfin-technologies/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T09:31:28+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T09:38:27.668203+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:KFINTECH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47U04M:0",
+      "title": "India coal mine disaster prompts review of private mining contract, safety audits",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47U04M:0-india-coal-mine-disaster-prompts-review-of-private-mining-contract-safety-audits/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T09:30:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T09:38:27.668203+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:COALINDIA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:a79c2617f094b:0",
+      "title": "Senate passes farm bill allowing year-round E15 gasoline; Trump says he will sign",
+      "url": "https://seekingalpha.com/news/4684807-senate-passes-farm-bill-allowing-year-round-e15-gasoline-trump-says-he-will-sign?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T09:25:49+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T09:38:27.668203+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ADM",
+          "NYSE:BG",
+          "NASDAQ:GPRE",
+          "NASDAQ:GEVO",
+          "NASDAQ:CLNE",
+          "NYSE:REX",
+          "NYSE:DAR",
+          "NYSE:FF",
+          "NYSE:MOS",
+          "NYSE:NTR",
+          "NYSE:CF",
+          "NYSE:VLO",
+          "NYSE:MPC",
+          "NYSE:PSX",
+          "NYSE:DINO",
+          "NYSE:PBF",
+          "NYSE:DK",
+          "CBOT:ZC1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:marketbeat:d7a81c130094b:0",
       "title": "Contango ORE Eyes $120 Million in Mine Cash as It Plans Debt Paydown, Project Studies",
@@ -1749,6 +1838,25 @@
       }
     },
     {
+      "id": "msn:f5e00752d80f4d0b44ed3c8de405c1818a60b448",
+      "title": "Earnings Report",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b273194acb246a49dd0cb9cf0b86e1a&url=https%3a%2f%2fwww.foxbusiness.com%2fcategory%2fearnings&c=9767696701855075328&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Discover the latest earnings reports, financial news, and insights on company performance. Stay informed with Fox Business for quarterly and annual earnings updates and market trends.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T01:01:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T09:38:29.727002+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:37c5d7049094b:0",
       "title": "Real estate stocks rise alongside broader markets; 2027 may hold positive surprises",
       "url": "https://seekingalpha.com/news/4684761-real-estate-stocks-rise-alongside-broader-markets-2027-may-hold-positive-surprises?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -2208,6 +2316,25 @@
           "NYSE:RKT"
         ]
       }
+    },
+    {
+      "id": "msn:1ded6587ee3fdcf849a4104faee52f022ebacfeb",
+      "title": "Worried About a Market Crash in 2027? These Dynamics Could Be Crucial to Your Stock ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b273193da5c46e3afaf575ee42007cd&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fworried-market-crash-2027-dynamics-012002733.html&c=11631341002319771117&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Investors are facing a volatile end to the year, and some big questions remain about what the stock market has in store for 2027. While corporate earnings have generally remained strong and some ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T00:00:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T09:38:29.727002+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     }
   ]
 }
