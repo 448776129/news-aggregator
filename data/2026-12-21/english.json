@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-21T02:18:01.052011+08:00",
-  "count": 35,
+  "generated_at": "2026-12-21T02:23:49.395957+08:00",
+  "count": 39,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,79 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 20,
+      "count": 22,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 10,
+      "count": 12,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.thestreet.com/investing/stocks/crowdstrike-leads-a-stock-rally-few-saw-coming?.tsrc=rss",
+      "title": "CrowdStrike leads a stock rally few saw coming",
+      "url": "https://www.thestreet.com/investing/stocks/crowdstrike-leads-a-stock-rally-few-saw-coming?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Two big banks made bullish calls on CrowdStrike.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T02:17:00+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T02:23:41.856959+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:the_block:722b21cd1094b:0",
+      "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T02:12:08+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T02:23:41.985285+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:97bfbcaa4c4e0c2ecf9718a9f3f781763a9911de",
+      "title": "Steve Liesman Says Americans Feel Better Than Any Time Since February. Retirees With $1 Million Should Watch One Number Instead",
+      "url": "https://247wallst.com/investing/2026/12/20/steve-liesman-says-americans-feel-better-than-any-time-since-february-retirees-with-1-million-should-watch-one-number-instead/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Consumer sentiment just hit its best reading in ten months, and Wall Street is cheering. Retirees living off a seven-figure portfolio should look past the headline to a quieter statistic buried in the same survey, one that shapes what their savings can buy.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T02:07:25+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T02:23:41.856959+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:seekingalpha:73ece7b59094b:0",
       "title": "Hochul vetoes N.Y. surveillance pricing ban in victory for retailers, tech companies",
@@ -313,6 +375,30 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:DXLG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:f8efd5cef094b:0",
+      "title": "Stock of the Day: Will Archer Daniels Remember?",
+      "url": "https://www.tradingview.com/news/benzinga:f8efd5cef094b:0-stock-of-the-day-will-archer-daniels-remember/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T01:15:06+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T02:23:41.985285+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ADM"
         ]
       }
     },
