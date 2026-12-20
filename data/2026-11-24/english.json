@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-18T19:50:55.217748+08:00",
-  "count": 8561,
+  "generated_at": "2026-12-20T20:44:39.689042+08:00",
+  "count": 8562,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -8261,6 +8261,25 @@
       "published_date": "2026-11-24",
       "fetched_at": "2026-12-18T19:50:50.641718+08:00",
       "crawl_date": "2026-12-18",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:fad8db8ffc56566fb55e412b10a001eeba68b492",
+      "title": "Data on Cars used for Testing Fuel Economy",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27cdb17e5b45b88d1b531b9b391513&url=https%3a%2f%2fwww.epa.gov%2fcompliance-and-fuel-economy-data%2fdata-cars-used-testing-fuel-economy&c=8900453444708575184&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The test data used to determine fuel economy estimates is derived from vehicle testing done at EPA's National Vehicle and Fuel Emissions Laboratory in Ann Arbor, Michigan, and by vehicle manufacturers ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-11-24T23:59:00+08:00",
+      "published_date": "2026-11-24",
+      "fetched_at": "2026-12-20T20:44:34.709659+08:00",
+      "crawl_date": "2026-12-20",
       "lang": "en",
       "category": "english",
       "extra": {}
