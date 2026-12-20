@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-21T00:32:43.236019+08:00",
-  "count": 8,
+  "generated_at": "2026-12-21T00:53:58.363737+08:00",
+  "count": 11,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 4,
+      "count": 7,
       "error": ""
     },
     {
@@ -38,6 +38,75 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47V044:0",
+      "title": "French police detain teens over plot against Melenchon's far-left party, Le Monde reports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47V044:0-french-police-detain-teens-over-plot-against-melenchon-s-far-left-party-le-monde-reports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T00:51:45+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T00:53:52.369549+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:e970371c5094b:0",
+      "title": "America’s aging population presents five investment opportunities, BofA says",
+      "url": "https://seekingalpha.com/news/4684869-america-s-aging-population-presents-five-investment-opportunities-bofa-says?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T00:49:44+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T00:53:52.369549+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:BAC",
+          "SP:SPX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47V03C:0",
+      "title": "Lula confirms Audo Faleiro as Brazil's next foreign minister",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47V03C:0-lula-confirms-audo-faleiro-as-brazil-s-next-foreign-minister/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T00:48:46+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T00:53:52.369549+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "yahoo:https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html?.tsrc=rss",
       "title": "Senate passes chip export control legislation, sends package to House",
