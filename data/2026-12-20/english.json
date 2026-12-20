@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T15:53:37.430178+08:00",
-  "count": 258,
+  "generated_at": "2026-12-20T15:56:42.616818+08:00",
+  "count": 261,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,57 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 28,
+      "count": 27,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47U0E5:0",
+      "title": "Electra Investment Holding Sells 53.5 Mln Shares In Elsewedy Electric Co For EGP 5.76 Bln- EGX",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47U0E5:0-electra-investment-holding-sells-53-5-mln-shares-in-elsewedy-electric-co-for-egp-5-76-bln-egx/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T15:53:33+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T15:56:37.098446+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EGX:SWDY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:bda1ff069026b:0",
+      "title": "PSBs' profit set to top ₹2 lakh crore in FY27 on record earnings, cleaner balance sheets",
+      "url": "https://www.tradingview.com/news/moodys:bda1ff069026b:0-psbs-profit-set-to-top-2-lakh-crore-in-fy27-on-record-earnings-cleaner-balance-sheets/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T15:50:49+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T15:56:37.098446+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47U0BA:0",
       "title": "Anmat Technology For Trading Obtains Shariah-Compliant Credit Facilities",
@@ -342,6 +388,30 @@
         "urgency": 2,
         "symbols": [
           "TADAWUL:9610"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:294bd8e60094b:0",
+      "title": "Netanyahu Calls for More Protests as Clashes Erupt Against Israel's New Government",
+      "url": "https://www.tradingview.com/news/benzinga:294bd8e60094b:0-netanyahu-calls-for-more-protests-as-clashes-erupt-against-israel-s-new-government/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T14:50:55+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T15:56:37.098446+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:POLYMARKET"
         ]
       }
     },
