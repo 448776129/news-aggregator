@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T12:32:34.666026+08:00",
-  "count": 160,
+  "generated_at": "2026-12-20T12:36:11.814718+08:00",
+  "count": 163,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47V005:0",
+      "title": "Dubai Islamic Bank Shareholders Approve Proposed Acquisition of Emirates Islamic Bank",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47V005:0-dubai-islamic-bank-shareholders-approve-proposed-acquisition-of-emirates-islamic-bank/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T12:35:06+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T12:36:04.422984+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "DFM:DIB",
+          "DFM:EMIRATESNBD"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:d60f829598fb1:0",
       "title": "Army divers join Asansol mine rescue, scant hope of survivors a week on",
@@ -534,6 +559,30 @@
         "symbols": [
           "NSE:TATASTEEL"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8923309",
+      "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America Reuters",
+      "content": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T09:44:57+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T12:36:04.791437+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -3494,6 +3543,25 @@
       "published_at": "2026-12-20T00:00:00+08:00",
       "published_date": "2026-12-20",
       "fetched_at": "2026-12-20T12:29:39.003569+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:90431e67263a4f080f26be86ad8328949b1a7c73",
+      "title": "Worried About a Market Crash in 2027? These Dynamics Could Be Crucial to Your Stock ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b275b348b7a41f3a8da0961d644ccc9&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fworried-market-crash-2027-dynamics-012002733.html&c=11631341002319771117&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Investors are facing a volatile end to the year, and some big questions remain about what the stock market has in store for 2027. While corporate earnings have generally remained strong and some ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T00:00:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T12:36:06.420907+08:00",
       "crawl_date": "2026-12-20",
       "lang": "en",
       "category": "english",
