@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-21T03:18:02.150305+08:00",
-  "count": 49,
+  "generated_at": "2026-12-21T03:20:51.182647+08:00",
+  "count": 50,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 27,
+      "count": 28,
       "error": ""
     },
     {
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:marketbeat:cc120517a094b:0",
+      "title": "Ascentage Pharma Group International Reports 62.5% Response in Early Lymphoma Study",
+      "url": "https://www.marketbeat.com/instant-alerts/event-ascentage-pharma-group-international-reports-625-response-in-early-lymphoma-study-2026-12-20/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T03:12:09+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T03:20:42.815478+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AAPG",
+          "HKEX:6855"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/20/3-things-that-will-determine-what-happens-to-nvidia-stock-in-2027/?.tsrc=rss",
       "title": "3 Things That Will Determine What Happens to Nvidia Stock in 2027",
