@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-21T00:20:50.223764+08:00",
-  "count": 5,
+  "generated_at": "2026-12-21T00:23:42.740262+08:00",
+  "count": 7,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html?.tsrc=rss",
+      "title": "Senate passes chip export control legislation, sends package to House",
+      "url": "https://finance.yahoo.com/markets/article/senate-passes-chip-export-control-legislation-sends-package-to-house-162220496.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The US Senate approved a package of export control legislation in a fast-track process early Sunday.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T00:22:20+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T00:23:36.660232+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:seekingalpha:59a47884c094b:0",
+      "title": "Senate stalls $1.15T defense policy bill, clouding outlook for Pentagon spending",
+      "url": "https://seekingalpha.com/news/4684868-senate-stalls-1_15t-defense-policy-bill-clouding-outlook-for-pentagon-spending?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T00:20:31+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T00:23:36.732724+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LMT",
+          "NYSE:RTX",
+          "NYSE:NOC",
+          "NYSE:GD",
+          "NYSE:BA",
+          "NYSE:HII"
+        ]
+      }
+    },
     {
       "id": "tradingview:marketbeat:5abc5ea3b094b:0",
       "title": "Alliance Entertainment Profit Jumps 56% as Vinyl and Collectibles Demand Grows",
