@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T11:29:43.427313+08:00",
-  "count": 141,
+  "generated_at": "2026-12-20T11:32:32.557690+08:00",
+  "count": 142,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 6,
+      "count": 5,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -233,6 +233,33 @@
         "urgency": 2,
         "symbols": [
           "HKEX:9973"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:e908968c4094b:0",
+      "title": "'We Must Listen:' Bernie Sanders Urges Democrats to Pause Advanced AI as Google DeepMind Researcher Quits Over Safety Fears",
+      "url": "https://www.tradingview.com/news/benzinga:e908968c4094b:0-we-must-listen-bernie-sanders-urges-democrats-to-pause-advanced-ai-as-google-deepmind-researcher-quits-over-safety-fears/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T10:25:01+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T11:32:26.010274+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOG",
+          "NASDAQ:GOOGL",
+          "NASDAQ:ANT",
+          "NASDAQ:META"
         ]
       }
     },
