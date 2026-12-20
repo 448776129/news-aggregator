@@ -1,5 +1,73 @@
 {
+  "date": "2026-12-21",
+  "category": "finance",
+  "category_name": "财经新闻",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-21T00:18:01.239308+08:00",
+  "count": 5,
+  "sources": [
+    {
+      "name": "cls",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "jin10",
+      "status": "ok",
+      "count": 5,
+      "error": ""
+    },
+    {
+      "name": "sina",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    }
+  ],
   "items": [
+    {
+      "id": "jin10:20261221001100737800",
+      "title": "美国中央司令部：“乔治·H·W·布什”号航空母舰在阿拉伯海航行。目前，两艘航空母舰继续为美国中央司令部在中东地区开展的军事行动提供支持。",
+      "url": "https://www.jin10.com/#/flash/20261221001100737800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "美国中央司令部：“乔治·H·W·布什”号航空母舰在阿拉伯海航行。目前，两艘航空母舰继续为美国中央司令部在中东地区开展的军事行动提供支持。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T00:11:00+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T00:17:49.298415+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261221000416815800",
+      "title": "据沙特媒体哈达斯：一位伊拉克知情人士向哈达斯否认了有关巴士拉港原油输送及出口业务已暂停的报道。",
+      "url": "https://www.jin10.com/#/flash/20261221000416815800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "据沙特媒体哈达斯：一位伊拉克知情人士向哈达斯否认了有关巴士拉港原油输送及出口业务已暂停的报道。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T00:04:16+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T00:17:49.298415+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
     {
       "id": "jin10:20261221000231365800",
       "title": "Clashes erupt in Israel as Netanyahu calls to 'overthrow government'",
@@ -63,28 +131,5 @@
         "important": 1
       }
     }
-  ],
-  "sources": [
-    {
-      "name": "cls",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    },
-    {
-      "name": "jin10",
-      "status": "ok",
-      "count": 3,
-      "error": ""
-    },
-    {
-      "name": "sina",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    }
-  ],
-  "date": "2026-12-21",
-  "category": "finance",
-  "generated_at": "2026-12-21T00:07:32.190988+08:00"
+  ]
 }
