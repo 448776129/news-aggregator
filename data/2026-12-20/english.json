@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T21:59:56.894083+08:00",
-  "count": 640,
+  "generated_at": "2026-12-20T22:02:55.730951+08:00",
+  "count": 646,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 1,
       "error": ""
     },
     {
@@ -33,11 +33,78 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 32,
+      "count": 33,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/article/a-160-year-old-paradox-behind-the-ai-boom-may-be-breaking-chart-of-the-day-140000184.html?.tsrc=rss",
+      "title": "A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day",
+      "url": "https://finance.yahoo.com/markets/article/a-160-year-old-paradox-behind-the-ai-boom-may-be-breaking-chart-of-the-day-140000184.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The AI build-out rivals the railroads in the 1800s, but cheaper AI no longer brings the flood of new demand it used to.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T22:00:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T22:02:47.232497+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:DJN_SN20261220000212:0",
+      "title": "Can stocks pull off a Christmas miracle like we haven't seen in 18 years?",
+      "url": "https://www.tradingview.com/news/DJN_SN20261220000212:0-can-stocks-pull-off-a-christmas-miracle-like-we-haven-t-seen-in-18-years/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketWatch",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T22:00:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T22:02:47.336558+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SP:SPX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47T16U:0",
+      "title": "Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47T16U:0-inflation-data-headlines-holiday-shortened-week-as-investors-hope-for-santa-rally/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T22:00:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T22:02:47.336558+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SP:SPX"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:a9bae83957758:0",
       "title": "From KitKat to rockets: Nestlé, Adani among firms lining up investments ahead of Vibrant Gujarat Summit 2027",
@@ -468,6 +535,32 @@
         "category": "top news",
         "related": "",
         "image": "https://image.cnbcfm.com/api/v1/image/108574644-1797608485529-gettyimages-1832174411-xmas_newyear-71.jpeg?v=1797608561&w=1920&h=1080"
+      }
+    },
+    {
+      "id": "tradingview:benzinga:91e13733b094b:0",
+      "title": "Trump Admin Targets 47 Companies, MSFT Moves Up Deadline and More: This Week in Tech",
+      "url": "https://www.tradingview.com/news/benzinga:91e13733b094b:0-trump-admin-targets-47-companies-msft-moves-up-deadline-and-more-this-week-in-tech/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T21:00:06+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T22:02:47.336558+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA",
+          "NASDAQ:MSFT",
+          "NYSE:DIS"
+        ]
       }
     },
     {
@@ -4538,6 +4631,25 @@
       "extra": {}
     },
     {
+      "id": "yahoo:https://www.telegraph.co.uk/business/2026/12/20/microsoft-national-grid-at-odds-over-uk-data-centre-rules/?.tsrc=rss",
+      "title": "Microsoft and National Grid at odds over UK data centre rules",
+      "url": "https://www.telegraph.co.uk/business/2026/12/20/microsoft-national-grid-at-odds-over-uk-data-centre-rules/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Microsoft and National Grid are at odds over plans to clear Britain’s congested grid queue by requiring data centre companies to pay new connection fees up front.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T14:30:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T22:02:47.232497+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:benzinga:c6d2ff638094b:0",
       "title": "Trump Says Top Officials Settle Dispute Over Nvidia China Chip Exports After Public Blame Game",
       "url": "https://www.tradingview.com/news/benzinga:c6d2ff638094b:0-trump-says-top-officials-settle-dispute-over-nvidia-china-chip-exports-after-public-blame-game/",
@@ -7563,6 +7675,25 @@
       "published_at": "2026-12-20T10:12:00+08:00",
       "published_date": "2026-12-20",
       "fetched_at": "2026-12-20T21:59:50.806074+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d70131cb13d2a228464ffbc842aba393a3a199be",
+      "title": "The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27e007460041db904d99bd03427e57&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f20%2fstock-market-will-make-big-move-2027-good-news%2f&c=17846045697906570302&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Midterm election years (i.e., the second year of the presidential cycle) have historically been the worst for the U.S. stock market. In those year, the S&P 500 has returned an average of 1% since its ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T10:12:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T22:02:49.271157+08:00",
       "crawl_date": "2026-12-20",
       "lang": "en",
       "category": "english",
