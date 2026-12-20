@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T17:33:10.786307+08:00",
-  "count": 322,
+  "generated_at": "2026-12-20T17:35:41.569113+08:00",
+  "count": 324,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47V00D:0",
+      "title": "Families prepare for worst as India coal mine rescue enters final phase",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47V00D:0-families-prepare-for-worst-as-india-coal-mine-rescue-enters-final-phase/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T17:33:40+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T17:35:33.573990+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:COALINDIA"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47V00H:0",
       "title": "China records first shipment of gallium to the US since 2023",
@@ -5558,6 +5582,25 @@
       "published_at": "2026-12-20T01:01:00+08:00",
       "published_date": "2026-12-20",
       "fetched_at": "2026-12-20T17:14:37.360485+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4208345d702312dd09967bc9e8f9e90d451d68c8",
+      "title": "Earnings Report",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27a16625454f1abb92cd72423311b6&url=https%3a%2f%2fwww.foxbusiness.com%2fcategory%2fearnings&c=9767696701855075328&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Discover the latest earnings reports, financial news, and insights on company performance. Stay informed with Fox Business for quarterly and annual earnings updates and market trends.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T01:01:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T17:35:35.669193+08:00",
       "crawl_date": "2026-12-20",
       "lang": "en",
       "category": "english",
