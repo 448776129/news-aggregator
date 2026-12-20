@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T14:47:37.687000+08:00",
-  "count": 226,
+  "generated_at": "2026-12-20T14:50:51.813706+08:00",
+  "count": 230,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,28 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47T0EB:0",
+      "title": "China's coal imports from Australia and Russia fall in November from recent highs",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47T0EB:0-china-s-coal-imports-from-australia-and-russia-fall-in-november-from-recent-highs/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T14:48:32+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T14:50:45.801224+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:moodys:96d2387c3e9d1:0",
       "title": "Chennai port bets on new cargo and transhipment business as it tides over geopolitical stress",
@@ -352,6 +374,54 @@
         "urgency": 2,
         "symbols": [
           "KSE:KFIC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:u_today:72c5ae384094b:0",
+      "title": "138 Billion SHIB in 24 Hours: Shiba Inu Netflow Diverts From Market Trend",
+      "url": "https://u.today/138-billion-shib-in-24-hours-shiba-inu-netflow-diverts-from-market-trend",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T13:37:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T14:50:45.801224+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:SHIBUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:u_today:45cb5cedd094b:0",
+      "title": "Ripple’s RLUSD Breaks $3 Billion Barrier Again: What’s Behind?",
+      "url": "https://u.today/ripples-rlusd-breaks-3-billion-barrier-again-whats-behind",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T13:35:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T14:50:45.801224+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:RLUSDUSD"
         ]
       }
     },
@@ -1081,6 +1151,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:bloomingbit:3ae7cea19094b:0",
+      "title": "EU Bans Dealings With 7 Russian Digital-Asset Firms",
+      "url": "https://en.bloomingbit.io/feed/news/126963",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Bloomingbit",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T10:49:20+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T14:50:45.801224+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
     },
     {
       "id": "yahoo:https://www.thestreet.com/investing/stocks/wells-fargo-resets-nvidia-stock-price-target?.tsrc=rss",
