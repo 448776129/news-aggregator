@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T13:38:39.843753+08:00",
-  "count": 193,
+  "generated_at": "2026-12-20T13:45:06.736480+08:00",
+  "count": 197,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47U0E2:0",
+      "title": "Kfic Invest Enters Into A Credit Facility Agreement With A Local Bank",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47U0E2:0-kfic-invest-enters-into-a-credit-facility-agreement-with-a-local-bank/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T13:42:27+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T13:44:59.753253+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KSE:KFIC"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:57387dcccfa78:0",
       "title": "Trump’s 50% tariff threat on hangs over Canada auto sector as deadline nears",
@@ -431,6 +455,54 @@
         "symbols": [
           "NSE:CNXSMALLCAP",
           "NSE:CNXMIDCAP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:63936509f094b:0",
+      "title": "'You Can't Run the Government Like a Business:' Scaramucci Says Musk's DOGE Was Destined to Fail",
+      "url": "https://www.tradingview.com/news/benzinga:63936509f094b:0-you-can-t-run-the-government-like-a-business-scaramucci-says-musk-s-doge-was-destined-to-fail/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T12:40:23+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T13:44:59.753253+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:c27692c7b094b:0",
+      "title": "Coinbase CEO Brian Armstrong Reveals How Elon Musk, Peter Thiel and Paul Graham Find Startup Ideas",
+      "url": "https://www.tradingview.com/news/benzinga:c27692c7b094b:0-coinbase-ceo-brian-armstrong-reveals-how-elon-musk-peter-thiel-and-paul-graham-find-startup-ideas/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T12:38:57+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T13:44:59.753253+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:COIN"
         ]
       }
     },
@@ -4232,6 +4304,25 @@
       "published_at": "2026-12-20T00:00:00+08:00",
       "published_date": "2026-12-20",
       "fetched_at": "2026-12-20T13:36:03.200405+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:a9fb88a5852fb6d2842a01050c3695e184785b4f",
+      "title": "Worried About a Market Crash in 2027? These Dynamics Could Be Crucial to Your Stock ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b276b5bae8e4b39867a4aaecb430405&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fworried-market-crash-2027-dynamics-012002733.html&c=11631341002319771117&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Investors are facing a volatile end to the year, and some big questions remain about what the stock market has in store for 2027. While corporate earnings have generally remained strong and some ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T00:00:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T13:45:01.699564+08:00",
       "crawl_date": "2026-12-20",
       "lang": "en",
       "category": "english",
