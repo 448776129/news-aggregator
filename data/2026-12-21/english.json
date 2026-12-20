@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-21T02:23:49.395957+08:00",
-  "count": 39,
+  "generated_at": "2026-12-21T02:32:49.519162+08:00",
+  "count": 41,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 4,
+      "count": 6,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "finnhub:8926233",
+      "title": "3 big things we're watching in the holiday-shortened trading week ahead",
+      "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+      "content": "The Fed's preferred inflation gauge is due out. Plus, we'll get updates on the housing and labor markets.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T02:18:35+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T02:32:42.044363+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108076687-1734391488382-gettyimages-2189787781-AFP_36QG7W3.jpeg?v=1734391610&w=1920&h=1080"
+      }
+    },
     {
       "id": "yahoo:https://www.thestreet.com/investing/stocks/crowdstrike-leads-a-stock-rally-few-saw-coming?.tsrc=rss",
       "title": "CrowdStrike leads a stock rally few saw coming",
@@ -491,6 +515,30 @@
         "symbols": [
           "NYSE:VST"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8926130",
+      "title": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcTR3SE9oZ3U3cHAyTTBNVkVydDdmdGFiVUFtN2dScnVENUFTNTBIZ21OMEFzcWIxRXJwd1BZY0NCNU5CRExmRFZxOHNQcXhkOE9QM29QSzlKcnJCRTRKWFJheEYzeFVkR3VUMlg3RFU3UGpSRklNR0RSdEIwOXNyQkJIbXR5LWU5bFZzUlFNa2dGVFhiYjZuRWdoSVRkc3lEdnVDSlQtR0N5Qms3YWk1SQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut Reuters",
+      "content": "Two killed after Hezbollah stages largest anti-government rally yet in Beirut Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T01:07:14+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T02:32:42.044363+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
