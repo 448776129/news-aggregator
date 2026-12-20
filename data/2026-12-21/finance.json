@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-21T00:23:42.740980+08:00",
-  "count": 11,
+  "generated_at": "2026-12-21T00:35:41.282924+08:00",
+  "count": 14,
   "sources": [
     {
       "name": "cls",
@@ -15,17 +15,57 @@
     {
       "name": "jin10",
       "status": "ok",
-      "count": 11,
+      "count": 12,
       "error": ""
     },
     {
       "name": "sina",
       "status": "ok",
-      "count": 0,
+      "count": 2,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxn3304045.shtml",
+      "title": "纳德拉建议AI网络防御按算力成本定价",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxn3304045.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "微软CEO纳德拉表示：“设想一下，如果我们有一套网络模型系统，能够编排并使用所有领先的前沿模型，并对所有防御方按算力成本定价（而非按高毛利的分词计费）。”",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T00:31:46+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T00:35:35.417555+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
+    {
+      "id": "jin10:20261221002027484800",
+      "title": "Israeli media reported that residents near the Gaza border would hear explosions",
+      "url": "https://www.jin10.com/#/flash/20261221002027484800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "Israeli media reported that residents near the Gaza border would hear explosions in the coming hours as the Israel Defense Forces demolishes infrastructure in the Gaza Strip.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T00:20:27+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T00:35:34.213170+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
     {
       "id": "jin10:20261221002022900800",
       "title": "据以色列媒体报道，作为以色列国防军摧毁加沙地带基础设施行动的一部分，加沙边境地区的居民将在未来几小时内听到爆炸声。",
@@ -235,6 +275,25 @@
       "extra": {
         "important": 0
       }
+    },
+    {
+      "id": "sina:https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevarq3419829.shtml",
+      "title": "油轮在伊拉克近海被击中，残骸落至另一艘锚泊油轮",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevarq3419829.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "伊拉克安全媒体小组称，一艘油轮在伊拉克领海内遭一架不明无人机攻击。油轮SHT2于周日下午13时55分在船对船转运区内被攻击。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T00:02:26+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T00:35:35.417555+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
     },
     {
       "id": "jin10:20261221000000001800",
