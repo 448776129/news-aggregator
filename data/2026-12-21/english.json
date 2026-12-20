@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-21T01:41:51.896983+08:00",
-  "count": 26,
+  "generated_at": "2026-12-21T01:47:44.336624+08:00",
+  "count": 30,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 15,
+      "count": 18,
       "error": ""
     },
     {
@@ -38,6 +38,100 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47V03E:0",
+      "title": "US Senate bans sexual relations between members and staff",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47V03E:0-us-senate-bans-sexual-relations-between-members-and-staff/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T01:45:27+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T01:47:36.129031+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8926028",
+      "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "content": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T01:39:54+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T01:47:36.506990+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108573833-17975416462026-12-17t210639z_249033300_rc2w9paovus2_rtrmadp_0_usa-trump-epstein.jpeg?v=1797541697&w=1920&h=1080"
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261220000148:0",
+      "title": "Follow Starship's Latest Launch — Barrons.com",
+      "url": "https://www.tradingview.com/news/DJN_DN20261220000148:0-follow-starship-s-latest-launch-barrons-com/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T01:35:00+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T01:47:36.129031+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261219001011:0",
+      "title": "Kevin Feige's 'Doomsday' Plan to Cure Marvel Fatigue: Blow It Up and Start Over — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261219001011:0-kevin-feige-s-doomsday-plan-to-cure-marvel-fatigue-blow-it-up-and-start-over-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T01:35:00+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T01:47:36.129031+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:DIS"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/20/if-a-market-crash-is-coming-in-2027-here-are-5-stocks-i-m-loading-up-on/?.tsrc=rss",
       "title": "If a Market Crash Is Coming in 2027, Here Are 5 Stocks I'm Loading Up On",
