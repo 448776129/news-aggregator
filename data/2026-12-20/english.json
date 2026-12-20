@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T14:38:48.231703+08:00",
-  "count": 220,
+  "generated_at": "2026-12-20T14:41:45.638370+08:00",
+  "count": 222,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:newsbtc:acab584d9094b:0",
+      "title": "Bithumb’s XRP Reserves Drop by 190 Million in Just 59 Days",
+      "url": "https://www.newsbtc.com/altcoin-news/bithumb-xrp-reserves-190-million/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T14:34:21+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T14:41:38.939736+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:XRPUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:7c4664295094b:0",
+      "title": "Tyler Winklevoss Says Zcash Is 'Leading The Way To A Post-Quantum World' But On-Chain Migration Remains Limited",
+      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/zcash-moves-closer-to-quantum-resistance-with-new-upgrade/cNdBrWNRadf",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T14:32:49+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T14:41:38.939736+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:ZECUSD"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://uk.finance.yahoo.com/news/microsoft-national-grid-odds-over-063000940.html?.tsrc=rss",
       "title": "Microsoft and National Grid at odds over UK data centre rules",
