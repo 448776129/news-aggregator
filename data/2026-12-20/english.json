@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T10:17:42.183089+08:00",
-  "count": 117,
+  "generated_at": "2026-12-20T10:20:41.267781+08:00",
+  "count": 118,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:marketbeat:d3202ad98094b:0",
+      "title": "Charles River Associates Targets 2027 Growth With Hiring Push and Rising Demand",
+      "url": "https://www.marketbeat.com/instant-alerts/event-charles-river-associates-targets-2027-growth-with-hiring-push-and-rising-demand-2026-12-19/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T10:12:06+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T10:20:34.122950+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CRAI"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/19/my-top-5-etfs-for-2027-ranked-this-year-s-biggest-winner-comes-in-last/?.tsrc=rss",
       "title": "My Top 5 ETFs for 2027, Ranked. This Year's Biggest Winner Comes in Last.",
