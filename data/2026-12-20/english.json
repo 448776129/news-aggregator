@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T18:53:39.796242+08:00",
-  "count": 417,
+  "generated_at": "2026-12-20T18:56:42.818581+08:00",
+  "count": 423,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -33,11 +33,86 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 29,
+      "count": 30,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47U0E8:0",
+      "title": "Aeffe SpA Says Court Extends Deadline For Final Crisis Regulation Application To 8 February 2027",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47U0E8:0-aeffe-spa-says-court-extends-deadline-for-final-crisis-regulation-application-to-8-february-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T18:52:52+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T18:56:38.623771+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MIL:AEF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47U0GU:0",
+      "title": "Gulf Cables And Electrical Industries Signs Long-Term Credit Facilities Agreement With A Local Bank",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47U0GU:0-gulf-cables-and-electrical-industries-signs-long-term-credit-facilities-agreement-with-a-local-bank/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T18:51:09+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T18:56:38.623771+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KSE:CABLE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:58cbf46c2094b:0",
+      "title": "What To Expect In Markets This Week: DAVA, ZENA, OTLK, LNAI, CTXR Earnings, Q3 GDP, November PCE Report And More",
+      "url": "https://stocktwits.com/news-articles/markets/equity/what-to-expect-markets-this-week-dec-20-2026/cNdByBRRadS",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T18:50:02+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T18:56:38.623771+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:DAVA",
+          "NASDAQ:ZENA",
+          "NASDAQ:OTLK",
+          "NASDAQ:CTXR"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:4f25aa6b7d6f3:0",
       "title": "Consumer forum settles ₹9.78 lakh health claim after 12 years; policyholder dies awaiting relief",
@@ -1449,6 +1524,25 @@
       }
     },
     {
+      "id": "yahoo:https://www.tikr.com/blog/opinion-ai-will-be-30-40-of-it-budgets-per-dan-ives-microsoft-collects-salesforce-has-to-fight?ref=yahoofinance&tlnk=yf-261220-r465m5vv&.tsrc=rss",
+      "title": "Opinion: AI Will Be “30, 40% of IT Budgets,” per Dan Ives. Microsoft Collects; Salesforce Has to Fight",
+      "url": "https://www.tikr.com/blog/opinion-ai-will-be-30-40-of-it-budgets-per-dan-ives-microsoft-collects-salesforce-has-to-fight?ref=yahoofinance&tlnk=yf-261220-r465m5vv&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysDan Ives said AI will make up 30% to 40% of IT budgets, a shift that favors AI platforms like Microsoft and Snowflake. Microsoft’s revenue rose 19% in its quarter to September, with Azure up 48%, and analysts expect about 20% growth a year through fiscal 2028.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T16:09:25+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T18:56:38.508588+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:binance_news:ed601067f094b:0",
       "title": "Kaspa Advances Post-Quantum Signature Verification; Proposal Ties Fees to Verification Time",
       "url": "https://www.binance.com/en/square/post/400845732841678?utm_source=BinanceNewsRSS",
@@ -1493,6 +1587,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/nvidia-is-trading-closer-to-meme-stocks-than-a-megacap-its-earnings-estimates-arent?ref=yahoofinance&tlnk=yf-261220-9mmc5x24&.tsrc=rss",
+      "title": "Nvidia Is Trading “Closer to Meme Stocks” Than a Megacap. Its Earnings Estimates Aren’t",
+      "url": "https://www.tikr.com/blog/nvidia-is-trading-closer-to-meme-stocks-than-a-megacap-its-earnings-estimates-arent?ref=yahoofinance&tlnk=yf-261220-9mmc5x24&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysNvidia stock jumped 11. 75% on Dec.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T16:02:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T18:56:38.508588+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:moodys:e0e5bc357e2ee:0",
@@ -4086,6 +4199,25 @@
       "published_at": "2026-12-20T10:12:00+08:00",
       "published_date": "2026-12-20",
       "fetched_at": "2026-12-20T18:53:34.740520+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:5793c1316e5293311fd855db3af1135012eca365",
+      "title": "The Stock Market Will Make a Big Move in 2027 if History Repeats (Hint: It's Good News)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27b466d2c74e5aba19cc86530d3099&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f20%2fstock-market-will-make-big-move-2027-good-news%2f&c=17846045697906570302&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Midterm election years (i.e., the second year of the presidential cycle) have historically been the worst for the U.S. stock market. In those year, the S&P 500 has returned an average of 1% since its ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T10:12:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T18:56:40.449611+08:00",
       "crawl_date": "2026-12-20",
       "lang": "en",
       "category": "english",
