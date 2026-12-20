@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T15:14:52.550103+08:00",
-  "count": 240,
+  "generated_at": "2026-12-20T15:38:58.881906+08:00",
+  "count": 252,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:coindar:7db262f13094b:0",
+      "title": "BNB to Release USDC-Settled TradFi Perpetuals on December 21",
+      "url": "https://www.tradingview.com/news/coindar:7db262f13094b:0-bnb-to-release-usdc-settled-tradfi-perpetuals-on-december-21/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Coindar",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T15:31:01+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T15:38:54.199248+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BNBUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:721aef94d094b:0",
+      "title": "Nifty Outlook for December 21: Index likely to remain range-bound; 26,100 breakout key for next leg of rally",
+      "url": "https://www.tradingview.com/news/cnbctv:721aef94d094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T15:27:41+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T15:38:54.199248+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:NIFTY"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47V00V:0",
       "title": "US Senate defeats Mufarrige to serve on Federal Trade Commission",
@@ -311,6 +359,60 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:benzinga:c6d2ff638094b:0",
+      "title": "Trump Says Top Officials Settle Dispute Over Nvidia China Chip Exports After Public Blame Game",
+      "url": "https://www.tradingview.com/news/benzinga:c6d2ff638094b:0-trump-says-top-officials-settle-dispute-over-nvidia-china-chip-exports-after-public-blame-game/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T14:26:57+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T15:38:54.199248+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:1637e69ed094b:0",
+      "title": "'I Wouldn't Want to Be Dario:' Anthony Pompliano Says Nvidia Could Challenge Anthropic's AI Lead",
+      "url": "https://www.tradingview.com/news/benzinga:1637e69ed094b:0-i-wouldn-t-want-to-be-dario-anthony-pompliano-says-nvidia-could-challenge-anthropic-s-ai-lead/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T14:24:56+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T15:38:54.199248+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA",
+          "NASDAQ:SPCX",
+          "NASDAQ:AMZN",
+          "NASDAQ:MSFT",
+          "NASDAQ:META",
+          "NASDAQ:PLTR",
+          "NASDAQ:AMD"
+        ]
+      }
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L3N47T0HI:0",
@@ -5375,6 +5477,25 @@
       "published_at": "2026-12-20T00:00:00+08:00",
       "published_date": "2026-12-20",
       "fetched_at": "2026-12-20T15:22:30.179301+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4c8bc8e45ff4c770d47dd86a908c51189b39cfc0",
+      "title": "Worried About a Market Crash in 2027? These Dynamics Could Be Crucial to Your Stock ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27860ef4704d79a49415317fdc3228&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fworried-market-crash-2027-dynamics-012002733.html&c=11631341002319771117&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Investors are facing a volatile end to the year, and some big questions remain about what the stock market has in store for 2027. While corporate earnings have generally remained strong and some ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T00:00:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T15:38:56.196861+08:00",
       "crawl_date": "2026-12-20",
       "lang": "en",
       "category": "english",
