@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T08:14:41.236194+08:00",
-  "count": 86,
+  "generated_at": "2026-12-20T08:23:37.918640+08:00",
+  "count": 88,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 43,
+      "count": 45,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:marketbeat:81b000655094b:0",
+      "title": "Exagen Targets 2027 Myositis Test Launch, Outlines Autoimmune Diagnostics Pipeline",
+      "url": "https://www.marketbeat.com/instant-alerts/event-exagen-targets-2027-myositis-test-launch-outlines-autoimmune-diagnostics-pipeline-2026-12-19/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T08:12:10+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T08:23:31.804310+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:XGN"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/fluence-energy-flnc-rockets-31-000938190.html?.tsrc=rss",
       "title": "Fluence Energy (FLNC) Rockets 31% Higher In Just 5 Days. Here’s What Happened",
@@ -116,6 +140,30 @@
         "urgency": 2,
         "symbols": [
           "NSE:MAHABANK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:99Bitcoins:b47457af4094b:0",
+      "title": "Arbitrum’s 2027 quantum plan asks holders for one step: register a new wallet key",
+      "url": "https://99bitcoins.com/news/arbitrum-quantum-resistant-wallet-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "99Bitcoins",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T07:24:12+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T08:23:31.804310+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:ARBIUSD"
         ]
       }
     },
