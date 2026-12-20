@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T17:20:43.056182+08:00",
-  "count": 319,
+  "generated_at": "2026-12-20T17:29:43.860843+08:00",
+  "count": 320,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -3324,6 +3324,25 @@
           "NASDAQ:XGN"
         ]
       }
+    },
+    {
+      "id": "msn:62e359504029ae746e00ee73f294289d6941e704",
+      "title": "Earnings Report",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27a00549c746728d57510225b585bf&url=https%3a%2f%2fwww.foxbusiness.com%2fcategory%2fearnings&c=9767696701855075328&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "FOX Business host Charles Payne discusses sentiment and what's driving the market higher on 'Making Money.' Baird investment strategist Ross Mayfield discusses Nike’s fiscal second-quarter earnings ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T08:12:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T17:29:42.763536+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/fluence-energy-flnc-rockets-31-000938190.html?.tsrc=rss",
