@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T11:17:38.096468+08:00",
-  "count": 137,
+  "generated_at": "2026-12-20T11:20:45.853212+08:00",
+  "count": 138,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:marketbeat:6966ae6b5094b:0",
+      "title": "Albany International Unveils New Name, Targets $1.8 Billion Revenue Run Rate by 2030",
+      "url": "https://www.marketbeat.com/instant-alerts/event-albany-international-unveils-new-name-targets-18-billion-revenue-run-rate-by-2030-2026-12-19/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T11:12:12+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T11:20:39.784794+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:AIN"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:5ac1acec5094b:0",
       "title": "iShares iBonds Oct 2028 Term TIPS ETF declares quarterly distribution of $0.4079",
