@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T15:38:58.881906+08:00",
-  "count": 252,
+  "generated_at": "2026-12-20T15:41:51.399054+08:00",
+  "count": 254,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47V00G:0",
+      "title": "Shanghai International Airport Says November Passenger Throughput Up 0.9% Y/Y In Pudong",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47V00G:0-shanghai-international-airport-says-november-passenger-throughput-up-0-9-y-y-in-pudong/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T15:37:42+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T15:41:46.840344+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SSE:600009"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47V00F:0",
+      "title": "Shanghai Putailai New Energy Tech To Invest In Projects",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47V00F:0-shanghai-putailai-new-energy-tech-to-invest-in-projects/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T15:35:45+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T15:41:46.840344+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SSE:603659"
+        ]
+      }
+    },
     {
       "id": "tradingview:coindar:7db262f13094b:0",
       "title": "BNB to Release USDC-Settled TradFi Perpetuals on December 21",
