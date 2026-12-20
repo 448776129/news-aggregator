@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T16:29:44.128730+08:00",
-  "count": 292,
+  "generated_at": "2026-12-20T16:32:39.681035+08:00",
+  "count": 294,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,33 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 27,
+      "count": 28,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47U00E:0",
+      "title": "China's November soybean imports from Brazil fall amid weak demand",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47U00E:0-china-s-november-soybean-imports-from-brazil-fall-amid-weak-demand/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T16:29:30+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T16:32:35.377290+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "yahoo:https://stocktwits.com/news-articles/markets/equity/nvidia-amd-arm-betting-big-200-billion-ai-chip-opportunity-beth-kindig/cNdBHEnRadW?.tsrc=rss",
       "title": "Nvidia, AMD, Arm Are Betting Big On This $200 Billion AI Chip Opportunity, Says Beth Kindig: ‘Wall Street Is Panicking’",
@@ -841,6 +863,28 @@
         "symbols": [
           "CRYPTO:BNBUSD"
         ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:3fa507859094b:0",
+      "title": "'The American Dream Isn't Dead:' Kevin O'Leary Shares 4 Wealth-Building Rules for Young Americans",
+      "url": "https://www.tradingview.com/news/benzinga:3fa507859094b:0-the-american-dream-isn-t-dead-kevin-o-leary-shares-4-wealth-building-rules-for-young-americans/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T15:28:59+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T16:32:35.377290+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
