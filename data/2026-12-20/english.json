@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T12:26:45.400538+08:00",
-  "count": 157,
+  "generated_at": "2026-12-20T12:29:45.100753+08:00",
+  "count": 159,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:d60f829598fb1:0",
+      "title": "Army divers join Asansol mine rescue, scant hope of survivors a week on",
+      "url": "https://www.tradingview.com/news/moodys:d60f829598fb1:0-army-divers-join-asansol-mine-rescue-scant-hope-of-survivors-a-week-on/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T12:20:53+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T12:29:37.180488+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:COALINDIA"
+        ]
+      }
+    },
     {
       "id": "tradingview:marketbeat:f65989cd4094b:0",
       "title": "Lyell Immunopharma’s CAR T Therapy Shows 92% Response Rate as FDA Filing Nears",
@@ -3425,6 +3449,25 @@
       "published_at": "2026-12-20T00:00:00+08:00",
       "published_date": "2026-12-20",
       "fetched_at": "2026-12-20T12:26:41.782051+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:fa29475782ab0326d49d544fe55624a0e0d36a56",
+      "title": "Worried About a Market Crash in 2027? These Dynamics Could Be Crucial to Your Stock ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2759b1c47546eb9f4141131ad96bc0&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fworried-market-crash-2027-dynamics-012002733.html&c=11631341002319771117&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Investors are facing a volatile end to the year, and some big questions remain about what the stock market has in store for 2027. While corporate earnings have generally remained strong and some ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T00:00:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T12:29:39.003569+08:00",
       "crawl_date": "2026-12-20",
       "lang": "en",
       "category": "english",
