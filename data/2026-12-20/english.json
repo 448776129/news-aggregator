@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T15:05:42.824263+08:00",
-  "count": 235,
+  "generated_at": "2026-12-20T15:09:21.051242+08:00",
+  "count": 238,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,32 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:stocktwits:ba9d5b250094b:0",
+      "title": "AI Boom Faces New Threats As Apollo’s Torsten Slok Warns Wall Street Is Too Optimistic About 2027",
+      "url": "https://stocktwits.com/news-articles/markets/equity/ai-boom-faces-new-threats-apollo-torsten-slok-wall-street-2027-optimistic/cNdBt7ARadQ",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T15:03:26+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T15:09:15.869063+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA",
+          "NASDAQ:QQQ",
+          "NASDAQ:AIQ"
+        ]
+      }
+    },
     {
       "id": "tradingview:newsbtc:b8b56fe8a094b:0",
       "title": "BNB Price Is More Tied to Binance Flows Than at Any Point Since 2019",
@@ -3871,6 +3897,25 @@
       "extra": {}
     },
     {
+      "id": "msn:12a1e38de67b7210d6d009a69c2b22e2df40cf65",
+      "title": "Earnings Report",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b277f1cb5fe48ca9b69369faba61771&url=https%3a%2f%2fwww.foxbusiness.com%2fcategory%2fearnings&c=9767696701855075328&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Discover the latest earnings reports, financial news, and insights on company performance. Stay informed with Fox Business for quarterly and annual earnings updates and market trends.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T01:01:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T15:09:17.660363+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:37c5d7049094b:0",
       "title": "Real estate stocks rise alongside broader markets; 2027 may hold positive surprises",
       "url": "https://seekingalpha.com/news/4684761-real-estate-stocks-rise-alongside-broader-markets-2027-may-hold-positive-surprises?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -5124,6 +5169,25 @@
       "published_at": "2026-12-20T00:00:00+08:00",
       "published_date": "2026-12-20",
       "fetched_at": "2026-12-20T15:05:38.435545+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:ae72f9d8bdc2988da6f8c4f68b249e71fa7fb5ef",
+      "title": "Worried About a Market Crash in 2027? These Dynamics Could Be Crucial to Your Stock ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b277f1b92494f17bbd40219c521a228&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fworried-market-crash-2027-dynamics-012002733.html&c=11631341002319771117&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Investors are facing a volatile end to the year, and some big questions remain about what the stock market has in store for 2027. While corporate earnings have generally remained strong and some ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T00:00:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T15:09:17.660363+08:00",
       "crawl_date": "2026-12-20",
       "lang": "en",
       "category": "english",
