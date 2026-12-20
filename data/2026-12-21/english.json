@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-21T03:20:51.182647+08:00",
-  "count": 50,
+  "generated_at": "2026-12-21T03:30:06.148730+08:00",
+  "count": 51,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 15,
+      "count": 16,
       "error": ""
     }
   ],
@@ -235,6 +235,25 @@
       "published_at": "2026-12-21T02:29:42+08:00",
       "published_date": "2026-12-21",
       "fetched_at": "2026-12-21T02:35:44.803206+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/articles/lutnick-faces-fresh-republican-criticism-182408718.html?.tsrc=rss",
+      "title": "Lutnick Faces Fresh Republican Criticism Over Nvidia Chips",
+      "url": "https://finance.yahoo.com/technology/articles/lutnick-faces-fresh-republican-criticism-182408718.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Republican senators stepped up their criticism of Commerce Secretary Howard Lutnick on Sunday over his department’s handling of chip export controls, questioning his explanation of how advanced Nvidia Corp. chips ended up in China.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T02:24:08+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T03:30:00.639865+08:00",
       "crawl_date": "2026-12-21",
       "lang": "en",
       "category": "english",
