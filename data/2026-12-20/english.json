@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-20T16:50:39.394202+08:00",
-  "count": 299,
+  "generated_at": "2026-12-20T16:53:43.780102+08:00",
+  "count": 303,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N46Q0NK:0",
+      "title": "China taps more copper concentrate from Russia even as total imports fall",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N46Q0NK:0-china-taps-more-copper-concentrate-from-russia-even-as-total-imports-fall/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T16:47:16+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T16:53:36.652701+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:403ecd298094b:0",
+      "title": "World Liberty CEO Fires Back At Justin Sun, Defends USD1 Backing Amid Stablecoin Feud: 'You Are a Serial Liar'",
+      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/world-liberty-ceo-fires-back-at-justin-sun-defends-usd-1-backing-amid-stablecoin-feud/cNdBHUuRadh",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T16:45:29+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T16:53:36.652701+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:USD1WUSD",
+          "CRYPTO:WLFIOUSD",
+          "CRYPTO:TRXUSD"
+        ]
+      }
+    },
     {
       "id": "yahoo:87ca2362c64fada88bcbdc514b09b70ba0320a88",
       "title": "Democrats Take Control of Congress on Jan. 3. History Says Stocks Have Done This After Every Midterm Since 1950 — With 1 Catch.",
@@ -3018,6 +3066,25 @@
       "published_at": "2026-12-20T08:00:00+08:00",
       "published_date": "2026-12-20",
       "fetched_at": "2026-12-20T16:11:36.988961+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:ddc568381352915d92411a3b9507631e50744a1f",
+      "title": "刚投中兴26亿港元，朱一明又出手了",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b279790b5994d07bc10015a11f36779&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fmarketresearch%2f2026-12-20%2fdoc-inketqqe9258758.shtml&c=1736236800080153292&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "2026年7月，长鑫科技登陆科创板，中兴通讯作为战略投资者参与配售，获配约1824万股。五个月后，长鑫成为中兴通讯股东，双方交叉持股。 双方约定，中兴通讯在网络设备（5G基站、路由器）、服务器（自研/OEM）、移动终端（手机）等领域，优先导入并规模化应用长鑫的存储芯片；长鑫则助力中兴通讯在手机领域，尽早完成基于高通旗舰平台的LP5X 10667的验证。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T08:00:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T16:53:38.614556+08:00",
       "crawl_date": "2026-12-20",
       "lang": "en",
       "category": "english",
@@ -6566,6 +6633,25 @@
       "published_at": "2026-12-20T00:00:00+08:00",
       "published_date": "2026-12-20",
       "fetched_at": "2026-12-20T16:38:48.210155+08:00",
+      "crawl_date": "2026-12-20",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e6d3a31d39b7f03603e9cbb52136a6a903867d8f",
+      "title": "Worried About a Market Crash in 2027? These Dynamics Could Be Crucial to Your Stock ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b279790b5994d07bc10015a11f36779&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fworried-market-crash-2027-dynamics-012002733.html&c=11631341002319771117&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Investors are facing a volatile end to the year, and some big questions remain about what the stock market has in store for 2027. While corporate earnings have generally remained strong and some ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-20T00:00:00+08:00",
+      "published_date": "2026-12-20",
+      "fetched_at": "2026-12-20T16:53:38.614556+08:00",
       "crawl_date": "2026-12-20",
       "lang": "en",
       "category": "english",
