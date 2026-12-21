@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T03:06:01.861011+08:00",
-  "count": 659,
+  "generated_at": "2026-12-22T03:08:54.925492+08:00",
+  "count": 661,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,55 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_AQN2MZ0KN:0",
+      "title": "Argentina economic activity falls a larger-than-forecast 1.8% in October",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AQN2MZ0KN:0-argentina-economic-activity-falls-a-larger-than-forecast-1-8-in-october/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T03:08:03+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:08:49.440068+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261221005286:0",
+      "title": "Grains Move Up in Low-Volume Trade — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261221005286:0-grains-move-up-in-low-volume-trade-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T03:06:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:08:49.440068+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZC1!",
+          "CBOT:ZS1!",
+          "CBOT:ZW1!",
+          "CBOT:KE1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47W0L5:0",
       "title": "Pennsylvania Health Department Reports 1,984 Measles Cases In 2026 As Of Dec 21",
