@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T03:20:51.555430+08:00",
-  "count": 668,
+  "generated_at": "2026-12-22T03:23:53.427554+08:00",
+  "count": 670,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,35 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 35,
+      "count": 36,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:dpa_afx:d087b30ccb27f:0",
+      "title": "Google To Launch Gemini Helium, Replacing Gemini 4 Hydrogen",
+      "url": "https://www.tradingview.com/news/dpa_afx:d087b30ccb27f:0-google-to-launch-gemini-helium-replacing-gemini-4-hydrogen/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T03:22:45+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:23:48.553975+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOG"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47W0LR:0",
       "title": "Gold slips to near three-week low as rate-hike bets lift yields",
@@ -375,6 +399,25 @@
           "SIX:SMI"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.trefis.com/stock/rsp/articles/637018/equal-weight-beat-the-s-p-500-switch-now/2026-12-21?.tsrc=rss",
+      "title": "Equal Weight Beat The S&P 500. Switch Now?",
+      "url": "https://www.trefis.com/stock/rsp/articles/637018/equal-weight-beat-the-s-p-500-switch-now/2026-12-21?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The average S&P 500 stock beat the index by 5.8 points so far in 2026, counting dividends, the widest lead in a rising year since 2010. Rebuilt from its holdings, the index got just 0.3 points of its gain from its ten largest companies, about 41% of it on New Year’s Eve, and 8.3 points from the other 492. A lead this big has come five times since 2004, and it said nothing reliable about the next year.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T03:00:09+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:23:48.430320+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261221005264:0",
