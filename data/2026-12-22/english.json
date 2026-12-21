@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T00:29:58.342655+08:00",
-  "count": 103,
+  "generated_at": "2026-12-22T00:32:57.789203+08:00",
+  "count": 142,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -33,11 +33,669 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 7,
+      "count": 9,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47W0T7:0",
+      "title": "Corn, soybean bids steady-lower in muted pre-holiday trading",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47W0T7:0-corn-soybean-bids-steady-lower-in-muted-pre-holiday-trading/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:32:40+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZC1!",
+          "CBOT:ZS1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-21:newsml_AQN2MYYY3:0",
+      "title": "U.S. 6-month bills high rate 4.500%",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-21:newsml_AQN2MYYY3:0-u-s-6-month-bills-high-rate-4-500/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:31:42+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-21:newsml_AQN2MYYY5:0",
+      "title": "U.S. 3-month bills high rate 4.345%",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-21:newsml_AQN2MYYY5:0-u-s-3-month-bills-high-rate-4-345/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:31:40+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:67dfa4cf8094b:0",
+      "title": "Naughty or Nice? The S&P 500’s biggest winners and losers of 2026",
+      "url": "https://seekingalpha.com/news/4685287-naughty-or-nice-the-s-and-p-500-s-biggest-winners-and-losers-of-2026?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:31:13+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MRNA",
+          "NASDAQ:SNDK",
+          "NASDAQ:MU",
+          "NYSE:DELL",
+          "NASDAQ:PANW",
+          "NASDAQ:OKTA",
+          "NASDAQ:FTNT",
+          "NYSE:BE",
+          "NASDAQ:AMD",
+          "NYSE:SN",
+          "NYSE:FICO",
+          "NYSE:FIS",
+          "NASDAQ:INTU",
+          "NASDAQ:COIN",
+          "NASDAQ:LULU",
+          "NASDAQ:CSGP",
+          "NYSE:BSX",
+          "NYSE:RDDT",
+          "NYSE:NKE",
+          "NASDAQ:PODD",
+          "SP:SPX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261221004417:0",
+      "title": "ICE Canola Moves Upward to Start New Week",
+      "url": "https://www.tradingview.com/news/DJN_DN20261221004417:0-ice-canola-moves-upward-to-start-new-week/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:31:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEUS:RS1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261221004411_20261221004411:0",
+      "title": "US 3-Month Bills: 4.345%; 4.00% At High",
+      "url": "https://www.tradingview.com/news/DJN_DN20261221004411_20261221004411:0-us-3-month-bills-4-345-4-00-at-high/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:31:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261221004411_20261221004412:0",
+      "title": "US 3-Month Bills: Bid-To-Cover 2.82",
+      "url": "https://www.tradingview.com/news/DJN_DN20261221004411_20261221004412:0-us-3-month-bills-bid-to-cover-2-82/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:31:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261221004411_20261221004413:0",
+      "title": "US 3-Month Bills: Indirect Bid 58.7%; Direct Bid 7.8%",
+      "url": "https://www.tradingview.com/news/DJN_DN20261221004411_20261221004413:0-us-3-month-bills-indirect-bid-58-7-direct-bid-7-8/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:31:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261221004414_20261221004414:0",
+      "title": "US 6-Month Bills: 4.500%; 10.68% At High",
+      "url": "https://www.tradingview.com/news/DJN_DN20261221004414_20261221004414:0-us-6-month-bills-4-500-10-68-at-high/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:31:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261221004414_20261221004415:0",
+      "title": "US 6-Month Bills: Bid-To-Cover 2.69",
+      "url": "https://www.tradingview.com/news/DJN_DN20261221004414_20261221004415:0-us-6-month-bills-bid-to-cover-2-69/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:31:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261221004414_20261221004416:0",
+      "title": "US 6-Month Bills: Indirect Bid 52.9%; Direct Bid 10.3%",
+      "url": "https://www.tradingview.com/news/DJN_DN20261221004414_20261221004416:0-us-6-month-bills-indirect-bid-52-9-direct-bid-10-3/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:31:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c06f0e8956c71:0",
+      "title": "Íslandsbanki hf. (ISB) Offers Up to ISK 2,000M in Share Buyback",
+      "url": "https://www.tradingview.com/news/tradingview:c06f0e8956c71:0-slandsbanki-hf-isb-offers-up-to-isk-2-000m-in-share-buyback/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:31:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXICE:ISB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:af31f30fd6d59:0",
+      "title": "Íslandsbanki hf.: Announcement on repurchase of own shares through reverse auction",
+      "url": "https://www.tradingview.com/news/modular_finance:af31f30fd6d59:0-slandsbanki-hf-announcement-on-repurchase-of-own-shares-through-reverse-auction/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:31:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXICE:ISB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:the_block:3d1e5653d094b:0",
+      "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
+      "url": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:30:54+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:e9f2be448094b:0",
+      "title": "Alvotech’s Financial Calendar for 2027",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425433/0/en/alvotech-s-financial-calendar-for-2027.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:30:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ALVO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:646cb3480fbb1:0",
+      "title": "Bahnhof (BAHN_B) Faces Compulsory Redemption and Delisting After Telenor Reaches 97.7%",
+      "url": "https://www.tradingview.com/news/tradingview:646cb3480fbb1:0-bahnhof-bahn_b-faces-compulsory-redemption-and-delisting-after-telenor-reaches-97-7/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:30:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:BAHN_B"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:1efcafd91094b:0",
+      "title": "Nike's 5% Yield Is Tempting—But Patience Has a Price",
+      "url": "https://www.dividendstocks.com/articles/nikes-5-yield-is-temptingbut-patience-has-a-price/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:30:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NKE",
+          "NYSE:ONON",
+          "NYSE:BA",
+          "NYSE:UNH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:799b9feee7c8e:0",
+      "title": "Outcome of the extended acceptance period for Telenor's mandatory offer to the remaining shareholders of Bahnhof",
+      "url": "https://www.tradingview.com/news/modular_finance:799b9feee7c8e:0-outcome-of-the-extended-acceptance-period-for-telenor-s-mandatory-offer-to-the-remaining-shareholders-of-bahnhof/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:30:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OSL:TEL",
+          "OMXSTO:BAHN_B"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-21:newsml_RSU2052Ia:0",
+      "title": "REG - Haleon PLC - Transactions in Own Shares",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-21:newsml_RSU2052Ia:0-reg-haleon-plc-transactions-in-own-shares/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:30:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:HLN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261221004398:0",
+      "title": "Nymex Overview: Oil Up on Ongoing Middle East Tensions — OPIS",
+      "url": "https://www.tradingview.com/news/DJN_DN20261221004398:0-nymex-overview-oil-up-on-ongoing-middle-east-tensions-opis/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:29:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:1fbf9b59f094b:0",
+      "title": "Invesco Zacks Multi-Asset Income ETF declares quarterly distribution of $0.1120",
+      "url": "https://seekingalpha.com/news/4685298-invesco-zacks-multi-asset-income-etf-declares-quarterly-distribution-of-01120?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:28:54+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:CVY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:63794061c094b:0",
+      "title": "Invesco WilderHill Clean Energy ETF declares quarterly distribution of $0.3502",
+      "url": "https://seekingalpha.com/news/4685297-invesco-wilderhill-clean-energy-etf-declares-quarterly-distribution-of-03502?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:28:17+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:PBW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:5d65fb32f094b:0",
+      "title": "Anthropic's Expansion Runs Into Fresh Complications",
+      "url": "https://www.gurufocus.com/news/9265568/anthropics-expansion-runs-into-fresh-complications",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:28:07+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT",
+          "NASDAQ:NVDA",
+          "NYSE:NSCL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:b2c4cf4da094b:0",
+      "title": "Invesco Water Resources ETF2 declares quarterly distribution of $0.0822",
+      "url": "https://seekingalpha.com/news/4685296-invesco-water-resources-etf2-declares-quarterly-distribution-of-00822?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:27:40+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PHO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:9e571382d094b:0",
+      "title": "Invesco S&P Ultra Dividend Revenue ETF declares quarterly distribution of $0.8238",
+      "url": "https://seekingalpha.com/news/4685295-invesco-sp-ultra-dividend-revenue-etf-declares-quarterly-distribution-of-08238?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:27:05+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:RDIV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:61dc89184094b:0",
+      "title": "Invesco S&P SmallCap Value with Momentum ETF declares quarterly distribution of $0.4142",
+      "url": "https://seekingalpha.com/news/4685294-invesco-sp-smallcap-value-with-momentum-etf-declares-quarterly-distribution-of-04142?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:26:28+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:XSVM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:4001cb79a094b:0",
+      "title": "Mineralys Eyes ‘Early January’ Launch Of Its First-Ever FDA-Approved Drug – Retail Sees ‘Major Competitive Advantage’ Over AstraZeneca’s Baxfendy",
+      "url": "https://stocktwits.com/news-articles/markets/equity/mineralys-eyes-early-january-launch-of-its-first-ever-fda-approved-drug-retail-sees-major-competitive-advantage-over-astra-zeneca-s-baxfendy/cNdQgW0RaE7",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:26:24+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MLYS"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261221004148:0",
       "title": "AST SpaceMobile Joins Wireless Carriers' Challenge to SpaceX — Barrons.com",
@@ -63,6 +721,61 @@
           "NASDAQ:SPCX",
           "NASDAQ:TMUS",
           "NYSE:VZ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:2ce7e8c90094b:0",
+      "title": "Invesco S&P SmallCap Utilities & Communication Services ETF declares quarterly distribution of $0.3385",
+      "url": "https://seekingalpha.com/news/4685293-invesco-sp-smallcap-utilities-communication-services-etf-declares-quarterly-distribution-of-03385?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:25:52+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PSCU"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:56f52653c094b:0",
+      "title": "Amazon ends ban on outside AI shopping bots with Instinct",
+      "url": "https://seekingalpha.com/news/4685266-amazon-ends-ban-on-outside-ai-shopping-bots-with-instinct?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:25:05+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMZN",
+          "NASDAQ:META",
+          "NASDAQ:OPENAI",
+          "NASDAQ:GOOG",
+          "NASDAQ:GOOGL",
+          "NASDAQ:ANT",
+          "NASDAQ:SPCX",
+          "NASDAQ:BIOT"
         ]
       }
     },
@@ -115,6 +828,59 @@
       }
     },
     {
+      "id": "tradingview:seekingalpha:f11667e3f094b:0",
+      "title": "Dine Brands gains after report activist Engaged Capital pushes for sale",
+      "url": "https://seekingalpha.com/news/4685270-dine-brands-gains-after-report-activist-engaged-capital-pushes-for-sale?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:24:25+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:DIN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:0ed94356e094b:0",
+      "title": "JPMorgan Names Top 7 Semiconductor Stocks for 2027",
+      "url": "https://www.gurufocus.com/news/9265465/jpmorgan-names-top-7-semiconductor-stocks-for-2027",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:24:14+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TXN",
+          "NASDAQ:ADI",
+          "NASDAQ:KLAC",
+          "NASDAQ:SNPS",
+          "NASDAQ:MKSI",
+          "NASDAQ:AVGO"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-21:newsml_RSU2084Ia:0",
       "title": "REG - Lazard Asset Mgmnt MTU Aero Engines AG - Form 8.3 - Lazard Asset Management - MTU Aero",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-21:newsml_RSU2084Ia:0-reg-lazard-asset-mgmnt-mtu-aero-engines-ag-form-8-3-lazard-asset-management-mtu-aero/",
@@ -159,6 +925,30 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:8f28bf114094b:0",
+      "title": "Invesco S&P SmallCap Quality ETF declares quarterly distribution of $0.0592",
+      "url": "https://seekingalpha.com/news/4685291-invesco-sp-smallcap-quality-etf-declares-quarterly-distribution-of-00592?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:24:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOE:XSHQ"
         ]
       }
     },
@@ -208,6 +998,123 @@
         "urgency": 2,
         "symbols": [
           "TSX:SOBO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:59f4fc773094b:0",
+      "title": "Invesco S&P SmallCap Momentum ETF declares quarterly distribution of $0.4478",
+      "url": "https://seekingalpha.com/news/4685284-invesco-sp-smallcap-momentum-etf-declares-quarterly-distribution-of-04478?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:23:15+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:XSMO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:d8a9d8953094b:0",
+      "title": "RESULTS OF MEETING OF THE ETP SECURITYHOLDERS",
+      "url": "https://www.globenewswire.com/news-release/2026/12/21/3425431/0/en/results-of-meeting-of-the-etp-securityholders.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:23:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c2cc687cc5493:0",
+      "title": "WisdomTree Multi Asset Issuer Public Limited Company Cuts Security Principal 90%",
+      "url": "https://www.tradingview.com/news/tradingview:c2cc687cc5493:0-wisdomtree-multi-asset-issuer-public-limited-company-cuts-security-principal-90/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:23:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:d263b8584094b:0",
+      "title": "Invesco S&P SmallCap Materials ETF declares quarterly distribution of $0.5895",
+      "url": "https://seekingalpha.com/news/4685282-invesco-sp-smallcap-materials-etf-declares-quarterly-distribution-of-05895?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:22:36+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PSCM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:7d310a530094b:0",
+      "title": "Anthropic Stock Faces a Looming Billion-Share Test",
+      "url": "https://www.gurufocus.com/news/9265440/anthropic-stock-faces-a-looming-billionshare-test",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:22:30+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.756616+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT",
+          "NASDAQ:NDX"
         ]
       }
     },
@@ -660,6 +1567,25 @@
       "extra": {}
     },
     {
+      "id": "yahoo:af3fb199585e175b72435105ada3b185e00e1023",
+      "title": "President Donald Trump Is About to Enter the Third Year of His Presidency. History Has Fantastic News for Stock Market Investors",
+      "url": "https://www.fool.com/investing/2026/12/21/president-donald-trump-is-about-to-enter-the-third-year-of-his-presidency-history-has-fantastic-news-for-stock-market-investors/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "History says the third year of a presidential term is the best for stocks, but focusing on the long term is still the way to go.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:20:01+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.948177+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:6761ac54d2a74:0",
       "title": "LyondellBasell Industries NV Stock 12‑Month Price Target Cut to $66.37, Implies 41% Upside",
       "url": "https://www.tradingview.com/news/tradingview:6761ac54d2a74:0-lyondellbasell-industries-nv-stock-12-month-price-target-cut-to-66-37-implies-41-upside/",
@@ -891,6 +1817,25 @@
           "LSE:YCA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/21/why-energy-fuels-stock-popped-then-dropped-today/?.tsrc=rss",
+      "title": "Why Energy Fuels Stock Popped Then Dropped Today",
+      "url": "https://www.fool.com/investing/2026/12/21/why-energy-fuels-stock-popped-then-dropped-today/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Energy Fuels is buying more than 1,000 tons of rare earths. Is that a good idea?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:16:48+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:32:50.948177+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026-12-21:newsml_APNCBTGK4:0",
