@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-21T08:29:49.065050+08:00",
-  "count": 236,
+  "generated_at": "2026-12-21T08:32:45.638180+08:00",
+  "count": 240,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 9,
+      "count": 8,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47W017:0",
+      "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47W017:0-openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T08:31:06+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T08:32:37.041108+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:OPENAI"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:f6c486543d3ac:0",
       "title": "China, India refiners seek more flexibility in 2027 Gulf crude contracts",
@@ -129,6 +153,31 @@
         "urgency": 2,
         "symbols": [
           "SSE:600491"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:smallcaps:7ddb44434094b:0",
+      "title": "Peter Warren Gains Chinese Car Orders But Forecasts Loss",
+      "url": "https://smallcaps.com.au/article/peter-warren-gains-chinese-car-orders-but-forecasts-loss-99656e90",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Small Caps",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T08:22:14+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T08:32:37.041108+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:PWR",
+          "ASX:ASG"
         ]
       }
     },
@@ -5533,6 +5582,44 @@
       "published_at": "2026-12-21T00:03:01+08:00",
       "published_date": "2026-12-21",
       "fetched_at": "2026-12-21T00:17:50.030493+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:50df689919b434915be1d73e4b8cb83ec97503f1",
+      "title": "US Stock Market Today",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2873a513ce481992ae5d4df40d58f8&url=https%3a%2f%2fwww.livemint.com%2fmarket%2fus-market&c=4181065954246735563&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Track the latest updates from the US stock market. Get real-time data on Dow Jones, Nasdaq, S&P 500, top gainers, losers, and expert analysis—all in one place.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T00:00:00+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T08:32:39.083953+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:f3404bc8688a201a25867c5f23ddddecfb887085",
+      "title": "Stock-Market Outlook",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2873a513ce481992ae5d4df40d58f8&url=https%3a%2f%2fbusinessmirror.com.ph%2f2026%2f12%2f21%2fstock-market-outlook-216%2f&c=7541760834193020118&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Last week SHARE prices gained on a busy week marked by the central bank’s fifth interest rate increase for the year and the conviction and removal from office of Vice President Sara Z. Duterte. The ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T00:00:00+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T08:32:39.083953+08:00",
       "crawl_date": "2026-12-21",
       "lang": "en",
       "category": "english",
