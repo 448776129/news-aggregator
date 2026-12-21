@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T00:17:49.975847+08:00",
-  "count": 61,
+  "generated_at": "2026-12-22T00:21:00.155801+08:00",
+  "count": 74,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -33,11 +33,227 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-21:newsml_RSU2081Ia:0",
+      "title": "REG - City Natural Res PLC - Sale of Shares from Treasury",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-21:newsml_RSU2081Ia:0-reg-city-natural-res-plc-sale-of-shares-from-treasury/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:20:30+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:20:52.161033+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:CYN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:6761ac54d2a74:0",
+      "title": "LyondellBasell Industries NV Stock 12‑Month Price Target Cut to $66.37, Implies 41% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:6761ac54d2a74:0-lyondellbasell-industries-nv-stock-12-month-price-target-cut-to-66-37-implies-41-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:20:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:20:52.161033+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LYB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-21:newsml_RSU2078Ia:0",
+      "title": "REG - Critical Metals PLC - Result of AGM",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-21:newsml_RSU2078Ia:0-reg-critical-metals-plc-result-of-agm/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:20:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:20:52.161033+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:CRTM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261221004369:0",
+      "title": "Any Long-Term Dollar Decline May Take Time To Reemerge, JPMorgan Says — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261221004369:0-any-long-term-dollar-decline-may-take-time-to-reemerge-jpmorgan-says-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:19:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:20:52.161033+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-21:newsml_RSU2077Ia:0",
+      "title": "REG - Polar Cap Glb Health - Issue of Equity",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-21:newsml_RSU2077Ia:0-reg-polar-cap-glb-health-issue-of-equity/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:18:22+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:20:52.161033+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:PCGH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47W0CE:0",
+      "title": "Lawyer admits to misusing AI in challenge to law firm Fenwick’s FTX settlement",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47W0CE:0-lawyer-admits-to-misusing-ai-in-challenge-to-law-firm-fenwick-s-ftx-settlement/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:18:21+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:20:52.161033+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:636fe800b50fa:0",
+      "title": "Piper Sandler maintains Darden Restaurants at Neutral, raises price target to $260 from $255",
+      "url": "https://www.tradingview.com/news/tradingview:636fe800b50fa:0-piper-sandler-maintains-darden-restaurants-at-neutral-raises-price-target-to-260-from-255/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:18:21+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:20:52.161033+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:DRI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:681fe0dee094b:0",
+      "title": "Rio Tinto buys Stellantis stake in McEwen Copper for $228M",
+      "url": "https://seekingalpha.com/news/4685190-rio-tinto-buys-stellantis-stake-in-mcewen-copper-for-228m?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:17:18+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:20:52.161033+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:MUX",
+          "NYSE:RIO",
+          "NYSE:STLA",
+          "LSE:RIO",
+          "MIL:STLAM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-21:newsml_RSU2076Ia:0",
+      "title": "REG - Bridgewater Assocs. Yellow Cake PLC - Form 8.3 Yellow Cake PLC",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-21:newsml_RSU2076Ia:0-reg-bridgewater-assocs-yellow-cake-plc-form-8-3-yellow-cake-plc/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:17:13+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:20:52.161033+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:YCA"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-21:newsml_APNCBTGK4:0",
       "title": "POLONIA Rate falls 0.02 pp.",
@@ -306,6 +522,30 @@
       }
     },
     {
+      "id": "tradingview:seekingalpha:6f4b8fb3c094b:0",
+      "title": "Stripe's stablecoin infrastructure unit bags final federally chartered national trust bank approval",
+      "url": "https://seekingalpha.com/news/4685269-stripes-stablecoin-infrastructure-unit-bags-final-federally-chartered-national-trust-bank-approval?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:12:23+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:20:52.161033+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:STRIPE"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47W0I0:0",
       "title": "Sony Has Withdrawn A Proposal To Acquire Camera Lens Maker Tamron, Nikkei Reports",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47W0I0:0-sony-has-withdrawn-a-proposal-to-acquire-camera-lens-maker-tamron-nikkei-reports/",
@@ -518,6 +758,73 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/21/elon-musk-cars-will-shrink-to-5-percent-tesla-revenue-other-95-worth-today/?.tsrc=rss",
+      "title": "Elon Musk Says Cars Will Shrink to About 5% of Tesla's Revenue. Here's What the Other 95% Is Worth Today.",
+      "url": "https://www.fool.com/investing/2026/12/21/elon-musk-cars-will-shrink-to-5-percent-tesla-revenue-other-95-worth-today/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "No one’s firmly predicting the future. But a bunch of investors are betting real money on the one they clearly think is compelling and plausible.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:09:01+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:20:52.023282+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "finnhub:8930230",
+      "title": "Here's why Jim Cramer sees a buying opportunity as Micron shares slide",
+      "url": "https://www.cnbc.com/investingclub/2026/12/21/heres-why-jim-cramer-sees-a-buying-opportunity-as-micron-shares-slide.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Micron fell more than 2% on Monday, extending Friday's 6% decline despite the company delivering strong quarterly results and guidance Thursday evening.",
+      "content": "Micron fell more than 2% on Monday, extending Friday's 6% decline despite the company delivering strong quarterly results and guidance Thursday evening.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:08:43+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:20:52.335423+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108574089-1797562556760-gettyimages-2310322735-vcg111690067430.jpeg?v=1797595803&w=1920&h=1080"
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47W0GX:0",
+      "title": "AT&T to invest $75 million in cybersecurity efforts to resolve US probe",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47W0GX:0-at-t-to-invest-75-million-in-cybersecurity-efforts-to-resolve-us-probe/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:08:34+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:20:52.161033+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:T"
+        ]
       }
     },
     {
