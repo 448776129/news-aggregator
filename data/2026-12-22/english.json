@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T02:56:56.597323+08:00",
-  "count": 641,
+  "generated_at": "2026-12-22T03:03:14.144382+08:00",
+  "count": 658,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 4,
+      "count": 6,
       "error": ""
     },
     {
@@ -33,11 +33,231 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 34,
+      "count": 35,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47W0L5:0",
+      "title": "Pennsylvania Health Department Reports 1,984 Measles Cases In 2026 As Of Dec 21",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47W0L5:0-pennsylvania-health-department-reports-1-984-measles-cases-in-2026-as-of-dec-21/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T03:02:17+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:02:59.296333+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tmx_newsfile:dfe82e7bd094b:0",
+      "title": "Pacific Booker Announces Effective Date of Name Change to Libra Copper Corporation",
+      "url": "https://www.newsfilecorp.com/release/329595/Pacific-Booker-Announces-Effective-Date-of-Name-Change-to-Libra-Copper-Corporation",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TMX Newsfile",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T03:01:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:02:59.296333+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:BKM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261221005273:0",
+      "title": "Volkswagen's Scout Motors Escalates Its Legal War Against Car Dealers — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261221005273:0-volkswagen-s-scout-motors-escalates-its-legal-war-against-car-dealers-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T03:01:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:02:59.296333+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:VOW",
+          "NASDAQ:LCID",
+          "NASDAQ:TSLA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:f10375b09c8a2:0",
+      "title": "Swiss Market Ends Flat After Lackluster Session",
+      "url": "https://www.tradingview.com/news/dpa_afx:f10375b09c8a2:0-swiss-market-ends-flat-after-lackluster-session/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T03:00:25+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:02:59.296333+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SIX:SMI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261221005264:0",
+      "title": "GDP Revision and PCE Prices on Tap — Data Week Ahead Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261221005264:0-gdp-revision-and-pce-prices-on-tap-data-week-ahead-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T03:00:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:02:59.296333+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ECONOMICS:USEHS",
+          "ECONOMICS:USEHSMM",
+          "ECONOMICS:USCCI",
+          "ECONOMICS:USDGO",
+          "FRED:GDP",
+          "FRED:PI",
+          "ECONOMICS:USPI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:13a4918093c43:0",
+      "title": "Key facts: WDS sees 30% sales growth; exits projects, drops targets; keeps 57% LNG pledge",
+      "url": "https://www.tradingview.com/news/tradingview:13a4918093c43:0-key-facts-wds-sees-30-sales-growth-exits-projects-drops-targets-keeps-57-lng-pledge/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T03:00:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:02:59.296333+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:WDS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:b20f106595f03:0",
+      "title": "Nordic Iron Ore AB (publ) (NIO) Approves SEK 27.2M Rights Issue",
+      "url": "https://www.tradingview.com/news/tradingview:b20f106595f03:0-nordic-iron-ore-ab-publ-nio-approves-sek-27-2m-rights-issue/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T03:00:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:02:59.296333+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:NIO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:modular_finance:b7ae3220a7299:0",
+      "title": "Nordic Iron resolves on a rights issue of approximately SEK 27.2 million and enters into a bridge loan agreement of SEK 3.0 million",
+      "url": "https://www.tradingview.com/news/modular_finance:b7ae3220a7299:0-nordic-iron-resolves-on-a-rights-issue-of-approximately-sek-27-2-million-and-enters-into-a-bridge-loan-agreement-of-sek-3-0-million/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MFN by Modular Finance",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T03:00:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:02:59.296333+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXSTO:NIO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:323949633fe59:0",
+      "title": "Eating Tree Nuts May Help Lower Type 2 Diabetes Risk, Study Suggests",
+      "url": "https://www.tradingview.com/news/dpa_afx:323949633fe59:0-eating-tree-nuts-may-help-lower-type-2-diabetes-risk-study-suggests/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T02:57:02+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:02:59.296333+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:dpa_afx:35bb934f30303:0",
       "title": "Gold Tumbles Amid Advancing Crude Oil Prices, Hawkish Fed Outlook",
@@ -61,6 +281,49 @@
           "OANDA:XAUUSD"
         ]
       }
+    },
+    {
+      "id": "tradingview:seekingalpha:b6c6893b8094b:0",
+      "title": "Nvidia's Huang tells staff, 'I let you down', vows tighter controls: report",
+      "url": "https://seekingalpha.com/news/4685402-nvidias-huang-tells-staff-i-let-you-down-vows-tighter-controls-report?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T02:53:31+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:02:59.296333+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/21/anthropic-is-up-nearly-70-since-its-ipo-is-it-a-buy-at-usd140-for-2027/?.tsrc=rss",
+      "title": "Anthropic Is Up Nearly 70% Since Its IPO. Is It a Buy at $140 for 2027?",
+      "url": "https://www.fool.com/investing/2026/12/21/anthropic-is-up-nearly-70-since-its-ipo-is-it-a-buy-at-usd140-for-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Anthropic's stock isn't overpriced for the growth it's expected to deliver in 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T02:52:17+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:02:58.990215+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47W0L2:0",
@@ -494,6 +757,25 @@
           "NASDAQ:HCAI"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.trefis.com/stock/pltr/articles/636895/was-there-any-sign-palantir-stock-would-run-2/2026-12-21?.tsrc=rss",
+      "title": "Was There Any Sign Palantir Stock Would Run?",
+      "url": "https://www.trefis.com/stock/pltr/articles/636895/was-there-any-sign-palantir-stock-would-run-2/2026-12-21?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Palantir Technologies stock rose about 59% between June 18 and December 18, 2026, while the S&P 500 slipped 2.3%. The run came as Palantir's sales kept growing faster each quarter, led by U.S. companies buying its AI software. That speedup was readable in the company's filings months before June, though the stock fell first. The same growth figures are still the ones to follow now.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T02:40:04+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:02:58.990215+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://finance.yahoo.com/technology/articles/sector-tech-stocks-decline-monday-184002461.html?.tsrc=rss",
@@ -976,6 +1258,55 @@
       }
     },
     {
+      "id": "tradingview:gurufocus:dc5f8a59f094b:0",
+      "title": "Broadcom Stock Rises as FT Says It Will Backstop OpenAI's Jalapeno Chip Loans",
+      "url": "https://www.gurufocus.com/news/9266030/broadcom-stock-rises-as-ft-says-it-will-backstop-openais-jalapeo-chip-loans",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T02:34:54+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:02:59.296333+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AVGO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:0c4c5a8ce094b:0",
+      "title": "Needham Raises AppLovin Stock Target to $550 on Criteo Deal",
+      "url": "https://www.gurufocus.com/news/9266001/needham-raises-applovin-stock-target-to-550-on-criteo-deal",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T02:33:22+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:02:59.296333+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:APP",
+          "NASDAQ:CRTO"
+        ]
+      }
+    },
+    {
       "id": "tradingview:newsbtc:f6ff786b4094b:0",
       "title": "Can Bitcoin Beat the Quantum Threat? Developers Have a 4 Step Plan",
       "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-quantum-security-plan-waystone/",
@@ -1023,6 +1354,30 @@
           "TVC:UKX",
           "XETR:DAX",
           "TVC:CAC40"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:59d15b825094b:0",
+      "title": "Tesla Stock Is Back Near $400. Can Its Self-Driving Push Keep the Rally Alive?",
+      "url": "https://www.gurufocus.com/news/9265989/tesla-stock-is-back-near-400-can-its-selfdriving-push-keep-the-rally-alive",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T02:32:20+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:02:59.296333+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA"
         ]
       }
     },
@@ -5183,6 +5538,30 @@
           "TVC:UKOIL",
           "NYMEX:CL1!"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8925123",
+      "title": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUjZyX0xhaDlVaGpVVXJySktPcElnR3p4T09BMXluVEY0cUZsYm1QNkgzMDJlemFDUzFTMTdFVG5XenBGLXN5d1RHSVYyUG1WUDhJcV8tNXVrR1NwSU92dE5MMlFWNnZhNVkwUkRBMUdYSUltTV9uTFl2VnJuLVlaQlV2RjJWeXpEZ2ZfMjQ5RUtIME1KYWdITXZ6cV8tM0VWT0RGSFNB?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress Reuters",
+      "content": "US defense spending bill stalls in Senate, leaving it for Democratic-controlled Congress Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T01:37:47+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:03:11.546873+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -10971,6 +11350,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8930746",
+      "title": "Jim Cramer's list of stocks to buy — and names to trim — right now",
+      "url": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-list-of-stocks-to-buy-and-names-to-trim-right-now.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "content": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:41:33+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T03:03:11.546873+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108564706-1796399595060-gettyimages-2305062990-TOMORROWX_SUMMIT.jpeg?v=1796399620&w=1920&h=1080"
+      }
     },
     {
       "id": "tradingview:tradingview:8a0ef8e1101f0:0",
