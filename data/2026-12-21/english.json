@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-21T09:24:19.834059+08:00",
-  "count": 303,
+  "generated_at": "2026-12-21T09:27:00.560102+08:00",
+  "count": 306,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 10,
       "error": ""
     },
     {
@@ -38,6 +38,32 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47V05Z:0",
+      "title": "Soybeans rise for 4th session on Brazilian weather, demand",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47V05Z:0-soybeans-rise-for-4th-session-on-brazilian-weather-demand/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T09:25:38+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T09:26:55.967634+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZS1!",
+          "CBOT:ZW1!",
+          "CBOT:ZC1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47U0BR:0",
       "title": "Viridis Mining And Minerals Says Minas Gerais Court Declines Interim Judicial Relief Application",
@@ -1178,6 +1204,54 @@
         "urgency": 2,
         "symbols": [
           "SSE:688235"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:d601d6fe7867b:0",
+      "title": "Weekly Recap: Adani agrees to $275 million sanctions payment and NCD bids top target",
+      "url": "https://www.tradingview.com/news/tradingview:d601d6fe7867b:0-weekly-recap-adani-agrees-to-275-million-sanctions-payment-and-ncd-bids-top-target/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T09:00:00+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T09:26:55.967634+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:ADANIENT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:81bb8bf11269c:0",
+      "title": "Weekly Recap: Apollo Hospitals buys Coimbatore land and names Malik assistant vice president",
+      "url": "https://www.tradingview.com/news/tradingview:81bb8bf11269c:0-weekly-recap-apollo-hospitals-buys-coimbatore-land-and-names-malik-assistant-vice-president/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T09:00:00+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T09:26:55.967634+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:APOLLOHOSP"
         ]
       }
     },
