@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-21T16:45:26.250709+08:00",
-  "count": 1387,
+  "generated_at": "2026-12-21T16:47:41.662539+08:00",
+  "count": 1393,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,52 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L5N47T1F1:0",
+      "title": "Italy to hold budget confidence vote after voter-friendly revisions",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L5N47T1F1:0-italy-to-hold-budget-confidence-vote-after-voter-friendly-revisions/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T16:47:10+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T16:47:36.280542+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:moodys:33cbf1f5a81f5:0",
+      "title": "EnBW takes FID on 2.7-GWh BESS project at former nuclear site",
+      "url": "https://www.tradingview.com/news/moodys:33cbf1f5a81f5:0-enbw-takes-fid-on-2-7-gwh-bess-project-at-former-nuclear-site/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "SeeNews Renewables",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T16:46:34+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T16:47:36.280542+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:EBK"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47W0A9:0",
       "title": "India's RBI discusses liquidity strain ahead of heavy bulk deposit maturities, bankers say",
@@ -176,6 +222,31 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N47W0C9:0",
+      "title": "Motor Oil To Sell 50% Stake In Dioriga Gas To Aktor For Up To €56.0 Million",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47W0C9:0-motor-oil-to-sell-50-stake-in-dioriga-gas-to-aktor-for-up-to-56-0-million/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T16:41:34+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T16:47:36.280542+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ATHEX:MOH",
+          "ATHEX:AKTR"
+        ]
       }
     },
     {
@@ -410,6 +481,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261221000758:0",
+      "title": "Singapore's Labor Market Likely to Remain Soft in 2027 — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261221000758:0-singapore-s-labor-market-likely-to-remain-soft-in-2027-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T16:37:00+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T16:47:36.280542+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SGX:U11"
+        ]
       }
     },
     {
@@ -26776,6 +26871,25 @@
       "extra": {}
     },
     {
+      "id": "msn:b35de7b6742857afad736b58caea09c7343365df",
+      "title": "Not US, Not Taiwan or Korea, but this is the best performing stock market of 2026",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28e7a827ea4e43b0ee1698d73b4a5f&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fbest-performing-stock-market-of-2026-sofix-index-best-performers-msci-upgrade-dirty-money-list-removal-triggers-20058071.htm&c=13554217595650340059&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Bulgaria's benchmark Sofix index is up 95% so far this year, setting it on course for its best calendar year performance since 2003, and has outperformed more than 90-odd markets tracked globally.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T06:49:00+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T16:47:38.215542+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-due-after.html?.tsrc=rss",
       "title": "Dow Jones Futures Due After Big Market Rally; CrowdStrike, Tesla, SpaceX Among 17 Buys",
       "url": "https://finance.yahoo.com/m/1bf633b0-01d8-34d0-bb8b-ab2c3d19cc98/dow-jones-futures-due-after.html?.tsrc=rss",
@@ -32114,6 +32228,25 @@
       "published_at": "2026-12-21T00:44:00+08:00",
       "published_date": "2026-12-21",
       "fetched_at": "2026-12-21T16:41:44.985042+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:fe3586c849b54d563592212fc7ce878506f903ca",
+      "title": "Sensex Today | Stock Market Live Updates: Nifty down 150 points; Adani Ent, DRL down 4% each",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28e7a827ea4e43b0ee1698d73b4a5f&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-bank-of-maharashtra-patanjali-drl-aurobindo-oil-belrise-lupin-share-price-liveblog-20057804.htm&c=18275413559786994882&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "After reporting a weekly loss last week, the Nifty bulls would be anticipating a much-awaited \"Santa Rally\" that could enable the index breakout from the range it finds itself in. The bulls have ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T00:44:00+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T16:47:38.215542+08:00",
       "crawl_date": "2026-12-21",
       "lang": "en",
       "category": "english",
