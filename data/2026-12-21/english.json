@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-21T12:32:42.372583+08:00",
-  "count": 550,
+  "generated_at": "2026-12-21T12:36:08.098018+08:00",
+  "count": 552,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,55 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:6d14fa14c3965:0",
+      "title": "Sensex falls 318 points, Nifty slips below 25,650",
+      "url": "https://www.tradingview.com/news/moodys:6d14fa14c3965:0-sensex-falls-318-points-nifty-slips-below-25-650/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T12:32:55+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T12:36:03.085048+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BSE:SENSEX",
+          "NSE:NIFTY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261220000901:0",
+      "title": "Dollar May Be Supported by Stronger Year-End Demand — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261220000901:0-dollar-may-be-supported-by-stronger-year-end-demand-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T12:32:00+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T12:36:03.085048+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:DXY"
+        ]
+      }
+    },
     {
       "id": "tradingview:cnbctv:bc54f2adb094b:0",
       "title": "Buzzing Stocks: Azad Engineering to Skipper shares gain up to 8% reacting to order wins",
