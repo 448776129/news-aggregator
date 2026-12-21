@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-21T12:02:58.725724+08:00",
-  "count": 518,
+  "generated_at": "2026-12-21T12:08:43.182258+08:00",
+  "count": 522,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,80 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47W04B:0",
+      "title": "Flooding stalls recovery of missing miners after India coal mine blast",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47W04B:0-flooding-stalls-recovery-of-missing-miners-after-india-coal-mine-blast/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T12:07:59+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T12:08:36.725120+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:COALINDIA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261220000881_20261220000881:0",
+      "title": "Atlas Arteria Price Target Raised 2.9% to A$3.50/Share by Barrenjoey",
+      "url": "https://www.tradingview.com/news/DJN_DN20261220000881_20261220000881:0-atlas-arteria-price-target-raised-2-9-to-a-3-50-share-by-barrenjoey/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T12:07:00+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T12:08:36.725120+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:ALX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:b6097ea1f094b:0",
+      "title": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dow-futures-slip-s-and-p-500-nasdaq-futures-climb-overnight-after-winning-week-on-wall-street-ant-meta-googl-amzn-stocks-in-focus/cNdfvjtRadu",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T12:01:33+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T12:08:36.725120+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:DJI",
+          "SP:SPX",
+          "NASDAQ:IXIC"
+        ]
+      }
+    },
     {
       "id": "tradingview:cnbctv:f0bff36e3094b:0",
       "title": "Rupee edges lower to 92.35 against dollar; what lies ahead",
@@ -11941,6 +12015,25 @@
       "published_at": "2026-12-21T00:44:00+08:00",
       "published_date": "2026-12-21",
       "fetched_at": "2026-12-21T11:59:33.706989+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:aa2f9fd0353003ab2561ba9accc0f43b11d0bb3a",
+      "title": "Sensex Today | Stock Market Live Updates: Nifty may fall to 25,700 at open; Belrise in focus",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b28a644296a43718917459390c4eebb&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-bank-of-maharashtra-patanjali-drl-aurobindo-oil-belrise-lupin-share-price-liveblog-20057804.htm&c=18275413559786994882&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "After reporting a weekly loss last week, the Nifty bulls would be anticipating a much-awaited \"Santa Rally\" that could enable the index breakout from the range it finds itself in. The bulls have ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T00:44:00+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T12:08:38.617123+08:00",
       "crawl_date": "2026-12-21",
       "lang": "en",
       "category": "english",
