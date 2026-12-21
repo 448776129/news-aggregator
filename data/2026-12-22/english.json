@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T01:42:15.867071+08:00",
-  "count": 428,
+  "generated_at": "2026-12-22T01:44:57.612213+08:00",
+  "count": 435,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 2,
       "error": ""
     },
     {
@@ -33,11 +33,81 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 28,
+      "count": 29,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261221004968:0",
+      "title": "Fed Likely To Pause After March Hike, EY-Parthenon Says — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261221004968:0-fed-likely-to-pause-after-march-hike-ey-parthenon-says-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T01:44:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T01:44:52.612054+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:33d6c9547cfef:0",
+      "title": "Truist Securities maintains Uber Technologies at Buy, lowers price target to $94 from $112",
+      "url": "https://www.tradingview.com/news/tradingview:33d6c9547cfef:0-truist-securities-maintains-uber-technologies-at-buy-lowers-price-target-to-94-from-112/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T01:43:33+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T01:44:52.612054+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:UBER"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:cd43e5f428d24:0",
+      "title": "Truist Securities maintains DoorDash at Buy, lowers price target to $267 from $340",
+      "url": "https://www.tradingview.com/news/tradingview:cd43e5f428d24:0-truist-securities-maintains-doordash-at-buy-lowers-price-target-to-267-from-340/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T01:42:29+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T01:44:52.612054+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:DASH"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:0bb202a35094b:0",
       "title": "Invesco ESG S&P 500 Equal Weight ETF declares quarterly distribution of $0.1251",
@@ -587,6 +657,25 @@
       }
     },
     {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/21/this-off-price-retailer-keeps-winning-over-shoppers-is-the-stock-still-a-buy/?.tsrc=rss",
+      "title": "This Off-Price Retailer Keeps Winning Over Shoppers. Is the Stock Still a Buy?",
+      "url": "https://www.fool.com/investing/2026/12/21/this-off-price-retailer-keeps-winning-over-shoppers-is-the-stock-still-a-buy/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Ollie’s Bargain Outlet stock may not be a bargain much longer.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T01:35:02+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T01:44:52.757137+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:moodys:3388702c71355:0",
       "title": "The Future CFO: Why Business Strategy Now Starts In The Finance Office",
       "url": "https://www.tradingview.com/news/moodys:3388702c71355:0-the-future-cfo-why-business-strategy-now-starts-in-the-finance-office/",
@@ -1033,6 +1122,25 @@
       }
     },
     {
+      "id": "yahoo:https://www.trefis.com/stock/msft/articles/637165/will-microsoft-stock-recover-its-bounces-say-wait/2026-12-21?.tsrc=rss",
+      "title": "Will Microsoft Stock Recover? Its Bounces Say Wait",
+      "url": "https://www.trefis.com/stock/msft/articles/637165/will-microsoft-stock-recover-its-bounces-say-wait/2026-12-21?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "If you put $1 million into Microsoft five years ago, it was worth about $1.46 million at Friday's close, down from almost $1.8 million at the stock's record close on Nov 4. Will it recover again? Microsoft's own history says it has come back from every deep fall so far, so holding on is the normal ride. But that history also says the first bounce after a low, like the one since Dec 15, has usually not marked the bottom, and that matters for how much of your money you keep in it.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T01:30:18+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T01:44:52.757137+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:9926bb5be6044:0",
       "title": "BlackRock Greater Europe Investment Trust Buys 27,534 Shares for Treasury",
       "url": "https://www.tradingview.com/news/tradingview:9926bb5be6044:0-blackrock-greater-europe-investment-trust-buys-27-534-shares-for-treasury/",
@@ -1053,6 +1161,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/21/nvidia-rose-1-but-amazons-20-year-nuclear-power-deal-sent-vistra-stock-up-6/?.tsrc=rss",
+      "title": "Nvidia Rose 1%, but Amazon’s 20-Year Nuclear Power Deal Sent Vistra Stock Up 6%",
+      "url": "https://247wallst.com/investing/2026/12/21/nvidia-rose-1-but-amazons-20-year-nuclear-power-deal-sent-vistra-stock-up-6/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The S&P 500 looks flat before the bell, but a split is tearing through the market. After voters took aim at data centers, one group of AI winners is surging while the companies that supply them slide. The Fed speaks at 2 p.m.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T01:30:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T01:44:52.757137+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:92891aff5094b:0",
@@ -1077,6 +1204,25 @@
           "NASDAQ:PXI"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/21/ionq-just-sold-2-billion-of-stock-why-that-sale-could-put-a-floor-under-shares-on-the-way-to-69/?.tsrc=rss",
+      "title": "IonQ Just Sold $2 Billion of Stock. Why That Sale Could Put a Floor Under Shares on the Way to $69",
+      "url": "https://247wallst.com/investing/2026/12/21/ionq-just-sold-2-billion-of-stock-why-that-sale-could-put-a-floor-under-shares-on-the-way-to-69/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A sophisticated buyer just wrote a $2 billion check for IonQ at a price the stock hasn't reclaimed, and attached a warrant pointing far higher. Behind the rally, losses and dilution keep mounting. Which signal should investors trust?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T01:29:37+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T01:44:52.757137+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026-12-21:newsml_RSU2162Ia:0",
