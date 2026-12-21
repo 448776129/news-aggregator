@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T00:06:11.234738+08:00",
-  "count": 8,
+  "generated_at": "2026-12-22T00:09:00.504107+08:00",
+  "count": 9,
   "sources": [
     {
       "name": "cls",
@@ -15,17 +15,36 @@
     {
       "name": "jin10",
       "status": "ok",
-      "count": 8,
+      "count": 4,
       "error": ""
     },
     {
       "name": "sina",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwf7494644.shtml",
+      "title": "美股网络安全ETF创下历史新高",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkexmwf7494644.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "网络安全基金周一延续近期涨势，创下历史新高。CIBR 盘中创下自 2015 年 7 月成立以来的历史新高。HACK 和 BUG 同样刷新历史高点。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:07:08+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T00:08:53.237883+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "jin10:20261222000553734800",
       "title": "美国参议员沃伦：一座普通AI数据中心每年的耗电量相当于10万户家庭的总用电量，AI企业应承担相应的电力成本。",
