@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-21T10:26:52.643383+08:00",
-  "count": 414,
+  "generated_at": "2026-12-21T10:29:50.605474+08:00",
+  "count": 416,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47W03U:0",
+      "title": "India bonds likely to fall on elevated oil prices, MPC minutes",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47W03U:0-india-bonds-likely-to-fall-on-elevated-oil-prices-mpc-minutes/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T10:27:26+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T10:29:42.527247+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:UKOIL"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47W03D:0",
       "title": "Indian shares may rise early; analysts expect further consolidation",
@@ -133,6 +157,30 @@
         "urgency": 2,
         "symbols": [
           "SSE:688234"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:4c8feb8ff094b:0",
+      "title": "Tom Lee Calls Tesla A ‘Granny Shot’ As Musk Sees Used Model S And X Outpricing New Ones",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-tesla-granny-shot-musk-used-model-s-and-x-outpricing-new-ones/cNdfsD4Rad8",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-21T10:23:01+08:00",
+      "published_date": "2026-12-21",
+      "fetched_at": "2026-12-21T10:29:42.527247+08:00",
+      "crawl_date": "2026-12-21",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA"
         ]
       }
     },
