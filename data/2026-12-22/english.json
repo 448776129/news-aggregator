@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T04:41:52.334343+08:00",
-  "count": 884,
+  "generated_at": "2026-12-22T04:44:52.855516+08:00",
+  "count": 888,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,52 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47W0O5:0",
+      "title": "OpenAI Introduces GPT‑6.2 Cyber & Cyber-Critical Models In Daybreak",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47W0O5:0-openai-introduces-gpt-6-2-cyber-cyber-critical-models-in-daybreak/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T04:41:18+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T04:44:47.648955+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:cointelegraph:9a5e39a0d094b:0",
+      "title": "JPMorgan extends blockchain deposit services to Japanese lenders",
+      "url": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Cointelegraph",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T04:38:35+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T04:44:47.648955+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:JPM"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/21/why-applied-materials-stock-dropped-today/?.tsrc=rss",
       "title": "Why Applied Materials Stock Dropped Today",
@@ -284,6 +330,56 @@
         "urgency": 2,
         "symbols": [
           "NYSE:H"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:4b1099d44094b:0",
+      "title": "Intercontinental Exchange Bets $5.9 Billion on the Future of Bond Trading",
+      "url": "https://www.marketbeat.com/articles/intercontinental-exchange-bets-59-billion-on-the-future-of-bond-trading/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T04:35:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T04:44:47.648955+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ICE",
+          "NASDAQ:CME",
+          "NASDAQ:NDAQ"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:the_block:0f5abd261094b:0",
+      "title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
+      "url": "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T04:33:31+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T04:44:47.648955+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:KALSHI"
         ]
       }
     },
