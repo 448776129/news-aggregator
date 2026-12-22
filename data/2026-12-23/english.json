@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T01:57:18.524868+08:00",
-  "count": 406,
+  "generated_at": "2026-12-23T02:00:07.985627+08:00",
+  "count": 412,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,54 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 36,
+      "count": 37,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X0AV:0",
+      "title": "Herantis Submits Application For HER-096 Phase 2 Study In EU For Parkinson’s",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X0AV:0-herantis-submits-application-for-her-096-phase-2-study-in-eu-for-parkinson-s/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T01:54:02+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T02:00:04.642302+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXHEX:HRTIS"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/anthropic-makes-bold-move-amid-175353500.html?.tsrc=rss",
+      "title": "Anthropic Makes Bold Move Amid Stock Selloff",
+      "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-makes-bold-move-amid-175353500.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The AI developer faces a delicate growth and profitability dilemma.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T01:53:53+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T02:00:04.669109+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "yahoo:https://finance.yahoo.com/technology/article/nvidia-ceo-jensen-huang-were-going-to-build-one-of-the-largest-recurring-revenue-businesses-in-the-world-175234871.html?.tsrc=rss",
       "title": "Nvidia CEO Jensen Huang: 'We're going to build one of the largest recurring revenue businesses in the world'",
@@ -52,6 +95,25 @@
       "published_at": "2026-12-23T01:52:34+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T01:53:55.778229+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/video/why-the-tech-sell-off-may-be-nothing-more-than-profit-taking-175133327.html?.tsrc=rss",
+      "title": "Why the Tech sell-off may be nothing more than profit-taking",
+      "url": "https://finance.yahoo.com/video/why-the-tech-sell-off-may-be-nothing-more-than-profit-taking-175133327.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Tech stocks are back under pressure following consecutive days of gains as Washington moves to tighten AI chip export restrictions. Yahoo Finance's Pras Subramanian welcomes Global X ETFs Senior Investment Strategist Seana Smith, Siebert Financial CIO Mark Malek, and Payne Capital Management President and \"Payne Points of Wealth\" podcast host Ryan Payne to \"Market Hang\" to discuss whether the latest sell-off is simply profit-taking or a sign of deeper concerns surrounding the AI trade.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T01:51:33+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T02:00:04.669109+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
@@ -97,6 +159,31 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:marketbeat:f63d1850a094b:0",
+      "title": "PepsiCo Has Lost Its Fizz—Can a 4% Dividend and Activist Pressure Bring It Back?",
+      "url": "https://www.marketbeat.com/articles/pepsico-has-lost-its-fizzcan-a-4-dividend-and-activist-pressure-bring-it-back/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T01:50:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T02:00:04.642302+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PEP",
+          "NYSE:KO"
+        ]
+      }
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X0AX:0",
@@ -189,6 +276,30 @@
       }
     },
     {
+      "id": "tradingview:stocktwits:a17495ce6094b:0",
+      "title": "GM Partners With Google Cloud To Bring Gemini-Powered AI Assistant To OnStar Vehicles",
+      "url": "https://stocktwits.com/news-articles/markets/equity/gm-partners-with-google-cloud-to-bring-gemini-powered-ai-assistant-to-on-star-vehicles/cNdhVFYRaIe",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T01:46:03+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T02:00:04.642302+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOG"
+        ]
+      }
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html?.tsrc=rss",
       "title": "S&P cuts Nvidia credit rating, slaps negative outlook amid governance concerns",
       "url": "https://finance.yahoo.com/markets/stocks/articles/p-cuts-nvidia-credit-rating-174553261.html?.tsrc=rss",
@@ -231,6 +342,25 @@
           "NASDAQ:CART"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/nvidia-amd-slide-congress-tightens-174533321.html?.tsrc=rss",
+      "title": "Nvidia and AMD Slide as Congress Tightens AI Chip Export Rules",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-amd-slide-congress-tightens-174533321.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "New export restrictions trigger a global semiconductor selloff.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T01:45:33+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T02:00:04.669109+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026-12-22:newsml_RSV4143Ia:0",
