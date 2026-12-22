@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T00:00:18.470278+08:00",
-  "count": 4,
+  "generated_at": "2026-12-23T00:06:01.077867+08:00",
+  "count": 6,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 4,
+      "count": 6,
       "error": ""
     },
     {
@@ -38,6 +38,34 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47X0T4:0",
+      "title": "'Tis the season to get nervous: consumer confidence reverses post-election jump",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47X0T4:0-tis-the-season-to-get-nervous-consumer-confidence-reverses-post-election-jump/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:00:20+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:05:56.289763+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SP:SPX",
+          "TVC:DJI",
+          "NASDAQ:IXIC",
+          "STOXX:SXXP",
+          "CBOE:VIX"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-22:newsml_RSV3918Ia:0",
       "title": "REG - Eurowag Group PLC - Change of Registered Office",
@@ -123,6 +151,28 @@
       "published_at": "2026-12-23T00:00:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T00:00:13.837504+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261222003621_20261222003621:0",
+      "title": "US To Sell $75 Bln In 17-Week Bills Wed",
+      "url": "https://www.tradingview.com/news/DJN_DN20261222003621_20261222003621:0-us-to-sell-75-bln-in-17-week-bills-wed/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:05:56.289763+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
