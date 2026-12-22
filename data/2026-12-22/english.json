@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T08:11:51.311869+08:00",
-  "count": 1617,
+  "generated_at": "2026-12-22T08:14:55.648759+08:00",
+  "count": 1618,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38542,6 +38542,25 @@
           "OMXCOP:ZEAL"
         ]
       }
+    },
+    {
+      "id": "msn:9cac2140c97df22471295c518a46e31961fd4c93",
+      "title": "US Stock Market Today",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29c0faa58c4e56be9c6cf1cf594323&url=https%3a%2f%2fwww.livemint.com%2fmarket%2fus-market&c=4181065954246735563&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Track the latest updates from the US stock market. Get real-time data on Dow Jones, Nasdaq, S&P 500, top gainers, losers, and expert analysis—all in one place.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:00:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T08:14:52.819189+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     }
   ]
 }
