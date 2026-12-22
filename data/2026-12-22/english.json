@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T14:41:50.159812+08:00",
-  "count": 2411,
+  "generated_at": "2026-12-22T14:44:53.178475+08:00",
+  "count": 2415,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-22:newsml_FWN47W125:0",
+      "title": "BP : TD COWEN CUTS TARGET PRICE TO 523P FROM 588P",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-22:newsml_FWN47W125:0-bp-td-cowen-cuts-target-price-to-523p-from-588p/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T14:42:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T14:44:48.522743+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:BP."
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X08C:0",
+      "title": "Qatarenergy Announces Three-Year Supply Agreement With Korea Gas Corp For Up To 2 MTPA Of LNG",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X08C:0-qatarenergy-announces-three-year-supply-agreement-with-korea-gas-corp-for-up-to-2-mtpa-of-lng/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T14:39:10+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T14:44:48.522743+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:036460"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:c6df7a53e094b:0",
       "title": "Boeing lands ~$18.6M U.S. Air Force modification for F-15 training simulation services",
@@ -59,6 +107,32 @@
         "urgency": 2,
         "symbols": [
           "NYSE:BA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:ec1bfeeec094b:0",
+      "title": "DIS, NFLX, TKO, CMCSA, SKYD Stocks In Focus — Morgan Stanley Lists IP Power, Live Events, Streaming Consolidation As Themes To Watch In 2027",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dis-nflx-tko-cmcsa-skyd-stocks-morgan-stanley-lists-ip-power-live-events-streaming-consolidation-as-themes-to-watch-in-2027/cNdh3HaRa45",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T14:38:46+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T14:44:48.522743+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:DIS",
+          "NASDAQ:NFLX",
+          "NYSE:TKO"
         ]
       }
     },
@@ -49901,6 +49975,25 @@
       "published_at": "2026-12-22T00:42:00+08:00",
       "published_date": "2026-12-22",
       "fetched_at": "2026-12-22T14:03:02.221573+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4d08e859c8a1ad736be18d233c59e550d3b62283",
+      "title": "Sensex Today | Stock Market Live Updates: Nifty extends losses to 200 points; Nifty PCR ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a1c600b494286a3accf6ff04cd22f&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-expiry-today-psu-banks-boi-bom-sbi-iifl-sudarshan-chem-chola-share-price-liveblog-20058508.htm&c=16067510557459186516&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Today is the weekly expiry of the Nifty 50 contracts. The index finds itself at make-or-break levels, which is the 25,550 - 25,500 zone that it defended multiple times during the week gone by. Most of ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:42:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T14:44:50.362680+08:00",
       "crawl_date": "2026-12-22",
       "lang": "en",
       "category": "english",
