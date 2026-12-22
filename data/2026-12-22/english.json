@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T09:47:46.673403+08:00",
-  "count": 1825,
+  "generated_at": "2026-12-22T09:50:46.276457+08:00",
+  "count": 1832,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,64 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47X019:0",
+      "title": "South Korean shares edge down after US approves chip control bill",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47X019:0-south-korean-shares-edge-down-after-us-approves-chip-control-bill/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T09:49:40+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T09:50:40.870253+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:KOSPI",
+          "KRX:005930",
+          "KRX:000660",
+          "KRX:373220",
+          "KRX:005380",
+          "KRX:000270",
+          "KRX:005490",
+          "KRX:207940",
+          "TVC:KR03Y",
+          "TVC:KR10"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261221007315:0",
+      "title": "Bitcoin Struggles for Direction as Macro Pressures Persist — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261221007315:0-bitcoin-struggles-for-direction-as-macro-pressures-persist-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T09:49:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T09:50:40.870253+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD",
+          "TVC:NI225"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261221007311:0",
       "title": "Oil Futures Mixed as Markets Face Escalating Geopolitical Risks — Market Talk",
@@ -211,6 +269,28 @@
       }
     },
     {
+      "id": "tradingview:moneycontrol:3ab2df80a094b:0",
+      "title": "First Tick: Top global cues to watch in today's trade",
+      "url": "https://www.tradingview.com/news/moneycontrol:3ab2df80a094b:0-first-tick-top-global-cues-to-watch-in-today-s-trade/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T09:43:15+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T09:50:40.870253+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47W0LP:0",
       "title": "Kelly Partners Signs A$150 MLN Committed Long-Term Debt Facility With PGIM",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47W0LP:0-kelly-partners-signs-a-150-mln-committed-long-term-debt-facility-with-pgim/",
@@ -234,6 +314,44 @@
           "NYSE:PRU"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/21/here-s-what-i-m-doing-to-prepare-for-the-next-bear-market/?.tsrc=rss",
+      "title": "Here's What I'm Doing to Prepare for the Next Bear Market",
+      "url": "https://www.fool.com/investing/2026/12/21/here-s-what-i-m-doing-to-prepare-for-the-next-bear-market/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Identifying my mistakes in the last bear market is helping me to prepare to do better in the next one.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T09:43:02+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T09:50:40.735523+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost/?.tsrc=rss",
+      "title": "Is Alphabet Stock a Buy After Google's Gemini Tied Claude Opus on an AI Test at About a Third of the Cost?",
+      "url": "https://www.fool.com/investing/2026/12/21/is-alphabet-stock-a-buy-after-google-s-gemini-tied-claude-opus-on-an-ai-test-at-about-a-third-of-the-cost/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The search giant's new AI model makes Gemini a more compelling choice for businesses, but its spending plans are still a concern.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T09:43:02+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T09:50:40.735523+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261221007303:0",
@@ -38371,6 +38489,25 @@
       "extra": {}
     },
     {
+      "id": "msn:4b60a1d31ba4ff96ef2d27c7a08ed0f308dfbfc7",
+      "title": "Sensex Today | Stock Market Live Updates: Nifty futures hint at a positive start after Wall ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29d771c02344a0a502e439a2fd1f46&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-expiry-today-psu-banks-boi-bom-sbi-iifl-sudarshan-chem-chola-share-price-liveblog-20058508.htm&c=16067510557459186516&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Today is the weekly expiry of the Nifty 50 contracts. The index finds itself at make-or-break levels, which is the 25,550 - 25,500 zone that it defended multiple times during the week gone by. Most of ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:42:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T09:50:42.764337+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "finnhub:8930746",
       "title": "Jim Cramer's list of stocks to buy — and names to trim — right now",
       "url": "https://www.cnbc.com/investingclub/2026/12/21/jim-cramers-list-of-stocks-to-buy-and-names-to-trim-right-now.html",
@@ -39557,6 +39694,25 @@
       "published_at": "2026-12-22T00:33:00+08:00",
       "published_date": "2026-12-22",
       "fetched_at": "2026-12-22T09:47:44.628380+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:beea1945e46e80b638e5abaaf9fde1014a54cd5e",
+      "title": "Stock Market News, Dec. 21, 2026: Stocks Extend Winning Streak to Four Days",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29d771c02344a0a502e439a2fd1f46&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-21-2026&c=13111777643393377996&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:33:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T09:50:42.764337+08:00",
       "crawl_date": "2026-12-22",
       "lang": "en",
       "category": "english",
