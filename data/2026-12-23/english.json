@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T05:03:12.791401+08:00",
-  "count": 770,
+  "generated_at": "2026-12-23T05:06:00.353632+08:00",
+  "count": 774,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 16,
+      "count": 18,
       "error": ""
     },
     {
@@ -38,6 +38,25 @@
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-chips-205701012.html?.tsrc=rss",
+      "title": "Update: US Equity Indexes Fall as Chips Export Control Legislation Knocks Out Semiconductors",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/us-equity-indexes-fall-chips-205701012.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "(Updates with index/price moves, chip regulation, and company news from the first paragraph.) US",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T04:57:01+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T05:05:53.020328+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:DJN_DN20261222004982_20261222004982:0",
       "title": "Havila Shipping ASA: Disclosure of shareholding",
@@ -363,6 +382,30 @@
       }
     },
     {
+      "id": "finnhub:8932509",
+      "title": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdkd5cU5felJqejViclphWlRCd3RjM3p4VG11TXZ6X2lMNU01bktQeWFKZ0paSDYwZHJGaWZvdnpJMG5hYWUxblpJQ19pekU5bTlPUHRUVkV0MHg1RjcwRTMybnZDRWJZMkhrbmdlN0plQ1NKRnJCSkNUdmhlWERXalZZMEx2WmZEWW1vM2p1bEIwdkgtMnJQelZ2dlJlek9vN2JZRy14bmx1aGQtTXZwWXUySHgxVUZaOFc4?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation Reuters",
+      "content": "Trump announces sale of Red Cross HQ in Washington to his presidential library foundation Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T04:44:46+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T05:05:53.743530+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L8N47X1BW:0",
       "title": "Trump appoints Jarrod Agen as White House communications director",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N47X1BW:0-trump-appoints-jarrod-agen-as-white-house-communications-director/",
@@ -465,6 +508,25 @@
           "AMEX:XLRE"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.trefis.com/stock/spy/articles/637732/is-65-too-late-for-a-roth-conversion/2026-12-22?.tsrc=rss",
+      "title": "Is 65 Too Late For A Roth Conversion?",
+      "url": "https://www.trefis.com/stock/spy/articles/637732/is-65-too-late-for-a-roth-conversion/2026-12-22?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "You've stopped working, or will soon, and most of your savings sit in a traditional IRA or workplace plan that has never been taxed. All of it will be taxed when it comes out, by you or by your children. Moving some into a Roth lets you pay part of that tax on your own terms, and whether that still pays at 65 depends on your income in the years ahead.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T04:40:04+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T05:05:53.020328+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:21fe8f39467b3:0",
@@ -15804,6 +15866,30 @@
         "symbols": [
           "LSE:SMWH"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8935516",
+      "title": "Saxony-Anhalt minister questions German intelligence findings behind AfD's extremist classification - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOOThDbHlfbmhxZ2stUnRUX1I5bTRqM2pWLVBpaXhZVXBhSFU3YzZjZWlNX0luOFlPTjZYUU1IRXNkSkxjYmRlOGdrNVFUOXQxdTl2Qk4zREczc1VxanNqWTRIbmdDeEhpX0VzenZOX2VPSFMySmJOblNqeVhRVExGeHZoQWlWeVRzcDNpbk9rajQ4WGJoWDNhTTZTbFJxazRnR2ZSLThuSlo4QXI4emVtd0JYNFlDZw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Saxony-Anhalt minister questions German intelligence findings behind AfD's extremist classification Reuters",
+      "content": "Saxony-Anhalt minister questions German intelligence findings behind AfD's extremist classification Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:23:43+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T05:05:53.743530+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
