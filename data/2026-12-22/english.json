@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T17:51:08.918919+08:00",
-  "count": 3180,
+  "generated_at": "2026-12-22T17:54:08.736699+08:00",
+  "count": 3189,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 50,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -38,6 +38,78 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-22:newsml_RSV3307Ia:0",
+      "title": "REG - Societe Generale SA DCC Energy PLC - Form 8.3 - DCC Energy Plc",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-22:newsml_RSV3307Ia:0-reg-societe-generale-sa-dcc-energy-plc-form-8-3-dcc-energy-plc/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T17:52:45+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T17:54:03.718919+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:DCC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X03M:0",
+      "title": "Vestas Secures Three New Orders In Greece",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X03M:0-vestas-secures-three-new-orders-in-greece/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T17:51:56+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T17:54:03.718919+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXCOP:VWS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47X0KQ:0",
+      "title": "Ningbo Zhoushan Port Gets China Securities Regulator's Approval To Issue Bonds",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47X0KQ:0-ningbo-zhoushan-port-gets-china-securities-regulator-s-approval-to-issue-bonds/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T17:50:53+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T17:54:03.718919+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SSE:601018"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47X0JH:0",
       "title": "Shanghai Gold Exchange finalizes gold transaction fees rates for 2027",
@@ -602,6 +674,25 @@
       }
     },
     {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/22/nvidia-stock-down-41-should-buy-dip-run-for-the-hills/?.tsrc=rss",
+      "title": "Nvidia Stock Is Down 41%. Should You Buy the Dip, or Run for the Hills?",
+      "url": "https://www.fool.com/investing/2026/12/22/nvidia-stock-down-41-should-buy-dip-run-for-the-hills/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia's chips will remain in high demand next year, despite the company's recent leadership crisis.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T17:39:02+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T17:54:03.442658+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261222000948:0",
       "title": "Gulf States Would Benefit From Common Tokenization Push — Market Talk",
       "url": "https://www.tradingview.com/news/DJN_DN20261222000948:0-gulf-states-would-benefit-from-common-tokenization-push-market-talk/",
@@ -646,6 +737,28 @@
           "NYMEX:CL1!",
           "TVC:UKOIL"
         ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261222000943:0",
+      "title": "Oil Still Biggest Swing Factor for Asian Macro Outlook — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261222000943:0-oil-still-biggest-swing-factor-for-asian-macro-outlook-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T17:39:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T17:54:03.718919+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -25703,6 +25816,25 @@
       "extra": {}
     },
     {
+      "id": "msn:930712bc06e9295989f1ebd68c5b2fbb87d510a2",
+      "title": "Stock market holidays 2027: Traders get 6 fewer days off in new year; check calendar",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a48bb6b7049809769b8681bc93545&url=https%3a%2f%2fwww.businesstoday.in%2fmarkets%2fstory%2fstock-market-holidays-2027-traders-get-6-fewer-days-off-in-new-year-check-calendar-575015-2026-12-22&c=18169445635093349056&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "BSE lists 10 weekday market holidays, six fewer than in 2026. Check the month-wise holiday calendar and Muhurat Trading date.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T09:36:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T17:54:05.789124+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47W0IZ:0",
       "title": "Black Pearl Entered Into Agreement To Sell New Old Stamp For NZ$1 Million In Cash",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47W0IZ:0-black-pearl-entered-into-agreement-to-sell-new-old-stamp-for-nz-1-million-in-cash/",
@@ -27168,6 +27300,25 @@
       "published_at": "2026-12-22T09:01:00+08:00",
       "published_date": "2026-12-22",
       "fetched_at": "2026-12-22T17:44:52.653526+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:1c25db94610f06d918fa989f84e6040f68df9c85",
+      "title": "Uh-Oh! The New Fed Rate Hike Forecast for 2027 Has Arrived, and It's a Doozy for Wall ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a48bb6b7049809769b8681bc93545&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f22%2fuh-oh-new-fed-rate-hike-forecast-for-2027-has-arrived-its-a-doozy-for-wall-street-ai-driven-stock-market%2f&c=209665897630510792&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Fed Chair Kevin Warsh and the Federal Open Market Committee (FOMC) have hiked interest rates twice already and appear to be just getting started.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T09:01:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T17:54:05.789124+08:00",
       "crawl_date": "2026-12-22",
       "lang": "en",
       "category": "english",
@@ -29581,6 +29732,25 @@
       "published_at": "2026-12-22T08:14:00+08:00",
       "published_date": "2026-12-22",
       "fetched_at": "2026-12-22T17:26:55.680439+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:483f2cd4ab65c013ad05f7aa5a6e3da1b7da2cda",
+      "title": "Stock Market Crash Today, December 22, 2026: Why Did Sensex Fall Nearly 1,000 Points And ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a48bb6b7049809769b8681bc93545&url=https%3a%2f%2fwww.jagranjosh.com%2fgeneral-knowledge%2fstock-market-crash-today-december-22-2026-why-is-the-stock-market-down-today-sensex-fall-nearly-1000-points-and-nifty-slip-below-25300-decoding-key-reasons-1820015113-1&c=16777211756950901524&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Indian stock markets fall sharply on December 22, 2026, as Sensex drops nearly 1,000 points and Nifty slips below 25,300. Check 5 key reasons.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T08:14:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T17:54:05.789124+08:00",
       "crawl_date": "2026-12-22",
       "lang": "en",
       "category": "english",
@@ -70430,6 +70600,25 @@
       "published_at": "2026-12-22T00:33:00+08:00",
       "published_date": "2026-12-22",
       "fetched_at": "2026-12-22T17:48:13.948049+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:0b73ce9e6616af03ee8e0ecb818951a7088bc3ed",
+      "title": "Stock Market News, Dec. 21, 2026: Stocks Extend Winning Streak to Four Days",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a48bb6b7049809769b8681bc93545&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-21-2026&c=13111777643393377996&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:33:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T17:54:05.789124+08:00",
       "crawl_date": "2026-12-22",
       "lang": "en",
       "category": "english",
