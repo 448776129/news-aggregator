@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T13:38:51.640279+08:00",
-  "count": 2228,
+  "generated_at": "2026-12-22T13:41:52.662330+08:00",
+  "count": 2235,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,98 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47X04S:0",
+      "title": "Dollar steadies ahead of key US inflation reading",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47X04S:0-dollar-steadies-ahead-of-key-us-inflation-reading/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T13:39:41+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T13:41:49.406525+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX:EURUSD",
+          "FX:GBPUSD",
+          "TVC:DXY",
+          "FX_IDC:USDJPY",
+          "FX:AUDUSD",
+          "FX:NZDUSD",
+          "ACTIVTRADESEB:AUDUSD",
+          "ACTIVTRADESEB:EURCHF",
+          "ACTIVTRADESEB:EURJPY",
+          "ACTIVTRADESEB:EURUSD",
+          "ACTIVTRADES:GBPUSD",
+          "ACTIVTRADESEB:NZDUSD",
+          "ACTIVTRADESEB:USDCNH",
+          "FX:USDCAD",
+          "FX:USDJPY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47X03H:0",
+      "title": "Palm oil gains on stronger Dalian oils, tighter stockpile outlook",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47X03H:0-palm-oil-gains-on-stronger-dalian-oils-tighter-stockpile-outlook/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T13:39:34+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T13:41:49.406525+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MYX:FCPO1!",
+          "CME:CPO1!",
+          "CBOT:ZL1!",
+          "FX_IDC:USDMYR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:65464dd68094b:0",
+      "title": "Trump slaps 100% tariff on anthracite coal imports on national security grounds",
+      "url": "https://seekingalpha.com/news/4685560-trump-slaps-100-tariff-on-anthracite-coal-imports-on-national-security-grounds?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T13:38:08+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T13:41:49.406525+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:HCC",
+          "NYSE:AMR",
+          "NYSE:CNR",
+          "NASDAQ:METC"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261222000053_20261222000053:0",
       "title": "Brightstar Resources Initiated at Outperform (Speculative) by BMO Capital Markets",
@@ -154,6 +246,59 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:b18d8fff8094b:0",
+      "title": "Buy Poly Medicure; target of Rs 2360: Motilal Oswal",
+      "url": "https://www.tradingview.com/news/moneycontrol:b18d8fff8094b:0-buy-poly-medicure-target-of-rs-2360-motilal-oswal/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T13:32:46+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T13:41:49.406525+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:POLYMED"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:795e905ec094b:0",
+      "title": "Asia equities mostly lower as investors weigh RBA minutes, China growth upgrade; US PCE eyed",
+      "url": "https://seekingalpha.com/news/4685545-asia-equities-mostly-lower-as-investors-weigh-rba-minutes-china-growth-upgrade-us-pce-eyed?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T13:32:13+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T13:41:49.406525+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BLACKBULL:JPN225",
+          "HSI:HSI",
+          "SSE:000001",
+          "OANDA:AU200AUD",
+          "TVC:NI225",
+          "KRX:KOSPI"
+        ]
       }
     },
     {
@@ -48672,6 +48817,25 @@
       "extra": {}
     },
     {
+      "id": "msn:0aca0db856706b9d7fff1af75e851ec290979c0d",
+      "title": "Stock Market News, Dec. 21, 2026: Stocks Extend Winning Streak to Four Days",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a0d9ddc42455fbc2101ff84e84b39&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-21-2026&c=13111777643393377996&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:33:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T13:41:51.364640+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47W0T7:0",
       "title": "Corn, soybean bids steady-lower in muted pre-holiday trading",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47W0T7:0-corn-soybean-bids-steady-lower-in-muted-pre-holiday-trading/",
@@ -52434,6 +52598,25 @@
       "published_at": "2026-12-22T00:00:00+08:00",
       "published_date": "2026-12-22",
       "fetched_at": "2026-12-22T13:32:57.985411+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:08e25ab05f5853823a289556f111eddf2a824dee",
+      "title": "China stock market",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a0d9ddc42455fbc2101ff84e84b39&url=https%3a%2f%2fwww.scmp.com%2ftopics%2fchina-stock-market&c=13225793964043825654&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Bridgewater’s flagship China fund may post first annual loss amid stock rout The All Weather Plus No 3 fund fell 1.9 per cent in value in November, taking its annual loss to more than 3 per cent, ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:00:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T13:41:51.364640+08:00",
       "crawl_date": "2026-12-22",
       "lang": "en",
       "category": "english",
