@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T00:48:33.759172+08:00",
-  "count": 180,
+  "generated_at": "2026-12-23T00:51:03.276856+08:00",
+  "count": 201,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -33,11 +33,125 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 13,
+      "count": 18,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47X0TY:0",
+      "title": "South Africa's Transnet posts wider half-year loss after costs climb",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47X0TY:0-south-africa-s-transnet-posts-wider-half-year-loss-after-costs-climb/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:49:53+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:51:00.522750+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:cd0a30e718b5b:0",
+      "title": "Mizuho maintains Axogen at Outperform, raises price target to $80 from $65",
+      "url": "https://www.tradingview.com/news/tradingview:cd0a30e718b5b:0-mizuho-maintains-axogen-at-outperform-raises-price-target-to-80-from-65/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:49:45+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:51:00.522750+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AXGN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261222003871:0",
+      "title": "Frasers Lifts Burberry Stake as Luxury Push Continues",
+      "url": "https://www.tradingview.com/news/DJN_DN20261222003871:0-frasers-lifts-burberry-stake-as-luxury-push-continues/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:49:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:51:00.522750+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:FRAS",
+          "LSE:BRBY"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/article/majority-of-investors-see-an-ai-capex-cliff-by-2028-barclays-survey-shows-164858289.html?.tsrc=rss",
+      "title": "Majority of investors see an AI capex cliff by 2028, Barclays survey shows",
+      "url": "https://finance.yahoo.com/markets/stocks/article/majority-of-investors-see-an-ai-capex-cliff-by-2028-barclays-survey-shows-164858289.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nearly 3 in 4 investors in a Barclays survey see AI spending peaking by 2028.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:48:58+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:50:59.961213+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X0AU:0",
+      "title": "Doxee Receives Non-Repayable Grant From Regione Calabria For €1.3 Million",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X0AU:0-doxee-receives-non-repayable-grant-from-regione-calabria-for-1-3-million/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:48:19+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:51:00.522750+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MIL:DOX"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L8N47X12T:0",
       "title": "European wheat falls as Black Sea export expectations rise",
@@ -66,6 +180,54 @@
           "CBOT:ZS1!",
           "FX:EURUSD",
           "CBOT:KE1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:19d8a354bb3dc:0",
+      "title": "Mizuho maintains Alcon at Outperform, raises price target to $85 from $80",
+      "url": "https://www.tradingview.com/news/tradingview:19d8a354bb3dc:0-mizuho-maintains-alcon-at-outperform-raises-price-target-to-85-from-80/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:47:49+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:51:00.522750+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SIX:ALC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:d093f98b0094b:0",
+      "title": "Innovative Industrial Properties raised to Neutral at Piper Sandler",
+      "url": "https://seekingalpha.com/news/4685863-innovative-industrial-properties-raised-to-neutral-at-piper-sandler?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:47:04+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:51:00.522750+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:IIPR"
         ]
       }
     },
@@ -118,6 +280,54 @@
       }
     },
     {
+      "id": "tradingview:globenewswire:29c44b1f8094b:0",
+      "title": "EUROCOMMERCIAL PROPERTIES N.V.: ANNOUNCES ASSET ROTATION, KEY RELETTINGS AND LOAN EXTENSION",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426289/0/en/eurocommercial-properties-n-v-announces-asset-rotation-key-relettings-and-loan-extension.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:47:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:51:00.522750+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ECMPA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:1e7e9a5c9094b:0",
+      "title": "Share buyback programme – conclusion",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426290/0/en/share-buyback-programme-conclusion.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:47:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:51:00.522750+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXCOP:RILBA"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tradingview:e28d0c8e4ebf8:0",
       "title": "Gapwaves AB (publ) (GAPW_B) Registers Rights Issue; BTU Trading Ends Dec. 23",
       "url": "https://www.tradingview.com/news/tradingview:e28d0c8e4ebf8:0-gapwaves-ab-publ-gapw_b-registers-rights-issue-btu-trading-ends-dec-23/",
@@ -166,6 +376,25 @@
       }
     },
     {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/microsoft-msft-sharp-surge-validates-164541743.html?.tsrc=rss",
+      "title": "Microsoft’s (MSFT) Sharp Surge Validates the Scale of AI Investments",
+      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-msft-sharp-surge-validates-164541743.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Troy Asset Management, a London-based investment management company, released its Q3 2026 investor letter for “Trojan Global Income Fund”. A copy of the letter can be downloaded here. In the third quarter, the Fund declined 3.0%, underperforming the peer group’s +1.1% and the MSCI World Index NR’s (£) +1.8%. Despite strong global equity market performance, […]",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:45:41+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:50:59.961213+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:eee5cfd45a913:0",
       "title": "Aberforth Smaller Companies Trust Buys 5,000 Shares at 1,849.00p",
       "url": "https://www.tradingview.com/news/tradingview:eee5cfd45a913:0-aberforth-smaller-companies-trust-buys-5-000-shares-at-1-849-00p/",
@@ -209,6 +438,126 @@
         "symbols": [
           "NASDAQ:COIN"
         ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:0894b91134cdd:0",
+      "title": "Hop-on, Inc. (HPNN) Seeks First Paid Trial for AI Broadcast Software",
+      "url": "https://www.tradingview.com/news/tradingview:0894b91134cdd:0-hop-on-inc-hpnn-seeks-first-paid-trial-for-ai-broadcast-software/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:45:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:51:00.522750+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:HPNN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:acceswire:6cb128aea094b:0",
+      "title": "One Reporter. One iPhone. Hop-on's Digitalage Seeks Paid Live Assist Trials With TV Stations",
+      "url": "https://www.accessnewswire.com/newsroom/en/computers-technology-and-internet/one-reporter.-one-iphone.-hop-ons-digitalage-seeks-paid-live-assi-1563578",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "ACCESS Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:45:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:51:00.522750+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:HPNN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:94c2c3083094b:0",
+      "title": "Participation notification by SIH Partners",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426287/0/en/participation-notification-by-sih-partners.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:45:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:51:00.522750+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:SOLB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:8c811284f094b:0",
+      "title": "VINCI: Disclosure of transactions on shares from December 14, 2026, to December 18, 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/22/3426288/0/en/vinci-disclosure-of-transactions-on-shares-from-december-14-2026-to-december-18-2026.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:45:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:51:00.522750+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:DG"
+        ]
+      }
+    },
+    {
+      "id": "finnhub:8934683",
+      "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+      "url": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Nike did not give a reason for ending the deal. Durant attributed the decision to his investment in the Future's Basketball League, a Nike competitor.",
+      "content": "Nike did not give a reason for ending the deal. Durant attributed the decision to his investment in the Future's Basketball League, a Nike competitor.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:44:57+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:51:00.840381+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108576281-1797956531869-gettyimages-2310605993-_e3a5655_s3yhnozw.jpeg?v=1797956562&w=1920&h=1080"
       }
     },
     {
@@ -310,6 +659,30 @@
       }
     },
     {
+      "id": "tradingview:seekingalpha:339b96d3b094b:0",
+      "title": "SPDR Portfolio Mortgage Backed Bond ETF declares monthly distribution of $0.1544",
+      "url": "https://seekingalpha.com/news/4685870-spdr-portfolio-mortgage-backed-bond-etf-declares-monthly-distribution-of-01544?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:42:02+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:51:00.522750+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:SPMB"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tradingview:db1d4524a4a10:0",
       "title": "BTIG maintains Cullinan Therapeutics at Buy, lowers price target to $31 from $41",
       "url": "https://www.tradingview.com/news/tradingview:db1d4524a4a10:0-btig-maintains-cullinan-therapeutics-at-buy-lowers-price-target-to-31-from-41/",
@@ -378,6 +751,30 @@
         "urgency": 2,
         "symbols": [
           "NSE:ADANIGREEN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:062697fd6094b:0",
+      "title": "SPDR Portfolio TIPS ETF declares monthly distribution of $0.0686",
+      "url": "https://seekingalpha.com/news/4685869-spdr-portfolio-tips-etf-declares-monthly-distribution-of-00686?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:40:44+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:51:00.522750+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:SPIP"
         ]
       }
     },
@@ -469,6 +866,30 @@
         "urgency": 2,
         "symbols": [
           "AMEX:SPHY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:a7e6a2f0f094b:0",
+      "title": "77-year-old found dead in UP with valuables worth Rs 6 crore at home, no food in kitchen",
+      "url": "https://www.tradingview.com/news/moneycontrol:a7e6a2f0f094b:0-77-year-old-found-dead-in-up-with-valuables-worth-rs-6-crore-at-home-no-food-in-kitchen/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:39:21+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:51:00.522750+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OANDA:XAUUSD"
         ]
       }
     },
@@ -1430,6 +1851,25 @@
       }
     },
     {
+      "id": "yahoo:https://www.trefis.com/stock/voo/articles/637348/2-million-in-voo-holds-116-000-of-nvidia-keep-your-own-shares/2026-12-22?.tsrc=rss",
+      "title": "Nvidia Through VOO: About $108,000 Per $2 Million",
+      "url": "https://www.trefis.com/stock/voo/articles/637348/2-million-in-voo-holds-116-000-of-nvidia-keep-your-own-shares/2026-12-22?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A $2 million stake in VOO already holds about $108,000 of Nvidia, its second-largest holding after Apple, so a retired couple with $300,000 of Nvidia shares on top owns about $408,000 of one company. This autumn Nvidia fell 50.1%, and its slice made about a third of VOO's 11.6% drop. Nvidia's worst fall was 89.7%, so counting the fund's Nvidia first shows how little room is left for the shares.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:30:25+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:50:59.961213+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:a5ee69aaf0bf5:0",
       "title": "CBL Properties (CBL) Closes $30.8M Loan Refinancing",
       "url": "https://www.tradingview.com/news/tradingview:a5ee69aaf0bf5:0-cbl-properties-cbl-closes-30-8m-loan-refinancing/",
@@ -2067,6 +2507,44 @@
           "AMEX:SPTS"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.trefis.com/stock/crwv/articles/637551/is-coreweave-stock-in-trouble-after-its-bounce/2026-12-22?.tsrc=rss",
+      "title": "Is CoreWeave Stock In Trouble After Its Bounce?",
+      "url": "https://www.trefis.com/stock/crwv/articles/637551/is-coreweave-stock-in-trouble-after-its-bounce/2026-12-22?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Is CoreWeave stock in trouble? The shares have had a good run lately, rising about a third from the Tuesday, Dec 15, close to the Monday, Dec 21, close. But the issue that matters most for owners is still there. CoreWeave's interest bill keeps growing, and in the three months to September its operating profit covered only about a quarter of it. The company's cash from operations can pay that interest. What it can't pay for is the building the debt is funding, so the stock depends on lenders and",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:24:35+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:50:59.961213+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.ibtimes.com/chip-stocks-fall-china-ai-chip-restrictions-3811196?.tsrc=rss",
+      "title": "The House Passed AI Export Control Bills. Chipmaker Stocks are Falling.",
+      "url": "https://www.ibtimes.com/chip-stocks-fall-china-ai-chip-restrictions-3811196?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia and Micron shares fell after the House unanimously approved legislation limiting China's access to advanced AI chips and strengthening oversight of semiconductor exports.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:24:22+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:50:59.961213+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026-12-22:newsml_RSV4108Ia:0",
