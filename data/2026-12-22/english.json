@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T12:51:06.086060+08:00",
-  "count": 2123,
+  "generated_at": "2026-12-22T12:54:16.307078+08:00",
+  "count": 2128,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 31,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,78 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47X06N:0",
+      "title": "HK regulator, exchange probe unauthorised trades at 13 brokers — report",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47X06N:0-hk-regulator-exchange-probe-unauthorised-trades-at-13-brokers-report/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T12:52:44+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T12:54:12.281565+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:8007"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-22:newsml_FWN47W11E:0",
+      "title": "STRAUMANN HOLDING AG : JEFFERIES RAISES TARGET PRICE TO CHF 115 FROM CHF 110",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-22:newsml_FWN47W11E:0-straumann-holding-ag-jefferies-raises-target-price-to-chf-115-from-chf-110/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T12:52:25+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T12:54:12.281565+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SIX:STMN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-22:newsml_FWN47W0WB:0",
+      "title": "SIG GROUP AG : JEFFERIES RAISES TO BUY FROM HOLD; RAISES TARGET PRICE TO CHF 18 FROM CHF 17",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-22:newsml_FWN47W0WB:0-sig-group-ag-jefferies-raises-to-buy-from-hold-raises-target-price-to-chf-18-from-chf-17/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T12:50:56+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T12:54:12.281565+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SIX:SIGN"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47X01M:0",
       "title": "Oil prices inch down as rising supply in Middle East offsets shipping risks",
@@ -273,6 +345,25 @@
           "OMXSTO:SSAB_A"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/21/the-biggest-risks-for-nvidia-anthropic-and-spacex-heading-into-2027/?.tsrc=rss",
+      "title": "The Biggest Risks for Nvidia, Anthropic, and SpaceX Heading Into 2027",
+      "url": "https://www.fool.com/investing/2026/12/21/the-biggest-risks-for-nvidia-anthropic-and-spacex-heading-into-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia, Anthropic, and SpaceX could all outperform in 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T12:44:01+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T12:54:11.873225+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:prnewswire:55d7f15c113f4:0",
@@ -46337,6 +46428,25 @@
       "published_at": "2026-12-22T00:33:00+08:00",
       "published_date": "2026-12-22",
       "fetched_at": "2026-12-22T12:51:01.652182+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:38e7ef9d885cbc76588358d4d9eb4d8bf5d8dd59",
+      "title": "Stock Market News, Dec. 21, 2026: Stocks Extend Winning Streak to Four Days",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a0274136045ff97033e8e1063a4ca&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-21-2026&c=13111777643393377996&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:33:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T12:54:13.902552+08:00",
       "crawl_date": "2026-12-22",
       "lang": "en",
       "category": "english",
