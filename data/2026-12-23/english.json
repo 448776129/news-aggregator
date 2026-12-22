@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T00:54:12.357893+08:00",
-  "count": 217,
+  "generated_at": "2026-12-23T01:00:00.018185+08:00",
+  "count": 218,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 18,
+      "count": 19,
       "error": ""
     }
   ],
@@ -414,6 +414,25 @@
       "published_at": "2026-12-23T00:48:58+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T00:50:59.961213+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-pause-global-rebound-072122670.html?.tsrc=rss",
+      "title": "Threat of renewed US-China chip war hits stocks",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-pause-global-rebound-072122670.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Tech stocks took a beating on Tuesday after US lawmakers approved tighter restrictions on chip exports and China vowed retaliatory measures.The controversy has intensified scrutiny of how advanced Nvidia chips reached China despite existing export restrictions.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:48:56+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T00:59:55.708906+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
