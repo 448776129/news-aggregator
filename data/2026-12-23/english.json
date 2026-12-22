@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T02:09:07.448101+08:00",
-  "count": 453,
+  "generated_at": "2026-12-23T02:12:28.809628+08:00",
+  "count": 454,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 39,
+      "count": 40,
       "error": ""
     }
   ],
@@ -158,6 +158,25 @@
           "NYSE:LUV"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-8-5-180242365.html?.tsrc=rss",
+      "title": "Cathie Wood Sells $8.5 Million in Tech Stocks, Buys Archer",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-sells-8-5-180242365.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The investor continues buying the struggling air-taxi stock.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T02:02:42+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T02:12:23.871555+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026-12-22:newsml_RSV4192Ia:0",
