@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T04:06:14.998961+08:00",
-  "count": 649,
+  "generated_at": "2026-12-23T04:09:11.145286+08:00",
+  "count": 651,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 12,
+      "count": 13,
       "error": ""
     },
     {
@@ -199,6 +199,25 @@
           "LSE:SHEL"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.trefis.com/stock/nvda/articles/637560/your-spy-holds-about-540-per-10-000-in-nvidia/2026-12-22?.tsrc=rss",
+      "title": "Your SPY Holds About $540 Per $10,000 In Nvidia",
+      "url": "https://www.trefis.com/stock/nvda/articles/637560/your-spy-holds-about-540-per-10-000-in-nvidia/2026-12-22?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "If you own an S&P 500 index fund such as the SPDR S&P 500 ETF (SPY), you hold a bigger bet on AI spending than the fund's long list of companies suggests. At Monday's close, about $540 of every $10,000 in the fund sat in Nvidia alone, and about 23% of it sat in Nvidia plus five of the big cloud companies that buy its chips. Since early October, Nvidia by itself accounted for more than half of the index's fall. We think SPY can still be a sensible core holding, but you should know how much of it",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T03:50:05+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T04:09:07.574237+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/22/micron-just-delivered-another-record-quarter-but-wall-street-is-looking-beyond-the-numbers/?.tsrc=rss",
@@ -424,6 +443,30 @@
           "CRYPTO:BTCUSD",
           "CRYPTO:USDTUSD"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8935406",
+      "title": "Another setback for Nvidia — plus, what to make of Meta's latest move in AI",
+      "url": "https://www.cnbc.com/investingclub/2026/12/22/another-setback-for-nvidia-plus-what-to-make-of-metas-latest-move-in-ai.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "content": "Every weekday, the Investing Club releases the Homestretch; an actionable afternoon update just in time for the last hour of trading.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T03:45:25+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T04:09:08.132857+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108575509-1797867666096-gettyimages-2311042749-anotherday52817475_hrnqpwo7.jpeg?v=1797867722&w=1920&h=1080"
       }
     },
     {
