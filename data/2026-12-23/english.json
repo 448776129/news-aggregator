@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T02:33:10.433658+08:00",
-  "count": 497,
+  "generated_at": "2026-12-23T02:36:51.366361+08:00",
+  "count": 506,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 8,
+      "count": 11,
       "error": ""
     },
     {
@@ -38,6 +38,79 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47X0W8:0",
+      "title": "UVA files patent lawsuit against Broadcom, AT&T over Wi-Fi technology",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47X0W8:0-uva-files-patent-lawsuit-against-broadcom-at-t-over-wi-fi-technology/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T02:35:12+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T02:36:47.975360+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AVGO",
+          "NYSE:T"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:f68917cb9203d:0",
+      "title": "KBS REIT III Extends $317.4 Million Accenture Tower Loan to January 2027",
+      "url": "https://www.tradingview.com/news/tradingview:f68917cb9203d:0-kbs-reit-iii-extends-317-4-million-accenture-tower-loan-to-january-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T02:35:11+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T02:36:47.975360+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:KBSR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261222004523:0",
+      "title": "S&P Global Says Nvidia's Weaknesses in Internal Controls, Executive Oversight Prompted Downgrade — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261222004523:0-s-p-global-says-nvidia-s-weaknesses-in-internal-controls-executive-oversight-prompted-downgrade-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T02:34:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T02:36:47.975360+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
     {
       "id": "tradingview:dpa_afx:7f36d97385881:0",
       "title": "How Often Do Popular Children's YouTube Videos Portray Pain And Injury?",
@@ -929,6 +1002,32 @@
       }
     },
     {
+      "id": "tradingview:gurufocus:c54c823c5094b:0",
+      "title": "BofA Trails Rivals With $82 New York Times Target",
+      "url": "https://www.gurufocus.com/news/9267322/bofa-trails-rivals-with-82-new-york-times-target",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T02:04:18+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T02:36:47.975360+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:NYT",
+          "NASDAQ:GOOGL",
+          "NASDAQ:AMZN"
+        ]
+      }
+    },
+    {
       "id": "tradingview:cnbctv:0ef7297c1094b:0",
       "title": "Top business stories: Markets under pressure, SEBI's regulatory reset and cyber risks",
       "url": "https://www.tradingview.com/news/cnbctv:0ef7297c1094b:0/",
@@ -1000,6 +1099,30 @@
           "EURONEXT:GLE",
           "MILSEDEX:I05836"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8934999",
+      "title": "US consumer confidence falls in December as midterm elections euphoria fizzles - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPd2FDNmw4X3o1dkozdkt3ZWczZDA0QzVUQ1FEX2dVLVVuaDVrZzdHSmZfQThkRFBFaGY3dXA3RUZwcFVzVnN0OFlxaWFJWlFPRjdKeXNSYU1zTENwTWtpRHdwN1FkbE1FMHloYVkxVFdCY3JJRmlSLWp3UF8yUjZ3aGdqZkV0V191c3IzbmpkaE9pUTNJQzV3NXpEczVsQzNOSG9ieUJTZ3RGXzR1QWw3c1FEODg?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "US consumer confidence falls in December as midterm elections euphoria fizzles Reuters",
+      "content": "US consumer confidence falls in December as midterm elections euphoria fizzles Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T02:03:08+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T02:36:48.144921+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -1094,6 +1217,30 @@
       "extra": {}
     },
     {
+      "id": "tradingview:gurufocus:0a83b838c094b:0",
+      "title": "Cathie Wood Sells $8.5 Million in Tech Stocks, Buys Archer",
+      "url": "https://www.gurufocus.com/news/9267294/cathie-wood-sells-85-million-in-tech-stocks-buys-archer",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T02:02:42+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T02:36:47.975360+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ACHR"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-22:newsml_RSV4192Ia:0",
       "title": "REG - Zenith Energy Ltd - Share Issuance under ATM Facility",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-22:newsml_RSV4192Ia:0-reg-zenith-energy-ltd-share-issuance-under-atm-facility/",
@@ -1138,6 +1285,31 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:a4d159e61094b:0",
+      "title": "Xerox Stock Surges On Unexpected Twist",
+      "url": "https://www.gurufocus.com/news/9267319/xerox-stock-surges-on-unexpected-twist",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T02:01:43+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T02:36:47.975360+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:XRX",
+          "NASDAQ:CRWD"
         ]
       }
     },
@@ -4390,6 +4562,30 @@
       }
     },
     {
+      "id": "finnhub:8934053",
+      "title": "Israeli-occupied south Lebanon on edge as UN force exits after decades - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVVRSR0YyOEVDN2hZUDFRWWM0bmxsa1BORWNoVEIzRzNIZUthOEhJT1ZOaWJ3TnFKTWRFdDVxbzVXbWVkN1pwRWdSeWVyWU9lM0RXSVBmRG5VV2hVaUN0dGhpRGJkeTBndzJraEthMkNYZ2hsendOZHpWNzlIbnI4amtNeWkwbXdnb0NNMC1aa19IMXhXX2JSbU05SG0ydGtWU2h5Zm9vSGhNdUZON285dWFQYUxDNzlRWGc?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Israeli-occupied south Lebanon on edge as UN force exits after decades Reuters",
+      "content": "Israeli-occupied south Lebanon on edge as UN force exits after decades Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T01:18:48+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T02:36:48.144921+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-22:newsml_RSV4163Ia:0",
       "title": "REG - Meantime Resources - Notification of Major Holdings",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-22:newsml_RSV4163Ia:0-reg-meantime-resources-notification-of-major-holdings/",
@@ -6288,6 +6484,30 @@
         "symbols": [
           "XETR:MTX"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8932816",
+      "title": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2dqRmlUbzh4NGtxTjllM1ZWSV9xc2ZTN0FBVEJCb21BWWo5OGhsNFlRY1BYUjRnb0I4WlQtTEhSQ0hiNkUtZUc3S3hsaE0wbnNoTnRncXQySkt5alcwYzFwaFJpV2FWcEZ2NXBtcGtZMlRrNFdHT0FPcEhVQjZybUU5RGx2YnI0NHFNak8zNnYwVkxqUm1BSVNOeG9aTlB0aXNLdmFfZ1c2STZZVVQ0NkdpT3Q?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda Reuters",
+      "content": "Trump, Israel's Eisenkot to meet for first time, with Iran and Gaza on agenda Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:53:23+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T02:36:48.144921+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
