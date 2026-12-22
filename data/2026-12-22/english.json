@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T08:38:50.910915+08:00",
-  "count": 1664,
+  "generated_at": "2026-12-22T08:41:48.068936+08:00",
+  "count": 1665,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,38 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47X00B:0",
+      "title": "Commodities intraday targets/key levels",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47X00B:0-commodities-intraday-targets-key-levels/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T08:38:17+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T08:41:43.615372+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZC1!",
+          "CBOT:ZS1!",
+          "CBOT:ZW1!",
+          "OANDA:XAUUSD",
+          "TVC:UKOIL",
+          "ICEUS:CC1!",
+          "ICEUS:KC1!",
+          "MYX:FCPO1!",
+          "NYMEX:CL1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261221007065:0",
       "title": "Sony Group Withdraws Takeover Proposal for Japan Camera-Lens Maker Tamron",
