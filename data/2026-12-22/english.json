@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T09:50:46.276457+08:00",
-  "count": 1832,
+  "generated_at": "2026-12-22T09:53:53.100394+08:00",
+  "count": 1836,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,58 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47X043:0",
+      "title": "Vietnam dong, gold rates - December 22",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47X043:0-vietnam-dong-gold-rates-december-22/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T09:52:04+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T09:53:48.146912+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX_IDC:USDVND",
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261221007318:0",
+      "title": "Asian Equities Mixed as Investors Weigh Sustainability of AI Trade's Rally",
+      "url": "https://www.tradingview.com/news/DJN_DN20261221007318:0-asian-equities-mixed-as-investors-weigh-sustainability-of-ai-trade-s-rally/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T09:52:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T09:53:48.146912+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:KOSPI",
+          "TWSE:IX0001",
+          "HSI:HSI",
+          "TVC:NI225"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47X019:0",
       "title": "South Korean shares edge down after US approves chip control bill",
@@ -93,6 +145,30 @@
         "symbols": [
           "CRYPTO:BTCUSD",
           "TVC:NI225"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261221007314:0",
+      "title": "Bitcoin Struggles for Direction as Macro Pressures Persist — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261221007314:0-bitcoin-struggles-for-direction-as-macro-pressures-persist-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T09:49:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T09:53:48.146912+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
         ]
       }
     },
@@ -39713,6 +39789,25 @@
       "published_at": "2026-12-22T00:33:00+08:00",
       "published_date": "2026-12-22",
       "fetched_at": "2026-12-22T09:50:42.764337+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:bc7dbd267dcc2101f0ad9d4c14dcffecd256c088",
+      "title": "Stock Market News, Dec. 21, 2026: Stocks Extend Winning Streak to Four Days",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b29d82c6de3458a882286ae8944bdbd&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-21-2026&c=13111777643393377996&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T00:33:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T09:53:49.895891+08:00",
       "crawl_date": "2026-12-22",
       "lang": "en",
       "category": "english",
