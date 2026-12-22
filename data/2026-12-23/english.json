@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T06:48:04.400246+08:00",
-  "count": 1205,
+  "generated_at": "2026-12-23T06:51:05.498586+08:00",
+  "count": 1209,
   "sources": [
     {
       "name": "alpaca",
@@ -39,6 +39,54 @@
   ],
   "items": [
     {
+      "id": "tradingview:DJN_DN20261222006369_20261222006369:0",
+      "title": "NYSE Suspends Trading in LiveWire Group",
+      "url": "https://www.tradingview.com/news/DJN_DN20261222006369_20261222006369:0-nyse-suspends-trading-in-livewire-group/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T06:50:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T06:51:02.209914+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LVWR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:0fd0097cc091f:0",
+      "title": "Bank Of Japan Minutes On Tap For Wednesday",
+      "url": "https://www.tradingview.com/news/dpa_afx:0fd0097cc091f:0-bank-of-japan-minutes-on-tap-for-wednesday/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T06:46:51+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T06:51:02.209914+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:8301"
+        ]
+      }
+    },
+    {
       "id": "tradingview:prnewswire:9e16e56c84537:0",
       "title": "Cohen & Steers Total Return Realty Fund, Inc. (RFI) Notification of Sources of Distribution Under Section 19(a)",
       "url": "https://www.tradingview.com/news/prnewswire:9e16e56c84537:0-cohen-steers-total-return-realty-fund-inc-rfi-notification-of-sources-of-distribution-under-section-19-a/",
@@ -60,6 +108,58 @@
         "symbols": [
           "NYSE:RFI",
           "NYSE:CNS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:acceswire:ea4b2bf3f094b:0",
+      "title": "SMX Gives \"Made in America\" a New Competitive Advantage: Proof",
+      "url": "https://www.accessnewswire.com/newsroom/en/business-and-professional-services/smx-gives-%22made-in-america%22-a-new-competitive-advantage-proo-1563542",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "ACCESS Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T06:45:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T06:51:02.209914+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SMX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:4777fa0f8094b:0",
+      "title": "CDC vaccines advisory panel set to meet again in February",
+      "url": "https://seekingalpha.com/news/4685977-cdc-vaccines-advisory-panel-set-meet-again-february?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T06:44:13+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T06:51:02.209914+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MRNA",
+          "NYSE:PFE",
+          "EURONEXT:SAN",
+          "NYSE:MRK",
+          "LSE:GSK"
         ]
       }
     },
