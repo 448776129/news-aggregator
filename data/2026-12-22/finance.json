@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T11:26:57.686370+08:00",
-  "count": 843,
+  "generated_at": "2026-12-22T11:29:57.943466+08:00",
+  "count": 847,
   "sources": [
     {
       "name": "cls",
@@ -27,6 +27,44 @@
   ],
   "items": [
     {
+      "id": "sina:https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-22/doc-inkeypka0982107.shtml",
+      "title": "东鹏饮料早盘涨逾8% 公司拟推出H股股份奖励计划",
+      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-22/doc-inkeypka0982107.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "新浪港股",
+      "summary": "东鹏饮料（09980）早盘涨逾8%，截至发稿，股价上涨7.85%，现报108.60港元，成交额3961.33万港元。 东鹏饮料公布，于2026年12月21日...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T11:28:48+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T11:29:44.534185+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeypit7254891.shtml",
+      "title": "英国探讨如何对AI征税 担忧机器取代人工冲击税收",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-22/doc-inkeypit7254891.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "英国要求对人工智能（AI）征税的呼声日益高涨，担心这项技术可能给公共财政造成巨大缺口。 经济学家和政界人士警告称，如果AI导致收入从劳动者转向拥有和使用这项技术的企...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T11:27:39+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T11:29:44.534185+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
+    {
       "id": "sina:https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-22/doc-inkeypiy2646083.shtml",
       "title": "中国重汽早盘涨超5% 里昂首予“优于大市”评级",
       "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-22/doc-inkeypiy2646083.shtml",
@@ -44,6 +82,48 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261222112535445800",
+      "title": "【机构：OpenAI借GPT-Ada自主编写软件栈绕开英伟达“软件护城河” GB300性能反超Rubin】金十数据12月22日讯，知名半导体分析机构SemiAn",
+      "url": "https://www.jin10.com/#/flash/20261222112535445800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "【机构：OpenAI借GPT-Ada自主编写软件栈绕开英伟达“软件护城河” GB300性能反超Rubin】金十数据12月22日讯，知名半导体分析机构SemiAnalysis最新披露，OpenAI已利用其模型GPT-Ada以智能体方式自主编写(agentically written)软件栈，成功绕开英伟达的大部分“软件护城河”，使上一代GB300取得了比运行在英伟达官方软件栈上的Rubin更优的表现。其公布的Kimi K3.1 Pro(2.8T)推理基准测试曲线显示，搭载GPT-Ada优化软件栈的GB300 NVL72，在每美元总拥有成本产出Token数(Total Tokens per $1 TCO)上全面反超运行英伟达原生软件栈(Dynamo-LLM)的Vera Rubin NVL72——在500至600 tok/s/user的交互速度区间，性能优势分别达到1.98倍和2.10倍(800+ 区间仍保持1.23倍优势)。SemiAnalysis指出，如果下一代模型能够使用/goal指令重写更优秀的软件栈，并将英伟达生态系统的功能“复制粘贴”到其他芯片生态中，英伟达长期依赖的“软件护城河”价值将受到质疑。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T11:25:35+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T11:29:43.010795+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261222112300884800",
+      "title": "金十快讯",
+      "url": "https://www.jin10.com/#/flash/20261222112300884800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T11:23:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T11:29:43.010795+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
     },
     {
       "id": "jin10:20261222112257528800",
