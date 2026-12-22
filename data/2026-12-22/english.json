@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-22T21:54:02.332766+08:00",
-  "count": 4723,
+  "generated_at": "2026-12-22T21:56:57.972373+08:00",
+  "count": 4737,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -38,6 +38,25 @@
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html?.tsrc=rss",
+      "title": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
+      "url": "https://finance.yahoo.com/markets/article/nvidia-stock-leads-chip-sector-lower-as-house-passes-export-bill-135500219.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Chip stocks and neocloud equities declined on Tuesday as the AI infrastructure trade took a hit.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T21:55:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:56:54.123081+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L8N47X0PZ:0",
       "title": "Russia's Nornickel plans to recover metals from waste to support output",
@@ -1458,6 +1477,52 @@
         "urgency": 2,
         "symbols": [
           "ASX:RRL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261222002661:0",
+      "title": "December Consumer Confidence Index May Reflect Hawkish Fed, Equity Market Swoon — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261222002661:0-december-consumer-confidence-index-may-reflect-hawkish-fed-equity-market-swoon-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T21:45:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:56:54.221447+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:6d1d77ccf71c4:0",
+      "title": "Mixed Martial Arts Group Limited (MMA) to Settle $1.4M Liability With 1.4M Shares",
+      "url": "https://www.tradingview.com/news/tradingview:6d1d77ccf71c4:0-mixed-martial-arts-group-limited-mma-to-settle-1-4m-liability-with-1-4m-shares/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T21:45:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:56:54.221447+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:MMA"
         ]
       }
     },
@@ -3469,6 +3534,25 @@
       }
     },
     {
+      "id": "yahoo:c54a2f2651df4b06a4758985b905a3a68ca525c3",
+      "title": "Nadella Warns AI Cyberattacks Could Be a “Permanent Tax on the World.” Palo Alto Is First in Line to Collect",
+      "url": "https://www.tikr.com/blog/nadella-warns-ai-cyberattacks-could-be-a-permanent-tax-on-the-world-palo-alto-is-first-in-line-to-collect?ref=yahoofinance&tlnk=yf-261222-6pp22g32&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysMicrosoft CEO Satya Nadella warned that each advance in AI raises what businesses spend on cyber defense, “imposing a permanent tax on the world. ”Palo Alto Networks is first in line to collect that tax, with revenue up 39% last quarter, acquisitions included.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T21:24:21+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:56:54.123081+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X07R:0",
       "title": "Perfect Presentation Renews Bank Facility With Arab National Bank",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X07R:0-perfect-presentation-renews-bank-facility-with-arab-national-bank/",
@@ -3907,6 +3991,44 @@
           "LSE:SHEL"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/nebius-stock-rallies-despite-downgrades?ref=yahoofinance&tlnk=yf-261222-qcx2w292&.tsrc=rss",
+      "title": "Nebius Soars 16% in a Week Despite Two Downgrades. Cantor Warns AI Stocks “Will No Longer Trade as One”",
+      "url": "https://www.tikr.com/blog/nebius-stock-rallies-despite-downgrades?ref=yahoofinance&tlnk=yf-261222-qcx2w292&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysNebius Group (NBIS:NASDAQ) gained 16% in a week as AI cloud stocks, including CoreWeave (CRWV:NASDAQ) and IREN (IREN:NASDAQ), rebounded on easing funding fears. Baird and Cantor Fitzgerald downgraded Nebius over delays at its data center sites.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T21:20:39+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:56:54.123081+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/spacex-just-gained-19-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261222-mxpcjh75&.tsrc=rss",
+      "title": "SpaceX Just Gained 19% in a Month: Take Profits, or Buy More?",
+      "url": "https://www.tikr.com/blog/spacex-just-gained-19-in-a-month-take-profits-or-buy-more?ref=yahoofinance&tlnk=yf-261222-mxpcjh75&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysSpaceX stock is up 19% in the past month, ahead of the Nasdaq-100’s 11%, as AI stocks rebounded and its merger talks with Tesla ended. SpaceX cleared three overhangs in the month: the Tesla talks, a $102 billion lockup expiry, and a share gift to children that would cost holders about 0.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T21:20:32+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:56:54.123081+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N47X0BT:0",
@@ -8843,6 +8965,25 @@
       }
     },
     {
+      "id": "yahoo:afa6c5fc3d1da08750b550643faf6be34580cf93",
+      "title": "It’s “Going to Be Impossible” for Apple to Catch Up in AI, per Mark Gurman. Can Its Premium Survive That?",
+      "url": "https://www.tikr.com/blog/its-going-to-be-impossible-for-apple-to-catch-up-in-ai-per-mark-gurman-can-its-premium-survive-that?ref=yahoofinance&tlnk=yf-261222-87rfgjjw&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysBloomberg’s Mark Gurman said it is “going to be impossible” for Apple to catch up with the AI agents from OpenAI, Anthropic and Alphabet, because Apple develops its software too slowly. Apple doesn’t need its own frontier model to profit from AI: its latest models are built on Alphabet’s Gemini, and rival agents already run on its devices.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T20:50:30+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:56:54.123081+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47X0NG:0",
       "title": "India scraps foreign fund disclosure rules, eases listing for smaller firms",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47X0NG:0-india-scraps-foreign-fund-disclosure-rules-eases-listing-for-smaller-firms/",
@@ -9390,6 +9531,25 @@
           "TSX:BHC"
         ]
       }
+    },
+    {
+      "id": "yahoo:b7dbcc5fea1747dfbb2378939046f4b7296a521f",
+      "title": "Opinion: AI’s Build-Out Is “Very Reminiscent” of Early-2000s Fiber. Nvidia and Its Biggest Buyers Should Remember How That Ended",
+      "url": "https://www.tikr.com/blog/opinion-ais-build-out-is-very-reminiscent-of-early-2000s-fiber-nvidia-and-its-biggest-buyers-should-remember-how-that-ended?ref=yahoofinance&tlnk=yf-261222-4qrgjw44&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysInvestor Bart Smith compared AI’s build-out to the early-2000s fiber boom, when only 2% to 5% of the fiber laid was in use by 2002. Nvidia has the most to lose, since analysts expect its buyers’ spending to lift its revenue to about $1.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T20:43:25+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:56:54.123081+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:cnbctv:1baa2c0e5094b:0",
@@ -9948,6 +10108,25 @@
           "HKEX:388"
         ]
       }
+    },
+    {
+      "id": "yahoo:3177a4ff6a7a2ad12c5d466f8471d22c093bfa65",
+      "title": "Google Cloud’s Backlog Is Above $500 Billion on Over 100% Growth. So Where Does That Leave AWS and Azure?",
+      "url": "https://www.tikr.com/blog/google-clouds-backlog-is-above-500-billion-on-over-100-growth-so-where-does-that-leave-aws-and-azure?ref=yahoofinance&tlnk=yf-261222-3xmvgj87&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysGoogle Cloud’s revenue grew 103% to $30. 7 billion in Alphabet’s third quarter, and its backlog of signed contracts is above $500 billion.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T20:38:11+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:56:54.123081+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026-12-22:newsml_RSV3715Ia:0",
@@ -47534,6 +47713,25 @@
       "extra": {}
     },
     {
+      "id": "msn:34a68cda233a4a9d4763a8de0091887967ba2458",
+      "title": "Stock Market Today: Chip Restrictions Send Tech Stocks Lower",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a81a6d670457caab61822971042b1&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-22-2026&c=12400743370624527209&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T13:32:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:56:56.031322+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261222000050_20261222000050:0",
       "title": "China Could Retaliate Against U.S. Export Control Legislation to Defend National Interests, Ministry of Commerce Says",
       "url": "https://www.tradingview.com/news/DJN_DN20261222000050_20261222000050:0-china-could-retaliate-against-u-s-export-control-legislation-to-defend-national-interests-ministry-of-commerce-says/",
@@ -47734,6 +47932,25 @@
       "published_at": "2026-12-22T13:29:00+08:00",
       "published_date": "2026-12-22",
       "fetched_at": "2026-12-22T21:53:59.972639+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:14c00710484c9c599586ef5f9bc3129c6c06a50e",
+      "title": "3 Signals Pointing To A Potential Stock Market Rebound In 2027",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a81a6d670457caab61822971042b1&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4979663-3-signals-pointing-to-potential-stock-market-rebound-in-2027&c=16817938673019362353&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Recent sector rotation may be setting the stage for a rebound. Equity valuations suggest investors may be overly pessimistic. The outlook for equities in 2027 remains constructive.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T13:29:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:56:56.031322+08:00",
       "crawl_date": "2026-12-22",
       "lang": "en",
       "category": "english",
@@ -47972,6 +48189,25 @@
       "published_at": "2026-12-22T13:23:00+08:00",
       "published_date": "2026-12-22",
       "fetched_at": "2026-12-22T21:53:59.972639+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:c7bb7d7676132363440f2c7f563e047e052bef54",
+      "title": "Stock Market Today: Tech Futures Slide On New AI Chip Export Controls; Nvidia, AMD, Anthropic Sell Off (Live Coverage)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a81a6d670457caab61822971042b1&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fstock-market-today-tech-futures-slide-on-new-ai-chip-export-controls-nvidia-amd-anthropic-sell-off-live-coverage%2far-AA2k7C2X&c=6268967626064337519&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The Nasdaq tumbles Tuesday on new AI chip export controls. Nvidia stock, AMD and Anthropic are big premarket losers.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T13:23:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:56:56.031322+08:00",
       "crawl_date": "2026-12-22",
       "lang": "en",
       "category": "english",
@@ -51203,6 +51439,25 @@
       "published_at": "2026-12-22T12:00:00+08:00",
       "published_date": "2026-12-22",
       "fetched_at": "2026-12-22T21:42:00.126478+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:1c9575d948defff7870aa96205ae81f80bb119b3",
+      "title": "The Stock Market Is Flashing a Warning Signal for Only the 2nd Time in 156 Years, and ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a81a6d670457caab61822971042b1&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f22%2fthe-stock-market-is-flashing-a-warning-signal-for-only-the-2nd-time-in-156-years-and-history-says-2-things-are-certain-right-now%2f&c=15254545170268113233&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The good news is that the market has recovered from every single downturn so far. In the last two decades alone, the S&P 500 has faced some of the most severe crashes in history, from the dot-com ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T12:00:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:56:56.031322+08:00",
       "crawl_date": "2026-12-22",
       "lang": "en",
       "category": "english",
@@ -62226,6 +62481,25 @@
       "published_at": "2026-12-22T08:35:00+08:00",
       "published_date": "2026-12-22",
       "fetched_at": "2026-12-22T21:53:59.972639+08:00",
+      "crawl_date": "2026-12-22",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:2507f3d2cab491f5c550a5230ad7e45606b92e78",
+      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq set for a mixed start after four-day rally ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2a81a6d670457caab61822971042b1&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-s-p-500-nasdaq-fourth-day-gains-chip-stocks-inflation-data&c=10059077447110845568&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Washington moves to curb foreign access to AI chips. What it means for Nvidia and the U.S.-China trade truce.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-22T08:35:00+08:00",
+      "published_date": "2026-12-22",
+      "fetched_at": "2026-12-22T21:56:56.031322+08:00",
       "crawl_date": "2026-12-22",
       "lang": "en",
       "category": "english",
