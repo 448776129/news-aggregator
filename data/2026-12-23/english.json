@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T03:06:21.685199+08:00",
-  "count": 566,
+  "generated_at": "2026-12-23T03:09:33.850570+08:00",
+  "count": 568,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 11,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,52 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261222004600:0",
+      "title": "Gold Futures Extend Losses to Three Sessions — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261222004600:0-gold-futures-extend-losses-to-three-sessions-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T03:07:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T03:09:30.812268+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47X0X2:0",
+      "title": "Britain's RAC to abandon near-term IPO plans as investors sell out, Sky News reports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47X0X2:0-britain-s-rac-to-abandon-near-term-ipo-plans-as-investors-sell-out-sky-news-reports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T03:06:54+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T03:09:30.812268+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X0RS:0",
       "title": "OpenAI Releases GPT-6.3 Astra With Improved Financial Reasoning & Judgment",
