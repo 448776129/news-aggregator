@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T16:54:09.133509+08:00",
-  "count": 2698,
+  "generated_at": "2026-12-23T16:57:04.233395+08:00",
+  "count": 2704,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 39,
+      "count": 0,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 4,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261223001131:0",
+      "title": "India's Biocon Sticks With Affordable-Drugs Playbook to Deliver Profit — Interview",
+      "url": "https://www.tradingview.com/news/DJN_DN20261223001131:0-india-s-biocon-sticks-with-affordable-drugs-playbook-to-deliver-profit-interview/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T16:54:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T16:56:58.532072+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:BIOCON"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X0WG:0",
       "title": "EIB Approves Up To €310 Mln Financing Facility For Iberdrola's Electrification Projects",
@@ -1067,6 +1091,30 @@
       "published_at": "2026-12-23T16:30:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T16:36:01.482033+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ECONOMICS:SGCPI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261223000972:0",
+      "title": "Singapore's Central Bank Unlikely to Adjust Policy in January — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261223000972:0-singapore-s-central-bank-unlikely-to-adjust-policy-in-january-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T16:30:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T16:56:58.532072+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
@@ -24313,6 +24361,25 @@
       "published_at": "2026-12-23T08:17:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T16:42:10.546667+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:5e16bff9c8633971c9eced1d0515d999c792f09d",
+      "title": "3 Things to Know About Corvex's Q3 Earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b8cdb7a5c4aa48e4a535aab3b36ad&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2f3-things-know-corvexs-q3-081741776.html&c=8228338692315047754&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Corvex says selling compute by the token can earn more per GPU hour than bare metal contracts when demand is there.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T08:17:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T16:57:00.654002+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
@@ -62600,6 +62667,63 @@
       "published_at": "2026-12-23T00:01:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T16:42:10.546667+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:aefe6d246fd129b50b7b5610292c3bf8745e4be4",
+      "title": "太反常！实控人被捕股价反而涨停，股民直呼长见识，公司回应",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b8cda05a54c9d890871998e8e3157&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fmarketresearch%2f2026-12-23%2fdoc-inkfawqy1627254.shtml&c=2113143376953810114&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "炒股就看金麒麟分析师研报，权威，专业，及时，全面，助您挖掘潜力主题机会！ 据21财经雷达，12月23日，南卫股份（603880.SH）以8.58元/股低开后，快速拉升走强直至涨停，截至13：09，报9.47元/股，换手率达6.81%。而就在前一日盘后，公司公告：实际控制人李平被检察机关批准逮捕。 实控人被批捕与股价涨停的反差，引发投资者热议。有投资者在投资社交平台留言称“这是什么情况”“活到老学到 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:01:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T16:57:00.654002+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:5e0e06c8977ae18b45c45d78eab4004df12f98ea",
+      "title": "股票ETF，净流入超148亿元！",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b8cda05a54c9d890871998e8e3157&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fmarketresearch%2f2026-12-23%2fdoc-inkfcaww1525472.shtml&c=16740599077023124569&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "【导读】12月22日股票ETF资金净流入超148亿元，沪深300、科创50等宽基ETF“吸金” 12月22日，A股三大指数低开低走，创业板指跌超3%，两市成交额为1.44万亿元。 调整行情下，当日全市场股票ETF（含跨境ETF）资金净流入超148亿元，为本周连续第二个交易日实现大幅资金净流入。其中沪深300指数、科创50指数、创业板指等宽基ETF，以及半导体等行业ETF净流入靠前。从5日角度观测， ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:01:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T16:57:00.654002+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d9dc2154385b0dc0bfdc09e2daab8eec98e8d979",
+      "title": "[人民网]Beyond shopping carts, China's evolving consumption drivers fuel new growth",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b8cda0a7e415fb21d1357a9b91251&url=https%3a%2f%2fnews.ruc.edu.cn%2f2135546248089968642.html&c=13332284944135340248&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Yang Zekun, a researcher at the National Academy of Development and Strategy at Renmin University of China, places 2026 at a specific threshold. \"China's per capita GDP is approaching 14,000 U.S.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:01:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T16:57:00.654002+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
