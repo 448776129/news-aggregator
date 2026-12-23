@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T14:39:26.997607+08:00",
-  "count": 2155,
+  "generated_at": "2026-12-23T14:41:58.002948+08:00",
+  "count": 2167,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 37,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,80 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47Y0CF:0",
+      "title": "Indian rupee slips but state, foreign banks' dollar offers cushion near 93/USD",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y0CF:0-indian-rupee-slips-but-state-foreign-banks-dollar-offers-cushion-near-93-usd/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:40:13+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:41:53.810450+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX_IDC:USDINR",
+          "B2PRIME:USDINR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X0VY:0",
+      "title": "Vision Inc - Asset Value Investors Increases Stake In Company To 7.16% From 6.15%, Filing Shows",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X0VY:0-vision-inc-asset-value-investors-increases-stake-in-company-to-7-16-from-6-15-filing-shows/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:40:09+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:41:53.810450+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:9416",
+          "CRYPTO_PRICE:VISIONUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X0RB:0",
+      "title": "Tobishima Holdings Inc - Asset Value Investors Increases Stake In Company To 8.42% From 7.46%, Filing Shows",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X0RB:0-tobishima-holdings-inc-asset-value-investors-increases-stake-in-company-to-8-42-from-7-46-filing-shows/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:39:52+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:41:53.810450+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:256A"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L8N47Y06H:0",
       "title": "Niewiadow PGM Grants Loan to Unit Proguns Group To Help Finance Acquisitions Of Part Of Works 11",
@@ -133,6 +207,52 @@
       }
     },
     {
+      "id": "tradingview:tradingview:dc680b1b2094b:0",
+      "title": "BTCUSD: Bitcoin Surges Past $49,000 as Anthropic Offers Hope Against Quantum Threat",
+      "url": "https://www.tradingview.com/news/tradingview:dc680b1b2094b:0-btcusd-bitcoin-surges-past-49-000-as-anthropic-offers-hope-against-quantum-threat/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:36:27+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:41:53.810450+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:fac91c8cf094b:0",
+      "title": "Investing in gold, silver ETFs? SEBI approves new rues for physical storage",
+      "url": "https://www.tradingview.com/news/cnbctv:fac91c8cf094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:36:26+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:41:53.810450+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261223000575_20261223000575:0",
       "title": "South Korea's Kospi Closes 1.0% Higher at 5223.44",
       "url": "https://www.tradingview.com/news/DJN_DN20261223000575_20261223000575:0-south-korea-s-kospi-closes-1-0-higher-at-5223-44/",
@@ -210,6 +330,30 @@
       }
     },
     {
+      "id": "tradingview:moneycontrol:83ef81f1c094b:0",
+      "title": "Waaree Energies shares jump over 2% as $38.35 million US tax credit windfall boosts cash flows",
+      "url": "https://www.tradingview.com/news/moneycontrol:83ef81f1c094b:0-waaree-energies-shares-jump-over-2-as-38-35-million-us-tax-credit-windfall-boosts-cash-flows/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:35:55+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:41:53.810450+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:WAAREEENER"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X0SX:0",
       "title": "Cheryong Electric Wins 61.4 Billion Won Order",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X0SX:0-cheryong-electric-wins-61-4-billion-won-order/",
@@ -230,6 +374,30 @@
         "urgency": 2,
         "symbols": [
           "KRX:033100"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:ca2847b86094b:0",
+      "title": "NVDA: Nvidia Stock Slides 4.6% After Credit Rating Downgrade Deepens Chip Export Troubles",
+      "url": "https://www.tradingview.com/news/tradingview:ca2847b86094b:0-nvda-nvidia-stock-slides-4-6-after-credit-rating-downgrade-deepens-chip-export-troubles/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:35:29+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:41:53.810450+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
         ]
       }
     },
@@ -258,6 +426,54 @@
       }
     },
     {
+      "id": "tradingview:globenewswire:6eced9192094b:0",
+      "title": "MISSION SUCCESS: Rocket Lab Delivers LOXSAT Launch and Spacecraft Mission for Eta Space & NASA",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426569/0/en/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-nasa.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:35:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:41:53.810450+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:RKLB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:2a3cfa752682e:0",
+      "title": "Rocket Lab Corporation (RKLB) Deploys Spacecraft for NASA LOXSAT Mission",
+      "url": "https://www.tradingview.com/news/tradingview:2a3cfa752682e:0-rocket-lab-corporation-rklb-deploys-spacecraft-for-nasa-loxsat-mission/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:35:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:41:53.810450+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:RKLB"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X0R8:0",
       "title": "TomTom Initiates EUR 15 Million Share Buyback Program",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X0R8:0-tomtom-initiates-eur-15-million-share-buyback-program/",
@@ -278,6 +494,30 @@
         "urgency": 2,
         "symbols": [
           "EURONEXT:TOM2"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:59ffe3f7e094b:0",
+      "title": "IXIC: Nasdaq Slips 1.1% as Fresh Chip Export Restrictions Threaten Christmas Rally",
+      "url": "https://www.tradingview.com/news/tradingview:59ffe3f7e094b:0-ixic-nasdaq-slips-1-1-as-fresh-chip-export-restrictions-threaten-christmas-rally/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:33:25+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:41:53.810450+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:IXIC"
         ]
       }
     },
@@ -25290,6 +25530,25 @@
       "extra": {}
     },
     {
+      "id": "msn:36ee05520e61f6fdd97c60bf265e6e10f5e395f2",
+      "title": "Where to put money in 2027: Can earnings fuel double-digit returns? Banks, pharma in focus",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b6d3208a54746b530d46213794054&url=https%3a%2f%2fwww.financialexpress.com%2fmarket%2fwhere-to-put-money-in-2027-can-earnings-fuel-double-digit-returns-banks-pharma-in-focus-4417466%2f&c=1935514508474568991&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Experts see potential for double-digit equity returns as earnings growth puts banks, pharma and capital goods stocks in focus.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T05:29:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:41:55.822758+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:34627309ce113:0",
       "title": "UFP Technologies Secures $650 Million Credit Facilities Maturing in 2031",
       "url": "https://www.tradingview.com/news/tradingview:34627309ce113:0-ufp-technologies-secures-650-million-credit-facilities-maturing-in-2031/",
@@ -46756,6 +47015,25 @@
       "published_at": "2026-12-23T00:33:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T13:50:51.041498+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:ea1531672843a09c8288257e150498a21a598e52",
+      "title": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b6d311d5f41739e7f5278db4a5b9c&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fnvidia-downgrade-chip-trade-restrictions-weigh-on-tech-stocks%2far-AA2k6Cdw&c=6583456568643871734&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "U.S. stocks, already down due to the approval of further restrictions on advanced microchip exports, declined further after S&P Global Ratings downgraded Nvidia’s debt by one notch.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:33:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:41:55.822758+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
