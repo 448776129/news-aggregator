@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-24T01:03:14.645300+08:00",
-  "count": 93,
+  "generated_at": "2026-12-24T01:06:07.858065+08:00",
+  "count": 102,
   "sources": [
     {
       "name": "cls",
@@ -21,11 +21,30 @@
     {
       "name": "sina",
       "status": "ok",
-      "count": 12,
+      "count": 13,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyac6628062.shtml",
+      "title": "美股金属与铀ETF上涨",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyac6628062.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "周三早盘交易中，金属及铀类 ETF 全线走高。 其中，SPDR 标普金属与矿业 ETF（XME）上涨约 2%，有望实现自 5 月 28 日以来首次连续第六个交易日收涨。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T01:03:43+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T01:06:04.541387+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyaz7372979.shtml",
       "title": "宏观研究委员会：股市将继续震荡",
@@ -65,6 +84,90 @@
       "extra": {}
     },
     {
+      "id": "jin10:20261224010003377800",
+      "title": "美国至12月18日当周EIA天然气库存 -1010亿立方英尺，预期-1020亿立方英尺，前值-550亿立方英尺。",
+      "url": "https://www.jin10.com/#/flash/20261224010003377800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "美国至12月18日当周EIA天然气库存 -1010亿立方英尺，预期-1020亿立方英尺，前值-550亿立方英尺。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T01:00:03+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T01:06:03.545090+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 1
+      }
+    },
+    {
+      "id": "jin10:20261224010002714800",
+      "title": "Explosion at chemical plant in Shanxi kills at least 2",
+      "url": "https://www.jin10.com/#/flash/20261224010002714800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "An explosion at Dexin Chemical in the Economic and Technological Development Zone of Xinjiang County, Yuncheng, Shanxi, occurred at about 10:10 p.m. on Dec. 23, killing at least 2 people, local authorities said.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T01:00:02+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T01:06:03.545090+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261224010001373800",
+      "title": "金十快讯",
+      "url": "https://www.jin10.com/#/flash/20261224010001373800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T01:00:01+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T01:06:03.545090+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 1
+      }
+    },
+    {
+      "id": "jin10:20261224005956724800",
+      "title": "【山西新绛一化工厂爆炸目前至少造成2人死亡】金十数据12月24日讯，从山西省运城市相关部门获悉，12月23日22时10分左右，山西省运城市新绛县经济技术开发区德",
+      "url": "https://www.jin10.com/#/flash/20261224005956724800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "新华社",
+      "summary": "【山西新绛一化工厂爆炸目前至少造成2人死亡】金十数据12月24日讯，从山西省运城市相关部门获悉，12月23日22时10分左右，山西省运城市新绛县经济技术开发区德鑫化工有限公司发生爆炸，目前至少造成2人死亡。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:59:56+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T01:06:03.545090+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyau7674782.shtml",
       "title": "OpenAI的写诗智能体证明：机器人在这件小事上并不比我们高明",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyau7674782.shtml",
@@ -84,6 +187,48 @@
       "extra": {}
     },
     {
+      "id": "jin10:20261224005856367800",
+      "title": "Brazilian President Lula appointed Rui Costa as Brazil's minister of mines and e",
+      "url": "https://www.jin10.com/#/flash/20261224005856367800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "Brazilian President Lula appointed Rui Costa as Brazil's minister of mines and energy.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:58:56+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T01:06:03.545090+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261224005852525800",
+      "title": "巴西总统卢拉任命鲁伊·科斯塔担任巴西矿产与能源部长。",
+      "url": "https://www.jin10.com/#/flash/20261224005852525800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "巴西总统卢拉任命鲁伊·科斯塔担任巴西矿产与能源部长。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:58:52+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T01:06:03.545090+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyau7673850.shtml",
       "title": "阿联酋“间谍酋长”在国会调查前放弃特朗普加密项目49%股权",
       "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyau7673850.shtml",
@@ -101,6 +246,48 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261224005704259800",
+      "title": "ASML to lobby for changes to U.S. MATCH Act",
+      "url": "https://www.jin10.com/#/flash/20261224005704259800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "ASML plans to lobby U.S. lawmakers to change how the MATCH Act is implemented, seeking to continue servicing equipment already installed overseas and obtain export licenses case by case rather than face a blanket sales ban, CNBC reported, citing people familiar with the matter. The proposed law would restrict sales of some lower-end chipmaking equipment overseas and bar maintenance of existing tools. Analysts say losing the ability to service installed equipment could pose a greater risk than limits on future sales. ASML shares fell more than 4% on Tuesday and are down over 25% in the fourth quarter.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:57:03+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T01:06:03.545090+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261224005658992800",
+      "title": "【阿斯麦拟游说美国修改MATCH法案】金十数据12月24日讯，据CNBC报道，荷兰光刻机制造商阿斯麦(ASML.O)正计划游说美国国会议员，要求修改MATCH法",
+      "url": "https://www.jin10.com/#/flash/20261224005658992800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "【阿斯麦拟游说美国修改MATCH法案】金十数据12月24日讯，据CNBC报道，荷兰光刻机制造商阿斯麦(ASML.O)正计划游说美国国会议员，要求修改MATCH法案的实施机制，以保护其已在海外部署的设备。知情人士称，阿斯麦希望获得继续维护海外设备的权利，并争取逐案申请出口许可，而非面临全面销售禁令。MATCH法案目前拟限制阿斯麦向海外出售部分较低端芯片制造设备，并禁止其为现有设备提供维护服务。分析师指出，相比未来设备销售受限，无法继续维护海外现有设备可能是阿斯麦面临的更大风险。阿斯麦股价周二下跌超4%，第四季度累计下跌超25%。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:56:58+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T01:06:03.545090+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
     },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyaz7369634.shtml",
