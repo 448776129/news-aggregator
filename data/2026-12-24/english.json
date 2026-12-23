@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-24T03:39:17.035724+08:00",
-  "count": 642,
+  "generated_at": "2026-12-24T03:42:11.832806+08:00",
+  "count": 644,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,35 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:68ead9a89094b:0",
+      "title": "Blockbusters and surprise hits power box office comeback",
+      "url": "https://seekingalpha.com/news/4686434-blockbusters-and-surprise-hits-power-box-office-comeback?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T03:36:39+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T03:42:07.223934+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:LION",
+          "NYSE:AMC",
+          "NYSE:CNK",
+          "NASDAQ:AMZN",
+          "NASDAQ:CMCSA",
+          "TSE:6758"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261223004704:0",
       "title": "Anthropic, Cybersecurity Stocks Are Must-Owns, Says This Money Manager — Barrons.com",
@@ -95,6 +124,35 @@
           "TVC:US05Y",
           "TVC:US07Y",
           "TVC:US20Y"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:marketbeat:1793287c5094b:0",
+      "title": "AST SpaceMobile Gets a Stronger Signal From America's Big 3 Carriers",
+      "url": "https://www.marketbeat.com/articles/ast-spacemobile-gets-a-stronger-signal-from-americas-big-3-carriers/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketBeat",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T03:35:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T03:42:07.223934+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ASTS",
+          "NYSE:T",
+          "NYSE:VZ",
+          "NASDAQ:TMUS",
+          "NASDAQ:SPCX",
+          "NASDAQ:AMZN"
         ]
       }
     },
