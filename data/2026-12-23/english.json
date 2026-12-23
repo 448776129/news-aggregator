@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T10:26:55.985165+08:00",
-  "count": 1621,
+  "generated_at": "2026-12-23T10:29:58.682932+08:00",
+  "count": 1626,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,82 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47Y048:0",
+      "title": "Japan futures dip on lower oil prices, weaker Nikkei",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y048:0-japan-futures-dip-on-lower-oil-prices-weaker-nikkei/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T10:28:28+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T10:29:54.367289+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TOCOM:TRB1!",
+          "SHFE:RU1!",
+          "FX_IDC:USDJPY",
+          "TVC:NI225",
+          "SGX:TF1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X0SI:0",
+      "title": "Mercuria Holdings Co Ltd - True That We Are Discussing A Capital And Business Alliance With Smtb Lease But Nothing Has Been Decided Yet",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X0SI:0-mercuria-holdings-co-ltd-true-that-we-are-discussing-a-capital-and-business-alliance-with-smtb-lease-but-nothing-has-been-decided-yet/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T10:28:10+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T10:29:54.367289+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:7347"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X0NO:0",
+      "title": "8Common Says Services Australia Signs Expense8 Contract For 3-Year Term",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X0NO:0-8common-says-services-australia-signs-expense8-contract-for-3-year-term/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T10:27:59+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T10:29:54.367289+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:8CO"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47Y03F:0",
       "title": "Indian shares seen opening flat; oil surge dents sentiment",
@@ -65,6 +141,32 @@
           "NSE:MARUTI",
           "NSE:SHALPAINTS",
           "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:9f54a379e094b:0",
+      "title": "Cathie Wood’s ARK Invest Buys This Fintech Stock, Adds ACHR For Third Straight Day — Here Are The Two Stocks It Sold Near Their Highs",
+      "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-buys-achr-klarna-sells-palantir-shopify-stock/cNdK4P0RaIj",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T10:20:04+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T10:29:54.367289+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:ACHR",
+          "NYSE:KLAR",
+          "NASDAQ:PLTR"
         ]
       }
     },
@@ -258,6 +360,28 @@
         "symbols": [
           "CBOT:ZS1!"
         ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_P8N47K009:0",
+      "title": "Japan to reclaim 3.5 trillion yen for next budget, TV Asahi reports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47K009:0-japan-to-reclaim-3-5-trillion-yen-for-next-budget-tv-asahi-reports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T10:15:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T10:29:54.367289+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
