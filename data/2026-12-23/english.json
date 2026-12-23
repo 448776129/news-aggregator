@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T16:30:02.585563+08:00",
-  "count": 2627,
+  "generated_at": "2026-12-23T16:32:53.874834+08:00",
+  "count": 2632,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 38,
+      "count": 39,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "error": ""
     },
     {
@@ -4953,6 +4953,25 @@
       }
     },
     {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/nvidia-chip-smuggling-problem-takes-072415070.html?.tsrc=rss",
+      "title": "Nvidia’s Chip Smuggling Problem Takes a Troubling Turn as US Intelligence Uncovers Iran, China Links: Report",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-chip-smuggling-problem-takes-072415070.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "U.S. intelligence agencies reportedly discovered Nvidia Corp.’s (NASDAQ:NVDA) advanced AI chips inside Iranian military drones used against American forces. Nvidia Chips Found In Iranian Military Drones According to a New York Times report, U.S. intelligence officials discovered Nvidia chips inside Iranian-made drones recovered in the Middle East. The components included Jetson Orin and Jetson Thor chips, designed to power robotics and autonomous machines. The findings reportedly came after U.S.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T15:24:15+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T16:32:50.380539+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUC55KCW4:0",
       "title": "PYX Resources Says Considering Funding Options And Potential Recapitalisation",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUC55KCW4:0-pyx-resources-says-considering-funding-options-and-potential-recapitalisation/",
@@ -7941,6 +7960,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8937771",
+      "title": "Hezbollah steps up anti-government protests in Lebanon - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZjAwMTE2MlNheDJJYmc1U0hvdU1xc2V3aHlCcURDLWJ1WXY0VGFrMkV0UjFKZFZvS2R2QTNQMEw3MlRzQ2pfR2R5cy1SdndSNUhzZU9saHRRQ3YweFAzaW1DZjVyU0IxelktNWZHeVliS2w2SkRmYVFhVE9LZ3FuNHF6d1JuX0lpYkYtVUdoSV9nM1pHZ3NGc2oxZWhmZEl4dFJKZ3JRb3I?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Hezbollah steps up anti-government protests in Lebanon Reuters",
+      "content": "Hezbollah steps up anti-government protests in Lebanon Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:45:40+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T16:32:50.767659+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -12511,6 +12554,30 @@
         "symbols": [
           "NSE:BHARATCOAL"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8937770",
+      "title": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQLUxfckhMUmFiMDFVNmNaN05OWXdiWmlCSGdLQW0zT19kQjJwckNuNFo3YjFocTMwc3JwTFRpaEgwZm9heU9QUm41b0pzY3VUNUVlUTlISU5MTXN4YkNheDVfQTFIWjk4QlVRMHpGWWRsSVQyYk1HS3ZpMEY2VGxOQ1d3eURScW50YS1pMWNBekFob05qUVVFZDlnaWk2ZHJGVGdqN0d1QjlLcjFsREdPSHdNLUhfbXVVeGdEQTFB?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT Reuters",
+      "content": "US-Iran war triggers profound shift in energy markets, IEA chief tells FT Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T13:23:10+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T16:32:50.767659+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -24223,6 +24290,25 @@
       "published_at": "2026-12-23T07:58:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T16:30:00.621632+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:de9de67340dfd7f208b09fa8db9b31d81539d46e",
+      "title": "Stock Market Live Updates: Sensex swings between gains & losses, Nifty below 25,450; IT ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b8732768a4607a6065c0f6c18ae16&url=https%3a%2f%2feconomictimes.indiatimes.com%2fmarkets%2fstocks%2flive-blog%2fbse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-23-december-2026%2fliveblog%2f136966536.cms&c=3307893182696229915&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Sectoral indices traded mixed on Wednesday, with Nifty Media, PSU Bank, Metal and Finserv leading gains. Nifty IT, FMCG, Auto and Pharma faced selling pressure. Nifty IT declined 0.74%, while FMCG ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T07:58:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T16:32:52.412951+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
@@ -56981,6 +57067,25 @@
       "published_at": "2026-12-23T00:33:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T16:30:00.621632+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:3773d234bfb5e29ae0e3474635c0b94a37878aac",
+      "title": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b8732768a4607a6065c0f6c18ae16&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fnvidia-downgrade-chip-trade-restrictions-weigh-on-tech-stocks%2far-AA2k6Cdw&c=6583456568643871734&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "U.S. stocks, already down due to the approval of further restrictions on advanced microchip exports, declined further after S&P Global Ratings downgraded Nvidia’s debt by one notch.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:33:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T16:32:52.412951+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
