@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-24T00:45:13.748335+08:00",
-  "count": 168,
+  "generated_at": "2026-12-24T00:51:29.069799+08:00",
+  "count": 200,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -33,11 +33,662 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 8,
+      "count": 10,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Y077:0",
+      "title": "Shawne Merriman Seeks At Least $10 Mln In Counterclaims",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Y077:0-shawne-merriman-seeks-at-least-10-mln-in-counterclaims/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:50:37+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47Y0IA:0",
+      "title": "Brazil's Trabuco unveils picks for senior finance posts",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y0IA:0-brazil-s-trabuco-unveils-picks-for-senior-finance-posts/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:50:36+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261223003879_20261223003906:0",
+      "title": "Michelin Doesn't Set Out Price of Acquisition",
+      "url": "https://www.tradingview.com/news/DJN_DN20261223003879_20261223003906:0-michelin-doesn-t-set-out-price-of-acquisition/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:50:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ML"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261223003879_20261223003908:0",
+      "title": "Michelin: Deal Set to Be Completed in First Half Next Year, Subject to Conditions",
+      "url": "https://www.tradingview.com/news/DJN_DN20261223003879_20261223003908:0-michelin-deal-set-to-be-completed-in-first-half-next-year-subject-to-conditions/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:50:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ML"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261223003902:0",
+      "title": "Gilead's New Cancer Drug Could Challenge J&J's Carvykti — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261223003902:0-gilead-s-new-cancer-drug-could-challenge-j-j-s-carvykti-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:49:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GILD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261223003879_20261223003901:0",
+      "title": "Michelin: Acquisition Would Allow Company to Become Significant Players in Composite Materials for Water Network Rehabilitation",
+      "url": "https://www.tradingview.com/news/DJN_DN20261223003879_20261223003901:0-michelin-acquisition-would-allow-company-to-become-significant-players-in-composite-materials-for-water-network-rehabilitation/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:49:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ML"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261223003879_20261223003899:0",
+      "title": "Michelin: Germany-Based Supplier Employs Around 400 People Across Four Sites, Also in U.S., China",
+      "url": "https://www.tradingview.com/news/DJN_DN20261223003879_20261223003899:0-michelin-germany-based-supplier-employs-around-400-people-across-four-sites-also-in-u-s-china/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:49:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ML"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Y02E:0",
+      "title": "Michelin To Acquire Impreg Group",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Y02E:0-michelin-to-acquire-impreg-group/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:48:49+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ML"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:7fa392c9c094b:0",
+      "title": "Midday Need to Know: PCE inflation eases, jobless claims hold steady & more",
+      "url": "https://seekingalpha.com/news/4686299-midday-need-to-know-pce-inflation-eases-jobless-claims-hold-steady-more?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:48:46+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Y0HO:0",
+      "title": "Tauron Signs Annex Extending Deadline For Tameh Holding Stake Deal With ArcelorMittal",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Y0HO:0-tauron-signs-annex-extending-deadline-for-tameh-holding-stake-deal-with-arcelormittal/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:48:46+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "GPW:TPE",
+          "EURONEXT:MT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261223003879_20261223003879:0",
+      "title": "Michelin To Buy Impreg Group",
+      "url": "https://www.tradingview.com/news/DJN_DN20261223003879_20261223003879:0-michelin-to-buy-impreg-group/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:48:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ML"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261223003879_20261223003888:0",
+      "title": "Michelin: Impreg Made Sales of Around EUR90M Last Year",
+      "url": "https://www.tradingview.com/news/DJN_DN20261223003879_20261223003888:0-michelin-impreg-made-sales-of-around-eur90m-last-year/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:48:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ML"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261223003879_20261223003882:0",
+      "title": "Michelin: Impreg is Specialist in Trenchless Pipe Rehabilitation",
+      "url": "https://www.tradingview.com/news/DJN_DN20261223003879_20261223003882:0-michelin-impreg-is-specialist-in-trenchless-pipe-rehabilitation/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:48:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ML"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/article/mohamed-el-erian-lays-out-the-biggest-underappreciated-tail-risk-in-markets-for-2027-164730447.html?.tsrc=rss",
+      "title": "Mohamed El-Erian lays out the 'biggest underappreciated tail risk' in markets for 2027",
+      "url": "https://finance.yahoo.com/markets/article/mohamed-el-erian-lays-out-the-biggest-underappreciated-tail-risk-in-markets-for-2027-164730447.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "AI stocks might be back on the upswing, but nothing lasts forever in markets.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:47:30+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.795090+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:seekingalpha:4af998f1a094b:0",
+      "title": "The 15 firms that grew the most without boosting headcount - Fiscal.ai",
+      "url": "https://seekingalpha.com/news/4686303-the-15-firms-that-grew-the-most-without-boosting-headcount---fiscalai?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:47:17+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:APP",
+          "NASDAQ:META",
+          "NYSE:BE",
+          "NYSE:U",
+          "NYSE:TWLO",
+          "NYSE:ORCL",
+          "NYSE:XYZ",
+          "NYSE:CI",
+          "NYSE:MCK",
+          "NYSE:UNH",
+          "NYSE:CNC",
+          "NYSE:HUM",
+          "NYSE:AXP",
+          "NYSE:RTX",
+          "NYSE:ALL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:1000028c7094b:0",
+      "title": "Shell secures exploration license offshore Venezuela",
+      "url": "https://seekingalpha.com/news/4686300-shell-secures-exploration-license-offshore-venezuela?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:47:07+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:SHEL",
+          "LSE:SHEL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:e383ea3750c55:0",
+      "title": "Maxim Group maintains Palisade Bio at Buy, lowers price target to $4 from $8",
+      "url": "https://www.tradingview.com/news/tradingview:e383ea3750c55:0-maxim-group-maintains-palisade-bio-at-buy-lowers-price-target-to-4-from-8/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:46:49+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PALI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-23:newsml_RSW6023Ia:0",
+      "title": "REG - Polar Cap Glb Health - Issue of Equity",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-23:newsml_RSW6023Ia:0-reg-polar-cap-glb-health-issue-of-equity/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:46:20+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:PCGH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:b61e530616c91:0",
+      "title": "Maxim Group maintains Rani Therapeutics Hldgs at Buy, lowers price target to $3 from $5",
+      "url": "https://www.tradingview.com/news/tradingview:b61e530616c91:0-maxim-group-maintains-rani-therapeutics-hldgs-at-buy-lowers-price-target-to-3-from-5/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:46:02+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:RANI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c5d7b5429f346:0",
+      "title": "ARGAN Repurchased 20,820 Shares at Average €61.3851",
+      "url": "https://www.tradingview.com/news/tradingview:c5d7b5429f346:0-argan-repurchased-20-820-shares-at-average-61-3851/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:45:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:AGX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:c52dc2169094b:0",
+      "title": "ARGAN: Disclosure of transactions in own shares on December 21 and 22, 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427011/0/en/argan-disclosure-of-transactions-in-own-shares-on-december-21-and-22-2026.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:45:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:AGX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:8a7c0e05c0f65:0",
+      "title": "COMPAGNIE GÉNÉRALE DES ÉTABLISSEMENTS MICHELIN To Acquire IMPREG Group",
+      "url": "https://www.tradingview.com/news/tradingview:8a7c0e05c0f65:0-compagnie-g-n-rale-des-tablissements-michelin-to-acquire-impreg-group/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:45:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261223003863:0",
+      "title": "Duos Technologies Shares Climb on $127M Data-Center Deal With Axe Compute",
+      "url": "https://www.tradingview.com/news/DJN_DN20261223003863:0-duos-technologies-shares-climb-on-127m-data-center-deal-with-axe-compute/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:45:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:DUOT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:206ac54a9094b:0",
+      "title": "Michelin to acquire IMPREG Group, continuing its growth in Polymer Composite Solutions",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427013/0/en/michelin-to-acquire-impreg-group-continuing-its-growth-in-polymer-composite-solutions.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:45:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:ML"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:7e4007ac9609b:0",
+      "title": "Pharming Group N.V. (PHARM) Says RUCONEST Production Remains Paused",
+      "url": "https://www.tradingview.com/news/tradingview:7e4007ac9609b:0-pharming-group-n-v-pharm-says-ruconest-production-remains-paused/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:45:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:PHARM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:4a58f46cc094b:0",
+      "title": "Pharming provides update on RUCONEST® manufacturing and U.S. supply",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3427012/0/en/pharming-provides-update-on-ruconest-manufacturing-and-u-s-supply.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:45:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:PHARM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:fe97310ec6cd5:0",
+      "title": "Maxim Group maintains Ocugen at Buy, lowers price target to $5 from $8",
+      "url": "https://www.tradingview.com/news/tradingview:fe97310ec6cd5:0-maxim-group-maintains-ocugen-at-buy-lowers-price-target-to-5-from-8/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:44:45+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:OCGN"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026-12-23:newsml_RSW6016Ia:0",
       "title": "REG - Pennon Group PLC - Holding(s) in Company",
@@ -59,6 +710,59 @@
         "urgency": 2,
         "symbols": [
           "LSE:PNN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47Y0QE:0",
+      "title": "Economic fruitcake: PCE, GDP, durable goods, jobless claims, new home sales",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Y0QE:0-economic-fruitcake-pce-gdp-durable-goods-jobless-claims-new-home-sales/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:44:44+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SP:SPX",
+          "TVC:DJI",
+          "ECONOMICS:USIJC",
+          "NASDAQ:IXIC",
+          "STOXX:SXXP",
+          "CBOE:VIX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:b150e3e2b094b:0",
+      "title": "OnMobile Global launches cloud gaming service in Spain, lets users play without a console or PC",
+      "url": "https://www.tradingview.com/news/cnbctv:b150e3e2b094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:43:51+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:ONMOBILE"
         ]
       }
     },
@@ -259,6 +963,25 @@
       }
     },
     {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/23/prediction-one-of-stock-market-biggest-underperformers-will-become-one-of-biggest-winners-2027/?.tsrc=rss",
+      "title": "Prediction: One of the Stock Market's Biggest Underperformers Will Become One of Its Biggest Winners in 2027",
+      "url": "https://www.fool.com/investing/2026/12/23/prediction-one-of-stock-market-biggest-underperformers-will-become-one-of-biggest-winners-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Small caps may be done trailing the S&P 500, but the major indices still have a problem. Here's the one fund I would use to sidestep it.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:40:02+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.795090+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:3336bc9cea88f:0",
       "title": "Ascencio SA (ASCE) Proposes EUR 4.55 Gross Dividend for 2025/2026",
       "url": "https://www.tradingview.com/news/tradingview:3336bc9cea88f:0-ascencio-sa-asce-proposes-eur-4-55-gross-dividend-for-2025-2026/",
@@ -354,6 +1077,30 @@
           "NYSE:WOR",
           "NYSE:LEN",
           "NYSE:AWI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:9badc1f44094b:0",
+      "title": "Tesla Reportedly Looks To Enter Robotaxi Race In Germany – Hamburg Rollout Eyed In 2027",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-reportedly-looks-to-enter-robotaxi-race-in-germany-hamburg-rollout-eyed-in-2027/cNdKsbyRaeu",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:39:52+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.660087+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA"
         ]
       }
     },
@@ -1567,6 +2314,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8939530",
+      "title": "Looking to 'cash-maxx' in the new year? Here's when financial planners say a higher rate is worth switching banks",
+      "url": "https://www.cnbc.com/make-it/2026/12/23/when-to-switch-savings-accounts.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "You could be earning more interest in a higher-yielding savings account, but sometimes switching banks or opening a new account may not be worth the hassle.",
+      "content": "You could be earning more interest in a higher-yielding savings account, but sometimes switching banks or opening a new account may not be worth the hassle.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:30:04+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.865946+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108576418-1797969193145-gettyimages-1605008316-pi-2712991.jpeg?v=1797969205&w=1920&h=1080"
       }
     },
     {

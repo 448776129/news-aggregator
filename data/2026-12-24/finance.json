@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-24T00:48:03.695732+08:00",
-  "count": 72,
+  "generated_at": "2026-12-24T00:51:29.076547+08:00",
+  "count": 75,
   "sources": [
     {
       "name": "cls",
@@ -21,11 +21,30 @@
     {
       "name": "sina",
       "status": "ok",
-      "count": 6,
+      "count": 7,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyaz7367640.shtml",
+      "title": "消息称丰田与日产正在洽谈发动机合作",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyaz7367640.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "一名知情人士周三表示，丰田已就发动机合作与日产接触，并提出向其供应混合动力技术。这可能标志着日本汽车行业发生重大转变；该行业正应对中国车企日益激烈的竞争。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:48:39+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:23.523106+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfcyac6621395.shtml",
       "title": "法院为额外300亿美元关税退税扫清障碍",
@@ -82,6 +101,48 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261224004137064800",
+      "title": "白俄罗斯总统卢卡申科签署法令，批准2027年立法草案编制计划。",
+      "url": "https://www.jin10.com/#/flash/20261224004137064800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "白俄罗斯总统卢卡申科签署法令，批准2027年立法草案编制计划。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:41:37+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:22.351416+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261224004038228800",
+      "title": "European stocks rose on Wednesday, Dec. 23: Germany’s DAX gained 1.36% to 26,305",
+      "url": "https://www.jin10.com/#/flash/20261224004038228800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "European stocks rose on Wednesday, Dec. 23: Germany’s DAX gained 1.36% to 26,305.01, the UK’s FTSE 100 rose 0.99% to 10,909.54, France’s CAC 40 added 1.07% to 8,355.68, the EUROSTOXX 50 advanced 1.14% to 6,243.15, Spain’s IBEX 35 climbed 0.90% to 19,472.66 and Italy’s FTSE MIB gained 1.08% to 51,181.00.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:40:37+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T00:51:22.351416+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
     },
     {
       "id": "jin10:20261224004032035800",
