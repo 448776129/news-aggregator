@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T19:15:02.792879+08:00",
-  "count": 3309,
+  "generated_at": "2026-12-23T19:18:06.057574+08:00",
+  "count": 3318,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 6,
+      "count": 5,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-23:newsml_RSW5596Ia:0",
+      "title": "REG - ApexFS ato K'mareEBT Kenmare Resources - Form 8.1 Kenmare Resources plc",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-23:newsml_RSW5596Ia:0-reg-apexfs-ato-k-mareebt-kenmare-resources-form-8-1-kenmare-resources-plc/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T19:15:44+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T19:18:02.828477+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:KMR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X0UD:0",
+      "title": "CAF Renews Sustainability-Linked Commercial Paper Programme For Up To €250 Mln",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X0UD:0-caf-renews-sustainability-linked-commercial-paper-programme-for-up-to-250-mln/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T19:14:54+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T19:18:02.828477+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:CAF"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:7e6f60361094b:0",
       "title": "Blue Origin draws investment from Paladin Capital as competition with SpaceX intensifies",
@@ -134,6 +182,25 @@
           "NASDAQ:ANT"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/articles/uncertainty-limits-wall-street-pre-111209396.html?.tsrc=rss",
+      "title": "Uncertainty Limits Wall Street Pre-Bell; Asia Off, Europe Up",
+      "url": "https://finance.yahoo.com/markets/articles/uncertainty-limits-wall-street-pre-111209396.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Wall Street futures pointed modestly higher pre-bell Wednesday, following tech-sector sell-offs Tues",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T19:12:09+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T19:18:02.487028+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:moodys:7956c80351688:0",
@@ -626,6 +693,25 @@
           "NSE:EICHERMOT"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/23/nvidia-isn-t-the-only-ai-stock-down-30-here-are-2-others-i-d-buy-for-2027/?.tsrc=rss",
+      "title": "Nvidia Isn't the Only AI Stock Down 30%. Here Are 2 Others I'd Buy for 2027.",
+      "url": "https://www.fool.com/investing/2026/12/23/nvidia-isn-t-the-only-ai-stock-down-30-here-are-2-others-i-d-buy-for-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Micron and Sandisk have big upside if their management is right and the market is wrong.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T19:05:02+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T19:18:02.487028+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://www.ibtimes.com/house-passes-match-act-ai-chip-export-controls-3811209?.tsrc=rss",
@@ -28361,6 +28447,25 @@
       }
     },
     {
+      "id": "msn:16a65bcd60de3f39e437e59bb931bba5f32d1f0f",
+      "title": "Stock Market Today: Stock Futures Muted After Trump Casts Uncertainty Over Fate of Chip Bill",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2badea95cc42af9cfcc8f1711ab59f&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-23-2026&c=4835770981053728554&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T11:05:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T19:18:04.751862+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_P8N47E05D:0",
       "title": "Toyota - To Carry Out A Full-Scale Renovation Of The Mass-Production Lines At Its Motomachi Plant In Toyota City, Japan",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47E05D:0-toyota-to-carry-out-a-full-scale-renovation-of-the-mass-production-lines-at-its-motomachi-plant-in-toyota-city-japan/",
@@ -28674,6 +28779,25 @@
       "published_at": "2026-12-23T11:00:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T19:12:10.683197+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:c1d537becf07da759f9b8b772ddc48073105dbb0",
+      "title": "Analysts Expect Strong S&P 500 Earnings Growth in 2027. What Does That Mean for Investors?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2badeb92ed494f9de8b4868f339d4a&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f23%2fanalysts-strong-sp-500-earnings-growth-2027-what-means-for-investors%2f&c=12579115340819667379&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Analysts expect earnings growth, revenue growth, and profit margins to beat historical averages in 2027. Analysts expect S&P 500 ( ^GSPC -0.42%) earnings to have a great year in 2027, growing 16.4% ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T11:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T19:18:04.751862+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
@@ -29815,6 +29939,25 @@
       "published_at": "2026-12-23T10:32:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T19:03:50.586007+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:67963d786f32154f50bcd04de1d03064adb2d9a2",
+      "title": "The Stock Market Just Flashed a Rare Signal You Probably Missed. History Says a Big Move Is ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2badea95cc42af9cfcc8f1711ab59f&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fstock-market-just-flashed-rare-103201519.html&c=17735371119332606042&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Historical precedent and strong corporate earnings suggest the stock market is primed for substantial gains in 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T10:32:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T19:18:04.751862+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
@@ -59186,6 +59329,25 @@
       "extra": {}
     },
     {
+      "id": "msn:3a0be22f3ab4b9ec85df1a10e170fda7f1e7ec7a",
+      "title": "Corning: Sold Like A Chip Stock While Its Earnings Kept Growing",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2badeb92ed494f9de8b4868f339d4a&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4979838-corning-sold-like-a-chip-stock-while-its-earnings-kept-growing&c=13819488268005751224&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Corning used to trade like a glass company, since its 126-day beta to the VanEck Semiconductor ETF ( SMH) averaged only 0.53 from mid-2017 to 2024, and never reached 1.0. However, its beta peaked at 1 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T02:36:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T19:18:04.751862+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47X0W8:0",
       "title": "UVA files patent lawsuit against Broadcom, AT&T over Wi-Fi technology",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47X0W8:0-uva-files-patent-lawsuit-against-broadcom-at-t-over-wi-fi-technology/",
@@ -71871,6 +72033,25 @@
       "published_at": "2026-12-23T00:33:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T19:12:10.683197+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:5a1d70709a870f55073da805e0f94e3fc89cdef5",
+      "title": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2badea95cc42af9cfcc8f1711ab59f&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fnvidia-downgrade-chip-trade-restrictions-weigh-on-tech-stocks%2far-AA2k6Cdw&c=6583456568643871734&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "U.S. stocks, already down due to the approval of further restrictions on advanced microchip exports, declined further after S&P Global Ratings downgraded Nvidia’s debt by one notch.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:33:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T19:18:04.751862+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
