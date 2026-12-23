@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T09:06:00.598698+08:00",
-  "count": 1457,
+  "generated_at": "2026-12-23T09:09:27.595408+08:00",
+  "count": 1459,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 0,
       "error": ""
     },
     {
@@ -371,6 +371,25 @@
       }
     },
     {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html?.tsrc=rss",
+      "title": "U.S. stock futures steady after Wall St declines on AI chip export curbs",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-steady-wall-005801223.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Investing.com-- U.S. stock futures were little changed Tuesday evening, after Wall Street ended lower on tighter U.S. restrictions on advanced artificial intelligence chip exports, while attention turned to key inflation data due later this week.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T08:58:01+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T09:09:22.765730+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:38e58472acb59:0",
       "title": "Concrete Leveling Systems (CLEV) Says Jericho Acquisition Remains Incomplete",
       "url": "https://www.tradingview.com/news/tradingview:38e58472acb59:0-concrete-leveling-systems-clev-says-jericho-acquisition-remains-incomplete/",
@@ -578,6 +597,30 @@
       "published_at": "2026-12-23T08:52:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T08:59:59.402971+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261222006690:0",
+      "title": "Bitcoin Falls Back But Holds Ground Above Key Level — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261222006690:0-bitcoin-falls-back-but-holds-ground-above-key-level-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T08:52:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T09:09:22.781263+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
