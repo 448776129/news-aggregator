@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-24T00:03:05.180268+08:00",
-  "count": 5209,
+  "generated_at": "2026-12-24T00:06:29.378307+08:00",
+  "count": 5222,
   "sources": [
     {
       "name": "alpaca",
@@ -21,13 +21,13 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 50,
+      "count": 27,
       "error": ""
     },
     {
@@ -38,6 +38,102 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-23:newsml_RSW5988Ia:0",
+      "title": "REG - Franklin Templeton MTU Aero Engines AG - Form 8.3 - MTU Aero Engines AG",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-23:newsml_RSW5988Ia:0-reg-franklin-templeton-mtu-aero-engines-ag-form-8-3-mtu-aero-engines-ag/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T23:59:47+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-24T00:06:25.887097+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:MTX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:421d50dd5094c:0",
+      "title": "Maxim Group maintains Coherus Oncology at Buy, lowers price target to $2 from $4",
+      "url": "https://www.tradingview.com/news/tradingview:421d50dd5094c:0-maxim-group-maintains-coherus-oncology-at-buy-lowers-price-target-to-2-from-4/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T23:59:03+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-24T00:06:25.887097+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CHRS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261223003639:0",
+      "title": "U.S. Crude Oil Stockpiles Post Weekly Increase",
+      "url": "https://www.tradingview.com/news/DJN_DN20261223003639:0-u-s-crude-oil-stockpiles-post-weekly-increase/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T23:59:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-24T00:06:25.887097+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:afb9f2b8a6499:0",
+      "title": "B. Riley Securities maintains OPAL Fuels at Buy, lowers price target to $3 from $4",
+      "url": "https://www.tradingview.com/news/tradingview:afb9f2b8a6499:0-b-riley-securities-maintains-opal-fuels-at-buy-lowers-price-target-to-3-from-4/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T23:58:31+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-24T00:06:25.887097+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:OPAL"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://finance.yahoo.com/video/robotic-arms-play-piano-soon-after-gpt-ada-model-is-plugged-in-155806250.html?.tsrc=rss",
       "title": "Robotic arms play piano soon after GPT Ada model is plugged in",
@@ -56,6 +152,102 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:tradingview:6b98511ecd498:0",
+      "title": "B. Riley Securities maintains Montauk Renewables at Neutral, lowers price target to $1 from $1.50",
+      "url": "https://www.tradingview.com/news/tradingview:6b98511ecd498:0-b-riley-securities-maintains-montauk-renewables-at-neutral-lowers-price-target-to-1-from-1-50/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T23:57:27+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-24T00:06:25.887097+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MNTK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:70e81d24b5358:0",
+      "title": "Maxim Group maintains Anixa Biosciences at Buy, lowers price target to $8 from $14",
+      "url": "https://www.tradingview.com/news/tradingview:70e81d24b5358:0-maxim-group-maintains-anixa-biosciences-at-buy-lowers-price-target-to-8-from-14/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T23:57:16+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-24T00:06:25.887097+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANIX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261223003632:0",
+      "title": "Anthropic Stock Rebounds After Start-of-Week Slump — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261223003632:0-anthropic-stock-rebounds-after-start-of-week-slump-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T23:57:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-24T00:06:25.887097+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:cf07f014ea639:0",
+      "title": "CPKC Holiday Train raises nearly $2 million to fight hunger across Canada and the U.S.",
+      "url": "https://www.tradingview.com/news/prnewswire:cf07f014ea639:0-cpkc-holiday-train-raises-nearly-2-million-to-fight-hunger-across-canada-and-the-u-s/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T23:57:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-24T00:06:25.887097+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:CP"
+        ]
+      }
     },
     {
       "id": "tradingview:tradingview:a3c4c01cec2ad:0",
@@ -52866,6 +53058,25 @@
       "extra": {}
     },
     {
+      "id": "msn:f8c32fda19cb0ac27f94d8be4a1f7e812c14f625",
+      "title": "Jim Cramer Says SanDisk ‘Sells for Three Times Earnings’ but He’d Still Rather Own ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bf182894548d4b1ad1c7863281dcd&url=https%3a%2f%2f247wallst.com%2finvesting%2f2026%2f12%2f23%2fjim-cramer-says-sandisk-sells-for-three-times-earnings-but-hed-still-rather-own-micron-sndk-has-soared-187-this-year-and-heres-his-reasoning%2f&c=16193845220609379813&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Jim Cramer thinks SanDisk (NASDAQ:SNDK | SNDK Price Prediction) is the cheaper memory stock, yet he’s still choosing a rival. On CNBC’s Mad Money on December 22, Cramer stated that SanDisk “sells for ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:55:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-24T00:06:27.995635+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47Y0B1:0",
       "title": "Japan's Nikkei falls as US chip stock rout hits tech shares",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Y0B1:0-japan-s-nikkei-falls-as-us-chip-stock-rout-hits-tech-shares/",
@@ -54585,6 +54796,25 @@
       "published_at": "2026-12-23T14:35:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-24T00:03:03.309909+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:b84f5a88d0e15ddfd353aebe7abc93692880d78d",
+      "title": "Stock Market Today: Stocks Open Mixed After Warm US Inflation Data",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bf1818c6f4f6fa6bedbe3930c87b2&url=https%3a%2f%2fwww.investopedia.com%2fstock-market-today-dow-jones-s-and-p-500-nasdaq-12232026-12406927&c=5893634967559151306&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The 10-year Treasury yield was recently at 5.024%, up slightly from late yesterday. Oil prices were sliding, with the U.S. benchmark WTI recently down about 3% to under $82 a barrel. Precious metals ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:35:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-24T00:06:27.995635+08:00",
       "crawl_date": "2026-12-24",
       "lang": "en",
       "category": "english",
@@ -58251,6 +58481,25 @@
       "published_at": "2026-12-23T13:47:55+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-24T00:03:03.309909+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d0813e0190d77c0dbdd54480c8bf3f77bd4c0bff",
+      "title": "Stock market today: Dow, S&P 500, Nasdaq waver as PCE inflation data comes in hotter than ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bf1818c6f4f6fa6bedbe3930c87b2&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fstock-market-today-dow-s-p-500-nasdaq-waver-as-pce-inflation-data-comes-in-hotter-than-expected%2far-AA2katFA&c=12546428681216972216&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Inflation data and a new chip export bill remained top of mind for the market as it lurches toward the Santa Claus rally period.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T13:47:55+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-24T00:06:27.995635+08:00",
       "crawl_date": "2026-12-24",
       "lang": "en",
       "category": "english",
@@ -63804,6 +64053,25 @@
       "extra": {}
     },
     {
+      "id": "msn:1650f0e7c61adfc09e66041223085e6c42e00a0d",
+      "title": "If the Stock Market Crashes in 2027, You Can Rely on This Proven Advice From the Late Warren Buffett",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bf1818c6f4f6fa6bedbe3930c87b2&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fif-the-stock-market-crashes-in-2027-you-can-rely-on-this-proven-advice-from-the-late-warren-buffett%2far-AA2kbPXy&c=8817468146174702435&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Warren Buffett successfully weathered many stock market downturns over his 60-year career at Berkshire Hathaway.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T12:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-24T00:06:27.995635+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-23:newsml_FWN47X0D0:0",
       "title": "BLUE MOON METALS INC. : SCOTIABANK CUTS TARGET PRICE TO C$10 FROM C$11.5",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-23:newsml_FWN47X0D0:0-blue-moon-metals-inc-scotiabank-cuts-target-price-to-c-10-from-c-11-5/",
@@ -66505,6 +66773,25 @@
       "published_at": "2026-12-23T11:12:01+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-24T00:03:03.309909+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:0798234e667ec4aa165fe6df94b36ee159e5fc0c",
+      "title": "The Stock Market Just Flashed a Rare Signal You Probably Missed. History Says a Big Move Is Coming in 2027.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2bf1818c6f4f6fa6bedbe3930c87b2&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthe-stock-market-just-flashed-a-rare-signal-you-probably-missed-history-says-a-big-move-is-coming-in-2027%2far-AA2kbQrm&c=9055918938389902708&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Historical precedent and strong corporate earnings suggest the stock market is primed for substantial gains in 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T11:12:01+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-24T00:06:27.995635+08:00",
       "crawl_date": "2026-12-24",
       "lang": "en",
       "category": "english",
