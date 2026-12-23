@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-24T03:29:59.802034+08:00",
-  "count": 628,
+  "generated_at": "2026-12-24T03:33:18.051898+08:00",
+  "count": 631,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 35,
+      "count": 36,
       "error": ""
     }
   ],
@@ -386,6 +386,25 @@
       }
     },
     {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/google-tackles-hidden-threat-ai-191104322.html?.tsrc=rss",
+      "title": "Google Tackles a Hidden Threat to Its AI Ambitions",
+      "url": "https://finance.yahoo.com/technology/ai/articles/google-tackles-hidden-threat-ai-191104322.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "An overlooked obstacle is shaping the next AI race.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T03:11:04+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T03:33:11.981319+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:e228c5feb094b:0",
       "title": "ProShares Ultra Nasdaq Cloud Computing declares quarterly distribution of $0.0219",
       "url": "https://seekingalpha.com/news/4686460-proshares-ultra-nasdaq-cloud-computing-declares-quarterly-distribution-of-00219?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -480,6 +499,25 @@
           "AMEX:EZJ"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-faces-governance-pressure-190938764.html?.tsrc=rss",
+      "title": "NVIDIA (NVDA) Faces Governance Pressure, Is The 39% Undervaluation Case Still Intact?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-nvda-faces-governance-pressure-190938764.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "NVIDIA (NVDA) is under fresh pressure after shareholder activist John Chevedden pushed for stronger governance and shareholder rights, just as S&P Global cut the company’s long term credit rating citing similar concerns. The share price reaction has been harsh. NVIDIA is trading at US$134.93, with the 1 day share price return down 4.6% after Congress advanced tougher chip export controls and S&P Global’s downgrade, even though the 7 day share price return is up 13.18% as traders responded to...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T03:09:38+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T03:33:11.981319+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:chainwire:9d7beaed0094b:0",
@@ -5809,6 +5847,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8939949",
+      "title": "Three oil tankers attacked off Iraq's Basra port - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQb0x0bDNGN3hSY0Z4YlY4TmYxNUc5MUwxbXFDbTNscFF2RURyai1TQjg1WXhYdDdGQnJvenJZcmh6Z3hHUUViMG9Zdm9aTF9zQzNObWRRZjZTYjV2WWZlcllXbnFDX1BGc2ZoMVk3Qk1DLXZqLUVERG4wZGlvOVJHY2hGS0lSd1F0bzh4SHYxV3E3UWtPaE5UclJVdUVPQQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Three oil tankers attacked off Iraq's Basra port Reuters",
+      "content": "Three oil tankers attacked off Iraq's Basra port Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T01:49:03+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T03:33:12.767222+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
