@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T11:05:59.627023+08:00",
-  "count": 1705,
+  "generated_at": "2026-12-23T11:08:58.186045+08:00",
+  "count": 1709,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 30,
+      "count": 0,
       "error": ""
     },
     {
@@ -39,6 +39,33 @@
   ],
   "items": [
     {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47Y022:0",
+      "title": "Newly listed Rayson Hi-Tech jumps on Hang Seng AI Index inclusion",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y022:0-newly-listed-rayson-hi-tech-jumps-on-hang-seng-ai-index-inclusion/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T11:06:45+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T11:08:53.485570+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:6800",
+          "HSI:HSAIT",
+          "HSI:HSI",
+          "HSI:HSTECH"
+        ]
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261222007009:0",
       "title": "Copper Higher; Prices Likely to Remain Rangebound — Market Talk",
       "url": "https://www.tradingview.com/news/DJN_DN20261222007009:0-copper-higher-prices-likely-to-remain-rangebound-market-talk/",
@@ -59,6 +86,30 @@
         "urgency": 2,
         "symbols": [
           "COMEX:HG1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_P8N47E05D:0",
+      "title": "Toyota - To Carry Out A Full-Scale Renovation Of The Mass-Production Lines At Its Motomachi Plant In Toyota City, Japan",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N47E05D:0-toyota-to-carry-out-a-full-scale-renovation-of-the-mass-production-lines-at-its-motomachi-plant-in-toyota-city-japan/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T11:03:27+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T11:08:53.485570+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:7203"
         ]
       }
     },
@@ -107,6 +158,25 @@
           "TSE:4552"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/world-indices/articles/asian-markets-split-trump-weighs-030149937.html?.tsrc=rss",
+      "title": "Asian markets split as Trump weighs chip bill veto",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/asian-markets-split-trump-weighs-030149937.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Asian stock markets diverged Wednesday as investors weighed US lawmakers' bill to curb chip exports, with Donald Trump saying he was still deciding whether to veto the measures, which have sparked anger in China.But tech firms in Tokyo and Taipei weighed on those markets, with losses also seen in Wellington.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T11:01:49+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T11:08:53.355405+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47Y05B:0",
@@ -36607,6 +36677,25 @@
       "published_at": "2026-12-23T00:33:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T11:05:58.170555+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:9fece7362ea37b97e221fb79ce2ce5a5275f70f5",
+      "title": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b3b45b79a40a8b99764c239b136cf&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fnvidia-downgrade-chip-trade-restrictions-weigh-on-tech-stocks%2far-AA2k6Cdw&c=6583456568643871734&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "U.S. stocks, already down due to the approval of further restrictions on advanced microchip exports, declined further after S&P Global Ratings downgraded Nvidia’s debt by one notch.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:33:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T11:08:55.269644+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
