@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-24T01:27:09.779299+08:00",
-  "count": 125,
+  "generated_at": "2026-12-24T01:36:42.392285+08:00",
+  "count": 128,
   "sources": [
     {
       "name": "cls",
@@ -21,11 +21,72 @@
     {
       "name": "sina",
       "status": "ok",
-      "count": 15,
+      "count": 16,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeeks7559488.shtml",
+      "title": "欧洲股市连续第五天上涨 油价下跌推动周期性板块走强",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfeeks7559488.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "欧洲股市连续第五天上涨，随着油价回落，周期性板块表现居前。 斯托克欧洲600指数收盘上涨1.0%。建筑类股领涨，工业和汽车类股也录得强劲涨幅。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T01:33:45+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T01:36:39.410062+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
+    {
+      "id": "jin10:20261224012753583800",
+      "title": "据伊拉克国家新闻社：伊拉克调查委员会表示，已查明针对油轮的袭击并非从伊拉克境内发动。",
+      "url": "https://www.jin10.com/#/flash/20261224012753583800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "据伊拉克国家新闻社：伊拉克调查委员会表示，已查明针对油轮的袭击并非从伊拉克境内发动。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T01:27:53+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T01:36:38.295288+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261224012651674800",
+      "title": "金十快讯",
+      "url": "https://www.jin10.com/#/flash/20261224012651674800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T01:26:51+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T01:36:38.295288+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
     {
       "id": "jin10:20261224012612957800",
       "title": "Explosion at Shanxi chemical plant; 9 of 15 workers rescued",
