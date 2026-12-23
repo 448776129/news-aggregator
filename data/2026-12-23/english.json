@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T09:36:22.641359+08:00",
-  "count": 1513,
+  "generated_at": "2026-12-23T10:23:55.843308+08:00",
+  "count": 1619,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,36 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47Y03F:0",
+      "title": "Indian shares seen opening flat; oil surge dents sentiment",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y03F:0-indian-shares-seen-opening-flat-oil-surge-dents-sentiment/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T10:21:15+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T10:23:50.841593+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSEIX:NIFTY1!",
+          "NSE:NIFTY",
+          "ICEEUR:BRN1!",
+          "NSE:NBCC",
+          "NSE:MARUTI",
+          "NSE:SHALPAINTS",
+          "TVC:UKOIL"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47Y03M:0",
       "title": "Thai baht/US dollar steady on Wednesday",
@@ -108,6 +138,54 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:e11dbd25e094b:0",
+      "title": "Destination XL Group Reminds Stockholders of Transfer Restrictions in the Company’s Charter Designed to Protect Valuable Tax Assets",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426551/0/en/destination-xl-group-reminds-stockholders-of-transfer-restrictions-in-the-company-s-charter-designed-to-protect-valuable-tax-assets.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T10:18:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T10:23:50.841593+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:DXLG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:89122680d1e99:0",
+      "title": "Destination XL Group, Inc. (DXLG) Warns Certain Share Transfers May Be Void",
+      "url": "https://www.tradingview.com/news/tradingview:89122680d1e99:0-destination-xl-group-inc-dxlg-warns-certain-share-transfers-may-be-void/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T10:18:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T10:23:50.841593+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:DXLG"
+        ]
       }
     },
     {
@@ -33368,6 +33446,25 @@
       "extra": {}
     },
     {
+      "id": "msn:1d53c01a48abb319b970d9dd791156692ac58fe4",
+      "title": "Sensex Today | Stock Market Live Updates: GIFT Nifty turns negative; City Union Bank in focus",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b30b61ea14fd1853e5ef934f9c890&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-oil-vedanta-aluminium-bosch-lt-bse-nse-ril-psb-marsons-share-price-liveblog-20059200.htm&c=13795930987273338232&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The Nifty bulls will not be happy this morning looking at the rise in crude oil prices, which now stands near $94 a barrel for the Brent variant. Expiry-related factors and technical supports ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:42:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T10:23:52.817037+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://www.trefis.com/stock/lrcx/articles/637363/trump-decides-on-chip-limits-lam-gets-34-from-china/2026-12-22?.tsrc=rss",
       "title": "Chip Limits Reach Trump; Lam Gets 34% From China",
       "url": "https://www.trefis.com/stock/lrcx/articles/637363/trump-decides-on-chip-limits-lam-gets-34-from-china/2026-12-22?.tsrc=rss",
@@ -34545,6 +34642,25 @@
       "published_at": "2026-12-23T00:33:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T10:21:11.024936+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:c47532c5c7ddf4f14e9391d85b85858378dd8467",
+      "title": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b30b61ea14fd1853e5ef934f9c890&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fnvidia-downgrade-chip-trade-restrictions-weigh-on-tech-stocks%2far-AA2k6Cdw&c=6583456568643871734&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "U.S. stocks, already down due to the approval of further restrictions on advanced microchip exports, declined further after S&P Global Ratings downgraded Nvidia’s debt by one notch.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:33:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T10:23:52.817037+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
