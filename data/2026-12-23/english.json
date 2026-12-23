@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T13:59:53.550234+08:00",
-  "count": 2008,
+  "generated_at": "2026-12-23T14:03:06.979477+08:00",
+  "count": 2047,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 32,
+      "count": 35,
       "error": ""
     },
     {
@@ -38,6 +38,802 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X0VQ:0",
+      "title": "DKSH Holding Signs Agreement To Sell Maurice Lacroix To Saat&Saat",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X0VQ:0-dksh-holding-signs-agreement-to-sell-maurice-lacroix-to-saat-saat/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:02:06+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BX:DS5",
+          "SIX:DKSH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X0VP:0",
+      "title": "Veidekke To Build Apartments For Hsb In Malmö",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X0VP:0-veidekke-to-build-apartments-for-hsb-in-malm/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:01:38+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OSL:VEI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:735e227e0094b:0",
+      "title": "Cosmos Hub: Cosmos stack adds post-quantum key support - Q1 2027",
+      "url": "https://coinmarketcal.com/event/post-quantum-stack-release-17441147-2",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:24+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:ATOMUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47Y0BR:0",
+      "title": "Shriram Finance to issue 5-year bonds, bankers say",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y0BR:0-shriram-finance-to-issue-5-year-bonds-bankers-say/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:20+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:SHRIRAMFIN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:c93fa543a094b:0",
+      "title": "Treasure: Kazam commits to sharing revenue with MAGIC staking nodes - 23 Dec 2026",
+      "url": "https://coinmarketcal.com/event/kazam-revenue-sharing-64169771-2",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:19+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:MAGICUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:afc9dd3e1094b:0",
+      "title": "Treasure: Treasure Network launches - Mar 2027",
+      "url": "https://coinmarketcal.com/event/network-launch-64169771-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:11+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:MAGICUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L3N47Q1HV:0",
+      "title": "Dollar may wrong-foot bears again in 2027, investors say",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L3N47Q1HV:0-dollar-may-wrong-foot-bears-again-in-2027-investors-say/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:DXY",
+          "ACTIVTRADESEB:EURUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:b239617a4094b:0",
+      "title": "Hepsor to commence construction of Veski Centre in Peetri",
+      "url": "https://www.globenewswire.com/news-release/2026/12/23/3426567/0/en/hepsor-to-commence-construction-of-veski-centre-in-peetri.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OMXTSE:HPR1T"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:951eaa745ea8c:0",
+      "title": "Key facts: Aena approves €2 billion tenders; signs Enaire deal; tenders Lanzarote terminal",
+      "url": "https://www.tradingview.com/news/tradingview:951eaa745ea8c:0-key-facts-aena-approves-2-billion-tenders-signs-enaire-deal-tenders-lanzarote-terminal/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:AENA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c519b3ce1a91e:0",
+      "title": "Key facts: BBVA seeks UK delisting January 22, 2027; launches Spain service for family offices",
+      "url": "https://www.tradingview.com/news/tradingview:c519b3ce1a91e:0-key-facts-bbva-seeks-uk-delisting-january-22-2027-launches-spain-service-for-family-offices/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:BBVA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:586a742fc77c7:0",
+      "title": "Key facts: BMW recalled 106,405 U.S. vehicles; India share up; BMW India beat Mercedes-Benz",
+      "url": "https://www.tradingview.com/news/tradingview:586a742fc77c7:0-key-facts-bmw-recalled-106-405-u-s-vehicles-india-share-up-bmw-india-beat-mercedes-benz/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:BMW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:8a96bbeaf3fd5:0",
+      "title": "Key facts: Bankinter MREL up 37 bps; Bank of America stake hits 3.94%; funds exceed rules",
+      "url": "https://www.tradingview.com/news/tradingview:8a96bbeaf3fd5:0-key-facts-bankinter-mrel-up-37-bps-bank-of-america-stake-hits-3-94-funds-exceed-rules/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:BKT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:a209d8b9aba0d:0",
+      "title": "Key facts: Bayer's patent claim faces DOJ challenge; Amundi's voting rights fall to 2.55%",
+      "url": "https://www.tradingview.com/news/tradingview:a209d8b9aba0d:0-key-facts-bayer-s-patent-claim-faces-doj-challenge-amundi-s-voting-rights-fall-to-2-55/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:BAYN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:f43be105b3f3e:0",
+      "title": "Key facts: Commerzbank leaders offered exits; Orlopp resigned; shares rose over 2%",
+      "url": "https://www.tradingview.com/news/tradingview:f43be105b3f3e:0-key-facts-commerzbank-leaders-offered-exits-orlopp-resigned-shares-rose-over-2/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:CBK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:9d3d784699026:0",
+      "title": "Key facts: Deutsche Bank Q3 revenue rises to €8.3 billion; Amundi's position falls to 3.08%",
+      "url": "https://www.tradingview.com/news/tradingview:9d3d784699026:0-key-facts-deutsche-bank-q3-revenue-rises-to-8-3-billion-amundi-s-position-falls-to-3-08/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:DBK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:6da5c168ea095:0",
+      "title": "Key facts: Iberdrola seeks battery approval; proposes 800 MW La Muela III expansion",
+      "url": "https://www.tradingview.com/news/tradingview:6da5c168ea095:0-key-facts-iberdrola-seeks-battery-approval-proposes-800-mw-la-muela-iii-expansion/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:IBE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:53e875ec4daaf:0",
+      "title": "Key facts: K+S's SIH rights fall to zero; BlackRock reports voting threshold reached",
+      "url": "https://www.tradingview.com/news/tradingview:53e875ec4daaf:0-key-facts-k-s-s-sih-rights-fall-to-zero-blackrock-reports-voting-threshold-reached/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:SDF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:09f9f01fd8188:0",
+      "title": "Key facts: LEG Goldman reports 16.02% total position, up; BlackRock reports 9.89%, up",
+      "url": "https://www.tradingview.com/news/tradingview:09f9f01fd8188:0-key-facts-leg-goldman-reports-16-02-total-position-up-blackrock-reports-9-89-up/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:LEG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:b9d91fdeaf48a:0",
+      "title": "Key facts: LPP opens underground stores; network nears 500; LPP and Modivo top 40% of sales",
+      "url": "https://www.tradingview.com/news/tradingview:b9d91fdeaf48a:0-key-facts-lpp-opens-underground-stores-network-nears-500-lpp-and-modivo-top-40-of-sales/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "GPW:LPP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:b131688af687e:0",
+      "title": "Key facts: Mercedes-Benz India trails BMW; cuts nine imports; plans local hikes up to 2.5%",
+      "url": "https://www.tradingview.com/news/tradingview:b131688af687e:0-key-facts-mercedes-benz-india-trails-bmw-cuts-nine-imports-plans-local-hikes-up-to-2-5/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:MBG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:4906fc7aea857:0",
+      "title": "Key facts: ORLEN agrees 1.2 billion zloty stake sale; pledges at least €150 million tax",
+      "url": "https://www.tradingview.com/news/tradingview:4906fc7aea857:0-key-facts-orlen-agrees-1-2-billion-zloty-stake-sale-pledges-at-least-150-million-tax/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "GPW:PKN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:7c787a860db5b:0",
+      "title": "Key facts: RBI's Addiko bid gains approvals; expects Q1 2027 gain; plans to keep units",
+      "url": "https://www.tradingview.com/news/tradingview:7c787a860db5b:0-key-facts-rbi-s-addiko-bid-gains-approvals-expects-q1-2027-gain-plans-to-keep-units/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "VIE:RBI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:a273d8a084a2e:0",
+      "title": "Key facts: RWE lifts Amprion stake to around 59% on a pro rata basis; secures around 240 MW",
+      "url": "https://www.tradingview.com/news/tradingview:a273d8a084a2e:0-key-facts-rwe-lifts-amprion-stake-to-around-59-on-a-pro-rata-basis-secures-around-240-mw/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:RWE"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:321e334fd5fc4:0",
+      "title": "Key facts: Repsol completes €950 million buyback; cancels 32.8 million shares",
+      "url": "https://www.tradingview.com/news/tradingview:321e334fd5fc4:0-key-facts-repsol-completes-950-million-buyback-cancels-32-8-million-shares/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:REP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:1d0a65f4c9f4c:0",
+      "title": "Key facts: SAP in Pigment talks; buys back 385,361 shares; plans about 10,000 layoffs",
+      "url": "https://www.tradingview.com/news/tradingview:1d0a65f4c9f4c:0-key-facts-sap-in-pigment-talks-buys-back-385-361-shares-plans-about-10-000-layoffs/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:SAP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:8a354290a2f40:0",
+      "title": "Key facts: Santander's €41.4 million Orcel award; 1,730 cuts agreed; assets top €100 billion",
+      "url": "https://www.tradingview.com/news/tradingview:8a354290a2f40:0-key-facts-santander-s-41-4-million-orcel-award-1-730-cuts-agreed-assets-top-100-billion/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:SAN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:dd6b35d15debe:0",
+      "title": "Key facts: Siemens Energy orders rise 19%; says slot reassignment may help, not hurt demand",
+      "url": "https://www.tradingview.com/news/tradingview:dd6b35d15debe:0-key-facts-siemens-energy-orders-rise-19-says-slot-reassignment-may-help-not-hurt-demand/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:ENR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:bdbb3e7fea5cf:0",
+      "title": "Key facts: Telefonica: Spain weighs unchanged terms; 15 groups urge EU to retain MARCo",
+      "url": "https://www.tradingview.com/news/tradingview:bdbb3e7fea5cf:0-key-facts-telefonica-spain-weighs-unchanged-terms-15-groups-urge-eu-to-retain-marco/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BME:TEF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:eee45fcd21ab3:0",
+      "title": "Solidion Technology (NASDAQ: STI) Completes All-Cash Acquisition of Expion Energy's (NASDAQ: ENGY) Lithium Iron Phosphate Battery Business, Accelerating Commercialization Strategy",
+      "url": "https://www.tradingview.com/news/prnewswire:eee45fcd21ab3:0-solidion-technology-nasdaq-sti-completes-all-cash-acquisition-of-expion-energy-s-nasdaq-engy-lithium-iron-phosphate-battery-business-accelerating-commercialization-strategy/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:STI",
+          "NASDAQ:ENGY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:ba61e7edc485e:0",
+      "title": "Solidion Technology, Inc. (STI) Completes Battery Business Acquisition",
+      "url": "https://www.tradingview.com/news/tradingview:ba61e7edc485e:0-solidion-technology-inc-sti-completes-battery-business-acquisition/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:STI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:c685cc0ae1876:0",
+      "title": "Three Things You'll Only Find at the DEEPX Booth at CES 2027",
+      "url": "https://www.tradingview.com/news/prnewswire:c685cc0ae1876:0-three-things-you-ll-only-find-at-the-deepx-booth-at-ces-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMZN",
+          "OMXSTO:ERIC_A"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L2N47T0ID:0",
+      "title": "Writing coal's obituary? Asia's three biggest users say not so fast: Russell",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47T0ID:0-writing-coal-s-obituary-asia-s-three-biggest-users-say-not-so-fast-russell/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T14:00:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEEUR:NCF1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:19f30d00a094b:0",
+      "title": "AGI Infra Stock Crash: Here's what the company said about ED raids at its premises",
+      "url": "https://www.tradingview.com/news/cnbctv:19f30d00a094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T13:59:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:AGIIL"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X0O0:0",
       "title": "OVHcloud Partners With Flotek In UK",
@@ -158,6 +954,31 @@
       }
     },
     {
+      "id": "tradingview:seekingalpha:602f524e0094b:0",
+      "title": "Waymo faces $2.5M California penalty over rides booked by minors",
+      "url": "https://seekingalpha.com/news/4685997-waymo-faces-25m-california-penalty-over-rides-booked-by-minors?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T13:56:29+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOGL",
+          "NASDAQ:GOOG"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47Y0BP:0",
       "title": "India's Jubilant Ingrevia gains as Kotak raises PT on agrochem contract amendment",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y0BP:0-india-s-jubilant-ingrevia-gains-as-kotak-raises-pt-on-agrochem-contract-amendment/",
@@ -201,6 +1022,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:af2d9669f094b:0",
+      "title": "Maruti Suzuki shares fall 2% as fire in supplier unit to hit FY27 production by 35,000 units",
+      "url": "https://www.tradingview.com/news/moneycontrol:af2d9669f094b:0-maruti-suzuki-shares-fall-2-as-fire-in-supplier-unit-to-hit-fy27-production-by-35-000-units/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T13:50:45+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:02.918313+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:MARUTI"
+        ]
       }
     },
     {
@@ -10446,6 +11291,30 @@
       }
     },
     {
+      "id": "finnhub:8937261",
+      "title": "New US chip bill threatens to widen tech war pain to suppliers, allies - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQMF9WcmZSZkQySklDY1dnUVBuUWVuVGZ2NmExSFVLWkMtVU5JeURiRU1UeW5YUElpVzh1dkRpZzJ2Y3EyYnZlUU0yYTZfODNrZUxvbTYzQnNjbWNGWkwtWXdQWFFLZXhHTEw4X1M5X005RC13TVFCOTBsdm5JQmV6YzRoUEJjOVJGNERxZ3I0dWQxVms0YlU4ZHFDbFJOQVA0ZjlHaDE2b2trTl9CRmYwMA?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "New US chip bill threatens to widen tech war pain to suppliers, allies Reuters",
+      "content": "New US chip bill threatens to widen tech war pain to suppliers, allies Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T08:48:21+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:03.314134+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:smallcaps:be8d2f071094b:0",
       "title": "Cti Logistics Forecasts 20% First-Half Profit Growth on Stronger Trading",
       "url": "https://smallcaps.com.au/article/cti-logistics-forecasts-20-first-half-profit-growth-on-stronger-trading",
@@ -12754,6 +13623,30 @@
           "IDX:TPIA",
           "LSE:GLEN"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8937258",
+      "title": "EXCLUSIVE: GTCR nears deal to acquire Applied Systems, sources say - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPangybVRjM2FxcnZHazVxT2VMN3M5ZlZma2hEY0lqZzBSTW15TFV4bWlnYmtvQUZjaTJXdEZRN0FrcE5tZFF0bXd3eUo5RFQ1eF9UTVMxOWV6cTQ1empsdWhTeUI4QTZsMXNQaXd4TmtJYm54amtYWlhNOXFESmoweFJiYWdtbGNCWE9qQzR1UmR1Q2JlTlNSUw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "EXCLUSIVE: GTCR nears deal to acquire Applied Systems, sources say Reuters",
+      "content": "EXCLUSIVE: GTCR nears deal to acquire Applied Systems, sources say Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T07:45:45+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:03.314134+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -21925,6 +22818,25 @@
       "published_at": "2026-12-23T05:29:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T13:59:51.306982+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:c16a01215d665fd4cdb076698e591969c9ebd832",
+      "title": "Where to put money in 2027: Can earnings fuel double-digit returns? Banks, pharma in focus",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b6417717243b99ea16ca071004124&url=https%3a%2f%2fwww.financialexpress.com%2fmarket%2fwhere-to-put-money-in-2027-can-earnings-fuel-double-digit-returns-banks-pharma-in-focus-4417466%2f&c=1935514508474568991&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Experts see potential for double-digit equity returns as earnings growth puts banks, pharma and capital goods stocks in focus.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T05:29:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:04.694369+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
@@ -40960,6 +41872,25 @@
       "published_at": "2026-12-23T00:42:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T13:44:47.600212+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:c28a2317876fe90919631789e64b59005f33a17c",
+      "title": "Sensex Today | Stock Market Live Updates: Nifty slumps over 120 points; Tech Mah, IndiGo ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b641604d34d6797d59c793850bd0c&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-oil-vedanta-aluminium-bosch-lt-bse-nse-ril-psb-marsons-share-price-liveblog-20059200.htm&c=13795930987273338232&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The Nifty bulls will not be happy this morning looking at the rise in crude oil prices, which now stands near $94 a barrel for the Brent variant. Expiry-related factors and technical supports ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:42:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T14:03:04.694369+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
