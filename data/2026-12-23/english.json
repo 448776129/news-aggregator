@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T08:44:58.192620+08:00",
-  "count": 1413,
+  "generated_at": "2026-12-23T08:47:54.682056+08:00",
+  "count": 1414,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,38 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47Y00G:0",
+      "title": "Commodities intraday targets/key levels",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y00G:0-commodities-intraday-targets-key-levels/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T08:45:33+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T08:47:50.655028+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZC1!",
+          "CBOT:ZS1!",
+          "CBOT:ZW1!",
+          "OANDA:XAUUSD",
+          "TVC:UKOIL",
+          "ICEUS:CC1!",
+          "ICEUS:KC1!",
+          "MYX:FCPO1!",
+          "NYMEX:CL1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47Y015:0",
       "title": "Indonesia court bars private firms from acquiring land for strategic projects",
