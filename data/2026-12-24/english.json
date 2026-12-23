@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-24T06:00:03.243051+08:00",
-  "count": 1068,
+  "generated_at": "2026-12-24T06:03:00.974592+08:00",
+  "count": 1070,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 10,
+      "count": 11,
       "error": ""
     },
     {
@@ -516,6 +516,25 @@
           "NASDAQ:NVDA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html?.tsrc=rss",
+      "title": "US, China agree to extend trade truce for another 6 months, Treasury Sec. Bessent says",
+      "url": "https://finance.yahoo.com/economy/policy/article/us-china-agree-to-extend-trade-truce-for-another-6-months-treasury-sec-bessent-says-215039753.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The US and China have agreed to extend their current trade truce for another six months, Treasury Secretary Scott Bessent said Wednesday.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T05:50:39+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T06:02:57.393329+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:77e7dd5b70e76:0",
@@ -16396,6 +16415,30 @@
         "symbols": [
           "NASDAQ:MVBF"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8940361",
+      "title": "UK stocks rise as banks rally; Imperial Brands surge - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPUmVGcDU5dm5ha1J2SkJlbE5TY3JWY1QzN0w4N1ZxdVVsdkl5RXdpUDl5VXZPbDdWU1lWUjNOc0p6Y0NBemtQamJzNGRGNWdpcDUtX28xdDkxM1Y0NUtERVhyN3BoOUQ0VDZ3R2VsM29GNlBVRHo4cWZNdHZyTHlyMDRwRks2eDlMMzliX29aeEZQS1NHYVZvcGRyRQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "UK stocks rise as banks rally; Imperial Brands surge Reuters",
+      "content": "UK stocks rise as banks rally; Imperial Brands surge Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T01:47:03+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T06:02:57.530270+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
