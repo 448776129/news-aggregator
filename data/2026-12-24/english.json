@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-24T01:45:10.842859+08:00",
-  "count": 365,
+  "generated_at": "2026-12-24T01:47:55.969905+08:00",
+  "count": 369,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 28,
+      "count": 29,
       "error": ""
     }
   ],
@@ -151,6 +151,25 @@
       }
     },
     {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/microsoft-corporation-msft-expanding-ai-174154091.html?.tsrc=rss",
+      "title": "Microsoft Corporation (MSFT) Is Expanding Its AI Infrastructure as Azure Growth Accelerates",
+      "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-corporation-msft-expanding-ai-174154091.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Sustainable Growth Advisers (SGA), an investment management company, released its third-quarter 2026 investor letter for its “U.S. Large Cap Growth Strategy”. A copy of the letter can be downloaded here. The strategy returned 5.9% gross and 5.7% net in the third quarter of 2026, outperforming the Russell 1000 Growth Index’s 0.9% gain and the S&P 500 […]",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T01:41:54+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T01:47:52.192516+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Y07A:0",
       "title": "Renovalo Revises 2026 Targets Due To Contract Delays And Reschedules Activities To 2027",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Y07A:0-renovalo-revises-2026-targets-due-to-contract-delays-and-reschedules-activities-to-2027/",
@@ -195,6 +214,49 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "finnhub:8939735",
+      "title": "We're scooping up more of this consumer staples stock",
+      "url": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The risk/reward profile is highly favorable at current levels.",
+      "content": "The risk/reward profile is highly favorable at current levels.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T01:40:38+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T01:47:52.783183+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108576272-1797955422120-NYSE_Traders-OB-Photo-AS-20261222-Press-04.jpg?v=1797955602&w=1920&h=1080"
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/nvidia-corporation-nvda-expects-revenue-174021245.html?.tsrc=rss",
+      "title": "NVIDIA Corporation (NVDA) Expects Revenue Growth to Remain Strong as AI Spending Continues",
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-corporation-nvda-expects-revenue-174021245.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Sustainable Growth Advisers (SGA), an investment management company, released its third-quarter 2026 investor letter for its “U.S. Large Cap Growth Strategy”. A copy of the letter can be downloaded here. The strategy returned 5.9% gross and 5.7% net in the third quarter of 2026, outperforming the Russell 1000 Growth Index’s 0.9% gain and the S&P 500 […]",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T01:40:21+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T01:47:52.192516+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:cointelegraph:61525b855094b:0",
@@ -367,6 +429,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/23/why-spacex-shares-popped-higher-today/?.tsrc=rss",
+      "title": "Why SpaceX Shares Popped Higher Today",
+      "url": "https://www.fool.com/investing/2026/12/23/why-spacex-shares-popped-higher-today/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Investors are pricing in the news of a historic double-catch on a Starship flight.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T01:36:07+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T01:47:52.192516+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_SN20261223006554:0",
