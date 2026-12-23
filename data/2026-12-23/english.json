@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T11:33:07.699123+08:00",
-  "count": 1743,
+  "generated_at": "2026-12-23T11:36:04.719158+08:00",
+  "count": 1747,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 30,
+      "count": 31,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 3,
       "error": ""
     },
     {
@@ -3106,6 +3106,30 @@
           "NYMEX:CL1!",
           "OANDA:XAUUSD"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8936849",
+      "title": "Oil prices fall slightly after Trump says no Iran attack plan - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Oil prices fall slightly after Trump says no Iran attack plan Reuters",
+      "content": "Oil prices fall slightly after Trump says no Iran attack plan Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T09:58:06+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T11:36:00.766166+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -25446,6 +25470,25 @@
       }
     },
     {
+      "id": "msn:78909cd8726ad86abca9ea60faca7b564f38a364",
+      "title": "Stock Market LIVE Updates, Sensex Today: Sensex Likely To Open In Red, Oil Prices Slide ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b41a049cf4d069a55dd98683bff61&url=https%3a%2f%2fwww.ndtv.com%2fbusiness-news%2fstock-market-sensex-share-market-nifty-live-updates-today-23-december-rbi-oil-prices-12501793&c=15642159612701997884&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Brent crude stands at $93.70 while WTI rose to $84.34 per barrel.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T03:23:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T11:36:02.585845+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:cointelegraph:532e3280e094b:0",
       "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
       "url": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
@@ -25719,6 +25762,25 @@
           "NASDAQ:COST"
         ]
       }
+    },
+    {
+      "id": "msn:55b1393fb9746a30cc04bf439f6cd8c6732712a3",
+      "title": "Global Stock Market Indices Today",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b41a049cf4d069a55dd98683bff61&url=https%3a%2f%2fwww.businesstoday.in%2fmarkets%2fglobal-indices&c=4320272486642788219&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Everything you need to know about global indices and how they move Indian markets. Global indices are benchmarks that track the performance of a basket of stocks in a country or region, such as the ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T03:15:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T11:36:02.585845+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X0N0:0",
@@ -37423,6 +37485,25 @@
       "published_at": "2026-12-23T00:33:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T11:29:56.972989+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:7db8e315b67fd9befd4e3541c16748a9f1bffd87",
+      "title": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b41a049cf4d069a55dd98683bff61&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fnvidia-downgrade-chip-trade-restrictions-weigh-on-tech-stocks%2far-AA2k6Cdw&c=6583456568643871734&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "U.S. stocks, already down due to the approval of further restrictions on advanced microchip exports, declined further after S&P Global Ratings downgraded Nvidia’s debt by one notch.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:33:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T11:36:02.585845+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
