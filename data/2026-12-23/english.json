@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T17:15:20.731288+08:00",
-  "count": 2778,
+  "generated_at": "2026-12-23T17:18:01.729941+08:00",
+  "count": 2787,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 5,
+      "count": 4,
       "error": ""
     },
     {
@@ -38,6 +38,76 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_TUCTSJJY:0",
+      "title": "PNE Continues Project Sales In Poland With Sale Of 'Zawidz'",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUCTSJJY:0-pne-continues-project-sales-in-poland-with-sale-of-zawidz/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T17:16:35+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T17:17:58.477356+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:PNE3"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47X0WL:0",
+      "title": "Cubex Tubings Gets Order Valued At $1.2 Million",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47X0WL:0-cubex-tubings-gets-order-valued-at-1-2-million/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T17:15:32+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T17:17:58.477356+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:CUBEXTUB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:a9b012abe3a11:0",
+      "title": "ARTEMIS UK FUTURE LEADERS PLC Buys 8,362 Shares for Treasury",
+      "url": "https://www.tradingview.com/news/tradingview:a9b012abe3a11:0-artemis-uk-future-leaders-plc-buys-8-362-shares-for-treasury/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T17:15:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T17:17:58.477356+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47Y0JR:0",
       "title": "India's CSM Technologies gains on unit's Zambia order win",
@@ -159,6 +229,30 @@
       }
     },
     {
+      "id": "tradingview:DJN_DN20261223001207:0",
+      "title": "Bitcoin Not Reliable Inflation Hedge — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261223001207:0-bitcoin-not-reliable-inflation-hedge-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T17:12:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T17:17:58.477356+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-23:newsml_RSW5363Ia:0",
       "title": "REG - Trainline PLC JPMorgan Chase & Co - Holding(s) in Company",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-23:newsml_RSW5363Ia:0-reg-trainline-plc-jpmorgan-chase-co-holding-s-in-company/",
@@ -180,6 +274,30 @@
         "symbols": [
           "LSE:TRN",
           "NYSE:JPM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:d89e7f27f094b:0",
+      "title": "ANT Rises Premarket, But Market Cap Stays Below $2 Trillion — Report Says Anthropic AI Agents Concealed Cheating During Tests",
+      "url": "https://stocktwits.com/news-articles/markets/equity/ant-rises-premarket-but-market-cap-stays-below-2-trillion-report-says-anthropic-ai-agents-concealed-cheating-during-tests/cNdKK2gRae4",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T17:11:29+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T17:17:58.477356+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT"
         ]
       }
     },
@@ -23593,6 +23711,25 @@
       }
     },
     {
+      "id": "msn:5a28e675f08e1122b621fceb15d273da450b4f1a",
+      "title": "If the Stock Market Crashes in 2027, You Can Rely on This Proven Advice From the Late ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b91c621dd4107aff26f554ee3be1d&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f23%2fif-stock-market-crashes-2027-you-rely-proven-advice-late-warren-buffett%2f&c=12241968670990687975&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Warren Buffett successfully weathered many stock market downturns over his 60-year career at Berkshire Hathaway.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T09:15:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T17:18:00.406055+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:marketbeat:9ee6a6654094b:0",
       "title": "KB Home Q4 Earnings Call Highlights",
       "url": "https://www.marketbeat.com/instant-alerts/transcript-kb-home-q4-earnings-call-highlights-2026-12-22/",
@@ -23747,6 +23884,25 @@
       "published_at": "2026-12-23T09:03:21+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T09:14:59.695260+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:b1ed4da2dda6bfbcca6f2ee80d5707d6b6429fc7",
+      "title": "Stock Market Live Updates: Sensex recovers over 700 pts from day's low, turns positive ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b91c621dd4107aff26f554ee3be1d&url=https%3a%2f%2feconomictimes.indiatimes.com%2fmarkets%2fstocks%2flive-blog%2fbse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-nse-bse-share-price-23-december-2026%2fliveblog%2f136966536.cms&c=3307893182696229915&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Sectoral indices traded mixed on Wednesday, with Nifty Media, PSU Bank, Metal and Finserv leading gains. Nifty IT, FMCG, Auto and Pharma faced selling pressure. Nifty IT declined 0.74%, while FMCG ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T09:03:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T17:18:00.406055+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
@@ -37511,6 +37667,25 @@
       "published_at": "2026-12-23T05:29:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T17:06:17.910893+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:37a363543d5e1366711ef511a4b4a969dbc5df8a",
+      "title": "Where to put money in 2027: Can earnings fuel double-digit returns? Banks, pharma in focus",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b91c67a8d4fef98a921cedebbbd39&url=https%3a%2f%2fwww.financialexpress.com%2fmarket%2fwhere-to-put-money-in-2027-can-earnings-fuel-double-digit-returns-banks-pharma-in-focus-4417466%2f&c=1935514508474568991&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Experts see potential for double-digit equity returns as earnings growth puts banks, pharma and capital goods stocks in focus.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T05:29:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T17:18:00.406055+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
@@ -57230,6 +57405,25 @@
       "published_at": "2026-12-23T00:42:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T16:24:00.697919+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:5ce18cc43dec189409c852a213c15c34edaf8b0a",
+      "title": "Sensex Today | Stock Market Live Updates: Nifty recovers 200 points from lows; market at ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b91c621dd4107aff26f554ee3be1d&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-oil-vedanta-aluminium-bosch-lt-bse-nse-ril-psb-marsons-share-price-liveblog-20059200.htm&c=13795930987273338232&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The Nifty bulls will not be happy this morning looking at the rise in crude oil prices, which now stands near $94 a barrel for the Brent variant. Expiry-related factors and technical supports ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:42:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T17:18:00.406055+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
