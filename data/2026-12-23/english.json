@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-23T10:48:34.882007+08:00",
-  "count": 1667,
+  "generated_at": "2026-12-23T10:51:08.134887+08:00",
+  "count": 1672,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,83 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47Y03G:0",
+      "title": "Japan's Nikkei falls as US chip stock rout hits tech shares",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Y03G:0-japan-s-nikkei-falls-as-us-chip-stock-rout-hits-tech-shares/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T10:49:20+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T10:51:03.103340+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:NI225",
+          "TSE:TOPIX",
+          "TSE:6920",
+          "TSE:6857",
+          "TSE:6532",
+          "TSE:285A",
+          "TSE:4543",
+          "TSE:1605"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47Y01P:0",
+      "title": "Iron ore rebounds from four-year low on China restocking hopes",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Y01P:0-iron-ore-rebounds-from-four-year-low-on-china-restocking-hopes/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T10:48:58+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T10:51:03.103340+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SGX:FEF1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261222006917:0",
+      "title": "South Korea to Move Central Bank Out of Seoul",
+      "url": "https://www.tradingview.com/news/DJN_DN20261222006917:0-south-korea-to-move-central-bank-out-of-seoul/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T10:48:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T10:51:03.103340+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261222006968_20261222006975:0",
       "title": "Brookfield: Transaction Expected to Close in 1Q of 2027 >BIP",
@@ -107,6 +184,30 @@
         "urgency": 2,
         "symbols": [
           "NYSE:BIP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:smallcaps:08223b115094b:0",
+      "title": "Australis Secures Willson 1H Rig, Targets January 2027 Drilling Start",
+      "url": "https://smallcaps.com.au/article/australis-secures-willson-1h-rig-targets-january-2027-drilling-start",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Small Caps",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T10:45:36+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T10:51:03.103340+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:ATS"
         ]
       }
     },
@@ -35741,6 +35842,25 @@
       "published_at": "2026-12-23T00:33:00+08:00",
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T10:47:58.274081+08:00",
+      "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:2d6ae3ed649ede0965449522eb5d34203b0f29db",
+      "title": "Nvidia Downgrade, Chip-Trade Restrictions Weigh on Tech Stocks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2b371616914dc0b75530e61fd63a27&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fnvidia-downgrade-chip-trade-restrictions-weigh-on-tech-stocks%2far-AA2k6Cdw&c=6583456568643871734&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "U.S. stocks, already down due to the approval of further restrictions on advanced microchip exports, declined further after S&P Global Ratings downgraded Nvidia’s debt by one notch.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T00:33:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-23T10:51:04.598253+08:00",
       "crawl_date": "2026-12-23",
       "lang": "en",
       "category": "english",
