@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T02:32:59.132411+08:00",
-  "count": 231,
+  "generated_at": "2026-12-25T02:36:08.450366+08:00",
+  "count": 236,
   "sources": [
     {
       "name": "alpaca",
@@ -39,6 +39,103 @@
   ],
   "items": [
     {
+      "id": "tradingview:dpa_afx:836143cabecfb:0",
+      "title": "Nasdaq, S&P 500 Reach One-Month Closing Highs Ahead Of Holiday Weekend",
+      "url": "https://www.tradingview.com/news/dpa_afx:836143cabecfb:0-nasdaq-s-p-500-reach-one-month-closing-highs-ahead-of-holiday-weekend/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T02:34:21+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T02:36:03.423143+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:IXIC",
+          "SP:SPX"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html?.tsrc=rss",
+      "title": "Trump says he'll sign sweeping AI chips export bill: Report",
+      "url": "https://finance.yahoo.com/markets/article/trump-says-he-will-sign-sweeping-ai-chips-export-bill-report-183342997.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Trump signals he'll sign the sweeping AI chips export bill.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T02:33:42+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T02:36:03.025663+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:DJN_DN20261224002976:0",
+      "title": "U.S. Stocks Climb as Santa Rally Window Opens",
+      "url": "https://www.tradingview.com/news/DJN_DN20261224002976:0-u-s-stocks-climb-as-santa-rally-window-opens/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T02:33:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T02:36:03.423143+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SP:SPX",
+          "TVC:DJI",
+          "NASDAQ:IXIC",
+          "TVC:NI225",
+          "KRX:KOSPI",
+          "TVC:STI",
+          "HSI:HSI",
+          "STOXX:SXXP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261224002974:0",
+      "title": "Gold Settles Higher as Oil Prices, Dollar Slip — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261224002974:0-gold-settles-higher-as-oil-prices-dollar-slip-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T02:32:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T02:36:03.423143+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261224002963:0",
       "title": "Grain Futures Settle Lower in Light Pre-Holiday Trade — Daily Grain Highlights",
       "url": "https://www.tradingview.com/news/DJN_DN20261224002963:0-grain-futures-settle-lower-in-light-pre-holiday-trade-daily-grain-highlights/",
@@ -59,6 +156,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html?.tsrc=rss",
+      "title": "Trump says he will sign the chip export bill. Will that reveal more Nvidias?",
+      "url": "https://finance.yahoo.com/video/trump-says-he-will-sign-the-chip-export-bill-will-that-reveal-more-nvidias-182918658.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "President Trump told NBC News that he plans to sign a bill tightening export controls on advanced AI chips. George Seay, Annandale Capital founder and chairman, joins Yahoo Finance Executive Editor Brian Sozzi to discuss how limits on chip shipments to China are bullish for the market and for tech stocks, even if they hurt near-term revenue and profits and could expose more Nvidia-style problems (NVDA).",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T02:29:18+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T02:36:03.025663+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:03e664dee094b:0",
