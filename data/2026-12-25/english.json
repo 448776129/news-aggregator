@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T00:24:16.293569+08:00",
-  "count": 28,
+  "generated_at": "2026-12-25T00:27:07.939073+08:00",
+  "count": 38,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,105 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 20,
+      "count": 28,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 7,
+      "count": 8,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261224002502:0",
+      "title": "Why Palantir Stock Is Roaring Back After a Rocky 2026 — Barrons.com",
+      "url": "https://www.tradingview.com/news/DJN_DN20261224002502:0-why-palantir-stock-is-roaring-back-after-a-rocky-2026-barrons-com/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:25:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:27:02.740687+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PLTR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261224001240:0",
+      "title": "AstraZeneca and 5 Other Biotech Stocks That Are Worth a Hard Look — Barrons.com",
+      "url": "https://www.tradingview.com/news/DJN_DN20261224001240:0-astrazeneca-and-5-other-biotech-stocks-that-are-worth-a-hard-look-barrons-com/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:24:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:27:02.740687+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:AZN",
+          "NYSE:BMY",
+          "NASDAQ:DNLI",
+          "NYSE:JNJ",
+          "NYSE:LLY",
+          "NYSE:MRK",
+          "NASDAQ:MRNA",
+          "AMEX:XBI",
+          "NASDAQ:SMMT",
+          "NASDAQ:VRTX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47Z0L4:0",
+      "title": "Canadian dollar edges higher, clawing back some of its annual decline",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Z0L4:0-canadian-dollar-edges-higher-clawing-back-some-of-its-annual-decline/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:23:21+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:27:02.740687+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX_IDC:USDCAD",
+          "TVC:DXY",
+          "FX:USDCNH",
+          "NYMEX:CL1!",
+          "TVC:CA10Y",
+          "FX:USDCAD",
+          "TVC:CA02Y",
+          "TVC:CA30Y"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-here-s-my-top-ai-chip-stock-to-buy-ahead-of-2027/?.tsrc=rss",
       "title": "Not Nvidia. Not Broadcom. Here’s My Top AI Chip Stock to Buy Ahead of 2027",
@@ -75,6 +163,148 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z070:0",
+      "title": "French supermarket retailer Plesio planning to be de-listed from Paris stock market",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z070:0-french-supermarket-retailer-plesio-planning-to-be-de-listed-from-paris-stock-market/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:18:41+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:27:02.740687+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:CO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z0C2:0",
+      "title": "Moderna, Recordati Report Positive Results From Pivotal mRNA-3927 Propionic Acidemia Study",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z0C2:0-moderna-recordati-report-positive-results-from-pivotal-mrna-3927-propionic-acidemia-study/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:16:07+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:27:02.740687+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MRNA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261224002469:0",
+      "title": "Canada Budget Deficit Narrows in October to C$471 Million",
+      "url": "https://www.tradingview.com/news/DJN_DN20261224002469:0-canada-budget-deficit-narrows-in-october-to-c-471-million/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:15:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:27:02.740687+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:9b03dee59094b:0",
+      "title": "Moderna and Recordati Announce Positive Results from Pivotal Study of mRNA-3927 in Propionic Acidemia",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427316/0/en/moderna-and-recordati-announce-positive-results-from-pivotal-study-of-mrna-3927-in-propionic-acidemia.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:12:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:27:02.740687+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MRNA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:4e440551b502d:0",
+      "title": "Moderna, Inc. (MRNA) Reports 54% Fewer Metabolic Events in Pivotal Study",
+      "url": "https://www.tradingview.com/news/tradingview:4e440551b502d:0-moderna-inc-mrna-reports-54-fewer-metabolic-events-in-pivotal-study/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:12:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:27:02.740687+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MRNA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:a9daab4f4094b:0",
+      "title": "Agility Robotics resumes rally on factory deployment hopes, Morgan Stanley nod",
+      "url": "https://seekingalpha.com/news/4686653-agility-robotics-resumes-rally-on-factory-deployment-hopes-morgan-stanley-nod?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:11:37+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:27:02.740687+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AGLT"
+        ]
+      }
     },
     {
       "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/nvidia-corporation-nvda-underweight-position-161048403.html?.tsrc=rss",
@@ -178,6 +408,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.trefis.com/stock/hubs/articles/638398/how-much-further-could-hubspot-stock-fall/2026-12-24?.tsrc=rss",
+      "title": "How Much Further Could HubSpot Stock Fall?",
+      "url": "https://www.trefis.com/stock/hubs/articles/638398/how-much-further-could-hubspot-stock-fall/2026-12-24?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "HubSpot stock has lost about 61% over the past year while the S&P 500 returned about 8.5%, and on Wednesday, December 23, it closed at its lowest level of that year. The drop of about 21% over the past month came with no new company results and while the market rose, so a market-wide sell-off would come on top of it. If the market turns, how much further could the shares fall.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:05:05+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:27:02.433264+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261224002433:0",

@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T00:24:16.295183+08:00",
-  "count": 34,
+  "generated_at": "2026-12-25T00:27:07.941438+08:00",
+  "count": 37,
   "sources": [
     {
       "name": "cls",
@@ -15,17 +15,57 @@
     {
       "name": "jin10",
       "status": "ok",
-      "count": 32,
+      "count": 34,
       "error": ""
     },
     {
       "name": "sina",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiix6817931.shtml",
+      "title": "马斯克售价29990美元的特斯拉Cybercab，或将给投资者敲响警钟",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiix6817931.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "特斯拉自动驾驶业务终于走出演示阶段，来到投资者可以实实在在接触到的现实世界。 这件事最值得关注的点，并不仅仅是一台没有方向盘的汽车 ——Waymo 早就推出过这类产品。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:24:40+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:27:02.467317+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
+    {
+      "id": "jin10:20261225002303551800",
+      "title": "金十快讯",
+      "url": "https://www.jin10.com/#/flash/20261225002303551800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:23:03+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:27:01.624774+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
     {
       "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiix6816511.shtml",
       "title": "Solana 2026全年复盘：行情残酷，但速度创下新高",
@@ -44,6 +84,27 @@
       "lang": "zh",
       "category": "finance",
       "extra": {}
+    },
+    {
+      "id": "jin10:20261225001911874800",
+      "title": "USD/JPY rises above 162, up 0.12% on the day.",
+      "url": "https://www.jin10.com/#/flash/20261225001911874800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "USD/JPY rises above 162, up 0.12% on the day.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:19:11+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:27:01.624774+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
     },
     {
       "id": "jin10:20261225001904746800",
