@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T00:06:10.671500+08:00",
-  "count": 13,
+  "generated_at": "2026-12-25T00:09:16.212475+08:00",
+  "count": 14,
   "sources": [
     {
       "name": "alpaca",
@@ -27,13 +27,13 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 12,
+      "count": 0,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     }
   ],
@@ -59,6 +59,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/video/teslas-first-cybercab-private-owner-takes-a-thrilling-inaugural-drive-160703294.html?.tsrc=rss",
+      "title": "Tesla’s first Cybercab private owner takes a ‘thrilling’ inaugural drive",
+      "url": "https://finance.yahoo.com/video/teslas-first-cybercab-private-owner-takes-a-thrilling-inaugural-drive-160703294.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Watch a first look inside a Tesla (TSLA) Cybercab as the EV maker's very first private owner watches the steering-wheel-free vehicle drive itself across the street and takes it on a 'thrilling' inaugural spin. From its low-speed manual joystick and self-charging Supercharger trips to testing out SpaceX's (SPCX) onboard Grok AI, the video showcases how the autonomous two-seater operates in the real world.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:01:48+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:09:10.478787+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:moodys:29c60f99d4fff:0",
