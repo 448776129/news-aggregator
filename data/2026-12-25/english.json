@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T00:36:22.018892+08:00",
-  "count": 43,
+  "generated_at": "2026-12-25T00:38:58.665834+08:00",
+  "count": 53,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,214 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 29,
+      "count": 38,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 12,
+      "count": 13,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261224002520:0",
+      "title": "Why Meta's Smart Glasses Sales Ban Is a Warning Shot for the Stock — Barrons.com",
+      "url": "https://www.tradingview.com/news/DJN_DN20261224002520:0-why-meta-s-smart-glasses-sales-ban-is-a-warning-shot-for-the-stock-barrons-com/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:35:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:38:52.697107+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:META"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:urn:summary_document_report:quartr.com:6118442:0",
+      "title": "CO: Going concern hinges on restructuring completion by 31 March 2027",
+      "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:6118442:0-co-going-concern-hinges-on-restructuring-completion-by-31-march-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:34:55+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:38:52.697107+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:CO"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/sk-hynix-takes-ai-ambitions-163347146.html?.tsrc=rss",
+      "title": "SK Hynix Takes Its AI Ambitions in an Unexpected Direction",
+      "url": "https://finance.yahoo.com/technology/ai/articles/sk-hynix-takes-ai-ambitions-163347146.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The memory giant is looking beyond its biggest growth engine.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:33:47+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:38:52.375872+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:gurufocus:f443c744e094b:0",
+      "title": "SK Hynix Takes Its AI Ambitions in an Unexpected Direction",
+      "url": "https://www.gurufocus.com/news/9270537/sk-hynix-takes-its-ai-ambitions-in-an-unexpected-direction",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:33:47+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:38:52.697107+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SKHY",
+          "NYSE:HBM",
+          "NASDAQ:NVDA",
+          "NASDAQ:MU",
+          "KRX:000660"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47Z0CV:0",
+      "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z0CV:0-gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:31:52+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:38:52.697107+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COMEX:GC1!",
+          "TVC:DXY",
+          "COMEX:SI1!",
+          "NYMEX:PL1!",
+          "NYMEX:PA1!",
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:f600ffedb094b:0",
+      "title": "Tesla’s First Cybercab Delivery Highlights Lead Over Autonomous Vehicle Rivals, Says Gary Black — Sees SpaceX Merger Talks Resuming After New Year",
+      "url": "https://stocktwits.com/news-articles/markets/equity/tesla-cybercab-delivery-lead-over-rivals-gary-black-sees-spacex-merger-talks-resuming-after-new-year/cNdkzCGRaJk",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:31:48+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:38:52.697107+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA",
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:28caab75a094b:0",
+      "title": "Micron Quietly Targets One of AI's Biggest Bottlenecks",
+      "url": "https://www.gurufocus.com/news/9270534/micron-quietly-targets-one-of-ais-biggest-bottlenecks",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:30:13+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:38:52.697107+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MU",
+          "NYSE:WOLF",
+          "NYSE:HBM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z0C3:0",
+      "title": "Former BP Boss Murray Auchincloss Lined Up As Chair Of Trading House Mercuria - FT",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z0C3:0-former-bp-boss-murray-auchincloss-lined-up-as-chair-of-trading-house-mercuria-ft/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:30:02+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:38:52.697107+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47Z0LP:0",
       "title": "Anglo American extends Los Bronces copper mine suspension for at least 15 days",
@@ -84,6 +281,30 @@
       "extra": {}
     },
     {
+      "id": "tradingview:cointelegraph:b2ad6af2d094b:0",
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Cointelegraph",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:26:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:38:52.697107+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
       "id": "yahoo:https://app.moby.co/home/news/news-tomtoms-buyback-gives-its-turnaround-a-year-end-lift?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
       "title": "TomTom’s Buyback Gives Its Turnaround a Year-End Lift",
       "url": "https://app.moby.co/home/news/news-tomtoms-buyback-gives-its-turnaround-a-year-end-lift?utm_source=yahoo_finance&utm_medium=rss&.tsrc=rss",
@@ -123,6 +344,30 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:PLTR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:77a2ac844094b:0",
+      "title": "Anthropic’s Claude Opus 5.6 Beats Google’s Gemini On DualEntry Accounting AI Benchmark — ANT Stock Hits New High",
+      "url": "https://stocktwits.com/news-articles/markets/equity/anthropic-s-claude-opus-5-6-beats-google-s-gemini-on-dual-entry-accounting-ai-benchmark-ant-stock-hits-new-high/cNdkzsNRaJ1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:24:41+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:38:52.697107+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT"
         ]
       }
     },
