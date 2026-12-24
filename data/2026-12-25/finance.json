@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T00:21:01.041731+08:00",
-  "count": 31,
+  "generated_at": "2026-12-25T00:24:16.295183+08:00",
+  "count": 34,
   "sources": [
     {
       "name": "cls",
@@ -15,17 +15,78 @@
     {
       "name": "jin10",
       "status": "ok",
-      "count": 30,
+      "count": 32,
       "error": ""
     },
     {
       "name": "sina",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiix6816511.shtml",
+      "title": "Solana 2026全年复盘：行情残酷，但速度创下新高",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiix6816511.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "网络速度大幅提升；一家拥有 175 年历史的汇款巨头在其上发行稳定币；即便行情下行，华尔街仍持续买入 SOL ETF。 但市场并不买账。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:21:45+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:24:13.674660+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
+    {
+      "id": "jin10:20261225001904746800",
+      "title": "美元兑日元USD/JPY站上162，日内涨0.12%。",
+      "url": "https://www.jin10.com/#/flash/20261225001904746800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "美元兑日元USD/JPY站上162，日内涨0.12%。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:19:04+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:24:10.852210+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
+    {
+      "id": "jin10:20261225001658310800",
+      "title": "Russian President Putin: Ukrainian forces are trying to retake Dobropillia, but ",
+      "url": "https://www.jin10.com/#/flash/20261225001658310800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "Russian President Putin: Ukrainian forces are trying to retake Dobropillia, but that is impossible.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:16:58+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:24:10.852210+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
     {
       "id": "jin10:20261225001655865800",
       "title": "俄罗斯总统普京：乌克兰武装部队正试图重新控制多布罗皮利亚，但这是不可能的。",
