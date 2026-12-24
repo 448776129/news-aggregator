@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-24T08:26:53.317818+08:00",
-  "count": 1438,
+  "generated_at": "2026-12-24T08:30:04.142747+08:00",
+  "count": 1442,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47Z003:0",
+      "title": "Ray-Ban maker EssilorLuxottica to acquire Canada's New Look Vision Group",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Z003:0-ray-ban-maker-essilorluxottica-to-acquire-canada-s-new-look-vision-group/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T08:27:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T08:30:00.888807+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:EL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261223006668:0",
+      "title": "Fortescue Concludes Contract Talks With China, Reaffirms Guidance — Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261223006668:0-fortescue-concludes-contract-talks-with-china-reaffirms-guidance-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T08:26:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T08:30:00.888807+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:FMG"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_TUE2WWY3W:0",
       "title": "Cosol Refinances Existing Westpac Facilities With Refreshed Agreement",
@@ -31893,6 +31941,25 @@
       }
     },
     {
+      "id": "msn:cc986a9f13f8d2442c92b7b618f065acc8043c9a",
+      "title": "US Markets",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c6788b0e3445dbb510b1ac2b68b03&url=https%3a%2f%2fwww.moneycontrol.com%2fus-markets%2f&c=13064306927605696243&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Derived prices are not provided by exchanges. They are derived by market makers in CFD OTC market and hence prices may not be accurate and may differ from the actual market price, meaning prices are ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:30:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T08:30:02.781961+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tradingview:adce784d31831:0",
       "title": "Maxim Group maintains Immutep at Buy, lowers price target to $12 from $30",
       "url": "https://www.tradingview.com/news/tradingview:adce784d31831:0-maxim-group-maintains-immutep-at-buy-lowers-price-target-to-12-from-30/",
@@ -34326,6 +34393,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "msn:a85eff17b436975aa78503aa4f8be3364658638f",
+      "title": "Stock Market Today",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c6788b0e3445dbb510b1ac2b68b03&url=https%3a%2f%2fwww.livemint.com%2fmarket%2fstock-market-today-coverage&c=481063485766600392&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Shalimar Paints denied social media claims of Enforcement Directorate raids, calling them false and baseless. Its subsidiaries secured tile export orders worth about €10.62 million and a ₹50.30 crore ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:00:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T08:30:02.781961+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     }
   ]
 }
