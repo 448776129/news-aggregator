@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T01:27:27.839500+08:00",
-  "count": 111,
+  "generated_at": "2026-12-25T01:33:07.404683+08:00",
+  "count": 114,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 1,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,25 @@
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/yorkville-ives-keeps-400-apple-172807310.html?.tsrc=rss",
+      "title": "Yorkville Ives Keeps $400 Apple Stock Target, Sees $75 a Share in AI",
+      "url": "https://finance.yahoo.com/technology/ai/articles/yorkville-ives-keeps-400-apple-172807310.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Apple rose 0.57% Thursday, leaving the target about 16% above the current price.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:28:07+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:33:01.428054+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:seekingalpha:4516f4350094b:0",
       "title": "LME makes another aluminum trading intervention to address market squeeze",
@@ -840,6 +859,30 @@
       }
     },
     {
+      "id": "finnhub:8943015",
+      "title": "House Democrats hire new top lawyer to take on Trump's 'abuse of power' - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNOGMzUDJCVE1zWjRlRkE0RTlGRG5hNmlSeFVaNDRSSVdDeVMyTnFZTzJlYjI1NXpHc2NEd0FkTzdnZ205TzFOSE5DdG5LVFNYcFd0bHNxbUtfQVJ3ZWt3ZDU0cW1NZ3NDeXJYQWstY1E2el9wQlYwSjRPUkFIdUlpcERWN1ZUUTRhQXhqZklCSjdyVDY1VlpoZWtoNmRyRHpRWVR2WE9CZU1uU0NPb1VNTTBRS0pCdw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "House Democrats hire new top lawyer to take on Trump's 'abuse of power' Reuters",
+      "content": "House Democrats hire new top lawyer to take on Trump's 'abuse of power' Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:55:01+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:33:02.277336+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:tradingview:252b9ced961c1:0",
       "title": "SEGG Media (SEGG) Sets 1-for-6 Reverse Split Effective December 29",
       "url": "https://www.tradingview.com/news/tradingview:252b9ced961c1:0-segg-media-segg-sets-1-for-6-reverse-split-effective-december-29/",
@@ -1272,6 +1315,30 @@
         "symbols": [
           "CRYPTO:BTCUSD"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8941281",
+      "title": "Oil slips as Trump eases Iran fears, but set for big annual gain - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Oil slips as Trump eases Iran fears, but set for big annual gain Reuters",
+      "content": "Oil slips as Trump eases Iran fears, but set for big annual gain Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:37:45+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:33:02.277336+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
