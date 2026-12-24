@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T00:30:10.637405+08:00",
-  "count": 40,
+  "generated_at": "2026-12-25T00:33:08.004415+08:00",
+  "count": 41,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 9,
+      "count": 10,
       "error": ""
     }
   ],
@@ -63,6 +63,25 @@
           "TSE:8031"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/underweight-position-nvidia-corp-nvda-162735674.html?.tsrc=rss",
+      "title": "Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/underweight-position-nvidia-corp-nvda-162735674.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Parnassus Investments, an investment management firm, released its third-quarter 2026 investor letter for the “Parnassus Growth Equity Fund.” The letter can be downloaded here. The Fund (Investor Shares) returned 4.44% (net of fees), outperforming the Russell 1000 Growth Index’s 0.92% gain. Growth stocks faced a mixed market environment characterized by resilient economic growth, strong corporate […]",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:27:35+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:33:03.806595+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261224002502:0",
