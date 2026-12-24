@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T05:21:06.075427+08:00",
-  "count": 9540,
+  "generated_at": "2026-12-25T05:24:16.193015+08:00",
+  "count": 9541,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 8,
+      "count": 1,
       "error": ""
     },
     {
@@ -144006,6 +144006,25 @@
       "published_date": "2026-12-23",
       "fetched_at": "2026-12-23T08:42:03.988942+08:00",
       "crawl_date": "2026-12-23",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:2375291e029687fcfda86486a24c89f62faf8abd",
+      "title": "Stock Market News",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d8d7c04e84ebe85b1a808f0591594&url=https%3a%2f%2ffinance.yahoo.com%2ftopic%2fstock-market-news%2f&c=5112299514458876730&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Get the latest news on the stock market and events that move stocks, with in-depth analyses to help you make investing and trading decisions.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-23T08:30:00+08:00",
+      "published_date": "2026-12-23",
+      "fetched_at": "2026-12-25T05:24:13.960824+08:00",
+      "crawl_date": "2026-12-25",
       "lang": "en",
       "category": "english",
       "extra": {}
