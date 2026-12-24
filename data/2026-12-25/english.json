@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T01:06:02.396142+08:00",
-  "count": 70,
+  "generated_at": "2026-12-25T01:09:34.687620+08:00",
+  "count": 91,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,339 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 48,
+      "count": 50,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 19,
+      "count": 20,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47Z0CW:0",
+      "title": "Corn barge basis rises, soy basis stays flat",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z0CW:0-corn-barge-basis-rises-soy-basis-stays-flat/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:07:17+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CBOT:ZC1!",
+          "CBOT:ZS1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:prnewswire:12d4534a6659a:0",
+      "title": "Crown Capital Announces Reinstatement of Trading on the TSX Venture Exchange",
+      "url": "https://www.tradingview.com/news/prnewswire:12d4534a6659a:0-crown-capital-announces-reinstatement-of-trading-on-the-tsx-venture-exchange/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:07:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSXV:CRWN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:28a5aa18c8f9f:0",
+      "title": "Crown Capital Partners Inc. (CRWN) Expects TSXV Trading Reinstatement Around Dec. 31",
+      "url": "https://www.tradingview.com/news/tradingview:28a5aa18c8f9f:0-crown-capital-partners-inc-crwn-expects-tsxv-trading-reinstatement-around-dec-31/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:07:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261224002609:0",
+      "title": "Ford Advises Drivers of Recalled SUVs to Seek Medical Help If Feeling Faint",
+      "url": "https://www.tradingview.com/news/DJN_DN20261224002609:0-ford-advises-drivers-of-recalled-suvs-to-seek-medical-help-if-feeling-faint/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:05:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:F"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:a3e09cb27094b:0",
+      "title": "N.Y. governor signs bill to extend data center moratorium through end of 2027",
+      "url": "https://seekingalpha.com/news/4686659-n-y-governor-signs-bill-to-extend-data-center-moratorium-through-end-of-2027?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:04:34+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:WULF",
+          "NASDAQ:ANT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:89020aead094b:0",
+      "title": "Palo Alto Networks Takes AI Cybersecurity in New Direction",
+      "url": "https://www.gurufocus.com/news/9270542/palo-alto-networks-takes-ai-cybersecurity-in-new-direction",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:03:27+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PANW"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:46a4ebcc11fce:0",
+      "title": "Govt Plans Easier Entry Rules For New Airlines, Reviews Pilot Hiring Norms",
+      "url": "https://www.tradingview.com/news/moodys:46a4ebcc11fce:0-govt-plans-easier-entry-rules-for-new-airlines-reviews-pilot-hiring-norms/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Businessworld",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:01:03+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:INDIGO"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:the_block:f80422156094b:0",
+      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+      "url": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:01:02+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:XRPUSD",
+          "CRYPTO:SOLUSD",
+          "CRYPTO:ZECUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:d07e37feb0deb:0",
+      "title": "Delhi High Court Restrains SHEIN's India Operator From Infringing T-Series' Copyright",
+      "url": "https://www.tradingview.com/news/moodys:d07e37feb0deb:0-delhi-high-court-restrains-shein-s-india-operator-from-infringing-t-series-copyright/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Businessworld",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:00:58+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:moodys:d7d173f66443d:0",
+      "title": "Finance Must Challenge Business Assumptions To Drive Long Term Value: Aarzoo Khandelwal",
+      "url": "https://www.tradingview.com/news/moodys:d7d173f66443d:0-finance-must-challenge-business-assumptions-to-drive-long-term-value-aarzoo-khandelwal/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Businessworld",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:00:58+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BSE:NSDL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:4743f7653094b:0",
+      "title": "Bitcoin rebounds to near $50K amid broader market rise, easing quantum worries",
+      "url": "https://seekingalpha.com/news/4686657-bitcoin-rebounds-to-near-50k-amid-broader-market-rise-easing-quantum-worries?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:00:53+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD",
+          "NASDAQ:IBIT",
+          "AMEX:ETH",
+          "NYSE:BKKT",
+          "NASDAQ:IREN",
+          "NASDAQ:GEMI",
+          "NASDAQ:MSTR",
+          "NASDAQ:CLSK",
+          "NASDAQ:COIN",
+          "NYSE:BMNR",
+          "NASDAQ:FIGR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:61562c560094b:0",
+      "title": "Ford raises warning over Bronco, Escape exhaust leak",
+      "url": "https://seekingalpha.com/news/4686661-ford-raises-warning-over-bronco-escape-exhaust-leak?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:00:16+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:F"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:4cefd9a4b094b:0",
+      "title": "Mortgage Rates Average 7.21%",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427322/0/en/mortgage-rates-average-7-21.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:00:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:FMCC"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47Z0M9:0",
       "title": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers",
@@ -58,6 +380,54 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:252b9ced961c1:0",
+      "title": "SEGG Media (SEGG) Sets 1-for-6 Reverse Split Effective December 29",
+      "url": "https://www.tradingview.com/news/tradingview:252b9ced961c1:0-segg-media-segg-sets-1-for-6-reverse-split-effective-december-29/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:55:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SEGG"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:ccf98125c094b:0",
+      "title": "SEGG Media Announces 1-for-6 Reverse Stock Split Effective December 29",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427317/0/en/segg-media-announces-1-for-6-reverse-stock-split-effective-december-29.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:55:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SEGG"
+        ]
       }
     },
     {
@@ -111,6 +481,30 @@
       }
     },
     {
+      "id": "tradingview:gurufocus:bdfbde27d094b:0",
+      "title": "Broadcom's Latest Upgrade Reveals an Overlooked Strength",
+      "url": "https://www.gurufocus.com/news/9270541/broadcoms-latest-upgrade-reveals-an-overlooked-strength",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:48:21+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AVGO"
+        ]
+      }
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/openais-latest-experiment-takes-surprising-164618673.html?.tsrc=rss",
       "title": "OpenAI's Latest Experiment Takes a Surprising Turn",
       "url": "https://finance.yahoo.com/technology/ai/articles/openais-latest-experiment-takes-surprising-164618673.html?.tsrc=rss",
@@ -128,6 +522,31 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:gurufocus:4e2fc1ef7094b:0",
+      "title": "OpenAI's Latest Experiment Takes a Surprising Turn",
+      "url": "https://www.gurufocus.com/news/9270538/openais-latest-experiment-takes-a-surprising-turn",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:46:18+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MSFT",
+          "NASDAQ:OPENAI"
+        ]
+      }
     },
     {
       "id": "tradingview:seekingalpha:bd082bee0094b:0",
@@ -152,6 +571,25 @@
           "NYSE:CRC"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.trefis.com/stock/komp/articles/638374/how-long-has-state-street-s-komp-etf-taken-to-recover/2026-12-24?.tsrc=rss",
+      "title": "How Long Has The KOMP ETF Taken To Recover?",
+      "url": "https://www.trefis.com/stock/komp/articles/638374/how-long-has-state-street-s-komp-etf-taken-to-recover/2026-12-24?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "At Wednesday's close, the State Street SPDR S&P Kensho New Economies Composite ETF (KOMP) sat about 20% below its highest close of the past 12 months, set in early June, counting dividends. For a buyer the record is mixed, because after past drops this deep the fund was higher a year later a little less often than usual, and the ones that went wrong took years to make back.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:45:05+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.256674+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47Z0KU:0",
@@ -649,6 +1087,54 @@
       }
     },
     {
+      "id": "tradingview:tradingview:7324e40a23d6e:0",
+      "title": "PUMA SE (PUM) Goldman Sachs Reports 5.82% Total Position",
+      "url": "https://www.tradingview.com/news/tradingview:7324e40a23d6e:0-puma-se-pum-goldman-sachs-reports-5-82-total-position/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:27:43+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:PUM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:93fc70c41094b:0",
+      "title": "PUMA SE: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution",
+      "url": "https://www.eqs-news.com/news/voting-rights/the-goldman-sachs-group-inc-wilmington-de-united-states-of-america-usa/d7fbc21b-dffa-4d7a-ba61-ab1c65bcf92c_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:27:43+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:PUM"
+        ]
+      }
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/underweight-position-nvidia-corp-nvda-162735674.html?.tsrc=rss",
       "title": "Underweight Position in Nvidia Corp. (NVDA) Detracted as Shares Surged on AI Chip Demand",
       "url": "https://finance.yahoo.com/markets/stocks/articles/underweight-position-nvidia-corp-nvda-162735674.html?.tsrc=rss",
@@ -859,6 +1345,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:tradingview:9b0f26346046b:0",
+      "title": "PUMA SE (PUM) Goldman Sachs Reports 5.06% Total Position",
+      "url": "https://www.tradingview.com/news/tradingview:9b0f26346046b:0-puma-se-pum-goldman-sachs-reports-5-06-total-position/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:19:33+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:09:30.621060+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:PUM"
+        ]
+      }
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/24/why-xplr-infrastructure-stock-nearly-doubled-today/?.tsrc=rss",
