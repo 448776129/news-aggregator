@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T04:33:03.869883+08:00",
-  "count": 341,
+  "generated_at": "2026-12-25T04:36:17.951170+08:00",
+  "count": 343,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,35 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47Z0FC:0",
+      "title": "Gold heads for third straight weekly loss on Fed rate hike concerns",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z0FC:0-gold-heads-for-third-straight-weekly-loss-on-fed-rate-hike-concerns/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T04:31:45+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T04:36:11.286892+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COMEX:GC1!",
+          "TVC:DXY",
+          "COMEX:SI1!",
+          "NYMEX:PL1!",
+          "NYMEX:PA1!",
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z0C5:0",
       "title": "Delta Air Lines Extends Flexible Options For Customers With Holiday Travel Due To Impactful Weather",
@@ -628,6 +657,30 @@
           "TVC:DJI",
           "SP:SPX",
           "NASDAQ:IXIC"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:beincrypto:aa46b0cdc094b:0",
+      "title": "Inside Russia’s $480 Million Dark Web Bitcoin Economy",
+      "url": "https://beincrypto.com/russia-dark-web-bitcoin-480-million-investigation/?utm_source=tv-coins&utm_medium=syndication",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Beincrypto",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T03:39:09+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T04:36:11.286892+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
         ]
       }
     },
