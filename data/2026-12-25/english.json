@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T00:03:13.695644+08:00",
-  "count": 10,
+  "generated_at": "2026-12-25T00:06:10.671500+08:00",
+  "count": 13,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 9,
+      "count": 12,
       "error": ""
     },
     {
@@ -38,6 +38,28 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261224002433:0",
+      "title": "FTC Release: FTC Announces Claims Process for Companies Harmed by accessiBe's Deceptive Promises About its Automated Web Accessibility Tool",
+      "url": "https://www.tradingview.com/news/DJN_DN20261224002433:0-ftc-release-ftc-announces-claims-process-for-companies-harmed-by-accessibe-s-deceptive-promises-about-its-automated-web-accessibility-tool/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:05:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:06:04.499776+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:moodys:29c60f99d4fff:0",
       "title": "Tata Group Targets 5 Lakh Manufacturing Jobs, Says Chandrasekaran",
@@ -206,6 +228,53 @@
       }
     },
     {
+      "id": "tradingview:seekingalpha:a07369667094b:0",
+      "title": "Anthropic gains, neoclouds rise and AI chip stocks remain relatively static",
+      "url": "https://seekingalpha.com/news/4686627-anthropic-gains-neoclouds-rise-and-ai-chip-stocks-remain-relatively-static?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:00:09+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:06:04.499776+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT",
+          "NYSE:ORCL",
+          "NASDAQ:MSFT",
+          "NASDAQ:GOOG",
+          "NASDAQ:GOOGL",
+          "NASDAQ:AMZN",
+          "NASDAQ:NBIS",
+          "NASDAQ:CRWV",
+          "NASDAQ:IREN",
+          "NASDAQ:SOX",
+          "NASDAQ:TXN",
+          "NASDAQ:ON",
+          "NASDAQ:ADI",
+          "NASDAQ:NVDA",
+          "NASDAQ:AMD",
+          "NASDAQ:AVGO",
+          "NASDAQ:INTC",
+          "NASDAQ:MRVL",
+          "NASDAQ:LITE",
+          "NYSE:COHR",
+          "NASDAQ:AAOI",
+          "NASDAQ:CSCO",
+          "NYSE:ANET",
+          "NYSE:CIEN"
+        ]
+      }
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/technology/article/nvidias-2026-a-roller-coaster-of-record-highs-and-damaging-lows-160000325.html?.tsrc=rss",
       "title": "Nvidia's 2026: A roller coaster of record highs and damaging lows",
       "url": "https://finance.yahoo.com/technology/article/nvidias-2026-a-roller-coaster-of-record-highs-and-damaging-lows-160000325.html?.tsrc=rss",
@@ -266,6 +335,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:7efd549a7094b:0",
+      "title": "Plesio announces the approval of its 2025 full-year and 2026 half-year financial statements",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427312/0/en/plesio-announces-the-approval-of-its-2025-full-year-and-2026-half-year-financial-statements.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:00:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:06:04.499776+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:CO"
+        ]
       }
     }
   ]
