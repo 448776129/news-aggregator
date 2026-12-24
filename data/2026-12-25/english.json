@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T00:12:10.297345+08:00",
-  "count": 22,
+  "generated_at": "2026-12-25T00:18:03.899736+08:00",
+  "count": 23,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     }
   ],
@@ -129,6 +129,25 @@
           "NYSE:DG"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/24/this-magnificent-seven-stock-could-surprise-wall-street-in-2027/?.tsrc=rss",
+      "title": "This Magnificent Seven Stock Could Surprise Wall Street in 2027",
+      "url": "https://247wallst.com/investing/2026/12/24/this-magnificent-seven-stock-could-surprise-wall-street-in-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Microsoft can't build AI capacity fast enough to meet demand, yet its stock is sliding as investors fixate on a $170 billion spending bill. What would it take for the shares to rebound in 2027, and has the company pulled off a rally this big before?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:04:49+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T00:17:58.406918+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://finance.yahoo.com/video/teslas-first-cybercab-private-owner-takes-a-thrilling-inaugural-drive-160703294.html?.tsrc=rss",
