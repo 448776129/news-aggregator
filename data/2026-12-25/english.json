@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T05:30:08.217762+08:00",
-  "count": 378,
+  "generated_at": "2026-12-25T05:33:02.650657+08:00",
+  "count": 384,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,55 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 34,
+      "count": 36,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z021:0",
+      "title": "India's Jakson Powergen Files For IPO Via Confidential Route - Public Filing",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z021:0-india-s-jakson-powergen-files-for-ipo-via-confidential-route-public-filing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T05:32:09+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T05:32:59.601722+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-24:newsml_S0N47X02Z:0",
+      "title": "U.S. Fed weekly balance sheet",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-24:newsml_S0N47X02Z:0-u-s-fed-weekly-balance-sheet/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T05:30:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T05:32:59.601722+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:dpa_afx:851b2674dee17:0",
       "title": "Economists Say Fed On Track To Raise Rates By 25 Bps In Jan & Mar Next Year",
@@ -84,6 +128,63 @@
           "CBOT:ZC1!"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/?.tsrc=rss",
+      "title": "Apple's New Way to Pay for an iPhone Could Keep Upgrades Coming in 2027",
+      "url": "https://www.fool.com/investing/2026/12/24/apple-s-new-way-to-pay-for-an-iphone-could-keep-upgrades-coming-in-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "iPhones got more expensive this year, and I think Apple's new leasing program could be the quiet reason longtime owners keep upgrading anyway.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T05:20:02+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T05:32:59.516027+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/?.tsrc=rss",
+      "title": "Not Nvidia. Not Broadcom. This Stock Gets Paid Either Way in the AI Chip War.",
+      "url": "https://www.fool.com/investing/2026/12/24/not-nvidia-not-broadcom-this-stock-gets-paid-either-way-in-the-ai-chip-war/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "All the leading players work with this powerhouse tech stock.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T05:20:02+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T05:32:59.516027+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/24/micron-just-revealed-why-the-ai-memory-shortage-could-last-longer-than-expected/?.tsrc=rss",
+      "title": "Micron Just Revealed Why the AI Memory Shortage Could Last Longer Than Expected",
+      "url": "https://www.fool.com/investing/2026/12/24/micron-just-revealed-why-the-ai-memory-shortage-could-last-longer-than-expected/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "AI memory chips are becoming harder to manufacture, and that’s good news for Micron investors in more ways than one.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T05:20:02+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T05:32:59.516027+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47Z0PQ:0",
@@ -1840,6 +1941,25 @@
       "published_at": "2026-12-25T03:20:03+08:00",
       "published_date": "2026-12-25",
       "fetched_at": "2026-12-25T03:32:54.798148+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:ad62bd1036be19702afcf7d4159d750c56015c16",
+      "title": "This Crypto Executive Just Warned That New AI Stock Listings Could Prolong the Crypto Market Slump. Here's What to Buy Now.",
+      "url": "https://www.fool.com/investing/2026/12/24/this-crypto-executive-just-warned-that-new-ai-stock-listings-could-prolong-the-crypto-market-slump-heres-why-hes-rightwrong/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Heading into 2027, cryptocurrencies at the intersection of AI and blockchain technology have the highest upside potential.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T03:20:03+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T05:32:59.516027+08:00",
       "crawl_date": "2026-12-25",
       "lang": "en",
       "category": "english",
