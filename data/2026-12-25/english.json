@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T01:15:08.874288+08:00",
-  "count": 101,
+  "generated_at": "2026-12-25T01:18:10.656318+08:00",
+  "count": 102,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 21,
+      "count": 22,
       "error": ""
     }
   ],
@@ -300,6 +300,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.cryptoprowl.com/releases/russias-sberbank-launches-bitcoin-ether-trading-in-banking-app-8536?.tsrc=rss",
+      "title": "Russia’s Sberbank Launches Bitcoin, Ether Trading in Banking App",
+      "url": "https://www.cryptoprowl.com/releases/russias-sberbank-launches-bitcoin-ether-trading-in-banking-app-8536?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Russia’s largest bank, Sberbank, has started offering Bitcoin (CRYPTO: $BTC) and Ether (CRYPTO: $ETH) trading...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:06:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:18:04.582235+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261224002609:0",
