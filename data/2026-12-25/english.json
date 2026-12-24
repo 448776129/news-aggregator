@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T00:57:34.659156+08:00",
-  "count": 64,
+  "generated_at": "2026-12-25T01:00:07.057876+08:00",
+  "count": 68,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,108 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 46,
+      "count": 48,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 16,
+      "count": 18,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47Z0M9:0",
+      "title": "US Senators press EPA to reallocate biofuel volumes lost to refinery waivers",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Z0M9:0-us-senators-press-epa-to-reallocate-biofuel-volumes-lost-to-refinery-waivers/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:57:13+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:00:00.531443+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-singapore-charge-165412742.html?.tsrc=rss",
+      "title": "Top Midday Stories: Singapore to Charge Firm in Nvidia Chip Probe; SpaceX Lifts Starlink Speed Cap in Ukraine",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/top-midday-stories-singapore-charge-165412742.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "All three major US stock indexes rose in late-morning trading Thursday ahead of the long holiday wee",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:54:12+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:00:00.374783+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:baystreet:3fc3ea421094b:0",
+      "title": "Fairfax, Gibson, Medicure at 52-Week High on News",
+      "url": "https://www.baystreet.ca/articles/breakoutstocks/126417/fairfax-gibson-medicure-at-52-week-high-on-news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "BayStreet",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:50:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:00:00.531443+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:FFH",
+          "TSX:GEI",
+          "TSXV:MPH",
+          "TSX:PPL",
+          "TSX:RAY",
+          "TSXV:SALT",
+          "NASDAQ:SHOP",
+          "TSX:X"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/openais-latest-experiment-takes-surprising-164618673.html?.tsrc=rss",
+      "title": "OpenAI's Latest Experiment Takes a Surprising Turn",
+      "url": "https://finance.yahoo.com/technology/ai/articles/openais-latest-experiment-takes-surprising-164618673.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "An unexpected experiment raises questions about AI's commercial future.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T00:46:18+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T01:00:00.374783+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:seekingalpha:bd082bee0094b:0",
       "title": "California Resources CEO pushes for oil industry revival in his state",
