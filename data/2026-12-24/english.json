@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-24T19:17:50.901937+08:00",
-  "count": 3238,
+  "generated_at": "2026-12-24T19:21:04.371173+08:00",
+  "count": 3248,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 47,
+      "count": 48,
       "error": ""
     }
   ],
@@ -109,6 +109,30 @@
       }
     },
     {
+      "id": "finnhub:8942503",
+      "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+      "url": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+      "content": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T19:12:14+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T19:20:58.927404+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108576894-1798045766284-gettyimages-2284010441-AFP_B99C8FE.jpeg?v=1798045787&w=1920&h=1080"
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47Z0EP:0",
       "title": "Turkish equities rise, CEE currencies subdued in holiday trade",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z0EP:0-turkish-equities-rise-cee-currencies-subdued-in-holiday-trade/",
@@ -143,6 +167,25 @@
           "KRX:KOSPI"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/24/nearly-45-of-the-vanguard-information-technology-etf-sits-in-just-3-stocks-here-s-what-that-means-for-investors/?.tsrc=rss",
+      "title": "Nearly 45% of the Vanguard Information Technology ETF Sits in Just 3 Stocks. Here's What That Means for Investors.",
+      "url": "https://www.fool.com/investing/2026/12/24/nearly-45-of-the-vanguard-information-technology-etf-sits-in-just-3-stocks-here-s-what-that-means-for-investors/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Apple, Nvidia, and Microsoft make up nearly half of this popular tech ETF. Here’s how that has shaped its returns -- and its risks.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T19:12:02+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T19:20:58.748518+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:10cc7a55f094b:0",
@@ -369,6 +412,25 @@
       }
     },
     {
+      "id": "yahoo:4433682a429f6bac69eefcfb24b5ba6980e15389",
+      "title": "Singapore To Reportedly Charge Nvidia Customer Megaspeed As Alleged China Chip-Smuggling Scandal Widens",
+      "url": "https://stocktwits.com/news-articles/markets/equity/singapore-to-reportedly-charge-nvidia-customer-megaspeed-as-alleged-china-chip-smuggling-scandal-widens/cNdkAXjRaJE?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The development comes just two days after S&P Global Ratings downgraded Nvidia’s credit rating, citing management oversight failures and ongoing export control investigations.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T19:08:52+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T19:20:58.748518+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:moodys:32095a08f4504:0",
       "title": "Puravankara launches 39-storey residential project in South Bengaluru",
       "url": "https://www.tradingview.com/news/moodys:32095a08f4504:0-puravankara-launches-39-storey-residential-project-in-south-bengaluru/",
@@ -516,6 +578,25 @@
           "HKEX:6990"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/retirement/2026/12/24/here-s-how-much-gen-xers-now-have-saved-for-retirement-where-do-you-stand/?.tsrc=rss",
+      "title": "Here's How Much Gen Xers Now Have Saved for Retirement. Where Do You Stand?",
+      "url": "https://www.fool.com/retirement/2026/12/24/here-s-how-much-gen-xers-now-have-saved-for-retirement-where-do-you-stand/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Most of this crowd doesn’t seem to have enough to fund the retirement they’d like.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T19:04:01+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T19:20:58.748518+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z00X:0",
@@ -24726,6 +24807,25 @@
       "extra": {}
     },
     {
+      "id": "msn:1f3574d948739f2f5f1b1728c60a2d4def62d734",
+      "title": "Is the Stock Market Overvalued Heading Into 2027? Here's What the Data Suggests.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d001a397a46a4834a5d31a8305b0e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fis-the-stock-market-overvalued-heading-into-2027-heres-what-the-data-suggests%2far-AA2kfNH4&c=7978598838602912711&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Keeping tabs on the headlines of the market's hottest companies is entertaining, but eventually, individual stocks and the broad market must justify their valuations.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T09:55:02+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T19:21:00.397077+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261223006783:0",
       "title": "Oil Mixed as U.S. Signals No Immediate Action on Iran — Market Talk",
       "url": "https://www.tradingview.com/news/DJN_DN20261223006783:0-oil-mixed-as-u-s-signals-no-immediate-action-on-iran-market-talk/",
@@ -26811,6 +26911,25 @@
       "extra": {}
     },
     {
+      "id": "msn:fe4642e189e254dae0cd1698be5048aecc09d0c3",
+      "title": "Is the stock market open on Christmas Eve 2026? Trading hours",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d001a397a46a4834a5d31a8305b0e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fis-the-stock-market-open-on-christmas-eve-2026-trading-hours%2far-AA2kgc87&c=9006809370827083957&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Is the stock market open on Christmas Eve? NYSE and Nasdaq close early Dec. 24. Here's when trading ends and resumes.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T09:09:03+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T19:21:00.397077+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "msn:65211f65456fe432997524832511d09a0bca5fb1",
       "title": "Is the stock market open on Christmas Eve 2026? Trading hours",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2cf4360ff74dfc86b285cbaf9f5b61&url=https%3a%2f%2fwww.providencejournal.com%2fstory%2fentertainment%2fholiday%2fchristmas%2f2026%2f12%2f24%2fare-nyse-and-nasdaq-open-on-christmas-eve-trading-hours%2f93293069007%2f&c=11408684748459411911&mkt=en-us",
@@ -27957,6 +28076,25 @@
       "published_at": "2026-12-24T08:47:00+08:00",
       "published_date": "2026-12-24",
       "fetched_at": "2026-12-24T19:15:11.045523+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:9e255f861887426073028eed7065f377d98e04c2",
+      "title": "Stock Market Today: Dow, S&P 500 and Nasdaq look to extend rally as China trade truce ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d001a397a46a4834a5d31a8305b0e&url=https%3a%2f%2fwww.marketwatch.com%2flivecoverage%2fstock-market-today-dow-sp500-nasdaq-extend-rally-china-trade-truce-santa-rally&c=7372505163767205124&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill. Meta headlines Citi’s list of top tech picks for 2027 — alongside these under-the-radar stocks.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T08:47:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T19:21:00.397077+08:00",
       "crawl_date": "2026-12-24",
       "lang": "en",
       "category": "english",
@@ -50496,6 +50634,25 @@
       "extra": {}
     },
     {
+      "id": "msn:b57152718ae68f29a1b2766b3b43f0be908724c1",
+      "title": "AllianceBernstein: Undervalued On The Earnings It Already Has - Buy",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d001b252b402d8cc36a062b5454ff&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980077-alliancebernstein-undervalued-on-the-earnings-it-already-has-buy&c=2677876363160126964&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "AllianceBernstein's $6.6 billion quarterly inflow was inflated by roughly $12 billion in parent-sourced loans; underlying flows would have been negative.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T03:21:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T19:21:00.397077+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/12/23/ethereum-has-a-post-quantum-plan-here-s-what-crypto-investors-need-to-watch/?.tsrc=rss",
       "title": "Ethereum Has a Post-Quantum Plan. Here's What Crypto Investors Need to Watch.",
       "url": "https://www.fool.com/investing/2026/12/23/ethereum-has-a-post-quantum-plan-here-s-what-crypto-investors-need-to-watch/?.tsrc=rss",
@@ -60803,6 +60960,25 @@
       "published_at": "2026-12-24T01:34:00+08:00",
       "published_date": "2026-12-24",
       "fetched_at": "2026-12-24T19:15:11.045523+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:95a35bf8d4da921e16332e41ac36b256546fc44a",
+      "title": "Boston Scientific: Looking Beyond The 2027 Earnings Trough",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d001b252b402d8cc36a062b5454ff&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980062-boston-scientific-looking-beyond-the-2027-earnings-trough&c=17443360641109214839&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Easing cybersecurity headwinds and manufacturing normalization should support Boston Scientific's revenue and earnings.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T01:34:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T19:21:00.397077+08:00",
       "crawl_date": "2026-12-24",
       "lang": "en",
       "category": "english",
@@ -71348,6 +71524,25 @@
       "published_at": "2026-12-24T00:28:00+08:00",
       "published_date": "2026-12-24",
       "fetched_at": "2026-12-24T19:15:11.045523+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:322ce672a8dc8b54c9e8dfe8bd833b15f9746887",
+      "title": "Stock Market News, Dec. 23, 2026: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d001a397a46a4834a5d31a8305b0e&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-23-2026&c=4835770981053728554&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:28:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T19:21:00.397077+08:00",
       "crawl_date": "2026-12-24",
       "lang": "en",
       "category": "english",
