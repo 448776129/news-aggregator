@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-24T10:36:35.711079+08:00",
-  "count": 1664,
+  "generated_at": "2026-12-24T10:39:02.909701+08:00",
+  "count": 1672,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,114 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N47Z040:0",
+      "title": "Petrovietnam Gas seeks spot LNG cargo of 1.5 million MMBtu for January 12-16 delivery",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Z040:0-petrovietnam-gas-seeks-spot-lng-cargo-of-1-5-million-mmbtu-for-january-12-16-delivery/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T10:36:08+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T10:38:57.644601+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HOSE:GAS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N47Z01N:0",
+      "title": "Japan's Nikkei rises as tech stocks track US peers, lower oil boosts sentiment",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Z01N:0-japan-s-nikkei-rises-as-tech-stocks-track-us-peers-lower-oil-boosts-sentiment/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T10:35:49+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T10:38:57.644601+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:8035",
+          "TSE:9984",
+          "TSE:6857",
+          "TSE:7201",
+          "TSE:7211",
+          "TSE:7203",
+          "TSE:7267",
+          "TVC:NI225",
+          "TSE:TOPIX",
+          "NASDAQ:SOX",
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261223006830:0",
+      "title": "Copper Rises; Outlook Dependent on Macroeconomic Factors — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261223006830:0-copper-rises-outlook-dependent-on-macroeconomic-factors-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T10:35:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T10:38:57.644601+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COMEX:HG1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:e336858f3094b:0",
+      "title": "Commodity Corner: Oil extends losses, gold edges down in early trade",
+      "url": "https://www.tradingview.com/news/moneycontrol:e336858f3094b:0-commodity-corner-oil-extends-losses-gold-edges-down-in-early-trade/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T10:32:47+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T10:38:57.644601+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:UKOIL",
+          "NYMEX:CL1!",
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47Z04F:0",
       "title": "Australia's Alliance Aviation Services gains on North Pacific route deal",
@@ -114,6 +222,25 @@
           "TVC:UKOIL"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/23/why-united-states-antimony-stock-wilted-on-wedensday/?.tsrc=rss",
+      "title": "Why United States Antimony Stock Wilted on Wedensday",
+      "url": "https://www.fool.com/investing/2026/12/23/why-united-states-antimony-stock-wilted-on-wedensday/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The stock moved along with developments in the latest U.S. and China trade discussions.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T10:25:58+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T10:38:57.479724+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261223006823:0",
@@ -30145,6 +30272,25 @@
       "extra": {}
     },
     {
+      "id": "msn:d0ffaa799bc43c2aae2ddc712ecf2df969124f3a",
+      "title": "Boston Scientific: Looking Beyond The 2027 Earnings Trough",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c85c2d44040a09ea379f1cf6970c3&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980062-boston-scientific-looking-beyond-the-2027-earnings-trough&c=17443360641109214839&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Easing cybersecurity headwinds and manufacturing normalization should support Boston Scientific's revenue and earnings.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T01:34:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T10:38:59.365231+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47Y0ZM:0",
       "title": "Wall St edges up as healthcare, tech offset megacap weakness; rate-hike bets intact",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y0ZM:0-wall-st-edges-up-as-healthcare-tech-offset-megacap-weakness-rate-hike-bets-intact/",
@@ -34823,6 +34969,25 @@
       "extra": {}
     },
     {
+      "id": "msn:a69c1b3ce89cef2c16755ce8041d8552baa89be0",
+      "title": "Sensex Today | Stock Market Live Updates: GIFT Nifty down 40 points; banking stocks in focus",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c85c1f92347349dd22c34234cf69d&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-psu-banks-bel-eicher-hyundai-keystone-max-india-rpel-share-price-liveblog-20059910.htm&c=14775461406603544849&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The Nifty bulls enter the final trading day of this holiday-shortened week after a CAS-based push took the index past the crucial 25,500 mark on Wednesday. Today is also the Sensex weekly expiry.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:40:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T10:38:59.365231+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:stocktwits:9badc1f44094b:0",
       "title": "Tesla Reportedly Looks To Enter Robotaxi Race In Germany – Hamburg Rollout Eyed In 2027",
       "url": "https://stocktwits.com/news-articles/markets/equity/tesla-reportedly-looks-to-enter-robotaxi-race-in-germany-hamburg-rollout-eyed-in-2027/cNdKsbyRaeu",
@@ -36827,6 +36992,25 @@
       "published_at": "2026-12-24T00:28:00+08:00",
       "published_date": "2026-12-24",
       "fetched_at": "2026-12-24T10:33:44.495694+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:1d48d4fcba0126f80720048362fba3db42e689f3",
+      "title": "Stock Market News, Dec. 23, 2026: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c85c1f92347349dd22c34234cf69d&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-23-2026&c=4835770981053728554&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:28:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T10:38:59.365231+08:00",
       "crawl_date": "2026-12-24",
       "lang": "en",
       "category": "english",
