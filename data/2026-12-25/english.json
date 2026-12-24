@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T03:24:15.408908+08:00",
-  "count": 286,
+  "generated_at": "2026-12-25T03:27:07.764276+08:00",
+  "count": 289,
   "sources": [
     {
       "name": "alpaca",
@@ -39,6 +39,30 @@
   ],
   "items": [
     {
+      "id": "tradingview:globenewswire:500f03f41094b:0",
+      "title": "Nasdaq Announces Mid-Month Open Short Interest Positions in Nasdaq Stocks as of Settlement Date December 15, 2026",
+      "url": "https://www.globenewswire.com/news-release/2026/12/24/3427340/6948/en/nasdaq-announces-mid-month-open-short-interest-positions-in-nasdaq-stocks-as-of-settlement-date-december-15-2026.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T03:22:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T03:27:02.487769+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NDAQ"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N47Y0VN:0",
       "title": "Brazil Amazon lakes are drying amid El Niño-fueled drought, researchers say",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Y0VN:0-brazil-amazon-lakes-are-drying-amid-el-ni-o-fueled-drought-researchers-say/",
@@ -58,6 +82,31 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:108fc95cb094b:0",
+      "title": "Northcliff Resources announces C$10.3M private placement financing",
+      "url": "https://seekingalpha.com/news/4686687-northcliff-resources-announces-c-10_3m-private-placement-financing?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T03:20:20+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T03:27:02.487769+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:NCFFF",
+          "TSX:NCF"
+        ]
       }
     },
     {
@@ -1450,6 +1499,30 @@
           "NASDAQ:CMPS",
           "NYSE:JNJ",
           "NYSE:LLY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:financemagnates:a44caa9e0094b:0",
+      "title": "The $6.3 Billion Binance Hack and Three Major Shifts That Defined Crypto in 2026",
+      "url": "https://www.financemagnates.com/trending/the-63-billion-binance-hack-and-three-major-shifts-that-defined-crypto-in-2026/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Finance Magnates",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T02:22:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T03:27:02.487769+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BNBUSD"
         ]
       }
     },
