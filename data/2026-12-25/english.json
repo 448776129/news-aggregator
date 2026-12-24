@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T03:35:54.055746+08:00",
-  "count": 307,
+  "generated_at": "2026-12-25T03:39:03.260730+08:00",
+  "count": 310,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,40 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 29,
+      "count": 30,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47Z0FQ:0",
+      "title": "Arabica coffee closes down after setting eight-week high",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z0FQ:0-arabica-coffee-closes-down-after-setting-eight-week-high/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T03:38:28+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T03:38:56.818363+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEUS:KC1!",
+          "ICEEUR:RC2!",
+          "ICEEUR:C1!",
+          "ICEUS:CC1!",
+          "ICEUS:SB1!",
+          "ICEUS:SF1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261224003097:0",
       "title": "Eversource Reports Large Outage Percentages in Connecticut and New Hampshire",
@@ -302,6 +331,25 @@
           "NASDAQ:NVDA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/tigress-cuts-nvidia-stock-target-191820214.html?.tsrc=rss",
+      "title": "Tigress Cuts Nvidia Stock Target to $360, Still 152% Above the Price",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tigress-cuts-nvidia-stock-target-191820214.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia rose 1.31% Thursday as Tigress Financial kept its Strong Buy rating despite trimming the target from $425.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T03:18:20+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T03:38:56.559963+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261224003068:0",
@@ -1705,6 +1753,25 @@
           "OANDA:XAUUSD"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/mp-materials-mp-buy-hold-183200461.html?.tsrc=rss",
+      "title": "MP Materials (MP): Buy, Hold, or Sell After the Recent Rally in Rare Earth Stocks?",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/mp-materials-mp-buy-hold-183200461.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "With the rare earth rally losing momentum, is it time to buy, hold, or sell MP Materials stock?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T02:32:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T03:38:56.559963+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261224002963:0",
