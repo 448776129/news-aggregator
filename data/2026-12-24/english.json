@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-24T11:36:00.649366+08:00",
-  "count": 1772,
+  "generated_at": "2026-12-24T11:38:57.608264+08:00",
+  "count": 1779,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 4,
       "error": ""
     },
     {
@@ -38,6 +38,58 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261223006929:0",
+      "title": "Japan Post Insurance, Daiwa Securities to Deepen Asset Management Tie-Up",
+      "url": "https://www.tradingview.com/news/DJN_DN20261223006929:0-japan-post-insurance-daiwa-securities-to-deepen-asset-management-tie-up/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T11:38:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T11:38:53.396291+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:7181",
+          "TSE:8601"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N47Z02L:0",
+      "title": "Yuan set for biggest jump in a month on US-China trade truce extension",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47Z02L:0-yuan-set-for-biggest-jump-in-a-month-on-us-china-trade-truce-extension/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T11:36:53+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T11:38:53.396291+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX_IDC:USDCNY",
+          "TVC:DXY",
+          "FX:USDCNH",
+          "ACTIVTRADESEB:USDCNH"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261223006918:0",
       "title": "Japan 2-Yr: 1.9% Cpn At 100.00 Lowest Price To Yld 1.902%",
@@ -105,6 +157,31 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:752a72093094b:0",
+      "title": "AI’s Biggest Backers Warm Up To Regulation: Gerstner Says ‘Never Been More Cooperation Between Elon, Dario, Sam, Sunder’ As Altman Seeks Federal Agency",
+      "url": "https://stocktwits.com/news-articles/markets/equity/ai-s-biggest-backers-warm-up-to-regulation-gerstner-says-never-been-more-cooperation-between-elon-dario-sam-sunder-as-altman-seeks-federal-agency/cNdkL5lRa7f",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T11:30:44+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T11:38:53.396291+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:OPENAI",
+          "NASDAQ:MSFT"
+        ]
       }
     },
     {
@@ -24662,6 +24739,25 @@
       }
     },
     {
+      "id": "msn:a643988c9b2599aebb889116ec6bb0f0d3a7cf57",
+      "title": "AllianceBernstein: Undervalued On The Earnings It Already Has - Buy",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c93cd1f2b4ed19e139ca25d57d121&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980077-alliancebernstein-undervalued-on-the-earnings-it-already-has-buy&c=2677876363160126964&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "AllianceBernstein's $6.6 billion quarterly inflow was inflated by roughly $12 billion in parent-sourced loans; underlying flows would have been negative.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T03:21:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T11:38:55.181356+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/12/23/ethereum-has-a-post-quantum-plan-here-s-what-crypto-investors-need-to-watch/?.tsrc=rss",
       "title": "Ethereum Has a Post-Quantum Plan. Here's What Crypto Investors Need to Watch.",
       "url": "https://www.fool.com/investing/2026/12/23/ethereum-has-a-post-quantum-plan-here-s-what-crypto-investors-need-to-watch/?.tsrc=rss",
@@ -32030,6 +32126,25 @@
       "extra": {}
     },
     {
+      "id": "msn:d34b21367eedf3bf6f9dfb19f435c10938fbde35",
+      "title": "Boston Scientific: Looking Beyond The 2027 Earnings Trough",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c93cd1f2b4ed19e139ca25d57d121&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980062-boston-scientific-looking-beyond-the-2027-earnings-trough&c=17443360641109214839&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Easing cybersecurity headwinds and manufacturing normalization should support Boston Scientific's revenue and earnings.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T01:34:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T11:38:55.181356+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N47Y0ZM:0",
       "title": "Wall St edges up as healthcare, tech offset megacap weakness; rate-hike bets intact",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47Y0ZM:0-wall-st-edges-up-as-healthcare-tech-offset-megacap-weakness-rate-hike-bets-intact/",
@@ -36803,6 +36918,25 @@
       "extra": {}
     },
     {
+      "id": "msn:759ee343ff22d99c501c500191dc898485dac441",
+      "title": "Sensex Today | Stock Market Live Updates: Symbiotec Pharma shares worth ₹1,640 change ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c93cd42e64f75a8007793a14b4d19&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstock-market-live-updates-sensex-nifty-50-today-psu-banks-bel-eicher-hyundai-keystone-max-india-rpel-share-price-liveblog-20059910.htm&c=14775461406603544849&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The Nifty bulls enter the final trading day of this holiday-shortened week after a CAS-based push took the index past the crucial 25,500 mark on Wednesday. Today is also the Sensex weekly expiry.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:40:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T11:38:55.181356+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:stocktwits:9badc1f44094b:0",
       "title": "Tesla Reportedly Looks To Enter Robotaxi Race In Germany – Hamburg Rollout Eyed In 2027",
       "url": "https://stocktwits.com/news-articles/markets/equity/tesla-reportedly-looks-to-enter-robotaxi-race-in-germany-hamburg-rollout-eyed-in-2027/cNdKsbyRaeu",
@@ -39149,6 +39283,25 @@
       "published_at": "2026-12-24T00:28:00+08:00",
       "published_date": "2026-12-24",
       "fetched_at": "2026-12-24T11:35:56.783772+08:00",
+      "crawl_date": "2026-12-24",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:cf49154d486ff7b2f0e582f7cd3a79b761ad5f8c",
+      "title": "Stock Market News, Dec. 23, 2026: Stocks Tick Up After Trump Casts Uncertainty Over Chip Bill",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2c93cd42e64f75a8007793a14b4d19&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-23-2026&c=4835770981053728554&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-24T00:28:00+08:00",
+      "published_date": "2026-12-24",
+      "fetched_at": "2026-12-24T11:38:55.181356+08:00",
       "crawl_date": "2026-12-24",
       "lang": "en",
       "category": "english",
