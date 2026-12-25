@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T13:32:53.253113+08:00",
-  "count": 619,
+  "generated_at": "2026-12-25T13:36:07.271533+08:00",
+  "count": 622,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 14,
+      "count": 0,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:78baa9da7dfc2:0",
+      "title": "Here's what's in the China chip curbs bill Trump will sign",
+      "url": "https://www.tradingview.com/news/moodys:78baa9da7dfc2:0-here-s-what-s-in-the-china-chip-curbs-bill-trump-will-sign/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T13:30:58+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T13:35:53.473278+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:48130ca6d094b:0",
+      "title": "Carbon Streaming names new CFO, targets C$300K in annual savings",
+      "url": "https://seekingalpha.com/news/4686698-carbon-streaming-names-new-cfo-targets-c300k-in-annual-savings?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T13:28:59+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T13:35:53.473278+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NEO:NETZ"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N48001E:0",
       "title": "TOKYO MARKET CLOSE-FX market action subdued on Christmas",
@@ -10055,6 +10103,25 @@
       "published_at": "2026-12-25T01:45:02+08:00",
       "published_date": "2026-12-25",
       "fetched_at": "2026-12-25T13:29:48.959963+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:453794b6d8c625b99e8ca7b39e93e34c62bba4f5",
+      "title": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e00b9e37e4f42baccff57123f20f7&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2ffidelity-survey-shows-americans-are-bullish-on-the-stock-market-for-2027%2far-AA2kiIqD&c=8786010570559922396&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "American investors are hopeful about the stock market and confident in their own investing choices -- but should they be?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:45:02+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T13:35:55.197156+08:00",
       "crawl_date": "2026-12-25",
       "lang": "en",
       "category": "english",
