@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T12:23:54.154669+08:00",
-  "count": 590,
+  "generated_at": "2026-12-25T12:27:00.406263+08:00",
+  "count": 593,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z09X:0",
+      "title": "Hindustan Construction Company Secures 2.34 Billion Rupees Railway Contract From IRCON",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z09X:0-hindustan-construction-company-secures-2-34-billion-rupees-railway-contract-from-ircon/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T12:25:24+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T12:26:56.645977+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:HCC"
+        ]
+      }
+    },
     {
       "id": "tradingview:tradingview:fa658812b1051:0",
       "title": "enGene Therapeutics Inc. Stock 12‑Month Price Target Raised to $4.83, Implies 161% Upside",
@@ -391,6 +415,28 @@
         "symbols": [
           "DSEBD:UNIONBANK"
         ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:41bb115a3094b:0",
+      "title": "Kevin O'Leary Warns Cutting China Off From US Chips Could Backfire: 'The Risk You Have Is They Win'",
+      "url": "https://www.tradingview.com/news/benzinga:41bb115a3094b:0-kevin-o-leary-warns-cutting-china-off-from-us-chips-could-backfire-the-risk-you-have-is-they-win/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T11:20:20+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T12:26:56.645977+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -9434,6 +9480,25 @@
       "published_at": "2026-12-25T01:45:02+08:00",
       "published_date": "2026-12-25",
       "fetched_at": "2026-12-25T12:18:08.529714+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:f80b58cfde28e700803f45dcf2c0eb6f8c357ad4",
+      "title": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2df09042624233b8abc61566f8783e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2ffidelity-survey-shows-americans-are-bullish-on-the-stock-market-for-2027%2far-AA2kiIqD&c=8786010570559922396&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "American investors are hopeful about the stock market and confident in their own investing choices -- but should they be?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:45:02+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T12:26:58.705445+08:00",
       "crawl_date": "2026-12-25",
       "lang": "en",
       "category": "english",
