@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T13:14:57.887732+08:00",
-  "count": 613,
+  "generated_at": "2026-12-25T13:18:09.907633+08:00",
+  "count": 614,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,35 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N480013:0",
+      "title": "JGBs edge up, yen hovers near intervention zone in holiday-thinned trading",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N480013:0-jgbs-edge-up-yen-hovers-near-intervention-zone-in-holiday-thinned-trading/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T13:12:26+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T13:18:06.129899+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:JP10Y",
+          "TVC:DXY",
+          "TVC:JP02Y",
+          "TVC:JP05Y",
+          "TVC:JP20Y",
+          "TVC:JP30Y"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N480043:0",
       "title": "Singapore-based Straive files for IPO in India",
