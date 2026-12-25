@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T06:06:04.026814+08:00",
-  "count": 80,
+  "generated_at": "2026-12-26T06:12:05.127186+08:00",
+  "count": 83,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 42,
+      "count": 45,
       "error": ""
     },
     {
@@ -215,6 +215,31 @@
         "urgency": 2,
         "symbols": [
           "CRYPTO:SOLUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:d59a4ccef094b:0",
+      "title": "XRP, Dogecoin Crashed 58% in 2026: What to Watch for in 2027",
+      "url": "https://www.tradingview.com/news/benzinga:d59a4ccef094b:0-xrp-dogecoin-crashed-58-in-2026-what-to-watch-for-in-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T05:00:05+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T06:12:01.819337+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:XRPUSD",
+          "CRYPTO:DOGEUSD"
         ]
       }
     },
@@ -909,6 +934,56 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:bloomingbit:a628ac70f094b:0",
+      "title": "XRP, Solana Lead Altcoin ETF Inflows as Zcash, Hyperliquid Surge",
+      "url": "https://en.bloomingbit.io/feed/news/127369",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Bloomingbit",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T02:09:20+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T06:12:01.819337+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:XRPUSD",
+          "CRYPTO:SOLUSD",
+          "CRYPTO:HYPEHUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:bloomingbit:dd2b53b25094b:0",
+      "title": "Study Says 27% of Bitcoin Vulnerable to Quantum Attacks Could Be Secured Without Moving Long-Term Holdings",
+      "url": "https://en.bloomingbit.io/feed/news/127375",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Bloomingbit",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T02:08:40+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T06:12:01.819337+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/25/the-best-4-stocks-to-own-for-2027-that-aren-t-nvidia/?.tsrc=rss",
