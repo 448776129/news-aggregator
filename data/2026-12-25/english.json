@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T18:21:01.898004+08:00",
-  "count": 980,
+  "generated_at": "2026-12-25T18:24:54.692260+08:00",
+  "count": 987,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -33,11 +33,83 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 43,
+      "count": 44,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N48006O:0",
+      "title": "Oasis Management Considering Tender Offer Bid For Nichirei, Filing Shows",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N48006O:0-oasis-management-considering-tender-offer-bid-for-nichirei-filing-shows/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T18:21:27+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T18:23:51.407338+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:2871"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N48006N:0",
+      "title": "Guangdong JingYi Metal Probed By Securities Regulator",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N48006N:0-guangdong-jingyi-metal-probed-by-securities-regulator/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T18:20:42+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T18:23:51.407338+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SZSE:002295"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:c42e5ea8d7ecd:0",
+      "title": "CoreWeave, Inc. Stock 12‑Month Price Target Raised to $101.86, Implies 79% Upside",
+      "url": "https://www.tradingview.com/news/tradingview:c42e5ea8d7ecd:0-coreweave-inc-stock-12-month-price-target-raised-to-101-86-implies-79-upside/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T18:20:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T18:23:51.407338+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:CRWV"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N48006L:0",
       "title": "Xinya Electronic's Unit To Sign Project Investment Agreement With Local Government",
@@ -157,6 +229,25 @@
           "TSE:7269"
         ]
       }
+    },
+    {
+      "id": "yahoo:5fb5afda014d0453e89dabda816a5d91ffe3e882",
+      "title": "Bad News for Anthropic: Open Source Trails the Frontier by Only “2 to 5 Months,” per Hugging Face’s CEO",
+      "url": "https://www.tikr.com/blog/bad-news-for-anthropic-open-source-trails-the-frontier-by-only-2-to-5-months-per-hugging-faces-ceo?ref=yahoofinance&tlnk=yf-261225-f74hwffx&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysAnthropic closed at a record high on Dec. 24 and is now worth about $2.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T17:48:19+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T18:23:51.333265+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:cointelegraph:977c7ab55094b:0",
@@ -1040,6 +1131,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:e22894564f32176c695c08d74b698e204cfedb16",
+      "title": "Michael Burry: Oracle Did Something That “Could Be Catastrophically Stupid.” Its OpenAI-Heavy Backlog Is the Problem",
+      "url": "https://www.tikr.com/blog/michael-burry-oracle-did-something-that-could-be-catastrophically-stupid-its-openai-heavy-backlog-is-the-problem?ref=yahoofinance&tlnk=yf-261225-jwxf93c3&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysMichael Burry said Oracle could fail if OpenAI collapses, and that what Oracle has done could be catastrophically stupid. The risk is mostly Oracle’s.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T16:29:06+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T18:23:51.333265+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:dpa_afx:a98d2ee83e113:0",
@@ -10368,6 +10478,25 @@
       "extra": {}
     },
     {
+      "id": "msn:d380b62d3c0e5cfa6a8641d8baca9f9d2f9f1ed9",
+      "title": "Earnings Upgrade Could Be A Game Changer For Luckin Coffee Stock (LKNC.Y)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e44377fee45d9b89cd09a259a04b3&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fearnings-upgrade-could-game-changer-060749889.html&c=11598051231252986756&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Luckin Coffee recently gained attention after its current year earnings estimate was revised higher, leading to its inclusion on the Zacks Rank #1 (Strong Buy) List, which reflects improved ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T06:08:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T18:23:53.420799+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:3d4664cd9094b:0",
       "title": "Saltire appoints Mark Kozlowski as SanStone CEO and chair",
       "url": "https://seekingalpha.com/news/4686691-saltire-appoints-mark-kozlowski-as-sanstone-ceo-and-chair?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -17861,6 +17990,25 @@
       "published_at": "2026-12-25T01:45:02+08:00",
       "published_date": "2026-12-25",
       "fetched_at": "2026-12-25T18:20:59.271745+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:f72f90664b60737ee6990fa077597f95ce8c4a23",
+      "title": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e443709fd42f38b51492a915025e8&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2ffidelity-survey-shows-americans-are-bullish-on-the-stock-market-for-2027%2far-AA2kiIqD&c=8786010570559922396&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "American investors are hopeful about the stock market and confident in their own investing choices -- but should they be?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:45:02+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T18:23:53.420799+08:00",
       "crawl_date": "2026-12-25",
       "lang": "en",
       "category": "english",
