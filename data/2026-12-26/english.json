@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T04:32:56.088255+08:00",
-  "count": 62,
+  "generated_at": "2026-12-26T04:36:30.840652+08:00",
+  "count": 64,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 33,
+      "count": 34,
       "error": ""
     },
     {
@@ -38,6 +38,49 @@
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/25/prediction-nvidia-stock-will-make-this-move-after-its-next-earnings-report-according-to-history/?.tsrc=rss",
+      "title": "Prediction: Nvidia Stock Will Make This Move After Its Next Earnings Report, According to History",
+      "url": "https://www.fool.com/investing/2026/12/25/prediction-nvidia-stock-will-make-this-move-after-its-next-earnings-report-according-to-history/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia stock is about 40% off its high.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T04:28:02+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T04:36:23.471471+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "finnhub:8948553",
+      "title": "Iran-backed Iraq militia says it attacked US base in Kuwait - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Iran-backed Iraq militia says it attacked US base in Kuwait Reuters",
+      "content": "Iran-backed Iraq militia says it attacked US base in Kuwait Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T04:25:38+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T04:36:24.318770+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261225000974:0",
       "title": "Subscribers: ICE Canola Not Available",
