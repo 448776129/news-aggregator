@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T17:14:58.072459+08:00",
-  "count": 908,
+  "generated_at": "2026-12-25T17:18:05.894978+08:00",
+  "count": 910,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 39,
+      "count": 40,
       "error": ""
     }
   ],
@@ -1899,6 +1899,25 @@
           "NYSE:NKE"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/bull-day-marvell-technology-mrvl-080000047.html?.tsrc=rss",
+      "title": "Bull of the Day: Marvell Technology (MRVL)",
+      "url": "https://finance.yahoo.com/technology/ai/articles/bull-day-marvell-technology-mrvl-080000047.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "With analysts continuing to raise their earnings expectations, Marvell stock deserves a closer look as a potential AI infrastructure rebound candidate.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T16:00:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T17:17:58.012339+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:moodys:932567b2d4928:0",
@@ -9146,6 +9165,25 @@
       "published_at": "2026-12-25T06:08:00+08:00",
       "published_date": "2026-12-25",
       "fetched_at": "2026-12-25T17:14:53.024436+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:a19f4f153c775e7c6e4f9ffe2baec7e534b34e14",
+      "title": "Earnings Upgrade Could Be A Game Changer For Luckin Coffee Stock (LKNC.Y)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e34c6ab954fce8aa7daf957ceb47c&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fearnings-upgrade-could-game-changer-060749889.html&c=11598051231252986756&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Luckin Coffee recently gained attention after its current year earnings estimate was revised higher, leading to its inclusion on the Zacks Rank #1 (Strong Buy) List, which reflects improved ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T06:08:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T17:17:59.842360+08:00",
       "crawl_date": "2026-12-25",
       "lang": "en",
       "category": "english",
