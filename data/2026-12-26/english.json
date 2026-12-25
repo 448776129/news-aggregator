@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T04:26:59.333470+08:00",
-  "count": 61,
+  "generated_at": "2026-12-26T04:30:10.505382+08:00",
+  "count": 62,
   "sources": [
     {
       "name": "alpaca",
@@ -27,13 +27,13 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 33,
+      "count": 34,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 21,
+      "count": 20,
       "error": ""
     }
   ],
@@ -1149,6 +1149,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:bloomingbit:43f464aea094b:0",
+      "title": "Bitcoin Regains $50,000 After Two Weeks, but Glassnode Says Fresh Low Risk Remains",
+      "url": "https://en.bloomingbit.io/feed/news/127371",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Bloomingbit",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T00:27:26+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T04:30:02.732335+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N48008N:0",
