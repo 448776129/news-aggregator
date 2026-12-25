@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T12:03:17.536595+08:00",
-  "count": 581,
+  "generated_at": "2026-12-25T12:06:09.450951+08:00",
+  "count": 585,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:urn:summary_document_report:quartr.com:4199164:0",
+      "title": "Asahi Co : Flat sales masked a 30% 9M profit decline, with FY27 guidance signaling further pressure",
+      "url": "https://www.tradingview.com/news/urn:summary_document_report:quartr.com:4199164:0-asahi-co-flat-sales-masked-a-30-9m-profit-decline-with-fy27-guidance-signaling-further-pressure/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Quartr",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T12:00:30+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T12:06:03.762817+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:3333"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261224003601:0",
+      "title": "Asahi Co 9-Mos Parent Net Y2.05B Vs Net Y2.93B",
+      "url": "https://www.tradingview.com/news/DJN_DN20261224003601:0-asahi-co-9-mos-parent-net-y2-05b-vs-net-y2-93b/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T12:00:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T12:06:03.762817+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:ASAHIINDIA"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N48003F:0",
       "title": "Shanghai copper set to end week higher on supply worries",
@@ -67,6 +115,25 @@
           "MYX:FTIN1!"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/24/warren-buffett-compared-interest-rates-to-gravity-berkshire-hathaway-stock-still-rose-in-2022-as-the-fed-hiked-7-times/?.tsrc=rss",
+      "title": "Warren Buffett Compared Interest Rates to Gravity. Berkshire Hathaway Stock Still Rose in 2022 as the Fed Hiked 7 Times.",
+      "url": "https://www.fool.com/investing/2026/12/24/warren-buffett-compared-interest-rates-to-gravity-berkshire-hathaway-stock-still-rose-in-2022-as-the-fed-hiked-7-times/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Rising interest rates typically spell trouble for stocks, but Berkshire’s business model may be immune to this dynamic.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T11:50:02+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T12:06:03.645811+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_P8N4650AY:0",
@@ -1200,6 +1267,31 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:cointelegraph:6b63a5804094b:0",
+      "title": "6 of the biggest crypto security questions this year",
+      "url": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Cointelegraph",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T09:49:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T12:06:03.762817+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BNBUSD",
+          "CRYPTO:BTCUSD"
+        ]
+      }
     },
     {
       "id": "tradingview:dpa_afx:3f209fc7a9c47:0",
