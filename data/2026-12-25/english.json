@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T10:17:44.878140+08:00",
-  "count": 529,
+  "generated_at": "2026-12-25T10:21:06.937770+08:00",
+  "count": 530,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,37 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N48000H:0",
+      "title": "Japan's Nikkei slips as tech shares track declines for US peers",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48000H:0-japan-s-nikkei-slips-as-tech-shares-track-declines-for-us-peers/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T10:18:01+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T10:21:02.997041+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:NI225",
+          "TSE:TOPIX",
+          "TSE:6857",
+          "TSE:8035",
+          "TSE:9984",
+          "NASDAQ:SOX",
+          "ICEEUR:BRN1!",
+          "TSE:6525"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N480013:0",
       "title": "Iron ore set for third weekly loss as China demand sags, supply looms",
