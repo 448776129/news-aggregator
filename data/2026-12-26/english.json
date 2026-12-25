@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T02:03:26.178790+08:00",
-  "count": 23,
+  "generated_at": "2026-12-26T02:09:24.347156+08:00",
+  "count": 27,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 16,
+      "count": 20,
       "error": ""
     },
     {
@@ -38,6 +38,78 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:coinmarketcal:892a7dbe1094b:0",
+      "title": "Tacit Token: Tacit launches Tide Pools - 25 Dec 2026",
+      "url": "https://coinmarketcal.com/event/tide-pools-launch-89176954-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T02:00:32+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T02:09:19.586107+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "UNISWAP4ETH:TACETH_6104D6.USD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:4f440b2eb094b:0",
+      "title": "Tezos: Tezos X begins rolling out atomic transactions across apps - 25 Dec 2026",
+      "url": "https://coinmarketcal.com/event/atomic-transactions-rollout-67921817-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T02:00:25+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T02:09:19.586107+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:XTZUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:170f7ec18094b:0",
+      "title": "ADI: Token unlock releases at least 4.44 million tokens - Dec 2027",
+      "url": "https://coinmarketcal.com/event/10-supply-unlock-4d209930-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T02:00:13+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T02:09:19.586107+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ADI"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://247wallst.com/investing/2026/12/25/hold-amd-near-480-export-headlines-keep-volatility-high-heres-what-i-need-to-see-to-add-more/?.tsrc=rss",
       "title": "Hold AMD Near $480: Export Headlines Keep Volatility High—Here’s What I Need to See to Add More",
@@ -105,6 +177,35 @@
           "NASDAQ:CRWV",
           "NASDAQ:NBIS",
           "TSE:9984"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:f207f6084094b:0",
+      "title": "SpaceX in 2026: From a Record IPO to a Historic Starship Catch, Elon Musk’s SpaceX Had a Year to Remember",
+      "url": "https://www.tradingview.com/news/benzinga:f207f6084094b:0-spacex-in-2026-from-a-record-ipo-to-a-historic-starship-catch-elon-musk-s-spacex-had-a-year-to-remember/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T01:00:05+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T02:09:19.586107+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SPCX",
+          "NASDAQ:TSLA",
+          "NASDAQ:ECHO",
+          "NYSE:VZ",
+          "NYSE:T",
+          "NASDAQ:TMUS"
         ]
       }
     },
