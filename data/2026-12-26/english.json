@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T06:12:05.127186+08:00",
-  "count": 83,
+  "generated_at": "2026-12-26T06:21:21.301008+08:00",
+  "count": 85,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,39 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 45,
+      "count": 47,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 19,
+      "count": 23,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z0CT:0",
+      "title": "Magnitude 5.5 earthquake strikes Minahasa, Sulawesi in Indonesia",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z0CT:0-magnitude-5-5-earthquake-strikes-minahasa-sulawesi-in-indonesia/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T06:08:04+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T06:21:15.543392+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:cointelegraph:39d7a5d8a094b:0",
       "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
@@ -934,6 +956,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:bloomingbit:9b67dbe67094b:0",
+      "title": "Ethereum Hits Resistance in the $1,600s; Failure to Break Higher Could Send It Back to the $1,300s",
+      "url": "https://en.bloomingbit.io/feed/news/127376",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Bloomingbit",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T02:14:20+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T06:21:15.543392+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:ETHUSD"
+        ]
+      }
     },
     {
       "id": "tradingview:bloomingbit:a628ac70f094b:0",
