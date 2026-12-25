@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T16:54:03.208593+08:00",
-  "count": 886,
+  "generated_at": "2026-12-25T16:57:10.886060+08:00",
+  "count": 891,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:newsbtc:a51b3e1b6094b:0",
+      "title": "Crypto Liquidations Hit $375 Million. Bitcoin Loses $50,000 in Minutes",
+      "url": "https://www.newsbtc.com/bitcoin-news/crypto-liquidations-bitcoin-50000-christmas/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T16:52:31+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:57:05.170931+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z0A7:0",
+      "title": "SBI Holdings Inc - Notice Regarding Memorandum Of Understanding For Operation Of Vixex, A Company Preparing To Launch A Crypto Asset Exchange In Vietnam",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z0A7:0-sbi-holdings-inc-notice-regarding-memorandum-of-understanding-for-operation-of-vixex-a-company-preparing-to-launch-a-crypto-asset-exchange-in-vietnam/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T16:48:37+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:57:05.170931+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:8473"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N48005N:0",
       "title": "Anhui Fengyuan Pharmaceutical, Controlling Shareholder Probed By Securities Regulator",
@@ -107,6 +155,30 @@
         "urgency": 2,
         "symbols": [
           "SSE:600283"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:99Bitcoins:32a9e0d54094b:0",
+      "title": "Zilliqa publishes ZIL migration list: 1.36 million entries, claims from around January 4",
+      "url": "https://99bitcoins.com/news/zilliqa-zil-migration-list-claims-january/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "99Bitcoins",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T16:41:20+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:57:05.170931+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:ZILUSD"
         ]
       }
     },
@@ -8765,6 +8837,25 @@
       "extra": {}
     },
     {
+      "id": "msn:7953bfde7823d7386e39d237f7dab06e83a4d361",
+      "title": "Earnings Upgrade Could Be A Game Changer For Luckin Coffee Stock (LKNC.Y)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e2fe1ea3c49e1a4cbd3f0d33a19b9&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fearnings-upgrade-could-game-changer-060749889.html&c=11598051231252986756&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Luckin Coffee recently gained attention after its current year earnings estimate was revised higher, leading to its inclusion on the Zacks Rank #1 (Strong Buy) List, which reflects improved ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T06:08:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:57:06.882930+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:3d4664cd9094b:0",
       "title": "Saltire appoints Mark Kozlowski as SanStone CEO and chair",
       "url": "https://seekingalpha.com/news/4686691-saltire-appoints-mark-kozlowski-as-sanstone-ceo-and-chair?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -15897,6 +15988,25 @@
       "published_at": "2026-12-25T01:45:02+08:00",
       "published_date": "2026-12-25",
       "fetched_at": "2026-12-25T16:44:55.514169+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:2d70f7f34e77ef194e90f8652cdc2eb8ac03e684",
+      "title": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e2fe190234e44aa88efa2c4f0a2a6&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2ffidelity-survey-shows-americans-are-bullish-on-the-stock-market-for-2027%2far-AA2kiIqD&c=8786010570559922396&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "American investors are hopeful about the stock market and confident in their own investing choices -- but should they be?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:45:02+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:57:06.882930+08:00",
       "crawl_date": "2026-12-25",
       "lang": "en",
       "category": "english",
