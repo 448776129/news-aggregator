@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T13:03:05.720608+08:00",
-  "count": 610,
+  "generated_at": "2026-12-25T13:06:07.820491+08:00",
+  "count": 612,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,57 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N480043:0",
+      "title": "Singapore-based Straive files for IPO in India",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N480043:0-singapore-based-straive-files-for-ipo-in-india/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T13:04:41+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T13:06:00.452336+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N48002Z:0",
+      "title": "China stocks head for worst week in two months as tighter US chip curbs hit sentiment",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48002Z:0-china-stocks-head-for-worst-week-in-two-months-as-tighter-us-chip-curbs-hit-sentiment/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T12:58:53+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T13:06:00.452336+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SZSE:399300",
+          "SSE:000001",
+          "SSE:H30184",
+          "SSE:930713",
+          "SSE:930598",
+          "SSE:000300"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/24/1-top-cryptocurrency-to-buy-with-roughly-130-upside-over-the-next-year-according-to-td-cowen/?.tsrc=rss",
       "title": "1 Top Cryptocurrency to Buy With Roughly 130% Upside Over the Next Year, According to TD Cowen",
