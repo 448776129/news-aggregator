@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T04:47:59.274524+08:00",
-  "count": 65,
+  "generated_at": "2026-12-26T05:05:55.189753+08:00",
+  "count": 67,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,63 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 34,
+      "count": 36,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 21,
+      "count": 6,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261225000755:0",
+      "title": "Correction to This Year's Market Swings Article — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261225000755:0-this-year-s-market-swings-were-so-wild-that-even-weatherproof-hedge-funds-were-hit-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T05:04:00+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T05:05:50.965367+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:36c3c5a74094b:0",
+      "title": "Solana: Post-quantum mainnet launches - Feb 2027",
+      "url": "https://coinmarketcal.com/event/post-quantum-mainnet-41311533-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T05:00:11+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T05:05:50.965367+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:SOLUSD"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://247wallst.com/investing/2026/12/25/the-vix-just-fell-59-in-five-weeks-the-biggest-five-week-drop-on-weekly-closes-since-1990/?.tsrc=rss",
       "title": "The VIX Just Fell 59% in Five Weeks, the Biggest Five-Week Drop on Weekly Closes Since 1990",
