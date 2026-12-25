@@ -3,8 +3,8 @@
   "category": "finance",
   "category_name": "财经新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T03:42:13.693656+08:00",
-  "count": 89,
+  "generated_at": "2026-12-26T03:56:57.188518+08:00",
+  "count": 91,
   "sources": [
     {
       "name": "cls",
@@ -15,17 +15,57 @@
     {
       "name": "jin10",
       "status": "ok",
-      "count": 49,
+      "count": 50,
       "error": ""
     },
     {
       "name": "sina",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "sina:https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfkwwv6773332.shtml",
+      "title": "Coinbase确认企业资金遭黑客攻击",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-26/doc-inkfkwwv6773332.shtml",
+      "source": "sina",
+      "source_name": "新浪财经",
+      "author": "环球市场播报",
+      "summary": "Coinbase表示，周五早间因一笔存款处理漏洞遭到攻击，少量企业现金被盗。 Coinbase首席安全官杰夫・伦格霍弗周五在X平台称：“客户资金未受影响。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T03:56:07+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T03:56:51.860511+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {}
+    },
+    {
+      "id": "jin10:20261226033523020800",
+      "title": "Iraq's Kataib Hezbollah said it attacked a U.S. military base in Kuwait on Thurs",
+      "url": "https://www.jin10.com/#/flash/20261226033523020800",
+      "source": "jin10",
+      "source_name": "金十数据",
+      "author": "",
+      "summary": "Iraq's Kataib Hezbollah said it attacked a U.S. military base in Kuwait on Thursday.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T03:35:22+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T03:56:51.642287+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "zh",
+      "category": "finance",
+      "extra": {
+        "important": 0
+      }
+    },
     {
       "id": "jin10:20261226033518617800",
       "title": "伊拉克“真主党旅”称周四袭击了科威特境内的美军基地。",
