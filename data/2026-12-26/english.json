@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T00:39:05.320273+08:00",
-  "count": 8,
+  "generated_at": "2026-12-26T00:42:11.493631+08:00",
+  "count": 11,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,71 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 5,
+      "count": 7,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:c7869ae7e094b:0",
+      "title": "Insider trades: Micron, Broadcom, CrowdStrike among notable names",
+      "url": "https://seekingalpha.com/news/4686719-insider-trades-micron-broadcom-crowdstrike-among-notable-names?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T00:35:23+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T00:42:04.835939+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MU",
+          "NASDAQ:AVGO",
+          "NASDAQ:COST",
+          "NASDAQ:CRWD",
+          "NASDAQ:PANW",
+          "NYSE:TSM",
+          "TWSE:2330"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:65b7113ce094b:0",
+      "title": "RailTel bags ₹40.5 crore order from Punjab and Haryana High Court",
+      "url": "https://www.tradingview.com/news/cnbctv:65b7113ce094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T00:34:29+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T00:42:04.835939+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:RAILTEL"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N480046:0",
       "title": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
@@ -61,6 +115,25 @@
           "MIL:NEXI"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/?.tsrc=rss",
+      "title": "ServiceNow vs. Palantir: Which AI Software Stock Is a Better Investment for 2027?",
+      "url": "https://www.fool.com/coverage/better-buy/2026/12/25/servicenow-vs-palantir-which-ai-software-stock-is-a-better-investment-for-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "ServiceNow pairs strong revenue growth with $4.6 billion in annual free cash flow, while Palantir boasts a net margin over 50%.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T00:28:08+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T00:42:04.684991+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N48008N:0",
