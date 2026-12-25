@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T06:35:58.766824+08:00",
-  "count": 86,
+  "generated_at": "2026-12-26T06:39:12.781186+08:00",
+  "count": 89,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,77 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 47,
+      "count": 48,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 19,
+      "count": 23,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/?.tsrc=rss",
+      "title": "Prediction: This Will Be the Top-Performing \"Magnificent Seven\" Stock in 2027 (Hint: It's Not Nvidia)",
+      "url": "https://www.fool.com/investing/2026/12/25/prediction-this-will-be-the-top-performing-magnificent-seven-stock-in-2027-hint-its-not-nvidia/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "At 18.7 times projected earnings, this stock trades at a discount to its five-year average.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T06:25:01+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T06:39:05.031377+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
+      "title": "If You Invest $300 a Month in the Vanguard Morningstar Growth ETF Starting in January 2027, Here's What History Says You Could Have in 25 Years",
+      "url": "https://www.fool.com/investing/2026/12/25/if-invest-usd300-month-in-vanguard-morningstar-growth-etf-in-january-2027-what-history-says-have-25-years/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "You could see your investment grow to over $450,000.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T06:25:01+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T06:39:05.031377+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:99Bitcoins:4eba40d3c094b:0",
+      "title": "GUNZ blockchain still halted a day after Gunzilla cyberattack, but Off The Grid is back",
+      "url": "https://99bitcoins.com/news/gunz-blockchain-halted-gunzilla-cyberattack/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "99Bitcoins",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T06:22:16+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T06:39:05.462064+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z0CT:0",
       "title": "Magnitude 5.5 earthquake strikes Minahasa, Sulawesi in Indonesia",
