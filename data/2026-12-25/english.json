@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T13:24:00.722905+08:00",
-  "count": 615,
+  "generated_at": "2026-12-25T13:27:11.123833+08:00",
+  "count": 618,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N48001E:0",
+      "title": "TOKYO MARKET CLOSE-FX market action subdued on Christmas",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48001E:0-tokyo-market-close-fx-market-action-subdued-on-christmas/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T13:25:38+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T13:27:03.584090+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX:USDJPY"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N480013:0",
       "title": "JGBs edge up, yen hovers near intervention zone in holiday-thinned trading",
@@ -232,6 +256,31 @@
       }
     },
     {
+      "id": "tradingview:beincrypto:505353ce9094b:0",
+      "title": "What Happens to Bitcoin After a Long Dollar Index Streak Ends?",
+      "url": "https://beincrypto.com/dollar-index-streak-ends-bitcoin-history/?utm_source=tv-coins&utm_medium=syndication",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Beincrypto",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T12:24:13+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T13:27:03.584090+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:DXY",
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
       "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/softbank-puts-ai-data-center-042205341.html?.tsrc=rss",
       "title": "Softbank puts AI data center IPO plans on hold amid funding questions- Bloomberg",
       "url": "https://finance.yahoo.com/technology/ai/articles/softbank-puts-ai-data-center-042205341.html?.tsrc=rss",
@@ -249,6 +298,28 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:benzinga:f32016cac094b:0",
+      "title": "Adam Schiff Wants Democrats to Take ‘Big Swings’ on Healthcare: Medicare for All, Lower Eligibility Age and More",
+      "url": "https://www.tradingview.com/news/benzinga:f32016cac094b:0-adam-schiff-wants-democrats-to-take-big-swings-on-healthcare-medicare-for-all-lower-eligibility-age-and-more/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T12:20:40+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T13:27:03.584090+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/24/treasuries-pay-5-and-schd-yields-2-98-why-own-the-dividend-etf/?.tsrc=rss",
