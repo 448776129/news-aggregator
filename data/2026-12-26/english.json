@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T05:18:01.441692+08:00",
-  "count": 69,
+  "generated_at": "2026-12-26T05:21:13.959567+08:00",
+  "count": 71,
   "sources": [
     {
       "name": "alpaca",
@@ -27,13 +27,13 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 38,
+      "count": 39,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 21,
+      "count": 22,
       "error": ""
     }
   ],
@@ -59,6 +59,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss",
+      "title": "Every S&P 500 Sector Is Up This Quarter Except Tech, and It’s Dragging the Whole Market Down",
+      "url": "https://247wallst.com/investing/2026/12/25/every-sp-500-sector-is-up-this-quarter-except-tech-and-its-dragging-the-whole-market-down/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Ten of eleven sectors are climbing, yet the index is sinking, and a handful of chip stocks hold the blame. Inside one popular tech fund, the real culprit may not be what most holders think they own.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T05:02:45+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T05:21:05.175777+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tradingview:ffb8a06427126:0",
@@ -192,6 +211,38 @@
         "category": "business",
         "related": "",
         "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
+      "id": "tradingview:benzinga:2a73eab63094b:0",
+      "title": "Cybersecurity ETFs Are Breaking Records, But Investors May Be Walking Into the Same Trap",
+      "url": "https://www.tradingview.com/news/benzinga:2a73eab63094b:0-cybersecurity-etfs-are-breaking-records-but-investors-may-be-walking-into-the-same-trap/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T04:15:06+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T05:21:05.743415+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:BUG",
+          "NASDAQ:FTNT",
+          "NASDAQ:PANW",
+          "NYSE:NET",
+          "NASDAQ:CIBR",
+          "NASDAQ:CSCO",
+          "NASDAQ:AVGO",
+          "BIVA:BUG",
+          "AMEX:HACK"
+        ]
       }
     },
     {
