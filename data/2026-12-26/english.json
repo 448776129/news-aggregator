@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T02:57:05.464862+08:00",
-  "count": 37,
+  "generated_at": "2026-12-26T03:00:02.296937+08:00",
+  "count": 39,
   "sources": [
     {
       "name": "alpaca",
@@ -27,13 +27,13 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 21,
+      "count": 23,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 10,
+      "count": 13,
       "error": ""
     }
   ],
@@ -355,6 +355,31 @@
       }
     },
     {
+      "id": "tradingview:u_today:23d0708f3094b:0",
+      "title": "Hyperliquid (HYPE) Users May Soon Trade Kraken, Kalshi and Stripe Without an IPO",
+      "url": "https://u.today/hyperliquid-hype-users-may-soon-trade-kraken-kalshi-and-stripe-without-an-ipo?from=tradingview",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T01:02:45+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T02:59:55.876279+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CAPITALCOM:ICE",
+          "CRYPTO:HYPEHUSD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:benzinga:f207f6084094b:0",
       "title": "SpaceX in 2026: From a Record IPO to a Historic Starship Catch, Elon Musk’s SpaceX Had a Year to Remember",
       "url": "https://www.tradingview.com/news/benzinga:f207f6084094b:0-spacex-in-2026-from-a-record-ipo-to-a-historic-starship-catch-elon-musk-s-spacex-had-a-year-to-remember/",
@@ -449,6 +474,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:u_today:65a233d73094b:0",
+      "title": "Shiba Inu Sees 384% Burn Rate Surge on Christmas Day",
+      "url": "https://u.today/shiba-inu-sees-384-burn-rate-surge-on-christmas-day?from=tradingview",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T00:38:24+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T02:59:55.876279+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:SHIBUSD"
+        ]
+      }
     },
     {
       "id": "tradingview:seekingalpha:c7869ae7e094b:0",
