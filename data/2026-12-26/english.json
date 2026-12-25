@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T04:18:14.554249+08:00",
-  "count": 58,
+  "generated_at": "2026-12-26T04:20:55.304118+08:00",
+  "count": 59,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 32,
+      "count": 33,
       "error": ""
     },
     {
@@ -250,6 +250,41 @@
         "category": "business",
         "related": "",
         "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
+      "id": "tradingview:benzinga:03547ad4c094b:0",
+      "title": "Leveraged ETFs Lost Nearly Their Entire Value in 2026: Why AI, Quantum and Nuclear Bets Backfired",
+      "url": "https://www.tradingview.com/news/benzinga:03547ad4c094b:0-leveraged-etfs-lost-nearly-their-entire-value-in-2026-why-ai-quantum-and-nuclear-bets-backfired/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T03:15:06+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T04:20:52.413006+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BOATS:DJTU",
+          "NASDAQ:DJT",
+          "BOATS:SMU",
+          "BOATS:SMUP",
+          "NYSE:SMR",
+          "BOATS:QBTX",
+          "NASDAQ:QBTS",
+          "NASDAQ:RGTI",
+          "BOATS:CORD",
+          "NASDAQ:CRWV",
+          "LSE:CORD",
+          "AMEX:IRE"
+        ]
       }
     },
     {
