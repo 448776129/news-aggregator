@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T14:18:07.283825+08:00",
-  "count": 659,
+  "generated_at": "2026-12-25T14:21:13.641771+08:00",
+  "count": 661,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -60,6 +60,31 @@
         "symbols": [
           "TVC:NI225",
           "SSE:000001"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:newsbtc:06c4141be094b:0",
+      "title": "Bitcoin ETFs Pull In $281.7 Million. Ethereum ETFs Win the Week",
+      "url": "https://www.newsbtc.com/bitcoin-news/bitcoin-etfs-christmas-eve-inflows/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T14:11:02+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T14:21:09.838540+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD",
+          "CRYPTO:ETHUSD"
         ]
       }
     },
@@ -10951,6 +10976,25 @@
       "published_at": "2026-12-25T01:45:02+08:00",
       "published_date": "2026-12-25",
       "fetched_at": "2026-12-25T14:15:04.511559+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4e0b12d86ad819e44f4456583f09feb15710485e",
+      "title": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e0b56a6dc41cfa37df62facc7eaf6&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2ffidelity-survey-shows-americans-are-bullish-on-the-stock-market-for-2027%2far-AA2kiIqD&c=8786010570559922396&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "American investors are hopeful about the stock market and confident in their own investing choices -- but should they be?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:45:02+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T14:21:11.827969+08:00",
       "crawl_date": "2026-12-25",
       "lang": "en",
       "category": "english",
