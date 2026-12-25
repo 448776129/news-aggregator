@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T11:05:48.834037+08:00",
-  "count": 550,
+  "generated_at": "2026-12-25T11:09:05.529698+08:00",
+  "count": 553,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N48001Z:0",
+      "title": "Petrovietnam Gas seeks spot LNG cargo of 3 million MMBtu for January 18-19 delivery",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48001Z:0-petrovietnam-gas-seeks-spot-lng-cargo-of-3-million-mmbtu-for-january-18-19-delivery/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T11:05:09+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T11:09:00.267682+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HOSE:GAS"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:1717210826772:0",
       "title": "Japan's Mizuho reportedly plans fund to pass buyout debt to savers",
@@ -416,6 +440,28 @@
       }
     },
     {
+      "id": "tradingview:benzinga:deb8aaabd094b:0",
+      "title": "Trump Won't Rule Out Regime Change in Cuba: 'We'll See What Happens' as Fears of US Military Action Grip Havana",
+      "url": "https://www.tradingview.com/news/benzinga:deb8aaabd094b:0-trump-won-t-rule-out-regime-change-in-cuba-we-ll-see-what-happens-as-fears-of-us-military-action-grip-havana/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T10:03:16+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T11:09:00.267682+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z023:0",
       "title": "Restar Corp - Considering Taking Stakes In Toshiba Device, Board To Discuss Later Today",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z023:0-restar-corp-considering-taking-stakes-in-toshiba-device-board-to-discuss-later-today/",
@@ -461,6 +507,30 @@
         "urgency": 2,
         "symbols": [
           "SGX:D05"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:4edaf6a0e094b:0",
+      "title": "Holiday Gas Pain: US Fuel Prices Reportedly Hit Pre-Christmas High Not Seen Since 2000 as Crypto Bettors Eye Future Swings",
+      "url": "https://www.tradingview.com/news/benzinga:4edaf6a0e094b:0-holiday-gas-pain-us-fuel-prices-reportedly-hit-pre-christmas-high-not-seen-since-2000-as-crypto-bettors-eye-future-swings/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T10:00:07+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T11:09:00.267682+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:RB1!"
         ]
       }
     },
