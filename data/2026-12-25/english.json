@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T17:08:55.587943+08:00",
-  "count": 903,
+  "generated_at": "2026-12-25T17:12:04.333595+08:00",
+  "count": 906,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,60 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N48000X:0",
+      "title": "Japan futures retreat from over 15-year high as Tokyo shares weaken",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48000X:0-japan-futures-retreat-from-over-15-year-high-as-tokyo-shares-weaken/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T17:10:56+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T17:11:58.209121+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TOCOM:TRB1!",
+          "SHFE:RU1!",
+          "TVC:NI225",
+          "FX_IDC:USDJPY",
+          "TSE:7201",
+          "TSE:7203",
+          "TSE:7267"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coindar:5cd27850a094b:0",
+      "title": "Neo Activates Huyao Hard Fork on N3 Mainnet",
+      "url": "https://www.tradingview.com/news/coindar:5cd27850a094b:0-neo-activates-huyao-hard-fork-on-n3-mainnet/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Coindar",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T17:06:55+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T17:11:58.209121+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 1,
+        "symbols": [
+          "CRYPTO:NEOUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tradingview:5b3150f8d094b:0",
       "title": "SPX: S&P 500 Chases Record High as Christmas Rally Gains Steam. Can Santa Deliver?",
@@ -618,6 +672,32 @@
         "urgency": 2,
         "symbols": [
           "NSE:GODFRYPHLP"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:u_today:1f3bec099094b:0",
+      "title": "Gemini Completes Major Security Migration Amid Growing Quantum Fears",
+      "url": "https://u.today/gemini-completes-major-security-migration-amid-growing-quantum-fears?from=tradingview",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T16:07:39+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T17:11:58.209121+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD",
+          "CRYPTO:DOGEUSD",
+          "CAPITALCOM:LTC"
         ]
       }
     },
