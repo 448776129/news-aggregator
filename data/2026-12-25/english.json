@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T07:56:52.877342+08:00",
-  "count": 458,
+  "generated_at": "2026-12-25T08:02:54.441475+08:00",
+  "count": 460,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,32 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:macenews:c2071fa52094b:0",
+      "title": "JAPAN NOV EMPLOYMENT RISE LED BY HOTELS/RESTAURANTS, EDUCATION/LEARNING SUPPORT, WHOLESALE/RETAIL",
+      "url": "https://www.tradingview.com/news/macenews:c2071fa52094b:0-japan-nov-employment-rise-led-by-hotels-restaurants-education-learning-support-wholesale-retail/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Mace News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T07:52:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T08:02:47.186568+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX:USDJPY",
+          "TVC:NI225",
+          "ACTIVTRADESEB:EURJPY"
+        ]
+      }
+    },
     {
       "id": "tradingview:dpa_afx:9fca7f1f285e6:0",
       "title": "JAPAN DEC SERVICES PRICES +2.2% Y/Y; NOV +2.1%",
@@ -102,6 +128,32 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:d1a29cf4d094b:0",
+      "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-gains-for-second-straight-week-as-investors-brace-for-year-end-rally-spcx-mrna-ant-be-vktx-in-focus/cNdlBNYRaJH",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T07:48:01+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T08:02:47.186568+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SP:SPX",
+          "NASDAQ:SPCX",
+          "NASDAQ:MRNA"
+        ]
       }
     },
     {
