@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T04:15:21.983498+08:00",
-  "count": 55,
+  "generated_at": "2026-12-26T04:18:14.554249+08:00",
+  "count": 58,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 29,
+      "count": 32,
       "error": ""
     },
     {
@@ -38,6 +38,28 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261225000974:0",
+      "title": "Subscribers: ICE Canola Not Available",
+      "url": "https://www.tradingview.com/news/DJN_DN20261225000974:0-subscribers-ice-canola-not-available/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T04:14:00+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T04:18:06.932371+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/25/3-reasons-to-buy-coca-cola-stock-before-2027/?.tsrc=rss",
       "title": "3 Reasons to Buy Coca-Cola Stock Before 2027",
@@ -56,6 +78,54 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:tradingview:b7ea14de3e2db:0",
+      "title": "AIXTRON SE (AIXA) Goldman Sachs Reports 7.94% Total Position, Down From 8.62%",
+      "url": "https://www.tradingview.com/news/tradingview:b7ea14de3e2db:0-aixtron-se-aixa-goldman-sachs-reports-7-94-total-position-down-from-8-62/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T04:01:22+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T04:18:06.932371+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:AIXA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:9091d5822094b:0",
+      "title": "AIXTRON SE: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution",
+      "url": "https://www.eqs-news.com/news/voting-rights/the-goldman-sachs-group-inc-wilmington-de-united-states-of-america-usa/83926c9a-b890-406d-af11-5d19e51dc786_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T04:01:22+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T04:18:06.932371+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:AIXA"
+        ]
+      }
     },
     {
       "id": "tradingview:DJN_DN20261225000967:0",
