@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T09:56:57.680546+08:00",
-  "count": 509,
+  "generated_at": "2026-12-25T10:00:04.474455+08:00",
+  "count": 510,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moneycontrol:afaf9b972094b:0",
+      "title": "Stock market holiday today: NSE, BSE to remain shut for Christmas",
+      "url": "https://www.tradingview.com/news/moneycontrol:afaf9b972094b:0-stock-market-holiday-today-nse-bse-to-remain-shut-for-christmas/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T09:53:32+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T09:59:58.678331+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BSE:NSE",
+          "NSE:BSE"
+        ]
+      }
+    },
     {
       "id": "tradingview:dpa_afx:3f209fc7a9c47:0",
       "title": "CHINA PBOC CONDUCTS CNY18 BLN VIA O/N REVERSE REPO FRI",
