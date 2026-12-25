@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T00:11:55.978003+08:00",
-  "count": 2,
+  "generated_at": "2026-12-26T00:23:59.137336+08:00",
+  "count": 7,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,120 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 2,
+      "count": 4,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 0,
+      "count": 3,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N48008N:0",
+      "title": "At least five workers killed in coal mine explosion in India's Meghalaya, local media reported",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48008N:0-at-least-five-workers-killed-in-coal-mine-explosion-in-india-s-meghalaya-local-media-reported/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T00:18:11+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T00:23:54.880423+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h&.tsrc=rss",
+      "title": "Opinion: Cyber Names “Like Okta Are Going to Be on the Table.” Microsoft and Alphabet Have the Cash to Buy",
+      "url": "https://www.tikr.com/blog/okta-stock-takeover-microsoft-alphabet?ref=yahoofinance&tlnk=yf-261225-pq744m9h&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysInvestor Rick Heitzman expects hyperscalers to start buying smaller public security companies like Okta (OKTA:NASDAQ) in 2027. CrowdStrike has already agreed to buy a security company for about $43.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T00:07:57+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T00:23:54.542417+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto?ref=yahoofinance&tlnk=yf-261225-h9353r85&.tsrc=rss",
+      "title": "Satya Nadella: Cyber Defense Will Be “a Permanent Tax on the World.” Who Collects: Microsoft or Palo Alto?",
+      "url": "https://www.tikr.com/blog/satya-nadella-cyber-tax-microsoft-vs-palo-alto?ref=yahoofinance&tlnk=yf-261225-h9353r85&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysMicrosoft (MSFT:NASDAQ) CEO Satya Nadella warned that AI is making cyber defense “a permanent tax on the world,” and cybersecurity stocks hit a record this week. Specialists like Palo Alto Networks (PANW:NASDAQ) and CrowdStrike (CRWD:NASDAQ) collect that tax as their whole business.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T00:07:10+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T00:23:54.542417+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:34465917d3ab4428722d02d2946a6be125d066ab",
+      "title": "‘We’re Essentially Going to Be Renting the Product,’ Says Jensen Huang. NVIDIA Is Up 15% in a Week. Here’s What It Means for a 65-Year-Old With $150,000 in NVDA",
+      "url": "https://247wallst.com/investing/2026/12/25/were-essentially-going-to-be-renting-the-product-says-jensen-huang-nvidia-is-up-15-in-a-week-heres-what-it-means-for-a-65-year-old-with-150000-in-nvda/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Jensen Huang wants to stop selling chips and start leasing them, a move born from a smuggling scandal. For a retiree with a six-figure NVIDIA stake, the rally feels great, but the shift could rewrite how the company reports its growth.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T00:05:12+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T00:23:54.542417+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:cointelegraph:9ed6dc468094b:0",
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "url": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Cointelegraph",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T00:04:58+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T00:23:54.880423+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_S8N44V0AL:0",
       "title": "Russia's VTB Bank raises $4.58 billion in additional share issue",
