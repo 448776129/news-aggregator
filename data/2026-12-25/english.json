@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T11:09:05.529698+08:00",
-  "count": 553,
+  "generated_at": "2026-12-25T11:12:11.940158+08:00",
+  "count": 555,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:44f1c3f36972f:0",
+      "title": "China hits Japanese-owned firms with $77mn fines over unlicensed gallium exports",
+      "url": "https://www.tradingview.com/news/moodys:44f1c3f36972f:0-china-hits-japanese-owned-firms-with-77mn-fines-over-unlicensed-gallium-exports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "bne Intellinews",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T11:09:11+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T11:12:08.260148+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:4063"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N48001Z:0",
       "title": "Petrovietnam Gas seeks spot LNG cargo of 3 million MMBtu for January 18-19 delivery",
@@ -8635,6 +8659,25 @@
       "published_at": "2026-12-25T01:45:02+08:00",
       "published_date": "2026-12-25",
       "fetched_at": "2026-12-25T11:05:46.110082+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:83c1705c606b538205b33597b3a03edb7df47bee",
+      "title": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ddf081489455189df75c57dd3989e&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2ffidelity-survey-shows-americans-are-bullish-on-the-stock-market-for-2027%2far-AA2kiIqD&c=8786010570559922396&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "American investors are hopeful about the stock market and confident in their own investing choices -- but should they be?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:45:02+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T11:12:10.097321+08:00",
       "crawl_date": "2026-12-25",
       "lang": "en",
       "category": "english",
