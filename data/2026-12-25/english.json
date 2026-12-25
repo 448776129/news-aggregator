@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T19:05:52.545187+08:00",
-  "count": 1053,
+  "generated_at": "2026-12-25T19:08:42.443855+08:00",
+  "count": 1056,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,56 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N480071:0",
+      "title": "Amazon discussing potential tie-ins with Meta, OpenAI to allow AI agents to recommend products from its catalogue - FT",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N480071:0-amazon-discussing-potential-tie-ins-with-meta-openai-to-allow-ai-agents-to-recommend-products-from-its-catalogue-ft/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T19:07:12+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T19:08:36.715727+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMZN",
+          "NASDAQ:META",
+          "NASDAQ:OPENAI"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N48004S:0",
+      "title": "Hub Group, Inc. expected to post earnings of 43 cents a share - Earnings Preview",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N48004S:0-hub-group-inc-expected-to-post-earnings-of-43-cents-a-share-earnings-preview/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T19:06:08+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T19:08:36.715727+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:HUBG"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:8d3ba275b7ff4:0",
       "title": "India Needs Rs 2.5 Lakh Cr Annual Investment To Power Renewable Energy Push",
@@ -128,6 +178,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:084f95dc4bbaf:0",
+      "title": "Key facts: Petrobras profit up 21.5%; Bahia wind costs split with EDF; P-79 hits capacity early",
+      "url": "https://www.tradingview.com/news/tradingview:084f95dc4bbaf:0-key-facts-petrobras-profit-up-21-5-bahia-wind-costs-split-with-edf-p-79-hits-capacity-early/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T19:00:00+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T19:08:36.715727+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BMFBOVESPA:PETR3"
+        ]
       }
     },
     {
