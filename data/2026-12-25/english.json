@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T13:36:07.271533+08:00",
-  "count": 622,
+  "generated_at": "2026-12-25T13:38:58.620251+08:00",
+  "count": 623,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 14,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L8N48001H:0",
+      "title": "Pegasus Airlines Says It Resolves On Financing Of 6 Airbus A321neo Schedules For Delivery In 2027",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L8N48001H:0-pegasus-airlines-says-it-resolves-on-financing-of-6-airbus-a321neo-schedules-for-delivery-in-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T13:36:57+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T13:38:50.229844+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "BIST:PGSUS"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:78baa9da7dfc2:0",
       "title": "Here's what's in the China chip curbs bill Trump will sign",
