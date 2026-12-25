@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T01:06:05.836662+08:00",
-  "count": 12,
+  "generated_at": "2026-12-26T01:42:07.130891+08:00",
+  "count": 21,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 14,
+      "count": 16,
       "error": ""
     },
     {
@@ -331,6 +331,52 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:99Bitcoins:8701da4d8094b:0",
+      "title": "UK crypto exchanges need customers’ tax details by December 31 under HMRC rules",
+      "url": "https://99bitcoins.com/news/uk-crypto-exchanges-tax-details-deadline-december-31/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "99Bitcoins",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T00:13:51+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T01:42:02.610314+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:99Bitcoins:f0542db99094b:0",
+      "title": "XRP Ledger Foundation targets early-2027 vote on post-quantum signatures",
+      "url": "https://99bitcoins.com/news/xrp-ledger-post-quantum-signatures-vote-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "99Bitcoins",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T00:10:24+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T01:42:02.610314+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:XRPUSD"
+        ]
       }
     },
     {
