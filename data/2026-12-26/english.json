@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T02:32:57.748075+08:00",
-  "count": 33,
+  "generated_at": "2026-12-26T02:36:13.277118+08:00",
+  "count": 34,
   "sources": [
     {
       "name": "alpaca",
@@ -27,13 +27,13 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 5,
+      "count": 11,
       "error": ""
     }
   ],
@@ -242,6 +242,28 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:financemagnates:838f6528f094b:0",
+      "title": "SBI to Open Its Yen Stablecoin to External Wallet Transfers",
+      "url": "https://www.financemagnates.com/cryptocurrency/sbi-to-open-its-yen-stablecoin-to-external-wallet-transfers/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Finance Magnates",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T01:28:08+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T02:36:05.887686+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
     },
     {
       "id": "tradingview:seekingalpha:b537c948e094b:0",
