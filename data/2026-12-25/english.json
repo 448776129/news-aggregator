@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T11:57:03.954035+08:00",
-  "count": 578,
+  "generated_at": "2026-12-25T12:00:22.776792+08:00",
+  "count": 580,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,36 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N48003F:0",
+      "title": "Shanghai copper set to end week higher on supply worries",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N48003F:0-shanghai-copper-set-to-end-week-higher-on-supply-worries/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T11:54:35+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T12:00:18.203503+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COMEX:HG1!",
+          "LSE:AAL",
+          "COMEX:ALI1!",
+          "COMEX:ZNC1!",
+          "MCX:LEAD1!",
+          "MCX:NICKEL1!",
+          "MYX:FTIN1!"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_P8N4650AY:0",
       "title": "Thai November exports rise 29.7% y/y",
@@ -9171,6 +9201,25 @@
       "published_at": "2026-12-25T01:45:02+08:00",
       "published_date": "2026-12-25",
       "fetched_at": "2026-12-25T11:54:02.832575+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4e4e5f15180c6d7e6e0e3dbb24b119f0a1fe166d",
+      "title": "Fidelity Survey Shows Americans Are Bullish on the Stock Market for 2027",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2dea52f9ae4b3b83419f57e59a361d&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2ffidelity-survey-shows-americans-are-bullish-on-the-stock-market-for-2027%2far-AA2kiIqD&c=8786010570559922396&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "American investors are hopeful about the stock market and confident in their own investing choices -- but should they be?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T01:45:02+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T12:00:20.001905+08:00",
       "crawl_date": "2026-12-25",
       "lang": "en",
       "category": "english",
