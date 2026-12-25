@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-25T16:44:57.656108+08:00",
-  "count": 883,
+  "generated_at": "2026-12-25T16:48:03.271633+08:00",
+  "count": 885,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,54 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N48005N:0",
+      "title": "Anhui Fengyuan Pharmaceutical, Controlling Shareholder Probed By Securities Regulator",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N48005N:0-anhui-fengyuan-pharmaceutical-controlling-shareholder-probed-by-securities-regulator/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T16:44:44+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:47:55.316965+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SZSE:000153"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cointelegraph:22007d11c094b:0",
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Cointelegraph",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-25T16:44:07+08:00",
+      "published_date": "2026-12-25",
+      "fetched_at": "2026-12-25T16:47:55.316965+08:00",
+      "crawl_date": "2026-12-25",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N48005M:0",
       "title": "Qian Jiang Water Resources Development To Issue Bonds",
