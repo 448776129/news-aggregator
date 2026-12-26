@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T00:45:20.724532+08:00",
-  "count": 5,
+  "generated_at": "2026-12-27T00:57:14.534403+08:00",
+  "count": 6,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,32 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:8e95a2e7f094b:0",
+      "title": "Bayer faces appeals challenging $7.25B Roundup settlement",
+      "url": "https://seekingalpha.com/news/4686747-bayer-faces-appeals-challenging-7_25b-roundup-settlement?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T00:41:57+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T00:57:07.635451+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:BAYRY",
+          "OTC:BAYZF",
+          "XETR:BAYN"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N481011:0",
       "title": "Rogers reports cybersecurity incident, warns customer data may have been accessed - Globe And Mail",
