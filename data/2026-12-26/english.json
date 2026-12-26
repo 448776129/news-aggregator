@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T11:09:09.050527+08:00",
-  "count": 146,
+  "generated_at": "2026-12-26T11:39:04.116605+08:00",
+  "count": 153,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -1081,6 +1081,30 @@
       }
     },
     {
+      "id": "tradingview:bloomingbit:a93650748094b:0",
+      "title": "Japan's SBI to Launch Yen-Based Tokenized MMF",
+      "url": "https://en.bloomingbit.io/feed/news/127384",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Bloomingbit",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T07:34:06+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T11:38:57.975035+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:4765"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N480052:0",
       "title": "North Korea's Kim marks ski resort opening as 'revolutionary' success",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N480052:0-north-korea-s-kim-marks-ski-resort-opening-as-revolutionary-success/",
@@ -2114,6 +2138,25 @@
           "CRYPTO:BTCUSD"
         ]
       }
+    },
+    {
+      "id": "msn:86e1e7745120a05e63d88cb97d54b56a131d606a",
+      "title": "Daily Voice: Earnings quality to trump market momentum in 2027; IPO activity set to remain ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f36d2153c495aa58e65643093bfe5&url=https%3a%2f%2fwww.moneycontrol.com%2fnews%2fbusiness%2fmarkets%2fdaily-voice-earnings-quality-to-trump-market-momentum-in-2027-ipo-activity-set-to-remain-strong-says-nexedge-cio-14111494.html&c=7073070207809683461&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Biggest risks for 2027 lie beyond the RBI’s control: a spike in oil prices above $110, US bond yields remaining above 5%, a disorderly AI-driven sell-off, a second consecutive weak monsoon and a flood ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T02:51:00+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T11:38:59.726912+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:u_today:d8bab1da1094b:0",
