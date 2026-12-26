@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T12:05:52.945595+08:00",
-  "count": 156,
+  "generated_at": "2026-12-26T12:21:04.357936+08:00",
+  "count": 159,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,47 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N48100G:0",
+      "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48100G:0-south-korea-to-begin-work-on-nuclear-powered-submarine-seeks-us-fuel/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T12:12:17+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T12:20:57.403112+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/25/corning-hasn-t-raised-its-dividend-since-2023-here-s-what-i-expect-in-2027/?.tsrc=rss",
+      "title": "Corning Hasn't Raised Its Dividend Since 2023. Here's What I Expect in 2027.",
+      "url": "https://www.fool.com/investing/2026/12/25/corning-hasn-t-raised-its-dividend-since-2023-here-s-what-i-expect-in-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The specialty glass maker can easily afford a dividend increase, but management has other plans for the company's growing cash flow.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T12:12:02+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T12:20:57.251315+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N48100J:0",
       "title": "Ecuador landslides triggered by heavy rains kill 17",
@@ -958,6 +999,30 @@
           "TSE:8002",
           "NYSE:VG",
           "NYMEX:NG1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:bloomingbit:d42263708094b:0",
+      "title": "JPYC Raises Additional Series B Funding From US VC, Total Reaches 6.6 Billion Yen",
+      "url": "https://en.bloomingbit.io/feed/news/127385",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Bloomingbit",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T08:16:06+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T12:20:57.403112+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:JPYCOINUSD"
         ]
       }
     },
