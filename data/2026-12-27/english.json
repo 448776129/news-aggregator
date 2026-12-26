@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T03:24:24.686376+08:00",
-  "count": 33,
+  "generated_at": "2026-12-27T03:36:12.438135+08:00",
+  "count": 34,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 14,
+      "count": 15,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:0a80c0095094b:0",
+      "title": "Gold to bounce back in 2027 after record selloff: FT survey",
+      "url": "https://seekingalpha.com/news/4686749-gold-to-bounce-back-in-2027-after-record-selloff?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T03:25:10+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T03:36:06.757037+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/26/growth-stocks-vs-value-stocks-which-should-you-buy-in-2027/?.tsrc=rss",
       "title": "Growth Stocks vs. Value Stocks: Which Should You Buy in 2027?",
