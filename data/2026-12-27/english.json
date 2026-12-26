@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T01:24:12.175933+08:00",
-  "count": 11,
+  "generated_at": "2026-12-27T01:27:22.905464+08:00",
+  "count": 14,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 3,
+      "count": 6,
       "error": ""
     },
     {
@@ -38,6 +38,52 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN481000:0",
+      "title": "Rogers Communications Says Co Identified A Recent Cyber Security Incident That Impacted Some Of Its Internet And Television Customers",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN481000:0-rogers-communications-says-co-identified-a-recent-cyber-security-incident-that-impacted-some-of-its-internet-and-television-customers/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T01:26:12+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T01:27:17.367886+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSX:RCI.A"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N48104H:0",
+      "title": "Brazil's Lula to return to Davos after 20 years, push for multilateralism",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48104H:0-brazil-s-lula-to-return-to-davos-after-20-years-push-for-multilateralism/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T01:21:52+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T01:27:17.367886+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/26/alphabet-vs-apple-which-warren-buffett-stock-is-the-better-buy-for-2027/?.tsrc=rss",
       "title": "Alphabet vs. Apple: Which Warren Buffett Stock Is the Better Buy for 2027?",
@@ -56,6 +102,31 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:moneycontrol:2e9002ab7094b:0",
+      "title": "Jet Airways liquidation: NCLAT orders SBI to release Rs 322.65 crore to six lenders",
+      "url": "https://www.tradingview.com/news/moneycontrol:2e9002ab7094b:0-jet-airways-liquidation-nclat-orders-sbi-to-release-rs-322-65-crore-to-six-lenders/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T01:19:09+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T01:27:17.367886+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:SBIN1!",
+          "NSE:SBIN"
+        ]
+      }
     },
     {
       "id": "tradingview:DJN_SN20261222004444:0",
