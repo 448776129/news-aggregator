@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T10:02:53.897401+08:00",
-  "count": 114,
+  "generated_at": "2026-12-26T10:08:58.374052+08:00",
+  "count": 116,
   "sources": [
     {
       "name": "alpaca",
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 23,
+      "count": 25,
       "error": ""
     }
   ],
@@ -163,6 +163,30 @@
       }
     },
     {
+      "id": "tradingview:tradingview:f12988ea06d12:0",
+      "title": "Key facts: Reliance ₹469.7m LCC order; adds 1.84m subscribers; adds 673,198 M2M links",
+      "url": "https://www.tradingview.com/news/tradingview:f12988ea06d12:0-key-facts-reliance-469-7m-lcc-order-adds-1-84m-subscribers-adds-673-198-m2m-links/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T10:00:00+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T10:08:51.735207+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:RELIANCE"
+        ]
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N48100E:0",
       "title": "Ecuador landslides triggered by heavy rains kill 17",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48100E:0-ecuador-landslides-triggered-by-heavy-rains-kill-17/",
@@ -183,6 +207,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/?.tsrc=rss",
+      "title": "Vanguard's Tech ETF Leaves Out 4 \"Magnificent Seven\" Stocks. Here's the Fund I'd Pair With It in 2027.",
+      "url": "https://www.fool.com/investing/2026/12/25/vanguard-s-tech-etf-leaves-out-4-magnificent-seven-stocks-here-s-the-fund-i-d-pair-with-it-in-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "I like Vanguard's tech fund a lot more when it's paired with an S&P 500 index fund.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T09:51:02+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T10:08:51.753160+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/25/if-wall-streets-most-bullish-analyst-is-right-nvidia-will-be-an-8-4-trillion-company-by-the-end-of-2027/?.tsrc=rss",
