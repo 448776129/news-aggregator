@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T16:39:00.524313+08:00",
-  "count": 277,
+  "generated_at": "2026-12-26T16:45:11.250832+08:00",
+  "count": 280,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 7,
+      "count": 0,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -33,11 +33,33 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 26,
+      "count": 27,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z07N:0",
+      "title": "Congo Ebola death toll surpasses 7,000, government data shows",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z07N:0-congo-ebola-death-toll-surpasses-7-000-government-data-shows/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T16:38:57+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T16:45:02.867273+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:moodys:e794763ff0139:0",
       "title": "Kiran Gupta Takes Charge As CEO Of Tata Power-DDL",
@@ -648,6 +670,28 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:benzinga:4335093d3094b:0",
+      "title": "Trump's Christmas Message Boasts of ‘Lowest’ Murder Rate Since 1900, Blames Midterm Election Losses on His Absence From Ballot: ‘Remember, I Wasn't on the…’",
+      "url": "https://www.tradingview.com/news/benzinga:4335093d3094b:0-trump-s-christmas-message-boasts-of-lowest-murder-rate-since-1900-blames-midterm-election-losses-on-his-absence-from-ballot-remember-i-wasn-t-on-the/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T15:43:45+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T16:45:02.867273+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N48100N:0",
@@ -3981,6 +4025,25 @@
       "published_at": "2026-12-26T05:17:00+08:00",
       "published_date": "2026-12-26",
       "fetched_at": "2026-12-26T16:36:07.331921+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:6f832cdb6c7c4b4a1032f49e4e988d4429289a42",
+      "title": "Economy And Stock Market Outlook For 2027 (Upgrade)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f7e8e91a04588a19371ea17ddede8&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980359-economy-and-stock-market-outlook-for-2027&c=17982204568528223394&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The bull case for the S&P 500: its 16.9x forward P/E is below the 19.1x ten-year average, with 2027 earnings growth expected at 16.4%.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T05:17:00+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T16:45:04.529101+08:00",
       "crawl_date": "2026-12-26",
       "lang": "en",
       "category": "english",
