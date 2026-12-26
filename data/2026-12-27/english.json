@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T07:30:15.537955+08:00",
-  "count": 65,
+  "generated_at": "2026-12-27T07:33:18.133135+08:00",
+  "count": 68,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,63 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 29,
+      "count": 31,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 27,
+      "count": 28,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:prnewswire:9a35543c5d872:0",
+      "title": "SK hynix Completes Development and Begins Mass Production of 'HBM4E'",
+      "url": "https://www.tradingview.com/news/prnewswire:9a35543c5d872:0-sk-hynix-completes-development-and-begins-mass-production-of-hbm4e/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "PR Newswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T07:31:00+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T07:33:10.084284+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tradingview:d437bcc08ee4b:0",
+      "title": "SK hynix Inc. Begins Mass Production of HBM4E",
+      "url": "https://www.tradingview.com/news/tradingview:d437bcc08ee4b:0-sk-hynix-inc-begins-mass-production-of-hbm4e/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T07:31:00+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T07:33:10.084284+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:000660"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N48101B:0",
       "title": "Tropical cyclone brewing off Australia's Queensland state",
@@ -211,6 +257,25 @@
       "published_at": "2026-12-27T06:35:02+08:00",
       "published_date": "2026-12-27",
       "fetched_at": "2026-12-27T06:45:23.321562+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-ai-models-223005415.html?.tsrc=rss",
+      "title": "Jensen Huang Says AI Models Need to Be ‘Practically Free’ to Keep Us Safe as Cybersecurity Threats Mount",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jensen-huang-says-ai-models-223005415.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Quick Read Nvidia CEO Jensen Huang says companies should use armies of inexpensive, open-source AI models to defend against increasingly sophisticated cyberattacks, arguing that most cybersecurity work should rely on models that are practically free. Huang believes deploying swarms of...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T06:30:05+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T07:33:09.812582+08:00",
       "crawl_date": "2026-12-27",
       "lang": "en",
       "category": "english",
