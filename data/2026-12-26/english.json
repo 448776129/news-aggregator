@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T07:06:09.620398+08:00",
-  "count": 92,
+  "generated_at": "2026-12-26T08:09:06.116485+08:00",
+  "count": 97,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 7,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tradingview:daadb108ccc3a:0",
+      "title": "Key facts: SoftBank pauses SB Energy IPO; expenses more than double, default insurance hits 2009 high",
+      "url": "https://www.tradingview.com/news/tradingview:daadb108ccc3a:0-key-facts-softbank-pauses-sb-energy-ipo-expenses-more-than-double-default-insurance-hits-2009-high/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T08:00:00+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T08:09:01.994039+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:9984"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N480052:0",
       "title": "North Korea's Kim marks ski resort opening as 'revolutionary' success",
@@ -812,6 +836,30 @@
       }
     },
     {
+      "id": "tradingview:u_today:3bb27e7c8094b:0",
+      "title": "Ripple Partner SBI Sets Date for Landmark Yen Stablecoin Launch",
+      "url": "https://u.today/ripple-partner-sbi-sets-date-for-landmark-yen-stablecoin-launch?from=tradingview",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T03:16:26+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T08:09:01.994039+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:8473"
+        ]
+      }
+    },
+    {
       "id": "tradingview:benzinga:03547ad4c094b:0",
       "title": "Leveraged ETFs Lost Nearly Their Entire Value in 2026: Why AI, Quantum and Nuclear Bets Backfired",
       "url": "https://www.tradingview.com/news/benzinga:03547ad4c094b:0-leveraged-etfs-lost-nearly-their-entire-value-in-2026-why-ai-quantum-and-nuclear-bets-backfired/",
@@ -927,6 +975,54 @@
         "urgency": 2,
         "symbols": [
           "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:u_today:d8bab1da1094b:0",
+      "title": "6 Crucial Zcash (ZEC) Updates That Happen in Last 7 Days",
+      "url": "https://u.today/6-crucial-zcash-zec-updates-that-happen-in-last-7-days?from=tradingview",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T02:50:00+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T08:09:01.994039+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:ZECUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:u_today:d3326b6ec094b:0",
+      "title": "Shiba Inu (SHIB) Enters Uptrend: Will It Reach $0.000005?",
+      "url": "https://u.today/shiba-inu-shib-enters-uptrend-will-it-reach-0000005?from=tradingview",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T02:50:00+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T08:09:01.994039+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:SHIBUSD"
         ]
       }
     },
