@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T03:06:21.132135+08:00",
-  "count": 28,
+  "generated_at": "2026-12-27T03:15:19.773576+08:00",
+  "count": 30,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,39 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 12,
+      "count": 13,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 13,
+      "count": 14,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N48102V:0",
+      "title": "Three children, one adult killed in Florida mass stabbing",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48102V:0-three-children-one-adult-killed-in-florida-mass-stabbing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T03:07:01+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T03:15:10.608515+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/26/the-stock-market-just-flashed-a-signal-seen-only-4-times-since-1929-here-s-what-investors-should-know/?.tsrc=rss",
       "title": "The Stock Market Just Flashed a Signal Seen Only 4 Times Since 1929. Here's What Investors Should Know.",
@@ -80,6 +102,25 @@
           "NASDAQ:COIN"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.tikr.com/blog/tesla-got-a-cybercab-out-to-a-regular-person-before-2027-and-bears-lost-a-talking-point?ref=yahoofinance&tlnk=yf-261226-wpf4m6gv&.tsrc=rss",
+      "title": "Tesla Got a Cybercab “Out to a Regular Person Before 2027,” and Bears Lost a Talking Point",
+      "url": "https://www.tikr.com/blog/tesla-got-a-cybercab-out-to-a-regular-person-before-2027-and-bears-lost-a-talking-point?ref=yahoofinance&tlnk=yf-261226-wpf4m6gv&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysTesla delivered its first Cybercab to an outside customer on Dec. 23, eight days ahead of its end-of-2026 target.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T02:06:48+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T03:15:10.435994+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:benzinga:14d4c8e14094b:0",
