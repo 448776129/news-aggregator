@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T01:36:16.483320+08:00",
-  "count": 15,
+  "generated_at": "2026-12-27T01:47:34.429899+08:00",
+  "count": 16,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 6,
+      "count": 7,
       "error": ""
     },
     {
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:newsbtc:db7b7f562094b:0",
+      "title": "XRP Burn Proposal Can’t Stop Ripple’s Next 1 Billion XRP Unlock",
+      "url": "https://www.newsbtc.com/news/ripple/xrp-burn-proposal-january-unlock/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T01:34:34+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T01:47:25.907729+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:XRPUSD",
+          "PRIVATE:RIPPLE"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN481000:0",
       "title": "Rogers Communications Says Co Identified A Recent Cyber Security Incident That Impacted Some Of Its Internet And Television Customers",
