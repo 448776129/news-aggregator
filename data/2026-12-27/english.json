@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T00:57:14.534403+08:00",
-  "count": 6,
+  "generated_at": "2026-12-27T01:03:27.829580+08:00",
+  "count": 7,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/26/the-air-taxi-boom-will-need-a-lot-of-power-3-energy-stocks-that-could-benefit/?.tsrc=rss",
+      "title": "The Air Taxi Boom Will Need a Lot of Power. 3 Energy Stocks That Could Benefit.",
+      "url": "https://www.fool.com/investing/2026/12/26/the-air-taxi-boom-will-need-a-lot-of-power-3-energy-stocks-that-could-benefit/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Joby Aviation has highlighted the low emissions of its eVTOL aircraft, but that's because it uses electricity.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T00:50:02+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T01:03:21.644935+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:seekingalpha:8e95a2e7f094b:0",
       "title": "Bayer faces appeals challenging $7.25B Roundup settlement",
