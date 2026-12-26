@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T20:39:07.634410+08:00",
-  "count": 600,
+  "generated_at": "2026-12-26T20:42:16.408944+08:00",
+  "count": 607,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,35 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 28,
+      "count": 29,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:moodys:62aaae5108a8d:0",
+      "title": "China supplies 94% of Ukraine's circuit board imports as drone output booms - KSE Institute",
+      "url": "https://www.tradingview.com/news/moodys:62aaae5108a8d:0-china-supplies-94-of-ukraine-s-circuit-board-imports-as-drone-output-booms-kse-institute/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "bne Intellinews",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T20:39:07+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T20:42:09.060041+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:RHM"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:52e643914c638:0",
       "title": "Primary Market Mobilisation Rises 5% To Rs 1.39 Lakh Cr In November",
@@ -129,6 +153,25 @@
           "HKEX:9973"
         ]
       }
+    },
+    {
+      "id": "yahoo:f427058911867864ec153c911b930817534d9ae4",
+      "title": "Hyperscaler Profits Are “Flowing Into the Microns and the Sandisks,” per Josh Brown. Their Capex Plans Are the Real Guidance",
+      "url": "https://www.tikr.com/blog/hyperscaler-profits-are-flowing-into-the-microns-and-the-sandisks-per-josh-brown-their-capex-plans-are-the-real-guidance?ref=yahoofinance&tlnk=yf-261226-j2h5j69g&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Key TakeawaysJosh Brown said on CNBC’s Halftime Report on Dec. 24 that the excess profits at Micron and Dell are really the hyperscalers’ spending.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T20:21:10+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T20:42:08.369178+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:moodys:0979357b8592a:0",
@@ -594,6 +637,30 @@
         "urgency": 2,
         "symbols": [
           "NSE:OLECTRA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:u_today:1d14226ac094b:0",
+      "title": "XRP ETFs Rebound in Weekly Flows Following Explosive Santa Rally",
+      "url": "https://u.today/xrp-etfs-rebound-in-weekly-flows-following-explosive-santa-rally?from=tradingview",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T19:08:39+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T20:42:09.060041+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:XRPUSD"
         ]
       }
     },
@@ -2942,6 +3009,25 @@
       "extra": {}
     },
     {
+      "id": "msn:e739293ebadd14f4d10cbb12e7f6f0c0ec5f0838",
+      "title": "The Stock Market Is Flashing 4 Warning Signs At Once. Here's How I'd Invest $1,000 Right Now.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fb62158df4ba7804914a6a761c5a4&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthe-stock-market-is-flashing-4-warning-signs-at-once-heres-how-id-invest-1000-right-now%2far-AA2kmw61&c=5394806821357457376&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "These three companies generate relatively resilient cash flows that could help investors weather a stock market downturn.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T12:16:02+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T20:42:10.969960+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N48100G:0",
       "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48100G:0-south-korea-to-begin-work-on-nuclear-powered-submarine-seeks-us-fuel/",
@@ -3634,6 +3720,25 @@
       "published_at": "2026-12-26T11:02:01+08:00",
       "published_date": "2026-12-26",
       "fetched_at": "2026-12-26T20:39:04.497238+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:e49e02327b8816687495c4d5d5e0936709fc9762",
+      "title": "The Stock Market Is Riding a Streak That's 19 for 19 Since 1950. History Says This Is What Comes Next.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fb62158df4ba7804914a6a761c5a4&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fthe-stock-market-is-riding-a-streak-that-s-19-for-19-since-1950-history-says-this-is-what-comes-next%2far-AA2kmV4d&c=14864818170049371605&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Stocks are 19 for 19 after midterms since 1950. Here's what could make it 20, or break the streak.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T11:02:01+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T20:42:10.969960+08:00",
       "crawl_date": "2026-12-26",
       "lang": "en",
       "category": "english",
@@ -6533,6 +6638,25 @@
       "published_at": "2026-12-26T09:00:02+08:00",
       "published_date": "2026-12-26",
       "fetched_at": "2026-12-26T20:39:04.497238+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:956b486dc65b87e8d3ef7b051a71fdf9d428f3d3",
+      "title": "Micron's Stock Fell After Earnings. Here's Why It Could Be a Buying Opportunity.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fb621fbae43809483b2b4401ea648&url=https%3a%2f%2fwww.msn.com%2fen-us%2ftechnology%2ftech-companies%2fmicron-s-stock-fell-after-earnings-here-s-why-it-could-be-a-buying-opportunity%2far-AA2kmP52&c=10135604990618637841&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The market and Micron's management team have a different outlook.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T09:00:02+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T20:42:10.969960+08:00",
       "crawl_date": "2026-12-26",
       "lang": "en",
       "category": "english",
@@ -10209,6 +10333,25 @@
       "published_at": "2026-12-26T05:17:00+08:00",
       "published_date": "2026-12-26",
       "fetched_at": "2026-12-26T20:39:04.497238+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:2759a86b330f91a4c3cab047ebfead9e7c2c63a2",
+      "title": "Economy And Stock Market Outlook For 2027 (Upgrade)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2fb62158df4ba7804914a6a761c5a4&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980359-economy-and-stock-market-outlook-for-2027&c=17982204568528223394&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The bull case for the S&P 500: its 16.9x forward P/E is below the 19.1x ten-year average, with 2027 earnings growth expected at 16.4%.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T05:17:00+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T20:42:10.969960+08:00",
       "crawl_date": "2026-12-26",
       "lang": "en",
       "category": "english",
