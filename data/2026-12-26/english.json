@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T12:00:06.047480+08:00",
-  "count": 154,
+  "generated_at": "2026-12-26T12:05:52.945595+08:00",
+  "count": 156,
   "sources": [
     {
       "name": "alpaca",
@@ -38,6 +38,28 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N48100J:0",
+      "title": "Ecuador landslides triggered by heavy rains kill 17",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48100J:0-ecuador-landslides-triggered-by-heavy-rains-kill-17/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T12:00:21+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T12:05:49.426274+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:cnbctv:0b8f7d7c9094b:0",
       "title": "WeWork India bags ₹464 crore managed office deal with Hyderabad's Amgen Tech",
@@ -102,6 +124,30 @@
         "urgency": 2,
         "symbols": [
           "CRYPTO:COAICHUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:u_today:7e9cb3dfd094b:0",
+      "title": "1.57 Billion Shiba Inu (SHIB) in 24 Hours: Crucial Metric Adds 20%",
+      "url": "https://u.today/157-billion-shiba-inu-shib-in-24-hours-crucial-metric-adds-20?from=tradingview",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T11:00:00+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T12:05:49.426274+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:SHIBUSD"
         ]
       }
     },
