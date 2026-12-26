@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T01:18:18.469109+08:00",
-  "count": 9,
+  "generated_at": "2026-12-27T01:24:12.175933+08:00",
+  "count": 11,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 6,
+      "count": 8,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/26/alphabet-vs-apple-which-warren-buffett-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+      "title": "Alphabet vs. Apple: Which Warren Buffett Stock Is the Better Buy for 2027?",
+      "url": "https://www.fool.com/investing/2026/12/26/alphabet-vs-apple-which-warren-buffett-stock-is-the-better-buy-for-2027/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Both stocks are major holdings in Berkshire's portfolio, but the price tags tell very different stories.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T01:20:02+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T01:24:04.503339+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:DJN_SN20261222004444:0",
       "title": "3 reasons this is a great time to buy stocks - and 3 stocks that insiders love",
@@ -65,6 +84,25 @@
           "TWSE:2330"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/ai/articles/paychex-payx-brings-wise-workforce-170855207.html?.tsrc=rss",
+      "title": "Paychex (PAYX) Brings WISE Workforce Intelligence Into More Everyday AI Tools",
+      "url": "https://finance.yahoo.com/technology/ai/articles/paychex-payx-brings-wise-workforce-170855207.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Paychex (NasdaqGS:PAYX) reported that its AI-powered WISE workforce intelligence engine is now available on Claude and Microsoft 365 Copilot. The company said customers can access WISE insights directly inside supported chat interfaces to query and organize workforce data. Paychex described the broader rollout as part of its effort to extend workforce analytics tools into clients' existing productivity platforms. The new WISE integrations with Claude and Microsoft 365 Copilot are only one...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T01:08:55+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T01:24:04.503339+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://247wallst.com/investing/2026/12/26/seagate-could-be-sitting-on-a-major-opportunity-as-ai-drives-demand-for-data-storage/?.tsrc=rss",
