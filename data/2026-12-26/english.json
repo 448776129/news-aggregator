@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T12:30:10.434287+08:00",
-  "count": 160,
+  "generated_at": "2026-12-26T13:21:35.522258+08:00",
+  "count": 163,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:cnbctv:d88454cc5094b:0",
+      "title": "Karur Vysya Bank's DLite mobile app restored after brief suspension; Here's why app was paused",
+      "url": "https://www.tradingview.com/news/cnbctv:d88454cc5094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T13:00:03+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T13:21:28.276228+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:KARURVYSYA"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N48100G:0",
       "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
@@ -78,6 +102,28 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:benzinga:bdceaf271094b:0",
+      "title": "Bill Cassidy Questions Cuba Threat, Says 'Zero Effort to Make the Case' as Obama-Era Negotiator Calls Fuel Blockade ‘Indefensible’",
+      "url": "https://www.tradingview.com/news/benzinga:bdceaf271094b:0-bill-cassidy-questions-cuba-threat-says-zero-effort-to-make-the-case-as-obama-era-negotiator-calls-fuel-blockade-indefensible/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T12:06:10+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T13:21:28.276228+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N48100J:0",
@@ -1521,6 +1567,25 @@
         "related": "",
         "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
+    },
+    {
+      "id": "msn:9153aacc1210bfa3583086e75664fff815fd9a95",
+      "title": "Economy And Stock Market Outlook For 2027 (Upgrade)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f4ed855784aa3b4089bd546561238&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980359-economy-and-stock-market-outlook-for-2027&c=17982204568528223394&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The bull case for the S&P 500: its 16.9x forward P/E is below the 19.1x ten-year average, with 2027 earnings growth expected at 16.4%.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T05:17:00+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T13:21:30.186660+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261225000755:0",
