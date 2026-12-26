@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T02:18:20.369140+08:00",
-  "count": 23,
+  "generated_at": "2026-12-27T02:33:07.382377+08:00",
+  "count": 27,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 3,
       "error": ""
     },
     {
@@ -33,11 +33,30 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 12,
+      "count": 13,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/26/the-stock-market-just-flashed-a-signal-seen-only-4-times-since-1929-here-s-what-investors-should-know/?.tsrc=rss",
+      "title": "The Stock Market Just Flashed a Signal Seen Only 4 Times Since 1929. Here's What Investors Should Know.",
+      "url": "https://www.fool.com/investing/2026/12/26/the-stock-market-just-flashed-a-signal-seen-only-4-times-since-1929-here-s-what-investors-should-know/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Government bonds are giving stocks a run for their money.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T02:20:03+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T02:32:59.908261+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:the_block:41a75fb43094b:0",
       "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
@@ -301,6 +320,78 @@
           "NSE:SBIN1!",
           "NSE:SBIN"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8952368",
+      "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access Reuters",
+      "content": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T01:16:45+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T02:33:00.681904+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
+      "id": "finnhub:8951865",
+      "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile Reuters",
+      "content": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T01:11:21+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T02:33:00.681904+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
+      "id": "finnhub:8951459",
+      "title": "Iraq puts security forces on highest alert after militia threat - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Iraq puts security forces on highest alert after militia threat Reuters",
+      "content": "Iraq puts security forces on highest alert after militia threat Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T01:11:03+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T02:33:00.681904+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
