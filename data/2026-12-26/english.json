@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-26T13:42:10.000696+08:00",
-  "count": 170,
+  "generated_at": "2026-12-26T13:45:00.441473+08:00",
+  "count": 173,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,35 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 26,
+      "count": 27,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:stocktwits:782db3abb094b:0",
+      "title": "Jimmy Panetta Responds To Elon Musk's 'Traitor' Attack, Vows Investigation Into Starlink Ukraine Throttling — 'Why Did They Keep It Secret?'",
+      "url": "https://stocktwits.com/news-articles/markets/equity/rep-jimmy-panetta-elon-musk-traitor-attack-spacex-starlink-ukraine/cNd8DuTRaB3",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T13:38:41+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T13:44:54.726432+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/26/walmart-stock-costs-about-3-times-as-much-as-nvidia-s-for-every-dollar-of-profit-here-s-what-i-think-it-s-worth/?.tsrc=rss",
       "title": "Walmart Stock Costs About 3 Times as Much as Nvidia's for Every Dollar of Profit. Here's What I Think It's Worth.",
@@ -78,6 +102,36 @@
         "urgency": 2,
         "symbols": [
           "NSE:KARURVYSYA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:4b6ba0e11094b:0",
+      "title": "Elon Musk Says Treat Grok Bots Like 'Super Smart, Dedicated Employees,' Wants Users to Give AI Agent Their 'Hardest Problems'",
+      "url": "https://www.tradingview.com/news/benzinga:4b6ba0e11094b:0-elon-musk-says-treat-grok-bots-like-super-smart-dedicated-employees-wants-users-to-give-ai-agent-their-hardest-problems/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T12:39:42+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T13:44:54.726432+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:SPCX",
+          "NASDAQ:AAPL",
+          "NYSE:AXP",
+          "NYSE:JPM",
+          "NYSE:BAC",
+          "NYSE:C",
+          "NYSE:MS"
         ]
       }
     },
@@ -1715,6 +1769,25 @@
       "published_at": "2026-12-26T05:17:00+08:00",
       "published_date": "2026-12-26",
       "fetched_at": "2026-12-26T13:42:06.316386+08:00",
+      "crawl_date": "2026-12-26",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:7b3c4088b7c3a8a35955e836f61109dc081ebb95",
+      "title": "Economy And Stock Market Outlook For 2027 (Upgrade)",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f545661124c8db60f00e8a6c4a7c1&url=https%3a%2f%2fseekingalpha.com%2farticle%2f4980359-economy-and-stock-market-outlook-for-2027&c=17982204568528223394&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The bull case for the S&P 500: its 16.9x forward P/E is below the 19.1x ten-year average, with 2027 earnings growth expected at 16.4%.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-26T05:17:00+08:00",
+      "published_date": "2026-12-26",
+      "fetched_at": "2026-12-26T13:44:56.721774+08:00",
       "crawl_date": "2026-12-26",
       "lang": "en",
       "category": "english",
