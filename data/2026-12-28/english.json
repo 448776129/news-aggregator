@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T03:00:12.747098+08:00",
-  "count": 35,
+  "generated_at": "2026-12-28T03:03:15.442727+08:00",
+  "count": 36,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 11,
+      "count": 12,
       "error": ""
     },
     {
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261227000173:0",
+      "title": "Approaching Retirement in Japan? Time to Go Job Hunting — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261227000173:0-approaching-retirement-in-japan-time-to-go-job-hunting-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T03:00:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T03:03:11.033644+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:7203",
+          "TSE:9531"
+        ]
+      }
+    },
     {
       "id": "tradingview:the_block:7d6759f26094b:0",
       "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
