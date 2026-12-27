@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T20:27:11.565946+08:00",
-  "count": 285,
+  "generated_at": "2026-12-27T20:30:38.840795+08:00",
+  "count": 288,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,59 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 29,
+      "count": 28,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N48202G:0",
+      "title": "TOKYO MARKET CLOSE-FX market action subdued on Christmas",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48202G:0-tokyo-market-close-fx-market-action-subdued-on-christmas/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T20:29:47+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T20:30:34.108052+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:NI225"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:newsbtc:8e14f59b8094b:0",
+      "title": "Dogecoin Price Falls Below $0.05. 85% of Payments Moved Under 1 DOGE",
+      "url": "https://www.newsbtc.com/news/dogecoin/dogecoin-price-payments-five-cents/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T20:26:06+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T20:30:34.108052+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:DOGEUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261227000090:0",
       "title": "The 10-Point: An Affordable Youth Sport Becomes a Gold Rush for Private Equity — WSJ Newsletter",
@@ -3249,6 +3297,25 @@
       "published_at": "2026-12-27T11:56:00+08:00",
       "published_date": "2026-12-27",
       "fetched_at": "2026-12-27T20:27:08.040801+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:c74a3fd08aa6f4fae91484fc8719a109755da057",
+      "title": "We're Witnessing the Stock Market Do Something for Just the 6th Time Since January 1871 ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3104ea851747ecb7b0b137e94eb542&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwere-witnessing-stock-market-something-115602693.html&c=365972271137875020&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "One time-tested metric has consistently foreshadowed directional moves on Wall Street over the last 156 years.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T11:56:00+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T20:30:36.096088+08:00",
       "crawl_date": "2026-12-27",
       "lang": "en",
       "category": "english",
