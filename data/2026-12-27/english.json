@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T15:15:15.825553+08:00",
-  "count": 148,
+  "generated_at": "2026-12-27T15:18:23.116526+08:00",
+  "count": 149,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 28,
+      "count": 29,
       "error": ""
     }
   ],
@@ -58,6 +58,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:81b217dc4094b:0",
+      "title": "COIN Stock To Face First Trading Test Since Christmas Exploit — Investigator Says Funds Linked To Attack Frozen On Bybit",
+      "url": "https://stocktwits.com/news-articles/markets/cryptocurrency/coin-stock-first-trading-test-since-christmas-attack-bybit/cNdAEiXRaBl",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T15:10:32+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T15:18:18.323975+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:COIN"
+        ]
       }
     },
     {
