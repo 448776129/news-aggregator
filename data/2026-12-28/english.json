@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T05:30:16.329835+08:00",
-  "count": 65,
+  "generated_at": "2026-12-28T05:33:04.636163+08:00",
+  "count": 68,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 7,
+      "count": 9,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 22,
+      "count": 23,
       "error": ""
     },
     {
@@ -38,6 +38,25 @@
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/27/3-etfs-to-buy-and-hold-for-the-next-decade-according-to-vanguard-analysts/?.tsrc=rss",
+      "title": "3 ETFs to Buy and Hold for the Next Decade, According to Vanguard Analysts",
+      "url": "https://www.fool.com/investing/2026/12/27/3-etfs-to-buy-and-hold-for-the-next-decade-according-to-vanguard-analysts/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Adding these three ETFs to your portfolio could boost returns and reduce volatility.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T05:21:03+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T05:32:56.977807+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:the_block:d5eed9736094b:0",
       "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
@@ -102,6 +121,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8957480",
+      "title": "US asked Iran for direct talks, says senior Iranian official - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "US asked Iran for direct talks, says senior Iranian official Reuters",
+      "content": "US asked Iran for direct talks, says senior Iranian official Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T04:57:43+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T05:32:57.570407+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/27/is-procter-gamble-stock-a-buy-before-2027/?.tsrc=rss",
@@ -306,6 +349,30 @@
         "symbols": [
           "XETR:SPG"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8957481",
+      "title": "Serbia's Saicic set to win presidential vote-pollster - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Serbia's Saicic set to win presidential vote-pollster Reuters",
+      "content": "Serbia's Saicic set to win presidential vote-pollster Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T04:18:44+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T05:32:57.570407+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
