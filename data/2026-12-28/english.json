@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T00:21:27.873200+08:00",
-  "count": 2,
+  "generated_at": "2026-12-28T01:30:46.898529+08:00",
+  "count": 20,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,36 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 14,
+      "count": 15,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/27/the-best-magnificent-seven-stocks-to-buy-with-1000-right-now/?.tsrc=rss",
+      "title": "The Best \"Magnificent Seven\" Stocks to Buy With $1,000 Right Now",
+      "url": "https://www.fool.com/investing/2026/12/27/the-best-magnificent-seven-stocks-to-buy-with-1000-right-now/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Three companies that start with the same letter were highly profitable long before generative AI took off.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T01:20:03+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T01:30:42.416383+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/27/will-the-stock-market-crash-in-2027-what-history-says/?.tsrc=rss",
       "title": "Will the Stock Market Crash in 2027? What History Says.",
@@ -56,6 +75,28 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z07Y:0",
+      "title": "Trump seeks to ban Somalis from sending money from US to Somalia",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z07Y:0-trump-seeks-to-ban-somalis-from-sending-money-from-us-to-somalia/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T01:03:24+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T01:30:42.762561+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
     },
     {
       "id": "yahoo:https://247wallst.com/investing/2026/12/27/ciscos-next-big-move-could-catch-wall-street-off-guard/?.tsrc=rss",
