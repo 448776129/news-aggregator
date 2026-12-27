@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T21:00:08.689627+08:00",
-  "count": 308,
+  "generated_at": "2026-12-27T21:03:15.915595+08:00",
+  "count": 313,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 18,
+      "count": 21,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -33,11 +33,35 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 29,
+      "count": 28,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z0D7:0",
+      "title": "Yes Bank's Meeting Of Board Of Directors Is Scheduled On December 30, 2026, To Consider And Approve Proposal For Raising Of Funds",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z0D7:0-yes-bank-s-meeting-of-board-of-directors-is-scheduled-on-december-30-2026-to-consider-and-approve-proposal-for-raising-of-funds/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T21:02:33+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T21:03:10.255794+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:YESBANK"
+        ]
+      }
+    },
     {
       "id": "yahoo:5eeb5f1dd44118fd0a146ae79c131072a53a57b0",
       "title": "Waymo Pays a “Massive 100%+ Tariff” on Its Chinese-Built Cars, per Jason Calacanis. That Widens Tesla’s Cost Lead",
@@ -471,6 +495,30 @@
         "symbols": [
           "CRYPTO:ETHUSD"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8955873",
+      "title": "Iran prioritises military spending as war squeezes finances - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTkxWY0NoRERBWTNEMUtzVVRWZjZJTXVQMUJaZDdyR1psYWZLdGJobUV4T1o0NURUelk1Q3Q0dkYwTFo3SXZYMWU4UFV3NDE5SXptLVRrWFA2TkNWZHBXZnhyT2FIZVh3QXR1Rk1hWUtnU29DTFlKNjM4Vml4SUVGcVRIUGp5cGpBV3dydGdvWlpSdW9NM0pXUjdxWXZ1cGZjRHhtdTZRV19CQUtZWGQ4?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Iran prioritises military spending as war squeezes finances Reuters",
+      "content": "Iran prioritises military spending as war squeezes finances Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T19:50:09+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T21:03:10.352407+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -1143,6 +1191,30 @@
       "published_at": "2026-12-27T17:53:40+08:00",
       "published_date": "2026-12-27",
       "fetched_at": "2026-12-27T18:36:06.135498+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
+      "id": "finnhub:8955875",
+      "title": "Israeli shelling damages water pumping station in southern Syria - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPYzFYVU8ydXNlbDFCb190YnVzaHFtcXJqMG90OEZFaXJ0RzNwRmhaNzNPWVRDRExUdFFnMUM5ZTlWcmJsaGlNZExQVlQ1QWtxR3JKYXFaeHp3VEdLdmxFWkZhVkcwdEVpUkc2bVBWWDVyVW5Tcjl5d2g3emRyTE5SWGF5MVZ3RjB2djY2c28xcmtsaFdQY0IyNXg3SjJBcGE1VFluMnFXRE9pQjdiRGxMVEdkTDZIdw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Israeli shelling damages water pumping station in southern Syria Reuters",
+      "content": "Israeli shelling damages water pumping station in southern Syria Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T17:42:19+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T21:03:10.352407+08:00",
       "crawl_date": "2026-12-27",
       "lang": "en",
       "category": "english",
@@ -3337,6 +3409,25 @@
       "published_at": "2026-12-27T12:36:02+08:00",
       "published_date": "2026-12-27",
       "fetched_at": "2026-12-27T21:00:06.871299+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:8af24dbb5bbc421975db0de577fd17ada03a9251",
+      "title": "We're Witnessing the Stock Market Do Something for Just the 6th Time Since January 1871, and History Couldn't Be Clearer About What's Next for Stocks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b310c8e5bb64951a425eecd57f11eab&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fwere-witnessing-the-stock-market-do-something-for-just-the-6th-time-since-january-1871-and-history-couldnt-be-clearer-about-whats-next-for-stocks%2far-AA2kqaSo&c=7480838229688208834&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "One time-tested metric has consistently foreshadowed directional moves on Wall Street over the last 156 years.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T12:36:02+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T21:03:11.690802+08:00",
       "crawl_date": "2026-12-27",
       "lang": "en",
       "category": "english",
@@ -5962,6 +6053,30 @@
         "symbols": [
           "OANDA:XAUUSD"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8955874",
+      "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed Reuters",
+      "content": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T03:23:37+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T21:03:10.352407+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
