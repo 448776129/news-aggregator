@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T15:48:24.259473+08:00",
-  "count": 158,
+  "generated_at": "2026-12-27T15:51:13.771619+08:00",
+  "count": 161,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -33,11 +33,65 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 29,
+      "count": 28,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:afe26b53e094b:0",
+      "title": "Michael Burry flags Netflix's slowing growth, favors Broadcom amid Nvidia woes",
+      "url": "https://seekingalpha.com/news/4686750-michael-burry-flags-netflixs-slowing-growth-favors-broadcom-amid-nvidia-woes?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T15:43:56+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T15:51:07.890621+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NFLX",
+          "NASDAQ:CMCSA",
+          "NASDAQ:AVGO",
+          "NASDAQ:NVDA",
+          "NASDAQ:GOOGL",
+          "NASDAQ:AMZN",
+          "NASDAQ:ANT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z0AR:0",
+      "title": "Golden Pyramids Plaza 9-Month Consol Profit $26.8 Mln",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z0AR:0-golden-pyramids-plaza-9-month-consol-profit-26-8-mln/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T15:43:39+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T15:51:07.890621+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EGX:GPPL"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z07S:0",
       "title": "Saudi Advanced Industries Appoints Amwal Financial As Financial Advisor To Study Acquisition Of Stake In Masar Alnumou Finance",
@@ -1010,6 +1064,31 @@
         "urgency": 2,
         "symbols": [
           "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:bloomingbit:0710d5638094b:0",
+      "title": "2,272 Bitcoin Worth About $112 Million Sent to Wallet Linked to Metaplanet",
+      "url": "https://en.bloomingbit.io/feed/news/127421",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Bloomingbit",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T11:45:13+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T15:51:07.890621+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:3350",
+          "CRYPTO:BTCUSD"
         ]
       }
     },
