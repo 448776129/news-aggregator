@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T23:54:09.110686+08:00",
-  "count": 462,
+  "generated_at": "2026-12-27T23:57:16.053897+08:00",
+  "count": 465,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 1,
       "error": ""
     },
     {
@@ -33,11 +33,55 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 32,
+      "count": 31,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:11edcc2e1094b:0",
+      "title": "Bank of Israel Governor Amir Yaron stepping down early",
+      "url": "https://seekingalpha.com/news/4686751-bank-of-israel-governor-amir-yaron-stepping-down-early?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T23:54:20+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T23:57:10.370843+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N48203M:0",
+      "title": "Haiti omits former president from candidate list for 2027 presidential election",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48203M:0-haiti-omits-former-president-from-candidate-list-for-2027-presidential-election/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T23:53:41+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T23:57:10.370843+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/27/hormel-raised-dividend-for-61st-straight-year-is-stock-buy/?.tsrc=rss",
       "title": "Hormel Just Raised Its Dividend for the 61st Straight Year. Is the Stock a Buy?",
@@ -6191,6 +6235,25 @@
       "published_at": "2026-12-27T12:36:02+08:00",
       "published_date": "2026-12-27",
       "fetched_at": "2026-12-27T23:54:05.059290+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:adae3af9e00c1c4a77a056b20e2366e86d99328e",
+      "title": "We're witnessing the stock market do something for just the 6th time since January 1871 ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3135567aad4a95a6f860f43b69aa23&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fwe-re-witnessing-the-stock-market-do-something-for-just-the-6th-time-since-january-1871-and-history-couldn-t-be-clearer-about-what-s-next-for-stocks%2far-AA2kqaSo&c=15843286834903218808&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "One time-tested metric has consistently foreshadowed directional moves on Wall Street over the last 156 years.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T12:36:02+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T23:57:12.073284+08:00",
       "crawl_date": "2026-12-27",
       "lang": "en",
       "category": "english",
