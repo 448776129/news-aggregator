@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T06:44:51.077001+08:00",
-  "count": 99,
+  "generated_at": "2026-12-28T06:47:58.871941+08:00",
+  "count": 102,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 12,
+      "count": 13,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 40,
+      "count": 42,
       "error": ""
     },
     {
@@ -38,6 +38,63 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:0a09d0c33094b:0",
+      "title": "SA Asks: What's the best-positioned AI developer stock right now?",
+      "url": "https://seekingalpha.com/news/4686757-sa-asks-whats-the-best-positioned-ai-developer-stock-right-now?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T06:42:31+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T06:47:53.549647+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOG",
+          "NASDAQ:GOOGL",
+          "NASDAQ:ANT",
+          "OTC:TCEHY",
+          "OTC:TCTZF",
+          "NASDAQ:NVDA",
+          "HKEX:700"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:macenews:63f85dd71094b:0",
+      "title": "Japan Week Ahead: BOJ Stays the Course for More Tightening While PM Takaichi Pushes for Large Fiscal Spending amid Sliding Voter Support",
+      "url": "https://www.tradingview.com/news/macenews:63f85dd71094b:0-japan-week-ahead-boj-stays-the-course-for-more-tightening-while-pm-takaichi-pushes-for-large-fiscal-spending-amid-sliding-voter-support/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Mace News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T06:37:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T06:47:53.549647+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:NI225",
+          "ACTIVTRADESEB:EURJPY",
+          "ACTIVTRADESEB:GBPJPY",
+          "FX:USDJPY"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z0D8:0",
       "title": "Shenzhen Woer Heat-Shrinkable Material Unit Enters Land Use Right Deal",
@@ -80,6 +137,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8957782",
+      "title": "2 big things we're watching in the stock market in the week ahead",
+      "url": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The Federal Reserve's December meeting minutes are the main event.",
+      "content": "The Federal Reserve's December meeting minutes are the main event.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T06:30:10+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T06:47:53.579611+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108568184-17969101172026-12-09t215135z_1979370475_rc2i4pa1th5h_rtrmadp_0_usa-markets-fed.jpeg?v=1796910138&w=1920&h=1080"
+      }
     },
     {
       "id": "tradingview:DJN_DN20261227000261:0",
