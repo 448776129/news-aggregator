@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T16:36:17.230441+08:00",
-  "count": 181,
+  "generated_at": "2026-12-27T18:27:12.063126+08:00",
+  "count": 223,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:stocktwits:c6ead8bf3094b:0",
+      "title": "Elon Musk Says He Founded OpenAI As A 'Side Hustle' — What’s The Larry Page Connection?",
+      "url": "https://stocktwits.com/news-articles/markets/equity/elon-musk-founded-openai-side-hustle-larry-page-connection/cNdAah5RaBY",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T18:16:45+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T18:27:06.781770+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:OPENAI"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N48201F:0",
       "title": "China completes US trade barrier probes, holds back findings",
