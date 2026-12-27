@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T21:48:09.181885+08:00",
-  "count": 348,
+  "generated_at": "2026-12-27T21:51:28.551831+08:00",
+  "count": 350,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 21,
+      "count": 22,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "finnhub:8956073",
+      "title": "Iran's nuclear activities are 'stronger than before,' atomic energy chief says",
+      "url": "https://www.cnbc.com/2026/12/27/irans-nuclear-activities-stronger-than-before-atomic-energy-chief.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+      "content": "The head of the Atomic Energy Organization of Iran said his country has no plans on allowing in international inspectors.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T21:42:06+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T21:51:24.373733+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108280515-17739488232026-02-02t143952z_1938667201_rc2pdjapww51_rtrmadp_0_iran-crisis-diplomacy.jpeg?v=1773948881&w=1920&h=1080"
+      }
+    },
     {
       "id": "tradingview:cnbctv:64c21fdf2094b:0",
       "title": "YES Bank board to weigh fundraise amid SMFG stake buyout reports",
@@ -4124,6 +4148,25 @@
       "published_at": "2026-12-27T12:36:02+08:00",
       "published_date": "2026-12-27",
       "fetched_at": "2026-12-27T21:48:06.446073+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:3b2c7c6bee90c7868eb9ccaee5faa94af48803c8",
+      "title": "We're Witnessing the Stock Market Do Something for Just the 6th Time Since January 1871, and History Couldn't Be Clearer About What's Next for Stocks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3117da8ad540ef8c3b28d1b696ac17&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fwere-witnessing-the-stock-market-do-something-for-just-the-6th-time-since-january-1871-and-history-couldnt-be-clearer-about-whats-next-for-stocks%2far-AA2kqaSo&c=7480838229688208834&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "One time-tested metric has consistently foreshadowed directional moves on Wall Street over the last 156 years.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T12:36:02+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T21:51:24.301751+08:00",
       "crawl_date": "2026-12-27",
       "lang": "en",
       "category": "english",
