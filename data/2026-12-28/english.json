@@ -27,17 +27,60 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 7,
+      "count": 8,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:newsbtc:92a219ac1094b:0",
+      "title": "Solana Price Reclaims $60. Longs Still Take 70% of Liquidations",
+      "url": "https://www.newsbtc.com/news/solana/solana-price-futures-long-short-ratio/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T00:49:45+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T00:57:20.964262+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:SOLUSD"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/27/here-s-how-much-nvidia-stock-you-need-today-to-have-usd100-000-by-year-end-2027-according-to-wall-street/?.tsrc=rss",
+      "title": "Here's How Much Nvidia Stock You Need Today to Have $100,000 by Year-End 2027, According to Wall Street",
+      "url": "https://www.fool.com/investing/2026/12/27/here-s-how-much-nvidia-stock-you-need-today-to-have-usd100-000-by-year-end-2027-according-to-wall-street/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Wall Street still sees big upside in Nvidia, but its lowest target is below today’s price.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T00:48:01+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T00:57:20.328757+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "yahoo:https://www.independent.co.uk/tech/vodafone-cyber-attack-data-breach-email-b3108844.html?.tsrc=rss",
       "title": "Vodafone cyber attack: What to do if your personal data is stolen by hackers",
