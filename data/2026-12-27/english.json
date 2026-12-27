@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T19:36:03.276313+08:00",
-  "count": 242,
+  "generated_at": "2026-12-27T19:42:04.439678+08:00",
+  "count": 244,
   "sources": [
     {
       "name": "alpaca",
@@ -33,11 +33,58 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 29,
+      "count": 28,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N48201Z:0",
+      "title": "Crush at rapper's concert in Cameroon results in 'some casualties', minister says",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48201Z:0-crush-at-rapper-s-concert-in-cameroon-results-in-some-casualties-minister-says/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T19:39:04+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T19:41:59.669089+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N482020:0",
+      "title": "Japan's SMBC plans to buy India's Yes Bank, Nikkei reports",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N482020:0-japan-s-smbc-plans-to-buy-india-s-yes-bank-nikkei-reports/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T19:36:45+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T19:41:59.669089+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:8316",
+          "NSE:YESBANK"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z07V:0",
       "title": "Advanced Technology Signs Credit Facilities Agreements With Local Banks",
