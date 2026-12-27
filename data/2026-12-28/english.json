@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T06:29:57.519707+08:00",
-  "count": 92,
+  "generated_at": "2026-12-28T06:33:06.991713+08:00",
+  "count": 95,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 10,
+      "count": 12,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 28,
+      "count": 29,
       "error": ""
     }
   ],
@@ -78,6 +78,25 @@
       "published_at": "2026-12-28T06:23:00+08:00",
       "published_date": "2026-12-28",
       "fetched_at": "2026-12-28T06:29:52.714312+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://247wallst.com/investing/2026/12/27/everyone-still-uses-zoom-but-1000-invested-at-its-2020-peak-is-worth-less-than-200/?.tsrc=rss",
+      "title": "Everyone Still Uses Zoom, but $1,000 Invested at Its 2020 Peak Is Worth Less Than $200",
+      "url": "https://247wallst.com/investing/2026/12/27/everyone-still-uses-zoom-but-1000-invested-at-its-2020-peak-is-worth-less-than-200/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Zoom still runs a huge share of the workday, yet its stock tells a different story. Pandemic hype, Microsoft and Google bundling, and a surprising cash machine all collide in this look at who actually won.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T06:14:57+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T06:33:01.664744+08:00",
       "crawl_date": "2026-12-28",
       "lang": "en",
       "category": "english",
@@ -239,6 +258,30 @@
         "symbols": [
           "NASDAQ:DXLG"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8957681",
+      "title": "Trump says he will let export-control bill become law without his signature - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Trump says he will let export-control bill become law without his signature Reuters",
+      "content": "Trump says he will let export-control bill become law without his signature Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T05:54:21+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T06:33:02.153428+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -984,6 +1027,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8957680",
+      "title": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWTg1Yy1QRENOYTBPYzduMEJ1YWZ1S2NSbEV2bFBvX0RLbkxMeWwxT1RSTm1vODg1cF9mNUNfQmNnVGNNOHNMZkVaV0hSNWI3Z01PRFZMTm9QaUFYTUdGbmxvZnJBbFVuajBCY3RXdzdla01yOERaWnFudEI5dTFvNWsxZ1REejZvenp6UzhnVV9vdndQdXdWenZKTUxRTDZxaVBmZ1hleXZfSWluaWM5NURhYmNCU0RxN0N0WWgwNm03TzFw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict Reuters",
+      "content": "Sudan says it recalled ambassador in Ethiopia's Addis Ababa after border conflict Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T03:51:16+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T06:33:02.153428+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "tradingview:moodys:1c6b8b93ac115:0",
