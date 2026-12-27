@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T06:39:04.113620+08:00",
-  "count": 97,
+  "generated_at": "2026-12-28T06:44:51.077001+08:00",
+  "count": 99,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 39,
+      "count": 40,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z0D8:0",
+      "title": "Shenzhen Woer Heat-Shrinkable Material Unit Enters Land Use Right Deal",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z0D8:0-shenzhen-woer-heat-shrinkable-material-unit-enters-land-use-right-deal/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T06:34:32+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T06:44:47.651988+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SZSE:002130"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/27/fantastic-news-for-spacex-stock-investors/?.tsrc=rss",
       "title": "Fantastic News for SpaceX Stock Investors",
@@ -571,6 +595,25 @@
           "NASDAQ:GOOG"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/technology/articles/anthony-scaramucci-says-us-government-213004653.html?.tsrc=rss",
+      "title": "Anthony Scaramucci Says US Government Could ‘Keep Pounding’ Nvidia’s Jensen Huang Until He Quits If China Chip Allegations Prove True",
+      "url": "https://finance.yahoo.com/technology/articles/anthony-scaramucci-says-us-government-213004653.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Quick Read Anthony Scaramucci warned that the U.S. government could keep pressuring Nvidia CEO Jensen Huang until he leaves the company if allegations involving restricted chip sales to China prove true. Scaramucci said investigators must determine whether the sales were...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T05:30:04+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T06:44:47.220833+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z07Z:0",
