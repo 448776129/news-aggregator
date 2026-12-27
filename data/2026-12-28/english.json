@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T06:18:09.764723+08:00",
-  "count": 89,
+  "generated_at": "2026-12-28T06:20:59.251531+08:00",
+  "count": 90,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 37,
+      "count": 38,
       "error": ""
     },
     {
@@ -1312,6 +1312,30 @@
         "urgency": 2,
         "symbols": [
           "NSE:AXISBANK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:u_today:f3569084e094b:0",
+      "title": "Google Blocks Gemini From Breaking Encryption",
+      "url": "https://u.today/google-blocks-gemini-from-breaking-encryption?from=tradingview",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "U.Today",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T02:27:31+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T06:20:53.108510+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GOOG"
         ]
       }
     },
