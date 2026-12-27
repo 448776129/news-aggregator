@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T23:57:16.053897+08:00",
-  "count": 465,
+  "generated_at": "2026-12-28T00:00:16.803536+08:00",
+  "count": 468,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 2,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 31,
+      "count": 32,
       "error": ""
     }
   ],
@@ -81,6 +81,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.independent.co.uk/tech/vodafone-cyber-attack-data-breach-email-b3108844.html?.tsrc=rss",
+      "title": "Vodafone cyber attack: What to do if your personal data is stolen by hackers",
+      "url": "https://www.independent.co.uk/tech/vodafone-cyber-attack-data-breach-email-b3108844.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Cyber attacks are becoming a regular occurrence – here’s some expert advice on what to do if your data is affected",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T23:44:27+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-28T00:00:11.325117+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/27/hormel-raised-dividend-for-61st-straight-year-is-stock-buy/?.tsrc=rss",
@@ -4854,6 +4873,25 @@
       "extra": {}
     },
     {
+      "id": "msn:6de035c775a38011434fb31b20bd7c943a8a61fd",
+      "title": "Don't worry too much about a broad stock-market crash. But these two hot sectors are ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31360bf69344ed9c2cadce7430bba3&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fdont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story%2far-AA2kq6k8&c=8492601604471892830&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Oil and gold industries look particularly vulnerable to crashing, according to this research ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T13:15:00+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-28T00:00:13.584076+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z0CY:0",
       "title": "Arabian Centres Announces Preview Opening Of Westfield Riyadh",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z0CY:0-arabian-centres-announces-preview-opening-of-westfield-riyadh/",
@@ -6255,6 +6293,25 @@
       "published_date": "2026-12-27",
       "fetched_at": "2026-12-27T23:57:12.073284+08:00",
       "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:b1e9f15383846b0db18f872de41262906bbfda5b",
+      "title": "We're witnessing the stock market do something for just the 6th time since January 1871 ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31360bf69344ed9c2cadce7430bba3&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fwe-re-witnessing-the-stock-market-do-something-for-just-the-6th-time-since-january-1871-and-history-couldn-t-be-clearer-about-what-s-next-for-stocks%2far-AA2kqaSo&c=15843286834903218808&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "One time-tested metric has consistently foreshadowed directional moves on Wall Street over the last 156 years.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T12:36:02+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-28T00:00:13.584076+08:00",
+      "crawl_date": "2026-12-28",
       "lang": "en",
       "category": "english",
       "extra": {}
