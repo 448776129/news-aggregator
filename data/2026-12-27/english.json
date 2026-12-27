@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T22:03:15.911268+08:00",
-  "count": 363,
+  "generated_at": "2026-12-27T22:06:05.471781+08:00",
+  "count": 365,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 22,
+      "count": 23,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 31,
+      "count": 30,
       "error": ""
     }
   ],
@@ -418,6 +418,30 @@
         "symbols": [
           "EGX:RAYA"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8956074",
+      "title": "Israel's bank governor Amir Yaron resigns - statement - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Israel's bank governor Amir Yaron resigns - statement Reuters",
+      "content": "Israel's bank governor Amir Yaron resigns - statement Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T21:06:00+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T22:06:00.591667+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -4436,6 +4460,25 @@
       "published_at": "2026-12-27T12:36:02+08:00",
       "published_date": "2026-12-27",
       "fetched_at": "2026-12-27T22:03:13.618872+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:1b39a05f504a432d5d2819fd7ba739719e41622b",
+      "title": "We're Witnessing the Stock Market Do Something for Just the 6th Time Since January 1871, and History Couldn't Be Clearer About What's Next for Stocks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b311b48f31845d8a0b9c977885126d0&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fwere-witnessing-the-stock-market-do-something-for-just-the-6th-time-since-january-1871-and-history-couldnt-be-clearer-about-whats-next-for-stocks%2far-AA2kqaSo&c=7480838229688208834&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "One time-tested metric has consistently foreshadowed directional moves on Wall Street over the last 156 years.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T12:36:02+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T22:06:02.002926+08:00",
       "crawl_date": "2026-12-27",
       "lang": "en",
       "category": "english",
