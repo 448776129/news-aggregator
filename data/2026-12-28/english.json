@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T03:03:15.442727+08:00",
-  "count": 36,
+  "generated_at": "2026-12-28T03:06:39.944364+08:00",
+  "count": 38,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 20,
+      "count": 21,
       "error": ""
     }
   ],
@@ -86,6 +86,25 @@
           "CRYPTO:ZECUSD"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://www.trefis.com/stock/nvda/articles/638691/nvidia-or-anthropic-own-both-but-not-equally/2026-12-27?.tsrc=rss",
+      "title": "Nvidia Or Anthropic? Own Both, But Not Equally",
+      "url": "https://www.trefis.com/stock/nvda/articles/638691/nvidia-or-anthropic-own-both-but-not-equally/2026-12-27?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Today's big story: The AI Build-Out.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T02:50:05+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T03:06:35.783307+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/27/the-great-rotation-into-old-economy-stocks-is-a-myth/?.tsrc=rss",
@@ -778,6 +797,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8956979",
+      "title": "Haiti omits former president from candidate list for 2027 presidential election - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWUxXQVc1VFdLbkNMY1psckc2MEZlSmtaTUU0b1pWYW9UZEJMaGJ1UkpPQ2xzelhKamZoc0lIN1dPXy1KbFdXdjdTTm05dU56ZVowdjhoemFtUFMxRWZLc2Y4V1dDaXNwUjNVdjZnUkk5dWNMYkRzVzJMcmNCUXZtWGRPYUh4SHVIdTQyaWFuc3F4dFpUdUNGN0daUFZtOXZxR1E2clJKcFFibURzOHp1ZjdPZm9ESjJFRmNTdklB?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Haiti omits former president from candidate list for 2027 presidential election Reuters",
+      "content": "Haiti omits former president from candidate list for 2027 presidential election Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T00:02:58+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T03:06:36.751990+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "yahoo:https://www.trefis.com/stock/msft/articles/638683/microsoft-nvidia-and-4-giants-earn-470-billion-more/2026-12-27?.tsrc=rss",
