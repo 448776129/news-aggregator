@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 3,
       "error": ""
     },
     {
@@ -33,11 +33,36 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 30,
+      "count": 31,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:newsbtc:452a2adf8094b:0",
+      "title": "Bitcoin Made $482 on $10,000 in a Week. Ethereum Made Just $99",
+      "url": "https://www.newsbtc.com/news/ethereum/ethereum-price-bitcoin-eth-supply/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T22:57:38+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T23:03:51.775496+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD",
+          "CRYPTO:ETHUSD"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/27/best-stocks-to-buy-with-500-right-now-lilly-abbvie-intuitive-surgical/?.tsrc=rss",
       "title": "The 3 Best Healthcare Stocks to Buy With $500 Right Now",
@@ -425,6 +450,31 @@
         "symbols": [
           "NASDAQ:TSLA",
           "NYSE:UBER"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:16d173d3b094b:0",
+      "title": "Bitcoin’s $10 Million Dream Meets a Nearly 50% Drop, Crypto Rally Loses Momentum and More: This Week in Crypto",
+      "url": "https://www.tradingview.com/news/benzinga:16d173d3b094b:0-bitcoin-s-10-million-dream-meets-a-nearly-50-drop-crypto-rally-loses-momentum-and-more-this-week-in-crypto/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T21:50:11+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T23:03:51.775496+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD",
+          "CRYPTO:DOGEUSD"
         ]
       }
     },
@@ -3658,6 +3708,25 @@
       "extra": {}
     },
     {
+      "id": "msn:39c1ad4666ac1930ffcfafc16e64512de0909d35",
+      "title": "Airtel q2 earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3128d881044af1a895b0aae7ed0041&url=https%3a%2f%2feconomictimes.indiatimes.com%2fmarkets%2fairtel-q2-earnings&c=14262675367539924767&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Bharti Airtel Q2 Results: Bharti Airtel reported a 31% year-on-year (YoY) increase in net profit to Rs 8,887.5 crore for the September quarter (Q2FY27), compared with Rs 6,791.6 crore in the ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T14:39:00+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T23:03:53.973253+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:stocktwits:960e50dc4094b:0",
       "title": "Carlyle Co-Founder Explains How US Could Inflate Away $40 Trillion Debt — ‘Great-Grandchildren Will Be Paying Off This Debt’ In Devalued Dollars",
       "url": "https://stocktwits.com/news-articles/markets/equity/carlyle-group-david-rubenstein-us-debt-40-trillion-inflation/cNdAd0URaBk",
@@ -5301,6 +5370,25 @@
       "extra": {}
     },
     {
+      "id": "msn:98aa425fef50a8cefb657b96e6e2513d8fa1a3e6",
+      "title": "We're Witnessing the Stock Market Do Something for Just the 6th Time Since January 1871, and History Couldn't Be Clearer About What's Next for Stocks",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3128d7f7724cca927beb04f69dc463&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fwere-witnessing-the-stock-market-do-something-for-just-the-6th-time-since-january-1871-and-history-couldnt-be-clearer-about-whats-next-for-stocks%2far-AA2kqaSo&c=7480838229688208834&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "One time-tested metric has consistently foreshadowed directional moves on Wall Street over the last 156 years.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T12:36:02+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T23:03:53.973253+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "msn:22fc25a88a8ba7aa8708c0ec377cc784deb060c5",
       "title": "The stock market's biggest 2027 trap could be hiding behind the S&P 500 rally",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30ff30a9af488bb9b11856c4ef9f01&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2farticle%2fthe-stock-markets-biggest-2027-trap-could-be-hiding-behind-the-sp-500-rally-120000644.html&c=2115174936728635149&mkt=en-us",
@@ -6342,6 +6430,25 @@
           "NYSE:ALL"
         ]
       }
+    },
+    {
+      "id": "msn:fc3fab43ed2960bddae33c7184f07b1c2ebd5afb",
+      "title": "国联民生策略：港股有望成为中国资产修复的先行者",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3128d7f7724cca927beb04f69dc463&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fmarketresearch%2f2026-12-27%2fdoc-inkfqpxc5686618.shtml&c=1576491738741315848&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "我们在上周周报《2027年，重新审视港股的五大理由》中明确提出，当前有必要重新审视新一轮周期中港股的配置价值。本周港股在全球资产的逆风中连续走强，成为近期最大的亮点，我们的观点正在迎来市场的积极反馈和验证。 回顾上一轮中国资产牛市启动前夕（2024年9月之前），在中国资产整体仍处于寻底、磨底阶段时，也是港股率先企稳、率先上行、率先释放弹性，成为引领中国资产企稳回升、开启重估的重要力量。该轮行情对当 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T09:55:00+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T23:03:53.973253+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/26/should-you-buy-vanguard-s-s-and-p-500-etf-now-or-wait-for-another-drop/?.tsrc=rss",
