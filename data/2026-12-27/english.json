@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T15:30:09.055352+08:00",
-  "count": 153,
+  "generated_at": "2026-12-27T15:33:18.433570+08:00",
+  "count": 155,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z07S:0",
+      "title": "Saudi Advanced Industries Appoints Amwal Financial As Financial Advisor To Study Acquisition Of Stake In Masar Alnumou Finance",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z07S:0-saudi-advanced-industries-appoints-amwal-financial-as-financial-advisor-to-study-acquisition-of-stake-in-masar-alnumou-finance/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T15:30:25+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T15:33:14.766837+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TADAWUL:2120"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z0AQ:0",
       "title": "Knowledge Economic City Signs Development Management Agreement For Islamic World District Clusters 1 And 2",
@@ -3231,6 +3255,25 @@
       "published_at": "2026-12-27T00:50:02+08:00",
       "published_date": "2026-12-27",
       "fetched_at": "2026-12-27T01:03:21.644935+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:79a83cf7b1701b9d4257a4c19b5356d47b49b744",
+      "title": "Stock Market Sell-Off: 5 Dividend Stocks Built to Weather the Storm",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30bf3ad6424ad4963cb12ca1ad21ec&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fstock-market-sell-off-5-dividend-stocks-built-to-weather-the-storm%2far-AA2koAag&c=185822879032986491&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "A bear market is inevitable, but these five Dividend Kings have proven they can survive hard times.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T00:45:02+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T15:33:16.873412+08:00",
       "crawl_date": "2026-12-27",
       "lang": "en",
       "category": "english",
