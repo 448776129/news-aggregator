@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T15:33:18.433570+08:00",
-  "count": 155,
+  "generated_at": "2026-12-27T15:36:28.002130+08:00",
+  "count": 156,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 29,
+      "count": 28,
       "error": ""
     }
   ],
@@ -314,6 +314,32 @@
           "NASDAQ:QQQ",
           "NASDAQ:TLT",
           "NASDAQ:IEF"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:2bca06465094b:0",
+      "title": "Scott Bessent Says Trump Put US in Position to Replace Russian LNG in Europe: 'Energy Dominance'",
+      "url": "https://www.tradingview.com/news/benzinga:2bca06465094b:0-scott-bessent-says-trump-put-us-in-position-to-replace-russian-lng-in-europe-energy-dominance/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T14:33:46+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T15:36:25.398888+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:UKOIL",
+          "RUS:ROSN",
+          "RUS:SIBN"
         ]
       }
     },
