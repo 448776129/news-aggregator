@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T02:33:10.792773+08:00",
-  "count": 28,
+  "generated_at": "2026-12-28T02:36:15.777989+08:00",
+  "count": 31,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,41 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 6,
+      "count": 8,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 18,
+      "count": 19,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N482053:0",
+      "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N482053:0-axis-bank-says-it-detected-cybersecurity-incident-but-no-impact-on-operations/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T02:35:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T02:36:10.186889+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:AXISBANK"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z0AU:0",
       "title": "Axis Bank Says Detected A Cyber Security Incident",
@@ -61,6 +85,49 @@
           "NSE:AXISBANK"
         ]
       }
+    },
+    {
+      "id": "tradingview:newsbtc:d25349e25094b:0",
+      "title": "HYPE Price Gains 4.6% While Hyperliquid Burns 51% Fewer Coins a Day",
+      "url": "https://www.newsbtc.com/altcoin-news/hype-price-hyperliquid-burn-rate/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T02:26:58+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T02:36:10.186889+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:HYPEHUSD"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/27/where-will-micron-stock-be-in-5-years/?.tsrc=rss",
+      "title": "Where Will Micron Stock Be in 5 Years?",
+      "url": "https://www.fool.com/investing/2026/12/27/where-will-micron-stock-be-in-5-years/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "A record quarter and a new deal with Apple raised the bar for Micron, but memory prices move in cycles.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T02:23:02+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T02:36:09.503387+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:seekingalpha:4d4bf6f25094b:0",
