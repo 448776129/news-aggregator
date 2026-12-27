@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T06:24:10.111295+08:00",
-  "count": 90,
+  "generated_at": "2026-12-28T06:29:57.519707+08:00",
+  "count": 92,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,62 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 37,
+      "count": 39,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 27,
+      "count": 28,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261227000261:0",
+      "title": "Disney Takes 2026-Can 'Avengers' Keep the Box Office Magic Going? — Barrons.com",
+      "url": "https://www.tradingview.com/news/DJN_DN20261227000261:0-disney-takes-2026-can-avengers-keep-the-box-office-magic-going-barrons-com/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T06:25:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T06:29:53.079586+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:6758",
+          "NYSE:DIS",
+          "NYSE:SKYD"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:260f626ecb6a8bdaf3a4164a02283ae6c944f129",
+      "title": "Steve Ballmer Paid a Record $2 Billion for the Clippers in 2014 and Said It ‘Doesn’t Look Like the Craziest Thing I’ve Ever Acquired.’ The NBA Just Sold a Las Vegas Team for $10.5 Billion. The Same $2 Billion in Microsoft Stock Would Be Worth $21 Billion",
+      "url": "https://247wallst.com/investing/2026/12/27/steve-ballmer-paid-a-record-2-billion-for-the-clippers-in-2014-and-said-it-doesnt-look-like-the-craziest-thing-ive-ever-acquired-the-nba-just-sold-a-las-vegas-team-for-10-5-billion-the-sam/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Steve Ballmer paid a record $2 billion for the Clippers in 2014. The NBA just sold a Las Vegas team with no players for $10.5 billion. Here is what the same money did in Microsoft stock, and what a retiree can take from it.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T06:23:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T06:29:52.714312+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/27/tesla-stock-has-started-3-years-in-a-row-with-a-double-digit-drop-history-says-how-the-year-usually-ends/?.tsrc=rss",
       "title": "Tesla Stock Has Started 3 Years in a Row With a Double-Digit Drop. History Says How the Year Usually Ends.",
