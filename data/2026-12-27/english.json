@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T14:39:21.648658+08:00",
-  "count": 134,
+  "generated_at": "2026-12-27T14:45:17.215699+08:00",
+  "count": 137,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -33,11 +33,61 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 29,
+      "count": 28,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z0D1:0",
+      "title": "Knowledge Economic City Subsidiary Signs Sale Agreement For Two Plots In Madinah",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z0D1:0-knowledge-economic-city-subsidiary-signs-sale-agreement-for-two-plots-in-madinah/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T14:41:45+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T14:45:10.881573+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TADAWUL:4310"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:960e50dc4094b:0",
+      "title": "Carlyle Co-Founder Explains How US Could Inflate Away $40 Trillion Debt — ‘Great-Grandchildren Will Be Paying Off This Debt’ In Devalued Dollars",
+      "url": "https://stocktwits.com/news-articles/markets/equity/carlyle-group-david-rubenstein-us-debt-40-trillion-inflation/cNdAd0URaBk",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T14:34:41+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T14:45:10.881573+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:QQQ",
+          "NASDAQ:TLT",
+          "NASDAQ:IEF"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z07R:0",
       "title": "GO Telecom Appoints Maziad Nasser Al Harbi As Chairman",
@@ -1738,6 +1788,25 @@
         "related": "",
         "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
+    },
+    {
+      "id": "msn:795f7f814e3355221d71eaec2fcf9ae3d3d3d7a3",
+      "title": "Warren Buffett Wrote, \"If You Wait for the Robins, Spring Will Be Over.\" History Says When ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30b3f683944664b81f2e7b7159ede0&url=https%3a%2f%2ffinance.yahoo.com%2fmarkets%2fstocks%2farticles%2fwarren-buffett-wrote-wait-robins-060301880.html&c=10698529067142531919&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Warren Buffett was early when he made his case for buying stocks in the middle of the financial crisis. In fact, the S&P 500 (SNPINDEX:^GSPC) ended the recession in June 2009 about 2% below where it ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T06:04:00+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T14:45:12.938897+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:99Bitcoins:cc2f1f465094b:0",
