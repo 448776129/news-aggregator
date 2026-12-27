@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T22:18:12.207474+08:00",
-  "count": 373,
+  "generated_at": "2026-12-27T22:21:09.528414+08:00",
+  "count": 375,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -33,11 +33,37 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 31,
+      "count": 30,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N48201V:0",
+      "title": "Japan's SMFG plans to buy India's Yes Bank, sources say",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48201V:0-japan-s-smfg-plans-to-buy-india-s-yes-bank-sources-say/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T22:13:31+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T22:21:03.238133+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:8316",
+          "NSE:YESBANK",
+          "NSE:SBIN"
+        ]
+      }
+    },
     {
       "id": "tradingview:moodys:5b75f2f4a375f:0",
       "title": "India Auctions 204 Mineral Blocks In 2026, 44 Blocks Operationalised: Mines Ministry",
@@ -4622,6 +4648,25 @@
       "published_at": "2026-12-27T12:36:02+08:00",
       "published_date": "2026-12-27",
       "fetched_at": "2026-12-27T22:18:09.570040+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:fe5ace56cbe6b2836eac76cd05a2bee67449f5d2",
+      "title": "We're witnessing the stock market do something for just the 6th time since January 1871 ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b311ecf5abf460f9a59da963dd026b5&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2ftop-stocks%2fwe-re-witnessing-the-stock-market-do-something-for-just-the-6th-time-since-january-1871-and-history-couldn-t-be-clearer-about-what-s-next-for-stocks%2far-AA2kqaSo&c=15843286834903218808&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "One time-tested metric has consistently foreshadowed directional moves on Wall Street over the last 156 years.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T12:36:02+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T22:21:04.940661+08:00",
       "crawl_date": "2026-12-27",
       "lang": "en",
       "category": "english",
