@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T02:36:15.777989+08:00",
-  "count": 31,
+  "generated_at": "2026-12-28T02:51:14.691427+08:00",
+  "count": 33,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 8,
+      "count": 10,
       "error": ""
     },
     {
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:newsbtc:b91d2b131094b:0",
+      "title": "TRON Has 91 Billion USDT. Why Can’t Traders Touch $2.32 Billion of It?",
+      "url": "https://www.newsbtc.com/altcoin-news/trx-price-tron-usdt-circulating-supply/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T02:43:56+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T02:51:09.576977+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:TRXUSD",
+          "CRYPTO:USDTUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N482053:0",
       "title": "Axis Bank says it detected cybersecurity incident but no impact on operations",
@@ -193,6 +218,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "tradingview:benzinga:7c6561581094b:0",
+      "title": "Stock of the Day: Will T-Mobile Break Out?",
+      "url": "https://www.tradingview.com/news/benzinga:7c6561581094b:0-stock-of-the-day-will-t-mobile-break-out/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T01:45:04+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T02:51:09.576977+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TMUS"
+        ]
+      }
     },
     {
       "id": "yahoo:https://www.trefis.com/stock/nvda/articles/638693/nvidia-stock-is-cheaper-than-walmart-and-90-giants/2026-12-27?.tsrc=rss",
