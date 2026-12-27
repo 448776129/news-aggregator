@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T05:51:15.217579+08:00",
-  "count": 78,
+  "generated_at": "2026-12-28T05:54:14.088893+08:00",
+  "count": 80,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 31,
+      "count": 32,
       "error": ""
     },
     {
@@ -38,6 +38,52 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N48205X:0",
+      "title": "Trump says he will let export-control bill become law without his signature",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48205X:0-trump-says-he-will-let-export-control-bill-become-law-without-his-signature/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T05:53:08+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T05:54:07.715655+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:NVDA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261227000239:0",
+      "title": "Trump Warns Chinese Invasion of Taiwan 'Inevitable' After Congress Passes Chip Bill — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261227000239:0-trump-warns-chinese-invasion-of-taiwan-inevitable-after-congress-passes-chip-bill-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T05:51:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T05:54:07.715655+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:seekingalpha:0b8745ffe094b:0",
       "title": "Vance, Bessent proposed direct Iran talks 'to avoid escalation': report",
