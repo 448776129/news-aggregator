@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-27T13:27:10.344683+08:00",
-  "count": 108,
+  "generated_at": "2026-12-27T13:30:18.948657+08:00",
+  "count": 111,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,25 @@
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/27/nvidia-s-highest-and-lowest-2027-price-targets-are-usd220-apart-here-s-where-i-land/?.tsrc=rss",
+      "title": "Nvidia's Highest and Lowest 2027 Price Targets Are $220 Apart. Here's Where I Land.",
+      "url": "https://www.fool.com/investing/2026/12/27/nvidia-s-highest-and-lowest-2027-price-targets-are-usd220-apart-here-s-where-i-land/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Wall Street’s Nvidia targets run from $130 to $350. The answer is probably in between, and that still leaves plenty of upside.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T13:20:02+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T13:30:12.800231+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "yahoo:c6e76ee9c6d4b7703bb89ce2c21bb08f971dd30e",
       "title": "Trump Defends Backing Jensen Huang: “I Don’t Want to Preside Over a Depression.” Is Nvidia Too Big to Fail?",
@@ -580,6 +599,31 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:bloomingbit:92d10da2c094b:0",
+      "title": "Manta Pacific Restores Network, Says User Funds Are Safe",
+      "url": "https://en.bloomingbit.io/feed/news/127415",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Bloomingbit",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T09:24:41+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T13:30:12.881191+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:ETHUSD",
+          "CRYPTO:MANTAUSD"
+        ]
       }
     },
     {
@@ -2432,6 +2476,25 @@
       "published_at": "2026-12-27T00:00:00+08:00",
       "published_date": "2026-12-27",
       "fetched_at": "2026-12-27T08:49:57.931301+08:00",
+      "crawl_date": "2026-12-27",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:703a4d270bc2bb16904cb9e3da97bee3c8c195d1",
+      "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b30a2646933469c80ac7f54a67e3f61&url=https%3a%2f%2fwww.bloomberg.com%2fnews%2farticles%2f2026-12-27%2fchina-s-stock-market-group-calls-for-coordinated-support-report&c=15694951099988320932&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "A report by China’s securities industry group is proposing closer coordination between state-backed stabilization funds and central bank liquidity facilities to stabilize the stock market during ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-27T00:00:00+08:00",
+      "published_date": "2026-12-27",
+      "fetched_at": "2026-12-27T13:30:14.643866+08:00",
       "crawl_date": "2026-12-27",
       "lang": "en",
       "category": "english",
