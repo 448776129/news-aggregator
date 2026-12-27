@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T03:54:20.492703+08:00",
-  "count": 44,
+  "generated_at": "2026-12-28T05:27:04.835267+08:00",
+  "count": 65,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 22,
+      "count": 23,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:the_block:d5eed9736094b:0",
+      "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+      "url": "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880?utm_source=tradingview&utm_medium=rss",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "The Block",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T05:20:35+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T05:27:00.358358+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:seekingalpha:76b42fea7094b:0",
       "title": "Trump faces pushback on potential Cuba action as Navy warship off coast",
