@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T07:03:10.233955+08:00",
-  "count": 106,
+  "generated_at": "2026-12-28T07:30:00.998557+08:00",
+  "count": 107,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 45,
+      "count": 46,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tradingview:ed2cc351d996c:0",
+      "title": "Weekly Recap: CSPC gets China trial approval for SYH2078 and pregabalin drug approval",
+      "url": "https://www.tradingview.com/news/tradingview:ed2cc351d996c:0-weekly-recap-cspc-gets-china-trial-approval-for-syh2078-and-pregabalin-drug-approval/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T07:00:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T07:29:54.970154+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:1093"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN481008:0",
       "title": "Mistral Says Responded To A Security Incident Affecting Vibe Sandboxes Used By Vibe Code And Vibe Work - A Very Minor Part Of Our Infrastructure",
