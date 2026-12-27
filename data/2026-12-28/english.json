@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 5,
+      "count": 6,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 19,
+      "count": 20,
       "error": ""
     },
     {
@@ -38,6 +38,41 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:seekingalpha:8b69d3816094b:0",
+      "title": "Trump says chip bill would lead to 'inevitable' Chinese attack on Taiwan: report",
+      "url": "https://seekingalpha.com/news/4686754-trump-says-chip-bill-would-lead-inevitable-chinese-attack-taiwan?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T04:26:50+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T04:35:11.615586+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:AMKR",
+          "NASDAQ:NVDA",
+          "TWSE:2330",
+          "NASDAQ:LRCX",
+          "NASDAQ:INTC",
+          "NASDAQ:LSCC",
+          "NASDAQ:AMAT",
+          "EURONEXT:ASML",
+          "NASDAQ:KLAC",
+          "NASDAQ:GFS",
+          "NASDAQ:ARM",
+          "NASDAQ:ALAB"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z0AV:0",
       "title": "Springer Nature Says Uncovers Cybersecurity Incident On December 24",
@@ -299,6 +334,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8957280",
+      "title": "US Democrats, some Republicans warn against Trump attack on Cuba - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "US Democrats, some Republicans warn against Trump attack on Cuba Reuters",
+      "content": "US Democrats, some Republicans warn against Trump attack on Cuba Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T03:22:39+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T04:35:11.913461+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "tradingview:seekingalpha:f1ab7d54d094b:0",
