@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T09:47:55.254097+08:00",
-  "count": 309,
+  "generated_at": "2026-12-28T09:51:36.407998+08:00",
+  "count": 313,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,68 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N48300K:0",
+      "title": "Euro set for worst year since 2015; yen on intervention watch",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48300K:0-euro-set-for-worst-year-since-2015-yen-on-intervention-watch/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T09:50:19+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T09:51:31.460971+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX:EURUSD",
+          "TVC:DXY",
+          "FX_IDC:USDJPY",
+          "FX:GBPUSD",
+          "FX:AUDUSD",
+          "FX:NZDUSD",
+          "ACTIVTRADESEB:AUDUSD",
+          "ACTIVTRADESEB:EURCHF",
+          "ACTIVTRADESEB:EURJPY",
+          "ACTIVTRADESEB:EURUSD",
+          "ACTIVTRADES:GBPUSD",
+          "ACTIVTRADESEB:NZDUSD",
+          "ACTIVTRADESEB:USDCNH",
+          "FX:USDCAD",
+          "FX:USDJPY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N48301I:0",
+      "title": "Delek Big Spring, Texas Refinery Reports Equipment Malfunction",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N48301I:0-delek-big-spring-texas-refinery-reports-equipment-malfunction/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T09:46:37+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T09:51:31.460971+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYSE:DK"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN48100F:0",
       "title": "Nichirei Corporation - Oasis Management's Announcement That It Is Considering Tender Offer Bid For Company Was Done Unilaterally",
@@ -104,6 +166,32 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:c131af35e094b:0",
+      "title": "Asian markets fall as US tightens chip export curbs on China",
+      "url": "https://www.tradingview.com/news/cnbctv:c131af35e094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T09:37:23+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T09:51:31.460971+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:KOSPI",
+          "SP:SPX",
+          "TVC:UKOIL"
+        ]
       }
     },
     {
@@ -6819,6 +6907,25 @@
       "published_at": "2026-12-28T00:15:02+08:00",
       "published_date": "2026-12-28",
       "fetched_at": "2026-12-28T09:47:52.193509+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:28851a38648fb1729ac79962bf1e5d97dc8c7a1f",
+      "title": "There Is 1 Big Obvious Risk Facing the Stock Market in 2027. But History Shows That the Biggest Risks Might Be Unimaginable.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31c0a398464663bbd4c5b0776d6a4f&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthere-is-1-big-obvious-risk-facing-the-stock-market-in-2027-but-history-shows-that-the-biggest-risks-might-be-unimaginable%2far-AA2krrAx&c=13583508282150754119&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The AI data center buildout has become a big risk for stocks in 2027. But even after unimaginable risks become reality, the S&P 500 tends to bounce back.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T00:15:02+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T09:51:33.222661+08:00",
       "crawl_date": "2026-12-28",
       "lang": "en",
       "category": "english",
