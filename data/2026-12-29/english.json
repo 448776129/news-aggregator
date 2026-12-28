@@ -1,5 +1,62 @@
 {
+  "date": "2026-12-29",
+  "category": "english",
+  "category_name": "英文新闻",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-29T00:09:50.288508+08:00",
+  "count": 16,
+  "sources": [
+    {
+      "name": "alpaca",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "finnhub",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "msn",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "tradingview",
+      "status": "ok",
+      "count": 14,
+      "error": ""
+    },
+    {
+      "name": "yahoo",
+      "status": "ok",
+      "count": 2,
+      "error": ""
+    }
+  ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html?.tsrc=rss",
+      "title": "Micron, SK Hynix slide as US removes major Chinese chipmaker from military companies list",
+      "url": "https://finance.yahoo.com/markets/article/micron-sk-hynix-slide-as-us-removes-major-chinese-chipmaker-from-military-companies-list-160509261.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The Defense Department is set to remove CXMT, China's largest memory chipmaker, from the 1260H list.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T00:05:09+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T00:09:41.174216+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:DJN_DN20261228003083:0",
       "title": "U.S. Airlines Cancel, Reroute Flights Following Strike on Cuba",
@@ -358,40 +415,5 @@
         "symbols": []
       }
     }
-  ],
-  "sources": [
-    {
-      "name": "alpaca",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    },
-    {
-      "name": "finnhub",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    },
-    {
-      "name": "msn",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    },
-    {
-      "name": "tradingview",
-      "status": "ok",
-      "count": 14,
-      "error": ""
-    },
-    {
-      "name": "yahoo",
-      "status": "ok",
-      "count": 1,
-      "error": ""
-    }
-  ],
-  "date": "2026-12-29",
-  "category": "english",
-  "generated_at": "2026-12-29T00:02:43.406278+08:00"
+  ]
 }
