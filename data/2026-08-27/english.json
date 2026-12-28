@@ -1,4 +1,42 @@
 {
+  "date": "2026-08-27",
+  "category": "english",
+  "category_name": "英文新闻",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-28T09:12:15.633290+08:00",
+  "count": 5,
+  "sources": [
+    {
+      "name": "alpaca",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "finnhub",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "msn",
+      "status": "ok",
+      "count": 1,
+      "error": ""
+    },
+    {
+      "name": "tradingview",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "yahoo",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    }
+  ],
   "items": [
     {
       "id": "msn:c9a25c79cfbed80affea2bf5b0a542f573eff66b",
@@ -75,41 +113,25 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "msn:fdae3f2bf0ce7ff3034770387299c45e34bb948e",
+      "title": "Ciena (CIEN) earnings expected to grow: Should you buy?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31b76c15cc474f9a01e321c54507c6&url=https%3a%2f%2fwww.msn.com%2fen-us%2fmoney%2feconomy%2fciena-cien-earnings-expected-to-grow-should-you-buy%2far-AA2b3jmc&c=388490357589253843&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Ciena (CIEN) is expected to deliver a year-over-year increase in earnings on higher revenues when it reports results for the quarter ended July 2026. This widely-known consensus outlook gives a good ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-08-27T16:15:00+08:00",
+      "published_date": "2026-08-27",
+      "fetched_at": "2026-12-28T09:12:14.125453+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     }
-  ],
-  "sources": [
-    {
-      "name": "alpaca",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    },
-    {
-      "name": "finnhub",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    },
-    {
-      "name": "msn",
-      "status": "ok",
-      "count": 1,
-      "error": ""
-    },
-    {
-      "name": "tradingview",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    },
-    {
-      "name": "yahoo",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    }
-  ],
-  "date": "2026-08-27",
-  "category": "english",
-  "generated_at": "2026-12-28T08:55:08.002351+08:00"
+  ]
 }
