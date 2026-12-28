@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T12:42:25.837199+08:00",
-  "count": 537,
+  "generated_at": "2026-12-28T12:45:14.013650+08:00",
+  "count": 545,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 20,
       "error": ""
     },
     {
@@ -38,6 +38,79 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z084:0",
+      "title": "Manaksia Coated Metals & Industries Receives Consent To Operate For Second Colour Coating Line",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z084:0-manaksia-coated-metals-industries-receives-consent-to-operate-for-second-colour-coating-line/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T12:44:35+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T12:45:08.201804+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:MANAKCOAT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN48100H:0",
+      "title": "Beta Drugs Receives COFEPRIS Approval For Its Oncology API Facility",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN48100H:0-beta-drugs-receives-cofepris-approval-for-its-oncology-api-facility/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T12:42:15+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T12:45:08.201804+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:BETA"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:312877e3f094b:0",
+      "title": "50% crash in four sessions: No respite for ED raid-linked stocks despite clarifications",
+      "url": "https://www.tradingview.com/news/cnbctv:312877e3f094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T12:39:19+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T12:45:08.201804+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:AGIIL",
+          "NSE:HUBTOWN"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N48306A:0",
       "title": "Indian shares edge lower as banks slip on cybersecurity incidents",
@@ -70,6 +143,31 @@
           "NSE:YESBANK",
           "TSE:8316",
           "NSE:SHALPAINTS"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:newsbtc:8707731bc094b:0",
+      "title": "Strive Bitcoin Purchases Crash 95%. Then Came 5 Words From Its CEO",
+      "url": "https://www.newsbtc.com/bitcoin-news/strive-bitcoin-purchases/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T12:34:30+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T12:45:08.201804+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ASST",
+          "CRYPTO:BTCUSD"
         ]
       }
     },
@@ -677,6 +775,30 @@
       }
     },
     {
+      "id": "tradingview:beincrypto:7b7a316c2094b:0",
+      "title": "Is Satoshi's Name Hidden in the Bitcoin Whitepaper? A Coinbase Director Checked",
+      "url": "https://beincrypto.com/coinbase-satoshi-whitepaper-pdf-discovery/?utm_source=tv-coins&utm_medium=syndication",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Beincrypto",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T12:06:01+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T12:45:08.201804+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
+    {
       "id": "tradingview:macenews:0dceb108f094b:0",
       "title": "MONDAY WHITE HOUSE SCHEDULE - Subject to additions during the day",
       "url": "https://www.tradingview.com/news/macenews:0dceb108f094b:0-monday-white-house-schedule-subject-to-additions-during-the-day/",
@@ -1080,6 +1202,31 @@
         "urgency": 2,
         "symbols": [
           "OMXSTO:SAND"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:ca2df4279094b:0",
+      "title": "Trump Reportedly Warns China Chip Export Legislation Risks World War III as Crypto Bettors Wager on Bill’s Fate",
+      "url": "https://www.tradingview.com/news/benzinga:ca2df4279094b:0-trump-reportedly-warns-china-chip-export-legislation-risks-world-war-iii-as-crypto-bettors-wager-on-bill-s-fate/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T11:43:32+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T12:45:08.201804+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:POLYMARKET",
+          "CRYPTO:POLYGUSD"
         ]
       }
     },
@@ -11667,6 +11814,25 @@
       "extra": {}
     },
     {
+      "id": "msn:79e5747ace7d977bb2d78fcb03019b60110eea4c",
+      "title": "There Is 1 Big Obvious Risk Facing the Stock Market in 2027. But History Shows That the Biggest Risks Might Be Unimaginable.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31e9541303455c853c4a4d7dd0dd58&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthere-is-1-big-obvious-risk-facing-the-stock-market-in-2027-but-history-shows-that-the-biggest-risks-might-be-unimaginable%2far-AA2krrAx&c=13583508282150754119&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The AI data center buildout has become a big risk for stocks in 2027. But even after unimaginable risks become reality, the S&P 500 tends to bounce back.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T00:15:02+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T12:45:10.022481+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "msn:fa31c7719dca88b9cf56516c273b0d9161249825",
       "title": "Stock market in the last week of 2026: Keep an eye on IIP data, crude oil and these factors",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31dd61bdd741efa99e20c9717d75ac&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fstock-market-in-the-last-week-of-2026-keep-an-eye-on-iip-data-crude-oil-and-these-factors%2far-AA2krpgf&c=13998780292083804120&mkt=en-us",
@@ -11989,6 +12155,25 @@
       "published_at": "2026-12-28T00:00:00+08:00",
       "published_date": "2026-12-28",
       "fetched_at": "2026-12-28T12:42:23.866304+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:0b785e1430339e50739561600f8293ec88ed9c3e",
+      "title": "If a Stock Market Crash Hits in 2027, These Healthcare Stocks Have History on Their Side",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31e9541303455c853c4a4d7dd0dd58&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2fstock-market-crash-hits-2027-035002320.html&c=8830629358629095893&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The healthcare sector tends to be resilient throughout the business cycle, making it a safe-haven option during a market crash.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T00:00:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T12:45:10.022481+08:00",
       "crawl_date": "2026-12-28",
       "lang": "en",
       "category": "english",
