@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T12:06:02.310869+08:00",
-  "count": 483,
+  "generated_at": "2026-12-28T12:09:24.153438+08:00",
+  "count": 488,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 4,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,76 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N483065:0",
+      "title": "Dr Reddy's Laboratories a buy despite CEO stepping down, brokerages say",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N483065:0-dr-reddy-s-laboratories-a-buy-despite-ceo-stepping-down-brokerages-say/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T12:07:45+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T12:09:17.545391+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:DRREDDY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:macenews:0dceb108f094b:0",
+      "title": "MONDAY WHITE HOUSE SCHEDULE - Subject to additions during the day",
+      "url": "https://www.tradingview.com/news/macenews:0dceb108f094b:0-monday-white-house-schedule-subject-to-additions-during-the-day/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Mace News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T12:04:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T12:09:17.545391+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N48303C:0",
+      "title": "Thailand approves $400 million in new investment by Delta Electronics",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48303C:0-thailand-approves-400-million-in-new-investment-by-delta-electronics/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T12:03:42+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T12:09:17.545391+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SET:DELTA"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z0B0:0",
       "title": "Eat&Holdings Co Ltd - Notice Regarding Construction Of Non-Current Asset (New Kyushu Plant)",
@@ -10635,6 +10705,25 @@
       "extra": {}
     },
     {
+      "id": "msn:1ecea34c6a5be3def4a2b0428951506aa965d2d1",
+      "title": "There Is 1 Big Obvious Risk Facing the Stock Market in 2027. But History Shows That the Biggest Risks Might Be Unimaginable.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31e0ed07be46d9ac5f676f7c3ad808&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthere-is-1-big-obvious-risk-facing-the-stock-market-in-2027-but-history-shows-that-the-biggest-risks-might-be-unimaginable%2far-AA2krrAx&c=13583508282150754119&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The AI data center buildout has become a big risk for stocks in 2027. But even after unimaginable risks become reality, the S&P 500 tends to bounce back.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T00:15:02+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T12:09:19.496987+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "msn:fa31c7719dca88b9cf56516c273b0d9161249825",
       "title": "Stock market in the last week of 2026: Keep an eye on IIP data, crude oil and these factors",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31dd61bdd741efa99e20c9717d75ac&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fstock-market-in-the-last-week-of-2026-keep-an-eye-on-iip-data-crude-oil-and-these-factors%2far-AA2krpgf&c=13998780292083804120&mkt=en-us",
@@ -10805,6 +10894,25 @@
       "published_at": "2026-12-28T00:00:00+08:00",
       "published_date": "2026-12-28",
       "fetched_at": "2026-12-28T12:05:59.861983+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d062814443823acfd82cbaddd816b0617617dfae",
+      "title": "If a Stock Market Crash Hits in 2027, These Healthcare Stocks Have History on Their Side",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31e0ed07be46d9ac5f676f7c3ad808&url=https%3a%2f%2ffinance.yahoo.com%2fhealthcare%2farticles%2fstock-market-crash-hits-2027-035002320.html&c=8830629358629095893&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The healthcare sector tends to be resilient throughout the business cycle, making it a safe-haven option during a market crash.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T00:00:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T12:09:19.496987+08:00",
       "crawl_date": "2026-12-28",
       "lang": "en",
       "category": "english",
