@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T19:33:13.386288+08:00",
-  "count": 1801,
+  "generated_at": "2026-12-28T19:36:13.141678+08:00",
+  "count": 1823,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 32,
+      "count": 34,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 10,
       "error": ""
     },
     {
@@ -38,6 +38,152 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N4830IC:0",
+      "title": "India bonds hemmed in by oil risks, cash crunch",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N4830IC:0-india-bonds-hemmed-in-by-oil-risks-cash-crunch/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T19:33:34+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:07.484849+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:57811938b6a63:0",
+      "title": "Tencent Music Chief Financial Officer Sold Shares Worth Over $1M",
+      "url": "https://www.tradingview.com/news/tradingview:57811938b6a63:0-tencent-music-chief-financial-officer-sold-shares-worth-over-1m/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T19:31:46+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:07.484849+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:1698"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N4830KA:0",
+      "title": "Pengxin International Mining's Board Elects Chairman",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N4830KA:0-pengxin-international-mining-s-board-elects-chairman/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T19:31:17+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:07.484849+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SSE:600490"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:5b0c484057bc1:0",
+      "title": "DAX Hits 6-Week High, Extends Winning Streak To Sixth Day",
+      "url": "https://www.tradingview.com/news/dpa_afx:5b0c484057bc1:0-dax-hits-6-week-high-extends-winning-streak-to-sixth-day/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T19:30:53+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:07.484849+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:DAX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:0ae61a2624e6d:0",
+      "title": "Yen Falls Against Majors",
+      "url": "https://www.tradingview.com/news/dpa_afx:0ae61a2624e6d:0-yen-falls-against-majors/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T19:30:20+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:07.484849+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ACTIVTRADESEB:EURJPY",
+          "FX:USDJPY",
+          "ACTIVTRADESEB:CHFJPY",
+          "ACTIVTRADESEB:GBPJPY",
+          "ACTIVTRADESEB:CADJPY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261228001288:0",
+      "title": "U.S. Political, Economic Calendar - Week Ahead",
+      "url": "https://www.tradingview.com/news/DJN_DN20261228001288:0-u-s-political-economic-calendar-week-ahead/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T19:30:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:07.484849+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261228001287:0",
       "title": "Dollar Strengthens After Cuba Strike — WSJ",
@@ -401,6 +547,28 @@
       }
     },
     {
+      "id": "tradingview:chainwire:a213ba385094b:0",
+      "title": "Bybit Reinforces Support for VIP Clients With Extended Tier Protection",
+      "url": "https://chainwire.org/2026/12/28/bybit-reinforces-support-for-vip-clients-with-extended-tier-protection/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Chainwire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T19:13:59+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:07.484849+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
       "id": "tradingview:tradingview:949da3d7f5a70:0",
       "title": "STRATS SM Trust for Wal-Mart Stores Securities, Series 2005-4 Pays $56,011 in Interest",
       "url": "https://www.tradingview.com/news/tradingview:949da3d7f5a70:0-strats-sm-trust-for-wal-mart-stores-securities-series-2005-4-pays-56-011-in-interest/",
@@ -469,6 +637,30 @@
         "urgency": 2,
         "symbols": [
           "NYSE:GJH"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:gurufocus:40cd25e63094b:0",
+      "title": "Rocket Lab Enters 2027 With Over 100 Launches in Backlog",
+      "url": "https://www.gurufocus.com/news/9272987/rocket-lab-enters-2027-with-over-100-launches-in-backlog",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GuruFocus",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T19:11:55+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:07.484849+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:RKLB"
         ]
       }
     },
@@ -731,6 +923,54 @@
         "urgency": 2,
         "symbols": [
           "NSE:SUNCLAY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:616d35432b0ae:0",
+      "title": "Brenntag SE (BNR) BlackRock Reports 5.27% Total Voting Rights",
+      "url": "https://www.tradingview.com/news/tradingview:616d35432b0ae:0-brenntag-se-bnr-blackrock-reports-5-27-total-voting-rights/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T19:05:03+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:07.484849+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:BNR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:efcf76627094b:0",
+      "title": "Brenntag SE: Release according to Article 40, Section 1 of the WpHG [the German Securities Trading Act] with the objective of Europe-wide distribution",
+      "url": "https://www.eqs-news.com/news/voting-rights/blackrock-inc-wilmington-delaware-united-states-of-america-usa/14071a5c-22fb-45c5-b33f-c92be6afd2a8_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T19:05:03+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:07.484849+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "XETR:BNR"
         ]
       }
     },
@@ -2228,6 +2468,30 @@
       }
     },
     {
+      "id": "finnhub:8960217",
+      "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Iran says no talks with US unless sanctions lifted, naval blockade ended Reuters",
+      "content": "Iran says no talks with US unless sanctions lifted, naval blockade ended Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T18:39:05+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:07.679579+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN48101L:0",
       "title": "American Airlines Says All 24 Flights To And From Cuba Have Been Canceled Monday - CNBC",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN48101L:0-american-airlines-says-all-24-flights-to-and-from-cuba-have-been-canceled-monday-cnbc/",
@@ -3245,6 +3509,30 @@
         "symbols": [
           "HKEX:3257"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8960218",
+      "title": "Slovak PM Fico, Putin discuss Ukraine and energy supplies at informal Kremlin talks - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHl5djVkeGpkSG44ZjA5aE5pTDNEczBYd3ZORk1LZm1wZlppZy1OS090VUh1YmtPMmhNaXpvSEwyV0RzOU5VUXR0b2J3bldzejEzeENmUXc4ajJzclpYV200d01ocXdFYTdsa3BSWHFQQVJJa3ozTXFaLTFjWXlxTGpuM1J5a0pQOUJab2tXS2lxY1gzdGVlSGk2Rk9rRnJfcG5qNnNtVmFfdU9nalNYdmhfVnFrQXRK?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Slovak PM Fico, Putin discuss Ukraine and energy supplies at informal Kremlin talks Reuters",
+      "content": "Slovak PM Fico, Putin discuss Ukraine and energy supplies at informal Kremlin talks Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T18:17:40+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:07.679579+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -19483,6 +19771,25 @@
       }
     },
     {
+      "id": "msn:f6cede4b8488d9f3fb30e01731fbf4c0ad881fc9",
+      "title": "Stock Market Today: Stock Futures Drop After U.S. Strikes Cuba",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3249a76297422aa3f9692f13de7271&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-28-2026&c=11278224401776485719&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T11:29:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:09.333197+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:cointelegraph:4dd1b6da5094b:0",
       "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
       "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
@@ -19602,6 +19909,25 @@
       }
     },
     {
+      "id": "msn:57502de9fbb727df5368e8a1a96ec312d3795636",
+      "title": "Vanguard Morningstar Total Stock Market ETF",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3249a76297422aa3f9692f13de7271&url=https%3a%2f%2fwww.businessinsider.com%2fmarkets%2fetfs%2fvanguard-morningstar-total-stock-market-etf-us9229087690&c=10650382330498849427&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live Vanguard Morningstar Total Stock Market ETF price, chart, historical prices and fund holdings from Markets Insider.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T11:15:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:09.333197+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "yahoo:https://www.fool.com/investing/2026/12/27/an-equal-weight-etf-could-hedge-mega-cap-risk-when-investing-in-the-s-and-p-500-index-gspc-here-s-the-catch/?.tsrc=rss",
       "title": "An Equal-Weight ETF Could Hedge Mega-Cap Risk When Investing in the S&P 500 Index (GSPC). Here's the Catch.",
       "url": "https://www.fool.com/investing/2026/12/27/an-equal-weight-etf-could-hedge-mega-cap-risk-when-investing-in-the-s-and-p-500-index-gspc-here-s-the-catch/?.tsrc=rss",
@@ -19670,6 +19996,25 @@
           "TSE:8316"
         ]
       }
+    },
+    {
+      "id": "msn:388dbdbedad61f8a4165a62ab62f46a77aa26b93",
+      "title": "The Stock Market Just Did Something for Only the 5th Time in 40 Years. History Says This Will Happen in 2027.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3249a76297422aa3f9692f13de7271&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthe-stock-market-just-did-something-for-only-the-5th-time-in-40-years-history-says-this-will-happen-in-2027%2far-AA2ktpdn&c=3797098309514912473&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The S&P 500 just recorded its strongest pre-Christmas rally in history, and prominent Wall Street strategists expect more gains in the new year.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T11:12:02+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:09.333197+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:prnewswire:7c6cd63eab396:0",
@@ -19836,6 +20181,25 @@
           "NSE:YESBANK"
         ]
       }
+    },
+    {
+      "id": "msn:467cf2164520692e80638f94053d637bdf82ff9e",
+      "title": "US stock bull market under pressure as 2027 kicks off",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3249a76297422aa3f9692f13de7271&url=https%3a%2f%2fwww.reuters.com%2fbusiness%2ffinance%2fus-stock-bull-market-under-pressure-2027-kicks-off-2026-12-28%2f&c=11228139074416516780&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Rampant uncertainty about the AI trade, rising interest rates and diminishing corporate profit growth will challenge 2027 performance for a US stock market already on shaky ground.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T11:02:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:09.333197+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN48100G:0",
@@ -20152,6 +20516,25 @@
       "extra": {}
     },
     {
+      "id": "msn:2a4c2715de4b348b6bf75d1ca7474b6c7c73927b",
+      "title": "Stock Market Investors Just Got a $130 Billion Warning About President Trump's Economy",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3249a76297422aa3f9692f13de7271&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fstock-market-investors-just-got-a-130-billion-warning-about-president-trumps-economy%2far-AA2kswge&c=2097270239540499126&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Excessive government spending could keep interest rates elevated in 2027, creating a significant headwind for the stock market.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T10:48:01+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:09.333197+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20261227000526:0",
       "title": "Gold Falls Amid Expectations for More Rate Hikes — Market Talk",
       "url": "https://www.tradingview.com/news/DJN_DN20261227000526:0-gold-falls-amid-expectations-for-more-rate-hikes-market-talk/",
@@ -20213,6 +20596,25 @@
       "published_at": "2026-12-28T10:48:00+08:00",
       "published_date": "2026-12-28",
       "fetched_at": "2026-12-28T19:16:13.587552+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:cf20b7cddd280fe821659e35345786c0fd8be450",
+      "title": "Honasa Consumer, Marico are Elara Capital's top FMCG picks for 2027; sees 25% earnings growth",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3249a7c2b54d1fbe89a0c04f112e9c&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fstocks%2fhonasa-consumer-mamaearth-marico-top-fmcg-stock-picks-2027-elara-capital-alpha-article-20061243.htm&c=73476258706773665&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Amit Purohit, Senior Vice President at Elara Capital, explains why Honasa Consumer could achieve its margin target ahead of schedule, discusses Marico's earnings outlook and identifies opportunities ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T10:48:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:09.333197+08:00",
       "crawl_date": "2026-12-28",
       "lang": "en",
       "category": "english",
@@ -20602,6 +21004,25 @@
       "published_at": "2026-12-28T10:37:00+08:00",
       "published_date": "2026-12-28",
       "fetched_at": "2026-12-28T19:16:13.587552+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:2d2b20be1c8d84cd13ed90358f08a230b0323717",
+      "title": "Lupin q2 earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3249a7c2b54d1fbe89a0c04f112e9c&url=https%3a%2f%2feconomictimes.indiatimes.com%2fmarkets%2flupin-q2-earnings&c=12063221153337273715&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Lupin shares saw an uptick after Jefferies raised its target price and reiterated a “Buy” rating post-strong Q2 results. The US business hit a multi-year high with $315 million in sales, supported by ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T10:37:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:09.333197+08:00",
       "crawl_date": "2026-12-28",
       "lang": "en",
       "category": "english",
@@ -26149,6 +26570,25 @@
       "extra": {}
     },
     {
+      "id": "msn:2bb26222b315a379915c9882bb513d25a611385d",
+      "title": "高股息+高成长+高盈利，这12股超跌！",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3249a76297422aa3f9692f13de7271&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fmarketresearch%2f2026-12-28%2fdoc-inkfrvsm4663953.shtml&c=16922020967021673664&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "把时间拉长，千元股从来不是常客。以收盘价（不复权）统计，A股先后有11只个股收盘价曾站上千元大关。 其中7只收盘价超千元的交易日超过100个，贵州茅台停留时间最长，寒武纪、 石头科技 ( 163.310, 2.31, 1.43%) 、 源杰科技 ( 654.000, -63.00, -8.79%) 紧随其后。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T07:38:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:09.333197+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "msn:4e85fc4f1fc8a86b272dbc301be15b9efd378bfd",
       "title": "Nifty may cross 30,000 by FY29 as earnings recover; Motilal Oswal sees double-digit growth",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b321f14ecfb4c36a29c02337586d807&url=https%3a%2f%2fwww.cnbctv18.com%2fmarket%2fnifty-30000-target-fy29-earnings-growth-motilal-oswal-gautam-duggad-alpha-article-20061353.htm&c=5105339664034166562&mkt=en-us",
@@ -31228,6 +31668,25 @@
       "extra": {}
     },
     {
+      "id": "msn:1ce8f48199f37363a3bbcbeebd35748debe8852c",
+      "title": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3249a7c2b54d1fbe89a0c04f112e9c&url=https%3a%2f%2ffinance.yahoo.com%2ftechnology%2farticles%2fnvda-intc-mu-rating-coming-051036185.html&c=4857988938622211909&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "If earnings estimates hold, investors may begin paying higher multiples for chip stocks again, WTS said in a note.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T05:10:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:09.333197+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "msn:2d7f4d4b36d522cb604051584ffdd25d35e45eb6",
       "title": "The Stock Market Could Start 2027 With Something It Hasn't Faced in 25 Years. History Says ...",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31f06184264fc3bae9f968e1ac6919&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f28%2fthe-stock-market-could-start-2027-with-something-it-hasn-t-faced-in-25-years-history-says-how-stocks-tend-to-do%2f&c=3031841505149628968&mkt=en-us",
@@ -35791,6 +36250,25 @@
       "published_at": "2026-12-28T01:10:00+08:00",
       "published_date": "2026-12-28",
       "fetched_at": "2026-12-28T17:41:29.999899+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4258c9e1ef32c56bcdba0ef96b4c3e227adb45fc",
+      "title": "午后，两股直线涨停！发生了什么？",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3249a76297422aa3f9692f13de7271&url=https%3a%2f%2ffinance.sina.com.cn%2fstock%2fmarketresearch%2f2026-12-28%2fdoc-inkfsnqc4587156.shtml&c=869729423764944417&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "今日午后，网络安全概念股 安妮股份 ( 7.990, 0.73, 10.06%) 、 榕基软件 ( 6.940, 0.63, 9.98%) 直线涨停。此外，网络安全板块多只个股涨停，包括 天融信 ( 9.320, 0.85, 10.04%) 、 通鼎互联 ( 12.310, 1.12, 10.01%) 、 永鼎股份 ( 20.670, 1.88, 10.01%) 等。",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T01:10:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T19:36:09.333197+08:00",
       "crawl_date": "2026-12-28",
       "lang": "en",
       "category": "english",
