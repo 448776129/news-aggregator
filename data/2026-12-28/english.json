@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T10:33:15.250185+08:00",
-  "count": 362,
+  "generated_at": "2026-12-28T10:36:14.229032+08:00",
+  "count": 372,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,148 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N48302Z:0",
+      "title": "Singapore cyber breach led to unauthorised transfers, says Malayan Banking",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N48302Z:0-singapore-cyber-breach-led-to-unauthorised-transfers-says-malayan-banking/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T10:33:25+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T10:36:09.162234+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MYX:MAYBANK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N483038:0",
+      "title": "Indian shares likely to open higher on steady oil",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N483038:0-indian-shares-likely-to-open-higher-on-steady-oil/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T10:30:54+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T10:36:09.162234+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEEUR:BRN1!",
+          "NSEIX:NIFTY1!",
+          "NSE:NIFTY",
+          "BSE:SENSEX",
+          "NSE:AXISBANK",
+          "NSE:YESBANK",
+          "TSE:8316",
+          "NSE:PGEL",
+          "NSE:BANKINDIA",
+          "NSE:HCC",
+          "NSE:OLECTRA",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N48302U:0",
+      "title": "Japan's Nikkei falls on chip industry worries",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N48302U:0-japan-s-nikkei-falls-on-chip-industry-worries/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T10:26:27+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T10:36:09.162234+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:NI225",
+          "TSE:TOPIX",
+          "TSE:6857",
+          "TSE:8035",
+          "TSE:285A",
+          "TSE:9983",
+          "TSE:6098",
+          "TSE:5803",
+          "TSE:5801",
+          "TSE:2871",
+          "TSE:8316",
+          "NSE:YESBANK",
+          "TSE:8306"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N48301Z:0",
+      "title": "Petroecuador resumes crude oil exports from Esmeraldas refinery after emergency",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48301Z:0-petroecuador-resumes-crude-oil-exports-from-esmeraldas-refinery-after-emergency/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T10:26:08+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T10:36:09.162234+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261227000508:0",
+      "title": "Singapore Dollar Weakens Slightly Amid Risk-Off Sentiment — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261227000508:0-singapore-dollar-weakens-slightly-amid-risk-off-sentiment-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T10:25:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T10:36:09.162234+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261227000503:0",
       "title": "Asian Equities Slip Amid Renewed Concerns Over U.S. Chip-Export Curbs",
@@ -778,6 +920,54 @@
           "KRX:KOSPI",
           "SP:SPX",
           "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:298cd4d31094b:0",
+      "title": "Everest Medicines Enters into an Exclusive Licensing Agreement with SinoCelltech for SCT650C in Greater China",
+      "url": "https://www.eqs-news.com/news/press-release/everest-medicines-enters-into-an-exclusive-licensing-agreement-with-sinocelltech-for-sct650c-in-greater-china/c783f36a-b066-4530-a35b-60ebe992a0cc_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T09:36:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T10:36:09.162234+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:1952"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tradingview:38c5103d55193:0",
+      "title": "Everest Medicines Pays RMB220M Upfront for SCT650C Rights",
+      "url": "https://www.tradingview.com/news/tradingview:38c5103d55193:0-everest-medicines-pays-rmb220m-upfront-for-sct650c-rights/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "TradingView",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T09:36:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T10:36:09.162234+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:1952"
         ]
       }
     },
@@ -5959,6 +6149,25 @@
       }
     },
     {
+      "id": "msn:bb0d088ea3785d161bd3d7028ceb3374811d6f30",
+      "title": "Could SpaceX Stock Repeat Facebook's IPO Success? Here's What a $10,000 Investment Could Be ...",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31cb192168478c84c70083e6b7ba1d&url=https%3a%2f%2fwww.fool.com%2finvesting%2f2026%2f12%2f27%2fcould-spacex-stock-repeat-facebook-s-ipo-success-here-s-what-a-usd10-000-investment-could-be-worth-by-2031%2f&c=2511110965061616018&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Based on Meta's stock price performance after its IPO, a $10,000 investment in SpaceX may be worth the risk, but it could take a few years to see a return.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T02:30:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T10:36:11.051724+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN47Z0AU:0",
       "title": "Axis Bank Says Detected A Cyber Security Incident",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47Z0AU:0-axis-bank-says-detected-a-cyber-security-incident/",
@@ -6279,6 +6488,25 @@
       "published_at": "2026-12-28T01:09:00+08:00",
       "published_date": "2026-12-28",
       "fetched_at": "2026-12-28T09:57:01.172085+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:9cf9ebbe77374b3d113ab16556521a268fbe3556",
+      "title": "Lupin q2 earnings",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31cb19a8a44fe4a7591c648bd20bff&url=https%3a%2f%2feconomictimes.indiatimes.com%2fmarkets%2flupin-q2-earnings&c=12063221153337273715&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Lupin shares saw an uptick after Jefferies raised its target price and reiterated a “Buy” rating post-strong Q2 results. The US business hit a multi-year high with $315 million in sales, supported by ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T01:09:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T10:36:11.051724+08:00",
       "crawl_date": "2026-12-28",
       "lang": "en",
       "category": "english",
@@ -7993,6 +8221,25 @@
       "published_at": "2026-12-28T00:15:02+08:00",
       "published_date": "2026-12-28",
       "fetched_at": "2026-12-28T10:33:10.782031+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:ac49aaf1afdc1a7a417504d340fd64a86f2c8b77",
+      "title": "There Is 1 Big Obvious Risk Facing the Stock Market in 2027. But History Shows That the Biggest Risks Might Be Unimaginable.",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31cb192168478c84c70083e6b7ba1d&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fthere-is-1-big-obvious-risk-facing-the-stock-market-in-2027-but-history-shows-that-the-biggest-risks-might-be-unimaginable%2far-AA2krrAx&c=13583508282150754119&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "The AI data center buildout has become a big risk for stocks in 2027. But even after unimaginable risks become reality, the S&P 500 tends to bounce back.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T00:15:02+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T10:36:11.051724+08:00",
       "crawl_date": "2026-12-28",
       "lang": "en",
       "category": "english",
