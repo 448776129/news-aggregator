@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 17,
+      "count": 18,
       "error": ""
     },
     {
@@ -33,11 +33,133 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 40,
+      "count": 41,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261228005227_20261228005227:0",
+      "title": "Nikkei Futures Open 650 Points Higher at 60765 on SGX",
+      "url": "https://www.tradingview.com/news/DJN_DN20261228005227_20261228005227:0-nikkei-futures-open-650-points-higher-at-60765-on-sgx/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T07:31:00+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T07:35:32.266877+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:dpa_afx:a48dda0c514d0:0",
+      "title": "Japan Stock Market May See Continued Consolidation",
+      "url": "https://www.tradingview.com/news/dpa_afx:a48dda0c514d0:0-japan-stock-market-may-see-continued-consolidation/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "dpa-AFX",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T07:30:24+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T07:35:32.266877+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:NI225"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:447ddb377094b:0",
+      "title": "Dow Jones, Nasdaq shrug off US attack on Cuba, but Dollar rally impacts asset classes",
+      "url": "https://www.tradingview.com/news/cnbctv:447ddb377094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T07:28:50+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T07:35:32.266877+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:DJI",
+          "NASDAQ:IXIC",
+          "TVC:DXY",
+          "FX:USDJPY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N4830SB:0",
+      "title": "US judge closes Musk, Tesla fund created through SEC settlement",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N4830SB:0-us-judge-closes-musk-tesla-fund-created-through-sec-settlement/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T07:24:00+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T07:35:32.266877+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA",
+          "NASDAQ:SPCX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:718bf0a40094b:0",
+      "title": "Lululemon Faces ‘Terrible Holiday’ As Privately Held Alo Opens Nearby Stores, Says Analyst",
+      "url": "https://stocktwits.com/news-articles/markets/equity/lululemon-faces-terrible-holiday-as-privately-held-alo-opens-nearby-stores-says-analyst/cNduRjRRaaK",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T07:22:10+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T07:35:32.266877+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:LULU"
+        ]
+      }
+    },
     {
       "id": "yahoo:https://www.fool.com/investing/2026/12/28/would-warren-buffett-buy-nvidia-right-now/?.tsrc=rss",
       "title": "Would Warren Buffett Buy Nvidia Right Now?",
@@ -177,6 +299,25 @@
           "NASDAQ:AAPL"
         ]
       }
+    },
+    {
+      "id": "yahoo:0f1805b57a5d4e4e16f7676c7b000ebff103316a",
+      "title": "AAPL Stock On Track To Be Top Gainer Among Mag7 In 2026; This Analyst Thinks Siri AI Could Decide Its 2027 Performance",
+      "url": "https://stocktwits.com/news-articles/markets/equity/aapl-stock-on-track-to-be-top-gainer-among-mag7-in-2026-this-analyst-thinks-siri-ai-could-decide-its-2027-performance/cNduRXaRaa0?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Apple outperformed its peers in 2026, but sustaining that momentum will depend on Siri’s AI developments, analysts at Monness Crespi Hardt think.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T07:16:06+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T07:35:32.067134+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N4830KQ:0",
@@ -686,6 +827,28 @@
         "symbols": [
           "NASDAQ:OFAL"
         ]
+      }
+    },
+    {
+      "id": "tradingview:eqs:9012a7019094b:0",
+      "title": "Liveops Highlights Cost Savings From Moving Support Work to the Philippines",
+      "url": "https://www.eqs-news.com/news/corporate-news/liveops-highlights-cost-savings-from-moving-support-work-to-the-philippines/391e90bd-e8bb-404a-9659-86e9eb3980ed_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T06:38:11+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T07:35:32.266877+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -11418,6 +11581,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8962465",
+      "title": "Chess-India's Venkatesh wins world rapid title ahead of Carlsen - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPSmFsT2d6UUw3Z3ZQOWlaT2R1UHJpeWxkOVpPbEdKOGxQdndFUHJHU1BNX1FzMEJMamVfVEVNdDFKeEowa1c2MlRmTENvWFNFQ3NDQ2RueEptUVV3UlNuMUJJbWZVc1BsWUQxcFZFSUV2LVNRZXlHSDk3d2RNaXhrZjByVHB6MmUxTHBTeHlhTHZDVWZCX1c3NC1mN2NacGcwVFZtMg?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Chess-India's Venkatesh wins world rapid title ahead of Carlsen Reuters",
+      "content": "Chess-India's Venkatesh wins world rapid title ahead of Carlsen Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T02:00:11+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T07:35:32.865636+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
