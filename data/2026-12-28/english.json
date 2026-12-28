@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T08:06:23.362537+08:00",
-  "count": 164,
+  "generated_at": "2026-12-28T08:12:00.722674+08:00",
+  "count": 167,
   "sources": [
     {
       "name": "alpaca",
@@ -39,6 +39,32 @@
   ],
   "items": [
     {
+      "id": "tradingview:macenews:437429523094b:0",
+      "title": "JAPAN NOV M/M INDUSTRIAL OUTPUT RISE LED BY HIGHER PRODUCTION OF CHIP-MAKING EQUIPMENT AFTER PULLBACK IN OCT",
+      "url": "https://www.tradingview.com/news/macenews:437429523094b:0-japan-nov-m-m-industrial-output-rise-led-by-higher-production-of-chip-making-equipment-after-pullback-in-oct/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Mace News",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T08:07:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T08:11:56.516771+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "FX:USDJPY",
+          "TVC:NI225",
+          "ACTIVTRADESEB:EURJPY"
+        ]
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261227000344_20261227000344:0",
       "title": "South Korea's Kospi Stock Index Opens 1.4% Lower at 5173.20",
       "url": "https://www.tradingview.com/news/DJN_DN20261227000344_20261227000344:0-south-korea-s-kospi-stock-index-opens-1-4-lower-at-5173-20/",
@@ -58,6 +84,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261227000345:0",
+      "title": "Yes Bank Board to Meet This Week to Consider Fund Raising",
+      "url": "https://www.tradingview.com/news/DJN_DN20261227000345:0-yes-bank-board-to-meet-this-week-to-consider-fund-raising/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T08:06:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T08:11:56.516771+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:YESBANK"
+        ]
       }
     },
     {
@@ -229,6 +279,30 @@
           "FX:USDJPY",
           "TVC:NI225",
           "ACTIVTRADESEB:EURJPY"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_P8N46G03X:0",
+      "title": "BOJ debated inflationary impact of weak yen, December meeting summary shows",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46G03X:0-boj-debated-inflationary-impact-of-weak-yen-december-meeting-summary-shows/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T07:56:13+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T08:11:56.516771+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:8301"
         ]
       }
     },
