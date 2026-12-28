@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T11:03:08.703683+08:00",
-  "count": 407,
+  "generated_at": "2026-12-28T11:06:24.470028+08:00",
+  "count": 412,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 19,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,99 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261227000541:0",
+      "title": "Yes Bank Board to Meet This Week to Consider Fundraising — Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261227000541:0-yes-bank-board-to-meet-this-week-to-consider-fundraising-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T11:03:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T11:06:17.418991+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:YESBANK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_FWN48100G:0",
+      "title": "Sumitomo Mitsui Financial Group - True That We Are Considering Taking Additional Stake In Yes Bank",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN48100G:0-sumitomo-mitsui-financial-group-true-that-we-are-considering-taking-additional-stake-in-yes-bank/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T11:01:47+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T11:06:17.418991+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TSE:8316",
+          "NSE:YESBANK"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261227000539:0",
+      "title": "China Has Edge Over U.S. as It Races to Bring Robots to Battlefield — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20261227000539:0-china-has-edge-over-u-s-as-it-races-to-bring-robots-to-battlefield-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T11:00:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T11:06:17.418991+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N48205O:0",
+      "title": "German job market set to stay 'lacklustre' in 2027, says labour office head",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48205O:0-german-job-market-set-to-stay-lacklustre-in-2027-says-labour-office-head/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T11:00:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T11:06:17.418991+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N48301J:0",
       "title": "Shanghai copper rises over 1% as supply tightness deepens",
@@ -5740,6 +5833,30 @@
         "symbols": [
           "SSE:601005"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8958494",
+      "title": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPek92Mkx0aHluQzlVbGlLdEpDQ19OUndzdWdwU1J2dFBPU190am1BT0FMaDFHaFo5YnNQaWcwbEtvcEhqOW9EWWZsM0d6UEJDV3pmbkM2R1NaNkluaElRaHprV0Y2SHR5dFZZMXdyWjh4VThWRUtUa29fa2xuVVBibVZJbXR0LWo1aU54Mlk5Ty13aWxiVGdDb08yNDFVbkxvaE5vbVVwYk9CQUh5Mno0cDQ4ay1FNHRF?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says Reuters",
+      "content": "Tanker struck by unknown projectile off Oman's Khasab, UKMTO says Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T05:39:10+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T11:06:17.592890+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
