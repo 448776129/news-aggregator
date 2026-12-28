@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-28T11:33:09.935113+08:00",
-  "count": 442,
+  "generated_at": "2026-12-28T11:36:09.684515+08:00",
+  "count": 445,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 19,
+      "count": 20,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -112,6 +112,30 @@
         "urgency": 2,
         "symbols": [
           "SGX:FEF1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cointelegraph:4dd1b6da5094b:0",
+      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+      "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss-trading-view&utm_campaign=rss_partner_inbound",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Cointelegraph",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T11:28:24+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T11:36:04.089331+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
         ]
       }
     },
@@ -1226,6 +1250,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8958594",
+      "title": "Oil falls as US push for direct talks with Iran reduces Middle East tensions - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Oil falls as US push for direct talks with Iran reduces Middle East tensions Reuters",
+      "content": "Oil falls as US push for direct talks with Iran reduces Middle East tensions Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T10:24:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T11:36:04.362638+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -7042,6 +7090,25 @@
       "published_at": "2026-12-28T03:21:00+08:00",
       "published_date": "2026-12-28",
       "fetched_at": "2026-12-28T09:24:11.799371+08:00",
+      "crawl_date": "2026-12-28",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:b5c0425089b11835f42b95d8435c47fee47b3423",
+      "title": "Stock Market LIVE Updates, Sensex Today: Markets Likely To Open Flat Amid Foreign Outflows",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31d9246f1146eab4233d0525ad9244&url=https%3a%2f%2fwww.ndtv.com%2fbusiness-news%2fstock-market-sensex-share-market-nifty-live-updates-today-28-december-oil-prices-12519520&c=2802314730805082237&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Stock Market Live Updates: Indian equity benchmarks are likely to open flat on Monday. According to SEBI's Investor Survey 2025, 98 per cent of Indian households were familiar with fixed and recurring ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-28T03:20:00+08:00",
+      "published_date": "2026-12-28",
+      "fetched_at": "2026-12-28T11:36:06.247661+08:00",
       "crawl_date": "2026-12-28",
       "lang": "en",
       "category": "english",
