@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-29T13:24:17.057622+08:00",
-  "count": 1247,
+  "generated_at": "2026-12-29T13:27:24.855028+08:00",
+  "count": 1254,
   "sources": [
     {
       "name": "alpaca",
@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 25,
+      "count": 0,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 3,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-29:newsml_FWN483093:0",
+      "title": "SANOFI : TD COWEN RAISES TARGET PRICE TO EUR 115 FROM EUR 99",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-29:newsml_FWN483093:0-sanofi-td-cowen-raises-target-price-to-eur-115-from-eur-99/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T13:26:03+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T13:27:09.440873+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "EURONEXT:SAN"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN48307X:0",
       "title": "Naf Signs Contract For New Premix Feed Additives Plant Equipment",
@@ -85,6 +109,49 @@
           "KRX:189860"
         ]
       }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L6N48403R:0",
+      "title": "Grab Thailand says card transactions temporarily unavailable",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N48403R:0-grab-thailand-says-card-transactions-temporarily-unavailable/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T13:22:13+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T13:27:09.440873+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:GRAB"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/29/prediction-a-usd5-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/?.tsrc=rss",
+      "title": "Prediction: A $5,000 Investment in Nvidia Made Now Will Be Worth This Much by the End of 2027 in a Best-Case Scenario",
+      "url": "https://www.fool.com/investing/2026/12/29/prediction-a-usd5-000-investment-in-nvidia-made-now-will-be-worth-this-much-by-the-end-of-2027-in-a-best-case-scenario/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "What comes next for the leading AI company?",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T13:20:02+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T13:27:09.265393+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N484070:0",
@@ -278,6 +345,25 @@
           "NASDAQ:NVDA"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://stocktwits.com/news-articles/markets/equity/nvidia-s-jensen-huang-and-wife-give-away-132-m-in-shares-for-charity/cNdwKorRaaU?.tsrc=rss",
+      "title": "Nvidia’s Jensen Huang And Wife Give Away $132M In Shares For Charity",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-s-jensen-huang-and-wife-give-away-132-m-in-shares-for-charity/cNdwKorRaaU?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The couple gifted 622,000 Nvidia shares to their charitable organization Jen-Hsun & Lori Huang Living Trust and another 311,000 shares to an unnamed donor-advised fund.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T13:16:47+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T13:27:09.265393+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N483024:0",
@@ -17203,6 +17289,25 @@
       "extra": {}
     },
     {
+      "id": "msn:70e7fc1be6dce1af21cdd10697763530fbed45d3",
+      "title": "US stock bull market under pressure as 2027 kicks off",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3344ad6b2546aaaafe38e6aa42168c&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fus-stock-bull-market-under-pressure-as-2027-kicks-off%2far-AA2ktKH6&c=10519240474832670356&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "By Lewis Krauskopf NEW YORK, Dec 28 (Reuters) - Rampant uncertainty about the AI trade, rising interest rates and diminishing corporate profit growth will challenge 2027 performance for a US stock ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T03:42:00+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T13:27:11.331549+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:seekingalpha:41ffef912094b:0",
       "title": "Some well-placed early Polymarket bets on Cuba attack raise suspicions of insider trading",
       "url": "https://seekingalpha.com/news/4687015-some-well-placed-early-polymarket-bets-on-cuba-attack-raise-suspicions-of-insider-trading?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
@@ -19802,6 +19907,25 @@
       "published_at": "2026-12-29T02:30:01+08:00",
       "published_date": "2026-12-29",
       "fetched_at": "2026-12-29T13:24:09.806736+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:812b0fbc03c863d6567a60c914fb0985d966cde5",
+      "title": "Should You Buy Tesla Stock Before Earnings?",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3344ad0c824afaab4dfa421dbb0492&url=https%3a%2f%2fwww.msn.com%2fen-us%2ftechnology%2ftech-companies%2fshould-you-buy-tesla-stock-before-earnings%2far-AA2kvV8L&c=11039151530706238808&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Tesla is expected to report its 2026 fourth-quarter and full-year earnings results in late January.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T02:30:01+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T13:27:11.331549+08:00",
       "crawl_date": "2026-12-29",
       "lang": "en",
       "category": "english",
@@ -25931,6 +26055,25 @@
       "published_at": "2026-12-29T00:56:00+08:00",
       "published_date": "2026-12-29",
       "fetched_at": "2026-12-29T13:24:09.806736+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:ace33b1b762473c40cce309d2b795158d8408daa",
+      "title": "Stock Market News, Dec. 28, 2026: Cuba Strike, Chip Bill Send Nasdaq Lower",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3344ad6b2546aaaafe38e6aa42168c&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-28-2026&c=11278224401776485719&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T00:56:00+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T13:27:11.331549+08:00",
       "crawl_date": "2026-12-29",
       "lang": "en",
       "category": "english",
