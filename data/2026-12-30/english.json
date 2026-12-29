@@ -1,5 +1,258 @@
 {
+  "date": "2026-12-30",
+  "category": "english",
+  "category_name": "英文新闻",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-30T00:21:51.201921+08:00",
+  "count": 54,
+  "sources": [
+    {
+      "name": "alpaca",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "finnhub",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "msn",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "tradingview",
+      "status": "ok",
+      "count": 48,
+      "error": ""
+    },
+    {
+      "name": "yahoo",
+      "status": "ok",
+      "count": 1,
+      "error": ""
+    }
+  ],
   "items": [
+    {
+      "id": "yahoo:https://www.thestreet.com/investing/nvidia-sp-credit-rating-downgrade?.tsrc=rss",
+      "title": "S&P Global casts fresh doubt on Nvidia's financial outlook",
+      "url": "https://www.thestreet.com/investing/nvidia-sp-credit-rating-downgrade?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Record revenue arrived with an unwelcome companion.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-30T00:15:38+08:00",
+      "published_date": "2026-12-30",
+      "fetched_at": "2026-12-30T00:21:45.886578+08:00",
+      "crawl_date": "2026-12-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N4840CK:0",
+      "title": "Coffee, cocoa futures fall as supply prospects improve; raw sugar gains",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N4840CK:0-coffee-cocoa-futures-fall-as-supply-prospects-improve-raw-sugar-gains/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-30T00:15:36+08:00",
+      "published_date": "2026-12-30",
+      "fetched_at": "2026-12-30T00:21:46.024740+08:00",
+      "crawl_date": "2026-12-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEUS:KC1!",
+          "ICEEUR:RC2!",
+          "ICEUS:CC1!",
+          "ICEEUR:C1!",
+          "ICEUS:SB1!",
+          "ICEEUR:RC1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-29:newsml_AQN2MZVP2:0",
+      "title": "Table-Non-competitive bids for U.S. 6-week bills",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-29:newsml_AQN2MZVP2:0-table-non-competitive-bids-for-u-s-6-week-bills/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-30T00:15:14+08:00",
+      "published_date": "2026-12-30",
+      "fetched_at": "2026-12-30T00:21:46.024740+08:00",
+      "crawl_date": "2026-12-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261229002685:0",
+      "title": "Anthropic Ends Fraud Prevention Test After Privacy Concerns — Update",
+      "url": "https://www.tradingview.com/news/DJN_DN20261229002685:0-anthropic-ends-fraud-prevention-test-after-privacy-concerns-update/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-30T00:15:00+08:00",
+      "published_date": "2026-12-30",
+      "fetched_at": "2026-12-30T00:21:46.024740+08:00",
+      "crawl_date": "2026-12-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:ANT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:21dffca282d85:0",
+      "title": "Eternal clocks over ₹500 crore in orders on Christmas, one crore customers use its platforms",
+      "url": "https://www.tradingview.com/news/moodys:21dffca282d85:0-eternal-clocks-over-500-crore-in-orders-on-christmas-one-crore-customers-use-its-platforms/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-30T00:14:38+08:00",
+      "published_date": "2026-12-30",
+      "fetched_at": "2026-12-30T00:21:46.024740+08:00",
+      "crawl_date": "2026-12-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:ETERNAL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:d103885baf7ba:0",
+      "title": "Volatile ride ahead, but rupee set to navigate global turbulence with more resilience in 2027",
+      "url": "https://www.tradingview.com/news/moodys:d103885baf7ba:0-volatile-ride-ahead-but-rupee-set-to-navigate-global-turbulence-with-more-resilience-in-2027/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-30T00:14:15+08:00",
+      "published_date": "2026-12-30",
+      "fetched_at": "2026-12-30T00:21:46.024740+08:00",
+      "crawl_date": "2026-12-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "B2PRIME:USDINR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:16ed1970a2e90:0",
+      "title": "Guests who never check-in fuel luxury hotel’s revenue boom",
+      "url": "https://www.tradingview.com/news/moodys:16ed1970a2e90:0-guests-who-never-check-in-fuel-luxury-hotel-s-revenue-boom/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-30T00:14:12+08:00",
+      "published_date": "2026-12-30",
+      "fetched_at": "2026-12-30T00:21:46.024740+08:00",
+      "crawl_date": "2026-12-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:moodys:0e5d068d9f49c:0",
+      "title": "AI-driven cyberattacks in India cut across sectors in 2026",
+      "url": "https://www.tradingview.com/news/moodys:0e5d068d9f49c:0-ai-driven-cyberattacks-in-india-cut-across-sectors-in-2026/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-30T00:13:42+08:00",
+      "published_date": "2026-12-30",
+      "fetched_at": "2026-12-30T00:21:46.024740+08:00",
+      "crawl_date": "2026-12-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:BAJAJ_AUTO",
+          "NSE:SBIN",
+          "NSE:EMUDHRA",
+          "NSE:MAHABANK",
+          "NASDAQ:OPENAI",
+          "NASDAQ:ANT"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moodys:5893e2551d9a0:0",
+      "title": "From generics to innovation: Indian pharma eyes high-value leap in 2027 amid global headwinds",
+      "url": "https://www.tradingview.com/news/moodys:5893e2551d9a0:0-from-generics-to-innovation-indian-pharma-eyes-high-value-leap-in-2027-amid-global-headwinds/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-30T00:13:30+08:00",
+      "published_date": "2026-12-30",
+      "fetched_at": "2026-12-30T00:21:46.024740+08:00",
+      "crawl_date": "2026-12-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L4N4840MX:0",
       "title": "Arbutus tumbles as Moderna dodges $1.3 billion patent payout",
@@ -50,6 +303,32 @@
       }
     },
     {
+      "id": "tradingview:seekingalpha:221f2b581094b:0",
+      "title": "Moderna lands huge win from federal appeals court over COVID-19 vaccine patents",
+      "url": "https://seekingalpha.com/news/4687272-moderna-lands-huge-win-federal-appeals-court-covid-vaccine-patents?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-30T00:10:08+08:00",
+      "published_date": "2026-12-30",
+      "fetched_at": "2026-12-30T00:21:46.024740+08:00",
+      "crawl_date": "2026-12-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MRNA",
+          "NASDAQ:ABUS",
+          "NASDAQ:ROIV"
+        ]
+      }
+    },
+    {
       "id": "tradingview:DJN_DN20261229002677:0",
       "title": "Frontera Energy Shares Rise After Finalizing Vessel Plan for Colombia LNG Project",
       "url": "https://www.tradingview.com/news/DJN_DN20261229002677:0-frontera-energy-shares-rise-after-finalizing-vessel-plan-for-colombia-lng-project/",
@@ -94,6 +373,54 @@
         "urgency": 2,
         "symbols": [
           "LSE:CYN"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:52948a88d094b:0",
+      "title": "OSB GROUP PLC - Admission to Trading: Update",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3428131/0/en/osb-group-plc-admission-to-trading-update.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-30T00:09:00+08:00",
+      "published_date": "2026-12-30",
+      "fetched_at": "2026-12-30T00:21:46.024740+08:00",
+      "crawl_date": "2026-12-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:OSB"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:invezz:f4f251e93094b:0",
+      "title": "Why data center pushback may actually 'benefit' hyperscalers",
+      "url": "https://invezz.com/news/2026/12/29/why-data-center-pushback-may-actually-benefit-hyperscalers/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Invezz",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-30T00:08:37+08:00",
+      "published_date": "2026-12-30",
+      "fetched_at": "2026-12-30T00:21:46.024740+08:00",
+      "crawl_date": "2026-12-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MSFT"
         ]
       }
     },
@@ -1009,40 +1336,5 @@
         "symbols": []
       }
     }
-  ],
-  "sources": [
-    {
-      "name": "alpaca",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    },
-    {
-      "name": "finnhub",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    },
-    {
-      "name": "msn",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    },
-    {
-      "name": "tradingview",
-      "status": "ok",
-      "count": 38,
-      "error": ""
-    },
-    {
-      "name": "yahoo",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    }
-  ],
-  "date": "2026-12-30",
-  "category": "english",
-  "generated_at": "2026-12-30T00:01:49.024661+08:00"
+  ]
 }
