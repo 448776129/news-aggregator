@@ -1,4 +1,42 @@
 {
+  "date": "2026-02-10",
+  "category": "english",
+  "category_name": "英文新闻",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-29T10:12:00.893542+08:00",
+  "count": 9,
+  "sources": [
+    {
+      "name": "alpaca",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "finnhub",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "msn",
+      "status": "ok",
+      "count": 1,
+      "error": ""
+    },
+    {
+      "name": "tradingview",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "yahoo",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    }
+  ],
   "items": [
     {
       "id": "msn:b2b9dc7fdefe1b0243e0c6909fb0a8b26e53e210",
@@ -151,41 +189,25 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "msn:2ca9ab7cdd9843796fab441471a3e2d218750cd0",
+      "title": "Ford reports worst quarterly earnings miss in four years, guides for better 2026",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3316ed08794755be0199e510856175&url=https%3a%2f%2fwww.cnbc.com%2f2026%2f02%2f10%2fford-motor-f-earnings-q4-2025.html&c=548686080139784437&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Ford Motor reported its first quarterly miss since 2024 and its largest quarterly earnings miss in four years. The earnings miss was largely due to unexpected tariff costs of roughly $900 million ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-02-10T17:00:00+08:00",
+      "published_date": "2026-02-10",
+      "fetched_at": "2026-12-29T10:11:58.911707+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     }
-  ],
-  "sources": [
-    {
-      "name": "alpaca",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    },
-    {
-      "name": "finnhub",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    },
-    {
-      "name": "msn",
-      "status": "ok",
-      "count": 1,
-      "error": ""
-    },
-    {
-      "name": "tradingview",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    },
-    {
-      "name": "yahoo",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    }
-  ],
-  "date": "2026-02-10",
-  "category": "english",
-  "generated_at": "2026-12-29T09:11:05.064763+08:00"
+  ]
 }
