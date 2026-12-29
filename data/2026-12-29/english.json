@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-29T16:09:10.350173+08:00",
-  "count": 1743,
+  "generated_at": "2026-12-29T16:47:37.346489+08:00",
+  "count": 1840,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 2,
       "error": ""
     },
     {
@@ -38,6 +38,77 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N48403I:0",
+      "title": "Gold ticks higher with market focus on Fed minutes",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N48403I:0-gold-ticks-higher-with-market-focus-on-fed-minutes/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T16:46:34+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T16:47:31.062274+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COMEX:GC1!",
+          "COMEX:SI1!",
+          "NYMEX:PL1!",
+          "NYMEX:PA1!",
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2026/12/29/if-stocks-fall-another-10-this-is-the-etf-i-ll-continue-to-buy/?.tsrc=rss",
+      "title": "If Stocks Fall Another 10%, This Is the ETF I'll Continue to Buy",
+      "url": "https://www.fool.com/investing/2026/12/29/if-stocks-fall-another-10-this-is-the-etf-i-ll-continue-to-buy/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "No matter what happens to the S&P 500 next, I’m bullish on international stocks.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T16:40:02+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T16:47:30.887932+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026-12-29:newsml_RSc9321Ia:0",
+      "title": "REG - Anglo Asian Mining - PDMR Dealing",
+      "url": "https://www.tradingview.com/news/reuters.com,2026-12-29:newsml_RSc9321Ia:0-reg-anglo-asian-mining-pdmr-dealing/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "London Stock Exchange",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T16:39:31+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T16:47:31.062274+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:AAZ"
+        ]
+      }
+    },
     {
       "id": "tradingview:dpa_afx:fcfb32ae9f840:0",
       "title": "Australian Dollar Rises Against Majors",
@@ -244,6 +315,28 @@
         "symbols": [
           "LSE:BOY"
         ]
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:d2915c841094b:0",
+      "title": "CONDITIONS FOR SALE OF RIKSBANK CERTIFICATES",
+      "url": "https://www.globenewswire.com/news-release/2026/12/29/3427917/0/en/conditions-for-sale-of-riksbank-certificates.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T16:30:00+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T16:47:31.062274+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
       }
     },
     {
@@ -17652,6 +17745,25 @@
       "published_at": "2026-12-29T08:06:00+08:00",
       "published_date": "2026-12-29",
       "fetched_at": "2026-12-29T16:39:31.668884+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:719ee76f783d16d75d85b296304f55899ec4db11",
+      "title": "Stock Market Live Updates: Sensex drops over 550 pts, Nifty below 25,200; PSU bank stocks drop",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3373a20ca94b9d9a067b69be687b48&url=https%3a%2f%2feconomictimes.indiatimes.com%2fmarkets%2fstocks%2flive-blog%2fbse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-tata-motors-ola-electric-share-price-29-december-2026%2fliveblog%2f137125332.cms&c=8417851292130143945&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Benchmark Indian equity indices closed higher in the first trading session of the week, led by gains in IT stocks. The BSE Sensex rose 340 points, or 0.41%, to settle at 82,519, while the NSE Nifty 50 ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T08:06:00+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T16:47:32.565326+08:00",
       "crawl_date": "2026-12-29",
       "lang": "en",
       "category": "english",
@@ -39258,6 +39370,25 @@
       "published_at": "2026-12-29T00:56:00+08:00",
       "published_date": "2026-12-29",
       "fetched_at": "2026-12-29T16:39:31.668884+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:79bb3dc412ad4fa0bfdcefc87380a3586ed6ef6b",
+      "title": "Stock Market News, Dec. 28, 2026: Cuba Strike, Chip Bill Send Nasdaq Lower",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3373a20ca94b9d9a067b69be687b48&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-28-2026&c=11278224401776485719&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T00:56:00+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T16:47:32.565326+08:00",
       "crawl_date": "2026-12-29",
       "lang": "en",
       "category": "english",
