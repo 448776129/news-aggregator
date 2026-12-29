@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-29T11:06:08.280069+08:00",
-  "count": 1014,
+  "generated_at": "2026-12-29T11:09:22.392136+08:00",
+  "count": 1017,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,57 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20261228005517:0",
+      "title": "Samsung Set to Post Record Earnings in 4Q — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261228005517:0-samsung-set-to-post-record-earnings-in-4q-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T11:08:00+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T11:09:18.835279+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "KRX:005930"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N484022:0",
+      "title": "Palm extends gains for third session on firmer rival oils, crude",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N484022:0-palm-extends-gains-for-third-session-on-firmer-rival-oils-crude/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T11:07:16+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T11:09:18.835279+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "MYX:FCPO1!",
+          "CME:CPO1!",
+          "CBOT:ZL1!",
+          "FX_IDC:USDMYR"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261228005515_20261228005515:0",
       "title": "AJAX Engineering Target Price Raised to INR973 From INR770 by ICICI Securities >544356.BY",
@@ -20816,6 +20867,25 @@
       "published_at": "2026-12-29T00:56:00+08:00",
       "published_date": "2026-12-29",
       "fetched_at": "2026-12-29T11:06:04.131160+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:b350045420179e23bbd1f9726e6d36452e88751c",
+      "title": "Stock Market News, Dec. 28, 2026: Cuba Strike, Chip Bill Send Nasdaq Lower",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33245e04e445c29acbb85beeb9702b&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-28-2026&c=11278224401776485719&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T00:56:00+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T11:09:20.589692+08:00",
       "crawl_date": "2026-12-29",
       "lang": "en",
       "category": "english",
