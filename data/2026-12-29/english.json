@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 25,
+      "count": 27,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 1,
       "error": ""
     },
     {
@@ -105,6 +105,78 @@
         "urgency": 2,
         "symbols": [
           "NSE:RAMCOIND"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:d1172db5c094b:0",
+      "title": "DIA: Treasury unlock releases at least 9.15 million tokens - 07 Jan 2027",
+      "url": "https://coinmarketcal.com/event/7-6-supply-unlock-a2e87c60-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T14:00:22+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T14:06:14.557733+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:DIAUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:3130775da094b:0",
+      "title": "Frax (prev. FXS): Upbit lists FRAX for spot trading - By 29 Dec 2026",
+      "url": "https://coinmarketcal.com/event/upbit-spot-listing-37297558-2",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T14:00:15+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T14:06:14.557733+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO_PRICE:FRAXUSD"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:coinmarketcal:4da86d1e6094b:0",
+      "title": "Impossible Cloud Network Token: Upbit Opens ICNT/KRW Spot Trading - By 29 Dec 2026",
+      "url": "https://coinmarketcal.com/event/upbit-krw-listing-11147887-1",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CoinMarketCal",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T14:00:07+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T14:06:14.557733+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:ICNTUSD"
         ]
       }
     },
@@ -4396,6 +4468,30 @@
           "CBOT:ZL1!",
           "FX_IDC:USDMYR"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8963485",
+      "title": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMDlNckRiNEdEWlNON0pfeEl4aWpTYWpkV1NHZ0hTV0Z3QmZvSGFCWHlYMGZDUnZ5cTNsQ0x0QlNFVGVnYWdRQkwyOHJjUTZqXy02TldCU1dCSV9lQzlFTE16U0J1SXp6N3pfU3ZhVWwxaDd2aTZPdHdsWUswbnBzUDZsUE4tc0RzcmxtR3luWmh1cFBXQjRxUFA5aU53b3o1XzZyZ1JwMGlPekI3UzJCem1pYUl1eGZtNGc?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role Reuters",
+      "content": "Malaysia's Anwar drops Ahmad Zahid as deputy PM, offers him new role Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T11:05:58+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T14:06:14.904591+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -24492,6 +24588,30 @@
       }
     },
     {
+      "id": "finnhub:8963486",
+      "title": "India asks state-run banks to review cybersecurity preparedness after recent breaches - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQYzU2ZGFaaVo4ZWlqaVN5eUN2OWZYNEx0TzBkRk9oVDdIQ2dSZnJEWnIxSzVua05xLWpqbGlQQzk2OGkybnhuQ2s5U1Riand3OF9oR045Z2x3dnlhM0hnQnJSTE5rNlN2aldiSnBfX1I1YmdqSFJLV1hqODNyclh5Q05qWk90b1ZUc294eVdNV0tyeml4QVBlNzl5NU55aERrczF5ZkpQTEEtbzVoN19lTFRVWEJmUmY1cXhMZmp3?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "India asks state-run banks to review cybersecurity preparedness after recent breaches Reuters",
+      "content": "India asks state-run banks to review cybersecurity preparedness after recent breaches Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T01:27:45+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T14:06:14.904591+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:eqs:ebe88935d094b:0",
       "title": "LightOn confirms the installment of the first half of its simple bonds",
       "url": "https://www.eqs-news.com/news/regulatory-circuit-france/lighton-confirms-the-installment-of-the-first-half-of-its-simple-bonds/5a23c599-101f-4c87-a3ab-e06fad447f35_en",
@@ -27942,6 +28062,25 @@
       "published_at": "2026-12-29T00:56:00+08:00",
       "published_date": "2026-12-29",
       "fetched_at": "2026-12-29T14:03:34.866695+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:4c92e4303ea40da75018315c21e605c30d83612a",
+      "title": "Stock Market News, Dec. 28, 2026: Cuba Strike, Chip Bill Send Nasdaq Lower",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b334dd68d9b4a0c864de5f5992e2b30&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-28-2026&c=11278224401776485719&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-29T00:56:00+08:00",
+      "published_date": "2026-12-29",
+      "fetched_at": "2026-12-29T14:06:16.494435+08:00",
       "crawl_date": "2026-12-29",
       "lang": "en",
       "category": "english",
