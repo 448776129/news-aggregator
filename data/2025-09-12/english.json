@@ -1,4 +1,42 @@
 {
+  "date": "2025-09-12",
+  "category": "english",
+  "category_name": "英文新闻",
+  "timezone": "Asia/Shanghai",
+  "generated_at": "2026-12-29T12:15:17.347323+08:00",
+  "count": 3,
+  "sources": [
+    {
+      "name": "alpaca",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "finnhub",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "msn",
+      "status": "ok",
+      "count": 1,
+      "error": ""
+    },
+    {
+      "name": "tradingview",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    },
+    {
+      "name": "yahoo",
+      "status": "ok",
+      "count": 0,
+      "error": ""
+    }
+  ],
   "items": [
     {
       "id": "msn:ed293d2d6471c2df8a039bd3c4f610e2cdb14163",
@@ -37,41 +75,25 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "msn:459e3d7539403f6dd80041cb82364b0abad71953",
+      "title": "Earnings live: Adobe stock rises on upbeat sales outlook, RH slides as tariffs bite",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3333d164d34f71ba95d98d4ff1f489&url=https%3a%2f%2ffinance.yahoo.com%2fnews%2flive%2fearnings-live-adobe-stock-rises-on-upbeat-sales-outlook-rh-slides-as-tariffs-bite-121001394.html&c=5632551676861682451&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Second quarter earnings season is coming to a close, and with nearly all of the reports in, the results have been mostly positive. As of Sept. 5, 99% of S&P 500 index companies have reported results, ...",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2025-09-12T13:06:00+08:00",
+      "published_date": "2025-09-12",
+      "fetched_at": "2026-12-29T12:15:14.690370+08:00",
+      "crawl_date": "2026-12-29",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     }
-  ],
-  "sources": [
-    {
-      "name": "alpaca",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    },
-    {
-      "name": "finnhub",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    },
-    {
-      "name": "msn",
-      "status": "ok",
-      "count": 1,
-      "error": ""
-    },
-    {
-      "name": "tradingview",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    },
-    {
-      "name": "yahoo",
-      "status": "ok",
-      "count": 0,
-      "error": ""
-    }
-  ],
-  "date": "2025-09-12",
-  "category": "english",
-  "generated_at": "2026-12-29T11:36:36.013345+08:00"
+  ]
 }
