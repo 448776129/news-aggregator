@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 25,
+      "count": 2,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 1,
+      "count": 0,
       "error": ""
     },
     {
@@ -38,6 +38,32 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N48502Y:0",
+      "title": "Goodman-Digital Realty venture 'disappointed' as NextDC rebuffs board appointment proposals",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N48502Y:0-goodman-digital-realty-venture-disappointed-as-nextdc-rebuffs-board-appointment-proposals/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-30T11:32:11+08:00",
+      "published_date": "2026-12-30",
+      "fetched_at": "2026-12-30T11:35:17.402749+08:00",
+      "crawl_date": "2026-12-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ASX:GMG",
+          "NYSE:DLR",
+          "ASX:NXT"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_FWN48407K:0",
       "title": "Fitch Says Chinese Homebuilders, Except China Vanke, Are State-Owned And Benefit From Support From Either Government Or Their Stronger Parents",
@@ -110,6 +136,25 @@
           "NASDAQ:AVGO"
         ]
       }
+    },
+    {
+      "id": "yahoo:https://stocktwits.com/news-articles/markets/equity/nvda-vs-avgo-strategist-picks-nvidia-over-broadcom-stocks-work-well-as-a-pair/cNdyZuKRafn?.tsrc=rss",
+      "title": "NVDA Vs. AVGO — Strategist Picks Nvidia Over Broadcom Even As The Stocks ‘Work Well As A Pair’",
+      "url": "https://stocktwits.com/news-articles/markets/equity/nvda-vs-avgo-strategist-picks-nvidia-over-broadcom-stocks-work-well-as-a-pair/cNdyZuKRafn?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "James Demmert favors Nvidia over Broadcom, seeing potential for NVDA to double by 2027.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-30T11:24:07+08:00",
+      "published_date": "2026-12-30",
+      "fetched_at": "2026-12-30T11:35:17.239584+08:00",
+      "crawl_date": "2026-12-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261229005215:0",
@@ -2973,6 +3018,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8967377",
+      "title": "Nvidia's grip on AI market loosens as Huang's troubles persist - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPbUxBTk42UXJ6aEpXQVY2VEZwU1JreHNsaGZRUkt3MG8tSUNBTEZVOGZJOGFWSnllZTItYkhyLXdKZXpjSHVTdHUzQ2RNUVNOaGFKVUJKMHhna21WUU9QM0k3TVhCbDV1UU14SHR6RHZ6RVdJakpWSFBEZUxCMVg5X3dFU2syajRSZlE3QVFtZ2UyQm1fa3VzUFkwTXM?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Nvidia's grip on AI market loosens as Huang's troubles persist Reuters",
+      "content": "Nvidia's grip on AI market loosens as Huang's troubles persist Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-30T09:41:15+08:00",
+      "published_date": "2026-12-30",
+      "fetched_at": "2026-12-30T11:35:17.498101+08:00",
+      "crawl_date": "2026-12-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
