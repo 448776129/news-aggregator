@@ -33,11 +33,40 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 32,
+      "count": 33,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N4850HV:0",
+      "title": "Gold wallows at five-week low on Fed's hawkish tilt, dollar strength",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N4850HV:0-gold-wallows-at-five-week-low-on-fed-s-hawkish-tilt-dollar-strength/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-31T04:02:40+08:00",
+      "published_date": "2026-12-31",
+      "fetched_at": "2026-12-31T04:04:53.199434+08:00",
+      "crawl_date": "2026-12-31",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "COMEX:GC1!",
+          "TVC:DXY",
+          "COMEX:SI1!",
+          "NYMEX:PL1!",
+          "NYMEX:PA1!",
+          "OANDA:XAUUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N4850IK:0",
       "title": "Dollar holds gains after Fed meeting minutes",
@@ -118,6 +147,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:stocktwits:4b3aefe43094b:0",
+      "title": "COGT Stock Slips After FDA Extends Bezuclastinib Review Timeline For Rare Mast-Cell Disorder: Analyst Terms It ‘Little Surprise’",
+      "url": "https://stocktwits.com/news-articles/markets/equity/cogt-stock-slips-after-fda-extends-bezuclastinib-review-timeline-for-rare-mast-cell-disorder-analyst-terms-it-little-surprise/cNdz9QfRaQ6",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Stocktwits",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-31T03:58:30+08:00",
+      "published_date": "2026-12-31",
+      "fetched_at": "2026-12-31T04:04:53.199434+08:00",
+      "crawl_date": "2026-12-31",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:COGT"
+        ]
       }
     },
     {
@@ -568,6 +621,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://www.thestreet.com/video/dont-wait-buy-these-stocks-before-a-10-15-rally?.tsrc=rss",
+      "title": "Don’t wait: Buy these stocks before a 10–15% rally",
+      "url": "https://www.thestreet.com/video/dont-wait-buy-these-stocks-before-a-10-15-rally?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "With a potential 2027 market pivot ahead of January earnings, investors shouldn’t wait for a dip to put money to work. Argent Capital Management portfolio manager Jed Ellerbroek explains why he sees 10%–15% upside for the S&P 500—and why he’s buying Amazon (AMZN), Alphabet (GOOGL), Microsoft (MSFT), Broadcom (AVGO), Goldman Sachs (GS), and Charles Schwab (SCHW) now.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-31T03:41:19+08:00",
+      "published_date": "2026-12-31",
+      "fetched_at": "2026-12-31T04:04:53.091110+08:00",
+      "crawl_date": "2026-12-31",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20261230003789:0",
