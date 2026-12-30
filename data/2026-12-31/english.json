@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-31T00:48:44.339355+08:00",
-  "count": 111,
+  "generated_at": "2026-12-31T03:21:28.911260+08:00",
+  "count": 422,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 7,
+      "count": 8,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "finnhub:8970247",
+      "title": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
+      "url": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+      "content": "The Federal Reserve on Wednesday released minutes from its Dec. 8-9 meeting.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-31T03:13:20+08:00",
+      "published_date": "2026-12-31",
+      "fetched_at": "2026-12-31T03:21:25.526381+08:00",
+      "crawl_date": "2026-12-31",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108567671-1796847003198-gettyimages-2308477161-AFP_E2239B4.jpeg?v=1796847026&w=1920&h=1080"
+      }
+    },
     {
       "id": "yahoo:https://finance.yahoo.com/markets/article/ai-threats-send-crowdstrike-okta-and-other-cybersecurity-stocks-higher-191155957.html?.tsrc=rss",
       "title": "AI threats send CrowdStrike, Okta, and other cybersecurity stocks higher",
