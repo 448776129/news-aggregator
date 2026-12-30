@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-30T13:00:18.073278+08:00",
-  "count": 1441,
+  "generated_at": "2026-12-30T13:03:17.967657+08:00",
+  "count": 1443,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 3,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L4N48506O:0",
+      "title": "Bajaj Finance accepts bids for 3-year bonds, bankers say",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N48506O:0-bajaj-finance-accepts-bids-for-3-year-bonds-bankers-say/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-30T13:00:06+08:00",
+      "published_date": "2026-12-30",
+      "fetched_at": "2026-12-30T13:03:10.644936+08:00",
+      "crawl_date": "2026-12-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:BAJFINANCE"
+        ]
+      }
+    },
     {
       "id": "tradingview:moneycontrol:17a148a0a094b:0",
       "title": "IndiGo shares rise nearly 3% as crude oil prices fall; airline announces international flights from Navi Mumbai",
@@ -31357,6 +31381,25 @@
       "published_at": "2026-12-30T00:32:00+08:00",
       "published_date": "2026-12-30",
       "fetched_at": "2026-12-30T13:00:15.743338+08:00",
+      "crawl_date": "2026-12-30",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:d2bd4d12bcaa2de9c99b1292d01f449b01ef68be",
+      "title": "Stock Market News, Dec. 29, 2026: Treasury Yields Rise, Stocks Slip",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b34908e066748989996e953582b3405&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-29-2026&c=16792962569206266470&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-30T00:32:00+08:00",
+      "published_date": "2026-12-30",
+      "fetched_at": "2026-12-30T13:03:12.589732+08:00",
       "crawl_date": "2026-12-30",
       "lang": "en",
       "category": "english",
