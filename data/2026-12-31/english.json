@@ -15,13 +15,13 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 27,
+      "count": 28,
       "error": ""
     },
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -38,6 +38,56 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N486030:0",
+      "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N486030:0-oil-prices-up-nearly-4-following-report-that-us-is-weighing-new-iran-strikes/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-31T12:34:13+08:00",
+      "published_date": "2026-12-31",
+      "fetched_at": "2026-12-31T12:36:23.303264+08:00",
+      "crawl_date": "2026-12-31",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "ICEEUR:BRN1!",
+          "NYMEX:CL1!",
+          "TVC:UKOIL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:moneycontrol:c6a10ad21094b:0",
+      "title": "Buy Genus Power Infra; target of Rs 370: Emkay Global Financial",
+      "url": "https://www.tradingview.com/news/moneycontrol:c6a10ad21094b:0-buy-genus-power-infra-target-of-rs-370-emkay-global-financial/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Moneycontrol",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-31T12:29:21+08:00",
+      "published_date": "2026-12-31",
+      "fetched_at": "2026-12-31T12:36:23.303264+08:00",
+      "crawl_date": "2026-12-31",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:GENUSPOWER"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261230005679_20261230005681:0",
       "title": "FTSE Straits Times Index Rises 4.3% for 2026",
@@ -869,6 +919,30 @@
       }
     },
     {
+      "id": "finnhub:8971687",
+      "title": "Gold heads for worst year since 2013 as rate hikes dim its shine - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEI0Tk9iTHJVeGZyYlF6UUVmMkMyTWV0cWxDM1BGOHNiajQ2ZDVCbkdCenBya3dJME54Wkx1T2VkQzQzSk43UEJGbEY5XzFaLXlNWEwxNHloOC0tNDFrTDRrY1pZMkF0T1FEb19tSk13S201TTh1T1VlcmdUYzloYnNqUGxwMGZvOWtzVmdzLVFmUy1SWlBuT3FWOWJxLUFhaEJDcFpFSHJFTzNsVnc?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Gold heads for worst year since 2013 as rate hikes dim its shine Reuters",
+      "content": "Gold heads for worst year since 2013 as rate hikes dim its shine Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-31T11:43:55+08:00",
+      "published_date": "2026-12-31",
+      "fetched_at": "2026-12-31T12:36:23.692088+08:00",
+      "crawl_date": "2026-12-31",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N486015:0",
       "title": "Gold heads for worst year since 2013 as rate hikes dim its shine",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N486015:0-gold-heads-for-worst-year-since-2013-as-rate-hikes-dim-its-shine/",
@@ -1130,6 +1204,32 @@
         "urgency": 2,
         "symbols": [
           "B2PRIME:USDINR"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:benzinga:eff7906f7094b:0",
+      "title": "Palantir Technologies (PLTR) Stock Is Trending Overnight: What's Going On?",
+      "url": "https://www.tradingview.com/news/benzinga:eff7906f7094b:0-palantir-technologies-pltr-stock-is-trending-overnight-what-s-going-on/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Benzinga",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-31T11:30:56+08:00",
+      "published_date": "2026-12-31",
+      "fetched_at": "2026-12-31T12:36:23.303264+08:00",
+      "crawl_date": "2026-12-31",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:PLTR",
+          "NASDAQ:GOOG",
+          "NASDAQ:GOOGL"
         ]
       }
     },
@@ -2556,6 +2656,30 @@
           "B2PRIME:USDKRW",
           "B2PRIME:USDIDR"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8971688",
+      "title": "China state investment firms pledge to help stabilise stock market - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPT29JRmhxUlMtOEx5bUlMMkxyTmhRTjNhRVlPc2VHUnZibEV6cHg3REh2OENIN0JSMWtUZDl3dEk1YWpCODJaV05HZnNVNlVSS3ZqOTZVSjJUaTJKYUp1d2xCMGNqMW5UaVBmVTRzUE9JRzVrTHNldWc2VTFwNmpQRTFZQmRMbVdpeEJKZ1dhSklDa2M5cGFuT2hGLW54cW5EWjBOZFdoRmZLZG1MQlJxUDZsZEM?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "China state investment firms pledge to help stabilise stock market Reuters",
+      "content": "China state investment firms pledge to help stabilise stock market Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-31T10:16:50+08:00",
+      "published_date": "2026-12-31",
+      "fetched_at": "2026-12-31T12:36:23.692088+08:00",
+      "crawl_date": "2026-12-31",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
@@ -31306,6 +31430,25 @@
       "published_at": "2026-12-31T00:31:00+08:00",
       "published_date": "2026-12-31",
       "fetched_at": "2026-12-31T12:33:38.544375+08:00",
+      "crawl_date": "2026-12-31",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:94666b7074ba492ef138b5c266163aeb749c1f6c",
+      "title": "Stock Market News, Dec. 30, 2026: Stocks Continue Slide as Investors Digest Fed Minutes",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35dbc798644588a3b574bd9915bdfd&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-30-2026&c=1140874021492166931&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-31T00:31:00+08:00",
+      "published_date": "2026-12-31",
+      "fetched_at": "2026-12-31T12:36:25.095488+08:00",
       "crawl_date": "2026-12-31",
       "lang": "en",
       "category": "english",
