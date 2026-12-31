@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2026-12-31T13:18:36.932293+08:00",
-  "count": 1504,
+  "generated_at": "2026-12-31T13:21:22.495051+08:00",
+  "count": 1506,
   "sources": [
     {
       "name": "alpaca",
@@ -21,7 +21,7 @@
     {
       "name": "msn",
       "status": "ok",
-      "count": 2,
+      "count": 1,
       "error": ""
     },
     {
@@ -33,7 +33,7 @@
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 45,
+      "count": 44,
       "error": ""
     }
   ],
@@ -453,6 +453,25 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "yahoo:https://beincrypto.com/6-stocks-vaneck-ai-bottleneck-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "title": "VanEck Reveals 6 Stocks To Watch For 2027",
+      "url": "https://beincrypto.com/6-stocks-vaneck-ai-bottleneck-2027/?utm_source=yahoo&utm_medium=syndication&.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "6 stocks to watch as VanEck names power AI’s biggest bottleneck in 2027, with debt costs deciding who gains.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-31T13:00:00+08:00",
+      "published_date": "2026-12-31",
+      "fetched_at": "2026-12-31T13:21:16.905429+08:00",
+      "crawl_date": "2026-12-31",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:tag:reuters.com,2026:newsml_L6N48602K:0",
@@ -32713,6 +32732,25 @@
       "published_at": "2026-12-31T00:31:00+08:00",
       "published_date": "2026-12-31",
       "fetched_at": "2026-12-31T13:18:32.976013+08:00",
+      "crawl_date": "2026-12-31",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "msn:aa78f4cd8a67ea9a80ece98fa99c19b465012151",
+      "title": "Stock Market News, Dec. 30, 2026: Stocks Continue Slide as Investors Digest Fed Minutes",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b35e64dd6be4749ac1f999bd0ce151b&url=https%3a%2f%2fwww.wsj.com%2flivecoverage%2fstock-market-today-dow-sp-500-nasdaq-12-30-2026&c=1140874021492166931&mkt=en-us",
+      "source": "msn",
+      "source_name": "微软 MSN",
+      "author": "",
+      "summary": "Live updates on markets and the top finance, economics and business stories. Plus the latest on bonds, oil prices, the Dow, S&P 500 and Nasdaq.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2026-12-31T00:31:00+08:00",
+      "published_date": "2026-12-31",
+      "fetched_at": "2026-12-31T13:21:18.569287+08:00",
       "crawl_date": "2026-12-31",
       "lang": "en",
       "category": "english",
