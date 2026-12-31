@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 2,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 35,
+      "count": 38,
       "error": ""
     },
     {
@@ -38,6 +38,28 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2026:newsml_L1N4860DY:0",
+      "title": "Trump's Washington makeover faces New Year's Eve showdown",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N4860DY:0-trump-s-washington-makeover-faces-new-year-s-eve-showdown/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-01T00:30:43+08:00",
+      "published_date": "2027-01-01",
+      "fetched_at": "2027-01-01T00:33:27.970961+08:00",
+      "crawl_date": "2027-01-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:DJN_DN20261231002793:0",
       "title": "ICE Canola Midday: Crude Oil Underpinning Increases",
@@ -59,6 +81,57 @@
         "urgency": 2,
         "symbols": [
           "ICEUS:RS1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:cnbctv:95d60ee7e094b:0",
+      "title": "RailTel secures ₹27 crore order from Department of Posts for last-mile delivery services",
+      "url": "https://www.tradingview.com/news/cnbctv:95d60ee7e094b:0/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "CNBC TV18",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-01T00:26:25+08:00",
+      "published_date": "2027-01-01",
+      "fetched_at": "2027-01-01T00:33:27.970961+08:00",
+      "crawl_date": "2027-01-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:RAILTEL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:2d5b7a0ce094b:0",
+      "title": "Nissan considers stock sale to raise money -- report",
+      "url": "https://seekingalpha.com/news/4687851-nissan-considers-stock-sale-to-raise-money---report?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-01T00:25:53+08:00",
+      "published_date": "2027-01-01",
+      "fetched_at": "2027-01-01T00:33:27.970961+08:00",
+      "crawl_date": "2027-01-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "OTC:NSANY",
+          "OTC:NSANF",
+          "OTC:RNSDF",
+          "TSE:7201"
         ]
       }
     },
@@ -128,6 +201,30 @@
       "lang": "en",
       "category": "english",
       "extra": {}
+    },
+    {
+      "id": "finnhub:8972906",
+      "title": "Iran says it is ready for renewed war as Trump weighs resuming strikes - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaU9LTlZxU2dmdEZLRnZBTWJ2RlgwZ1R4YllhUzV5NjRVN0tiTVZucGc5NXhtNVpkRjhOay1TOGt2S0d2MmVrdnR4ZHBtU3Iwa1F4MFN4TGY0dEdVWVdSV0I0Snh6UWxFR3c0Z1c3QzQ2R3BuYVMyWjYwN05BQlRjaE1DWE93SzQwUE42NnFFWE41ZlFtNzhUTTR3X3lJbkN6ZGx5NG9zUm4?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Iran says it is ready for renewed war as Trump weighs resuming strikes Reuters",
+      "content": "Iran says it is ready for renewed war as Trump weighs resuming strikes Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-01T00:23:10+08:00",
+      "published_date": "2027-01-01",
+      "fetched_at": "2027-01-01T00:33:28.406137+08:00",
+      "crawl_date": "2027-01-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
     },
     {
       "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/montaka-exited-taiwan-semiconductor-manufacturing-162231937.html?.tsrc=rss",
@@ -379,6 +476,28 @@
       }
     },
     {
+      "id": "tradingview:DJN_DN20261231002763:0",
+      "title": "Trump's Copper Tariff Seen Widening COMEX-LME Spread — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261231002763:0-trump-s-copper-tariff-seen-widening-comex-lme-spread-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-01T00:18:00+08:00",
+      "published_date": "2027-01-01",
+      "fetched_at": "2027-01-01T00:33:27.970961+08:00",
+      "crawl_date": "2027-01-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026:newsml_L1N4860DO:0",
       "title": "Israeli minister backs second international airport to supplement Ben Gurion",
       "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N4860DO:0-israeli-minister-backs-second-international-airport-to-supplement-ben-gurion/",
@@ -426,6 +545,30 @@
       }
     },
     {
+      "id": "finnhub:8974026",
+      "title": "Stocks drop on final day of 2026 — plus, how our portfolio may change in 2027",
+      "url": "https://www.cnbc.com/investingclub/2026/12/31/stocks-drop-on-final-day-of-2026-plus-how-our-portfolio-may-change-in-2027.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "content": "The Investing Club holds its \"Morning Meeting\" every weekday at 10:20 a.m. ET.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-01T00:15:11+08:00",
+      "published_date": "2027-01-01",
+      "fetched_at": "2027-01-01T00:33:28.406137+08:00",
+      "crawl_date": "2027-01-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108126999-17437959902025-04-04t194522z_1966743906_rc27rda17sjy_rtrmadp_0_usa-stocks.jpeg?v=1747687355&w=1920&h=1080"
+      }
+    },
+    {
       "id": "tradingview:tag:reuters.com,2026-12-31:newsml_APNCLO7EI:0",
       "title": "POLONIA Rate stays unchanged",
       "url": "https://www.tradingview.com/news/reuters.com,2026-12-31:newsml_APNCLO7EI:0-polonia-rate-stays-unchanged/",
@@ -461,6 +604,28 @@
       "published_at": "2027-01-01T00:15:00+08:00",
       "published_date": "2027-01-01",
       "fetched_at": "2027-01-01T00:19:12.856468+08:00",
+      "crawl_date": "2027-01-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261231002742:0",
+      "title": "Hassett: Respect the Independence of the Fed — Market Talk",
+      "url": "https://www.tradingview.com/news/DJN_DN20261231002742:0-hassett-respect-the-independence-of-the-fed-market-talk/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-01T00:15:00+08:00",
+      "published_date": "2027-01-01",
+      "fetched_at": "2027-01-01T00:33:27.970961+08:00",
       "crawl_date": "2027-01-01",
       "lang": "en",
       "category": "english",
@@ -1077,6 +1242,52 @@
       "published_at": "2027-01-01T00:00:00+08:00",
       "published_date": "2027-01-01",
       "fetched_at": "2027-01-01T00:06:51.771904+08:00",
+      "crawl_date": "2027-01-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:globenewswire:19a7b8c3e094b:0",
+      "title": "Notification of Admission of Further Securities to Trading (PRM 1.6.4R) and Total Voting Rights",
+      "url": "https://www.globenewswire.com/news-release/2026/12/31/3428894/0/en/notification-of-admission-of-further-securities-to-trading-prm-1-6-4r-and-total-voting-rights.html",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "GlobeNewswire",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-01T00:00:00+08:00",
+      "published_date": "2027-01-01",
+      "fetched_at": "2027-01-01T00:33:27.970961+08:00",
+      "crawl_date": "2027-01-01",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "LSE:AAEV"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20261231002692_20261231002692:0",
+      "title": "US To Sell $98 Bln In Reopened 3-Month Bills Mon",
+      "url": "https://www.tradingview.com/news/DJN_DN20261231002692_20261231002692:0-us-to-sell-98-bln-in-reopened-3-month-bills-mon/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-01T00:00:00+08:00",
+      "published_date": "2027-01-01",
+      "fetched_at": "2027-01-01T00:33:27.970961+08:00",
       "crawl_date": "2027-01-01",
       "lang": "en",
       "category": "english",
