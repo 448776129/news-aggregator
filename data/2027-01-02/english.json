@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -38,6 +38,33 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20270101000884:0",
+      "title": "Tesla Runs on AI Dreams. Deliveries Will Test Reality. — Barrons.com",
+      "url": "https://www.tradingview.com/news/DJN_DN20270101000884:0-tesla-runs-on-ai-dreams-deliveries-will-test-reality-barrons-com/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-02T05:35:00+08:00",
+      "published_date": "2027-01-02",
+      "fetched_at": "2027-01-02T05:42:49.089968+08:00",
+      "crawl_date": "2027-01-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "HKEX:2015",
+          "NYSE:NIO",
+          "NASDAQ:TSLA",
+          "HKEX:9868"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20270101000880:0",
       "title": "The Biggest U.S. Public Companies Have Become Job Destroyers — WSJ",
@@ -1395,6 +1422,31 @@
         "urgency": 2,
         "symbols": [
           "XETR:AIX"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:bloomingbit:74874bc15094b:0",
+      "title": "Strategy Bought More Bitcoin in 2026 Than Global Miners Produced, Faces $22.53 Billion Unrealized Loss",
+      "url": "https://en.bloomingbit.io/feed/news/127839",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Bloomingbit",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-02T01:36:19+08:00",
+      "published_date": "2027-01-02",
+      "fetched_at": "2027-01-02T05:42:49.089968+08:00",
+      "crawl_date": "2027-01-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:MSTR",
+          "CRYPTO:BTCUSD"
         ]
       }
     },
