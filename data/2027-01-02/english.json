@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2027-01-02T00:16:24.694928+08:00",
-  "count": 6,
+  "generated_at": "2027-01-02T00:37:37.700681+08:00",
+  "count": 14,
   "sources": [
     {
       "name": "alpaca",
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 8,
+      "count": 11,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:tag:reuters.com,2027:newsml_L1N48704B:0",
+      "title": "BYD ends 2026 as Brazil's fourth-largest automaker, nearly doubling market share",
+      "url": "https://www.tradingview.com/news/reuters.com,2027:newsml_L1N48704B:0-byd-ends-2026-as-brazil-s-fourth-largest-automaker-nearly-doubling-market-share/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-02T00:32:52+08:00",
+      "published_date": "2027-01-02",
+      "fetched_at": "2027-01-02T00:37:31.338702+08:00",
+      "crawl_date": "2027-01-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "SZSE:002594"
+        ]
+      }
+    },
     {
       "id": "tradingview:tag:reuters.com,2027:newsml_L6N487048:0",
       "title": "Storm Eric cuts power to hundreds of thousands in France, disrupts transport",
@@ -52,6 +76,28 @@
       "published_at": "2027-01-02T00:26:22+08:00",
       "published_date": "2027-01-02",
       "fetched_at": "2027-01-02T00:29:00.078551+08:00",
+      "crawl_date": "2027-01-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:99Bitcoins:74c1b1c47094b:0",
+      "title": "Bitcoin Core 32.2 fixes multisig files older wallets could not open",
+      "url": "https://99bitcoins.com/news/bitcoin-btc/bitcoin-core-32-2-multisig-psbt-fix/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "99Bitcoins",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-02T00:22:00+08:00",
+      "published_date": "2027-01-02",
+      "fetched_at": "2027-01-02T00:37:31.338702+08:00",
       "crawl_date": "2027-01-02",
       "lang": "en",
       "category": "english",
@@ -289,6 +335,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:eqs:ea663e646094b:0",
+      "title": "Redwood AI Strengthens Reactosphere Security Through Independent Penetration Testing by Packetlabs",
+      "url": "https://www.eqs-news.com/news/corporate-news/redwood-ai-strengthens-reactosphere-security-through-independent-penetration-testing-by-packetlabs/84d1781e-99ce-46d2-8516-8dda18647e73_en",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "EQS",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-02T00:00:03+08:00",
+      "published_date": "2027-01-02",
+      "fetched_at": "2027-01-02T00:37:31.338702+08:00",
+      "crawl_date": "2027-01-02",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CSE:AIRX"
+        ]
       }
     }
   ]
