@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2027-01-03T00:33:26.586726+08:00",
-  "count": 20,
+  "generated_at": "2027-01-03T00:36:39.214110+08:00",
+  "count": 23,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 18,
+      "count": 20,
       "error": ""
     },
     {
@@ -38,6 +38,53 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_SN20270101001552:0",
+      "title": "Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals",
+      "url": "https://www.tradingview.com/news/DJN_SN20270101001552:0-oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "MarketWatch",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T00:33:00+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T00:36:31.929421+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "TVC:UKOIL",
+          "NYMEX:CL1!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20270102000518:0",
+      "title": "U.K. Says Its Cyprus Base Targeted — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20270102000518:0-u-k-says-its-cyprus-base-targeted-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T00:32:00+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T00:36:31.929421+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
     {
       "id": "tradingview:moodys:7d49b3b0c8fb3:0",
       "title": "Who Am I? January 3, 2027",
@@ -247,6 +294,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8980176",
+      "title": "Iran launches wave of counterstrikes as Trump vows to push ahead with renewed war - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Iran launches wave of counterstrikes as Trump vows to push ahead with renewed war Reuters",
+      "content": "Iran launches wave of counterstrikes as Trump vows to push ahead with renewed war Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T00:11:38+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T00:36:32.388994+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
