@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 4,
+      "count": 5,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 35,
+      "count": 36,
       "error": ""
     },
     {
@@ -38,6 +38,31 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:newsbtc:e518fb704094b:0",
+      "title": "Crude Oil Beats HYPE by $117 Million in Hyperliquid Trading Volume",
+      "url": "https://www.newsbtc.com/news/hyperliquid-crude-oil-hype-volume/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T01:42:31+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T01:48:30.002306+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NYMEX:CL1!",
+          "CRYPTO:HYPEHUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20270101000897:0",
       "title": "Rose Bowl Postponed as Storms, Floods Sweep Through Southern California — WSJ",
@@ -126,6 +151,30 @@
       "extra": {
         "urgency": 2,
         "symbols": []
+      }
+    },
+    {
+      "id": "finnhub:8983801",
+      "title": "Wall Street's Santa Claus rally fizzles — but we're buying two AI stocks for the long haul",
+      "url": "https://www.cnbc.com/investingclub/2027/01/02/santa-claus-rally-fizzles-but-were-buying-two-ai-stocks-for-the-long-haul.html",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "CNBC",
+      "summary": "Stocks stumble into year-end as AI concerns mount. We're betting on two industry leaders.",
+      "content": "Stocks stumble into year-end as AI concerns mount. We're betting on two industry leaders.",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T01:28:55+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T01:48:30.157915+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "CNBC",
+        "category": "top news",
+        "related": "",
+        "image": "https://image.cnbcfm.com/api/v1/image/108576671-1798018445221-gettyimages-2310393466-ANTHROPIC_NASDAQ_100.jpeg?v=1798018465&w=1920&h=1080"
       }
     },
     {
