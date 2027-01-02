@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 1,
+      "count": 3,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 24,
+      "count": 26,
       "error": ""
     },
     {
@@ -38,6 +38,71 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20270102000526:0",
+      "title": "U.A.E Temporarily Shuts Major Attractions — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20270102000526:0-u-a-e-temporarily-shuts-major-attractions-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T01:02:00+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T01:04:01.642166+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:moodys:4b6589c1c584a:0",
+      "title": "Dixon Technologies: Component push for future growth",
+      "url": "https://www.tradingview.com/news/moodys:4b6589c1c584a:0-dixon-technologies-component-push-for-future-growth/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T01:00:52+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T01:04:01.642166+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:DIXON"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/tesla-says-sold-record-number-165658762.html?.tsrc=rss",
+      "title": "Tesla says sold record number of vehicles worldwide in 2026",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-says-sold-record-number-165658762.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Tesla said Saturday it sold a record number of vehicles in 2026, after two consecutive years of decline for Elon Musk's electric auto manufacturer amid his political work for US President Donald Trump.In 2025, Tesla sold 1.64 million vehicles, abandoning its position as the top seller of electric vehicles to Chinese competitor BYD. The two-year slide partly reflected a drag on the company's public standing due to Musk's work on behalf of Trump's administration and embrace of other far-right poli",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T00:56:58+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T01:04:00.866663+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2027:newsml_L6N4880AQ:0",
       "title": "Trump’s new Iran onslaught is an even longer shot",
@@ -361,6 +426,30 @@
       }
     },
     {
+      "id": "finnhub:8982790",
+      "title": "Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcmNMM2RZSkg3dlVHRExkZUlFRkdIbWNCclhwMnc5V0s5TnIwR1ZCa2RsNDFEQkhXNnQtSl9FWmhwOWU1UDdQLWhHSTFZSi1zLWpjek5wcFdPa3N1TWdVOTJJRHdLdmZmSU5XdEsyU3hzQjJOZ3E0M1gyS3QwYmdMdmdlejY2TXFaREJGbmU5YjNrclZ6V2R6ZG9YSDlIc0w0MC1EUzFNa2RJcXIxM3hF?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit Reuters",
+      "content": "Iran threatens Gulf oil terminal attacks, Saudi Arabia says largest refinery hit Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T00:17:43+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T01:04:01.544267+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
       "id": "tradingview:eqs:a6a770065094b:0",
       "title": "CGTN: China Links Economic Growth to Welfare Rollouts and Urban Renewal",
       "url": "https://www.eqs-news.com/news/corporate-news/cgtn-china-links-economic-growth-to-welfare-rollouts-and-urban-renewal/35cc9913-735a-4f70-aa5c-8bc06907668e_en",
@@ -628,6 +717,30 @@
           "NASDAQ:ISRG",
           "SP:SPX"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8983599",
+      "title": "French President Macron orders warship to deploy to Cyprus as Middle East war escalates - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQRXg4U3RReURVMjF1US1ENFRCcHJydlp5M04tQXEyMGNCbUJKWVpveXRnb3AzWTVGRERDYVV3cUZLbmpVX09zTTRET3NlbndfamlFWXR2WThXUVVpR2ZJZDg0OEt0M01CZkdPQ3kzQkNSTExsdU5Ma3JOZHFMM2piZkF4eG1yWkxtUzk0VlRHemZZV00tUDZkTzgyeXB0X0xIYXJlWmVjVlVGZWZVNEtXbFhSR1lQVUZEaW40Ti1ZcGpuQ0szOTVVMGZ5ZERtUHV5RGpSRlRrN20?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "French President Macron orders warship to deploy to Cyprus as Middle East war escalates Reuters",
+      "content": "French President Macron orders warship to deploy to Cyprus as Middle East war escalates Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T00:05:11+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T01:04:01.544267+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
