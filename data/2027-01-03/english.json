@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2027-01-03T00:36:39.214110+08:00",
-  "count": 23,
+  "generated_at": "2027-01-03T00:42:28.086868+08:00",
+  "count": 25,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,55 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 20,
+      "count": 18,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 2,
+      "count": 4,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "yahoo:https://finance.yahoo.com/economy/article/chip-export-bill-becomes-law-boxing-in-nvidia-and-other-tech-companies-163845493.html?.tsrc=rss",
+      "title": "Chip export bill becomes law, boxing in Nvidia and other tech companies",
+      "url": "https://finance.yahoo.com/economy/article/chip-export-bill-becomes-law-boxing-in-nvidia-and-other-tech-companies-163845493.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "The law represents sweeping change to US export controls.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T00:38:45+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T00:42:22.036872+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2027/01/02/the-stock-market-had-a-rough-december-heres-what-the-smartest-investors-are-doing-right-now/?.tsrc=rss",
+      "title": "The Stock Market Had a Rough December. Here's What the Smartest Investors Are Doing Right Now.",
+      "url": "https://www.fool.com/investing/2027/01/02/the-stock-market-had-a-rough-december-heres-what-the-smartest-investors-are-doing-right-now/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "December may have tested your patience, but don't lose sight of the long-term plan.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T00:35:01+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T00:42:22.036872+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:DJN_SN20270101001552:0",
       "title": "Oil briefly touches $100 in weekend trading as Iran threatens Gulf oil terminals",
