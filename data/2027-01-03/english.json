@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 3,
+      "count": 4,
       "error": ""
     },
     {
@@ -27,7 +27,7 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 30,
+      "count": 31,
       "error": ""
     },
     {
@@ -38,6 +38,30 @@
     }
   ],
   "items": [
+    {
+      "id": "tradingview:newsbtc:6a7168119094b:0",
+      "title": "Crypto Predictions for 2027 Start With a $100,000 Bitcoin Comeback",
+      "url": "https://www.newsbtc.com/bitcoin-news/crypto-predictions-2027-bitcoin-100k/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "NewsBTC",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T01:21:21+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T01:31:49.176780+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "CRYPTO:BTCUSD"
+        ]
+      }
+    },
     {
       "id": "tradingview:DJN_DN20270102000536:0",
       "title": "U.S. and Israel Intensify Strikes on Iran as Tehran's Retaliation Ebbs — WSJ",
@@ -549,6 +573,30 @@
           "NYMEX:NG1!",
           "ICEENDEX:TFM1!"
         ]
+      }
+    },
+    {
+      "id": "finnhub:8982591",
+      "title": "Reaction to renewed US and Israeli strikes on Iran - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNUnkzZnhHeG82bXRIcFMzcUpzQ3o4Nk0ta0xpNGt0eExyQl9CZjBWZ0Z5N3dFbFFtRXZ2WXB0WllBTnBZYXp1ZkVndmR2OEV5c3ZpOGNSU2cwUUx2YllvZ2pDMG9IU0J0czNzbXQwX0RBUmxUQzI3OFA0YUJiX0Fyd09BWlVacWhkaXZ6STFpckdMVmY2QTdEOUdB?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Reaction to renewed US and Israeli strikes on Iran Reuters",
+      "content": "Reaction to renewed US and Israeli strikes on Iran Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T00:28:20+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T01:31:49.499899+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
       }
     },
     {
