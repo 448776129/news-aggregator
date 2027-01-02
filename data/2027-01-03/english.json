@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2027-01-03T00:15:27.459805+08:00",
-  "count": 4,
+  "generated_at": "2027-01-03T00:18:39.542615+08:00",
+  "count": 11,
   "sources": [
     {
       "name": "alpaca",
@@ -27,17 +27,157 @@
     {
       "name": "tradingview",
       "status": "ok",
-      "count": 4,
+      "count": 10,
       "error": ""
     },
     {
       "name": "yahoo",
       "status": "ok",
-      "count": 0,
+      "count": 1,
       "error": ""
     }
   ],
   "items": [
+    {
+      "id": "tradingview:DJN_DN20270102000512:0",
+      "title": "12 injured in Kuwait Amid Iranian Strikes — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20270102000512:0-12-injured-in-kuwait-amid-iranian-strikes-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T00:13:00+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T00:18:32.106509+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:moodys:4ae8be5342337:0",
+      "title": "Ashish Singh takes charge as Manappuram Finance MD and CEO",
+      "url": "https://www.tradingview.com/news/moodys:4ae8be5342337:0-ashish-singh-takes-charge-as-manappuram-finance-md-and-ceo/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Business Line",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T00:11:19+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T00:18:32.106509+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:MANAPPURAM"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:DJN_DN20270102000511:0",
+      "title": "Oil Tanker Hit in Strikes in Gulf of Oman — WSJ",
+      "url": "https://www.tradingview.com/news/DJN_DN20270102000511:0-oil-tanker-hit-in-strikes-in-gulf-of-oman-wsj/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Dow Jones Newswires",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T00:11:00+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T00:18:32.106509+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": []
+      }
+    },
+    {
+      "id": "tradingview:moodys:36bb1d521e016:0",
+      "title": "CORPWATCH: India's Petronet renews LNG force majeure as Qatar stays silent on January cargoes",
+      "url": "https://www.tradingview.com/news/moodys:36bb1d521e016:0-corpwatch-india-s-petronet-renews-lng-force-majeure-as-qatar-stays-silent-on-january-cargoes/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "bne Intellinews",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T00:09:05+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T00:18:32.106509+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NSE:PETRONET",
+          "NSE:GAIL",
+          "NSE:IOC",
+          "NSE:BPCL"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:tag:reuters.com,2027:newsml_L1N48806C:0",
+      "title": "Tesla outstrips delivery estimates as European recovery drives growth",
+      "url": "https://www.tradingview.com/news/reuters.com,2027:newsml_L1N48806C:0-tesla-outstrips-delivery-estimates-as-european-recovery-drives-growth/",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Reuters",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T00:07:29+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T00:18:32.106509+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "NASDAQ:TSLA",
+          "NASDAQ:SPCX",
+          "NASDAQ:GOOG"
+        ]
+      }
+    },
+    {
+      "id": "yahoo:https://finance.yahoo.com/markets/stocks/articles/tesla-says-sold-record-number-160643432.html?.tsrc=rss",
+      "title": "Tesla says sold record number of vehicles worldwide in 2026",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-says-sold-record-number-160643432.html?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Tesla said Saturday it produced and sold a record number of vehicles around the globe in 2026, after two consecutive years of decline for Elon Musk's electric auto manufacturer.In a statement, Tesla called the full-year figures for 2026 \"a record for production, deliveries and deployments.\"",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T00:06:43+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T00:18:31.805987+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
     {
       "id": "tradingview:tag:reuters.com,2027:newsml_L8N48709Z:0",
       "title": "Saudi Aramco and Sonatrach cut LPG prices for January",
@@ -60,6 +200,41 @@
         "symbols": [
           "TADAWUL:2222",
           "NYMEX:B01!"
+        ]
+      }
+    },
+    {
+      "id": "tradingview:seekingalpha:392c389e2094b:0",
+      "title": "Healthcare ranks as second-best S&P 500 sector in 2026, led by Moderna",
+      "url": "https://seekingalpha.com/news/4687737-healthcare-ranks-as-second-best-sp-500-sector-in-2026-led-by-moderna?utm_source=tradingview&utm_medium=referral&feed_item_type=news",
+      "source": "tradingview",
+      "source_name": "TradingView",
+      "author": "Seeking Alpha",
+      "summary": "",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T00:05:24+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T00:18:32.106509+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "urgency": 2,
+        "symbols": [
+          "AMEX:XLV",
+          "NASDAQ:MRNA",
+          "NYSE:BSX",
+          "NASDAQ:ROIV",
+          "NYSE:CRL",
+          "NASDAQ:ILMN",
+          "NASDAQ:BIIB",
+          "NASDAQ:PODD",
+          "NYSE:ZTS",
+          "NASDAQ:COO",
+          "NASDAQ:ISRG",
+          "SP:SPX"
         ]
       }
     },
