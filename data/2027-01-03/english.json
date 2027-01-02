@@ -3,8 +3,8 @@
   "category": "english",
   "category_name": "英文新闻",
   "timezone": "Asia/Shanghai",
-  "generated_at": "2027-01-03T00:48:32.680674+08:00",
-  "count": 26,
+  "generated_at": "2027-01-03T04:34:40.654404+08:00",
+  "count": 115,
   "sources": [
     {
       "name": "alpaca",
@@ -15,7 +15,7 @@
     {
       "name": "finnhub",
       "status": "ok",
-      "count": 18,
+      "count": 19,
       "error": ""
     },
     {
@@ -39,6 +39,25 @@
   ],
   "items": [
     {
+      "id": "yahoo:https://www.fool.com/investing/2027/01/02/nvidia-stock-has-been-cut-in-half-before-here-s-what-happened-to-usd1-000-invested-during-its-2022-crash/?.tsrc=rss",
+      "title": "Nvidia Stock Has Been Cut in Half Before. Here's What Happened to $1,000 Invested During Its 2022 Crash.",
+      "url": "https://www.fool.com/investing/2027/01/02/nvidia-stock-has-been-cut-in-half-before-here-s-what-happened-to-usd1-000-invested-during-its-2022-crash/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Nvidia's 2022 sell-off rewarded patient buyers, but they had to sit through more pain first.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T04:23:01+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T04:34:33.008281+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
+    },
+    {
       "id": "tradingview:DJN_DN20270102000617:0",
       "title": "Israeli Defense Minister Says 23 Iranian Officials Killed in Strikes — WSJ",
       "url": "https://www.tradingview.com/news/DJN_DN20270102000617:0-israeli-defense-minister-says-23-iranian-officials-killed-in-strikes-wsj/",
@@ -59,6 +78,49 @@
         "urgency": 2,
         "symbols": []
       }
+    },
+    {
+      "id": "finnhub:8982590",
+      "title": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObFhUTEhWVE04eXRKYjd6aUhfSkRyblNLUXZTYy05V0tfZ0k3U2lKMEhxYTBrZHplUm1iRmtILXViNFh1QUw2Zm5CaWs2UjhsQlczRHJlVnVibHY3aEdPMTlJaVptMWdtV3RDMzc1UExyUFJYMHFqcXBRLTdyY0M4cGhDZXZYa2hMS19YUE1mLTRvaWNDcmt4WVpUVW4ydmdGbkxzWTREaG5aOVprT0NHRDFPeDdLOVFDN3gwRkJaRGNrZ3c?oc=5",
+      "source": "finnhub",
+      "source_name": "Finnhub News",
+      "author": "Reuters",
+      "summary": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions Reuters",
+      "content": "Trump's new Iran strikes test Democrats' power to rein in his military ambitions Reuters",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T04:18:28+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T04:34:33.724378+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {
+        "source": "Reuters",
+        "category": "business",
+        "related": "",
+        "image": "https://static2.finnhub.io/file/finnhub/logo/reuters_logo.jpeg"
+      }
+    },
+    {
+      "id": "yahoo:https://www.fool.com/investing/2027/01/02/tesla-s-fourth-quarter-deliveries-easily-beat-wall-street-estimates-is-the-stock-a-buy/?.tsrc=rss",
+      "title": "Tesla's Fourth-Quarter Deliveries Easily Beat Wall Street Estimates. Is the Stock a Buy?",
+      "url": "https://www.fool.com/investing/2027/01/02/tesla-s-fourth-quarter-deliveries-easily-beat-wall-street-estimates-is-the-stock-a-buy/?.tsrc=rss",
+      "source": "yahoo",
+      "source_name": "雅虎新闻",
+      "author": "",
+      "summary": "Tesla delivered over 511,000 vehicles in the fourth quarter of 2026.",
+      "content": "",
+      "title_zh": "",
+      "summary_zh": "",
+      "published_at": "2027-01-03T04:16:31+08:00",
+      "published_date": "2027-01-03",
+      "fetched_at": "2027-01-03T04:34:33.008281+08:00",
+      "crawl_date": "2027-01-03",
+      "lang": "en",
+      "category": "english",
+      "extra": {}
     },
     {
       "id": "tradingview:DJN_DN20270102000616:0",
